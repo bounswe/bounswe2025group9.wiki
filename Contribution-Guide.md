@@ -14,6 +14,8 @@
 ### **Less Strict**
 
 * **Meaningful Branch Names**: Use descriptive branch names to make it clear what the branch is for. A good naming convention could be `fix/<description>`, `feat/<description>`, or `chore/<description>`. This makes it easier for others to understand the context of your work at a glance.
+
+* **Delete Stale Branches**: After a branch has been merged or is no longer needed, make sure to delete it. This helps keep the repository clean and prevents clutter. Stale branches can confuse others and create unnecessary noise in the branch list.
     
 * **Semantic Commit Messages**: Follow a consistent format for commit messages to improve clarity. A common convention is to use prefixes like `feat:`, `fix:`, `docs:`, `refactor:` etc. For example:
     
