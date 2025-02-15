@@ -1,1 +1,2 @@
-# 👤 Team Members
+- [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide)
+- 👤 Team Members
