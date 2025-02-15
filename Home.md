@@ -1,1 +1,6 @@
-Welcome to the bounswe2025group9 wiki!
+# About Us
+We are Computer Engineering students studying at Boğaziçi University. We are taking the course [**CmpE 353: Introduction to Software Engineering**](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) together.
+
+
+## 👥 Team Members
+- [ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
