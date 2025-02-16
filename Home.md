@@ -8,3 +8,4 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Fatih Furkan BILSEL](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Fatih-Furkan-BILSEL)
 - [Berk GOKTAS](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berk-GOKTAS)
 - [Berkay BILEN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berkay-BILEN)
+- [Yusuf Anıl YAZICI](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI)
