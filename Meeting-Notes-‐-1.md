@@ -98,4 +98,5 @@ Keep the following the points in mind
 | ------------------- | ------------ |  
 | Personal Effort Tables will be added to personal wiki          | All          |   
 | Analyze benefits of Discord and Slack  | Hasan Can KELEŞ         |  
+| Automatizing Issue Templates | Arda SAYGAN|
 
