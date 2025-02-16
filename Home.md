@@ -1,5 +1,5 @@
 # About Us
-We are Computer Engineering students studying at Boğaziçi University. We are taking the course [**CmpE 352: Introduction to Software Engineering**](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) together.
+We are Computer Engineering students studying at Boğaziçi University. We are taking the course [**CmpE 352: Introduction to Software Engineering**](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) together. 
 
 
 ## 👥 Team Members
