@@ -30,4 +30,4 @@
 
 ### **Good to Have**
 
-* **Descriptive PR Titles and Descriptions**: While not strictly necessary, having a well-written PR title and description helps others quickly understand the purpose of your changes. Use the PR description to explain why you made these changes and provide any context that might be useful to the reviewer.
+* **Descriptive PR Titles and Descriptions**: Having a well-written PR title and description helps others quickly understand the purpose of your changes. Use the PR description to explain why you made these changes and provide any context that might be useful to the reviewer.
