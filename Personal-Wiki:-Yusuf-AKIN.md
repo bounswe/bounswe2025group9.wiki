@@ -6,5 +6,5 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 - I previously worked as a Data Science Intern at [Olympos](https://olymposhq.com/)
 
 ## Contact
-- [GitHub](https://github.com/orbitstabilizer)
-- [LinkedIn](https://www.linkedin.com/in/yusuf-akin-946641224/)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/orbitstabilizer)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yusuf-akin-946641224/) 
