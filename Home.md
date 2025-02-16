@@ -4,3 +4,4 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 
 ## 👥 Team Members
 - [ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
+- [Arda SAYGAN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Arda-SAYGAN)
