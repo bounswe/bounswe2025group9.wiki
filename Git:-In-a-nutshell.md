@@ -1,1 +1,1 @@
-.
+Git is a distributed version control system, originally developed by Linus Torvalds (in 2005) to track Linux kernel development.
