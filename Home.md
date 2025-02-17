@@ -11,6 +11,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Yusuf Anıl YAZICI](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI)
 - [Taha Topaloglu](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Taha-Topaloglu)
 - [Nuri Basar](https://github.com/bounswe/bounswe2025group9/wiki/Personal%E2%80%90Wiki:-Nuri-Basar)
+- [Onur Kucuk](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Onur-Kucuk)
 
 ## 💻 Meeting Notes
 
