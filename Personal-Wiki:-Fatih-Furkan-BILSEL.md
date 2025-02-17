@@ -46,6 +46,8 @@
 ### Adobe InDesign and Photoshop Scripts
 - Developed **utility scripts** using **ExtendScript** and **AppleScript** to extract content from documents, cut specific sections, and save them in **PNG, SVG**, and other formats.  
 
+### [Personal Effort](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Fatih-Furkan-BILSEL)
+
 ## Contact
 - **Email:** [[fatihfurkanbilsel@gmail.com](mailto:fatihfurkanbilsel@gmail.com)](mailto:fatihfurkanbilsel@gmail.com)  
 - **Location:** *Istanbul, Turkey*
