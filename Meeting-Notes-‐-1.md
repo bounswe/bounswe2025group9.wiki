@@ -19,7 +19,7 @@
 | Fatih Furkan BİLSEL | ✅            |  
 | Mete DAMAR          | ✅            |  
 | Berk GÖKTAŞ         | ✅            |  
-| Hasan Can KELEŞ     | ✅            |  
+| Hasancan KELEŞ      | ✅            |  
 | Onur KÜÇÜK          | ✅            |  
 | Arda SAYGAN         | ✅            |  
 | Taha TOPALOĞLU      | ✅            |  
@@ -43,7 +43,7 @@ We need to agree on a communication platform. The two options are:
 - **Slack**  
 - **Discord**  
 
-**Action Item**: Hasan Can will research and recommend the best option.  
+**Action Item**: Hasancan will research and recommend the best option.  
 **Key Requirement**: The platform must support **huddle features** to facilitate subteam collaboration, as scheduling full-team meetings is unsustainable.  
 
 ---
@@ -89,7 +89,7 @@ Keep the following the points in mind
 
 ##  **Next Steps**  
 - Share the meeting notes on the **wiki page**.  
-- Hasan Can to finalize the communication platform decision.  
+- Hasancan to finalize the communication platform decision.  
 - Team members to update their personal wiki pages with effort details.  
 
 ## 📝 **Action Steps**  
@@ -97,6 +97,6 @@ Keep the following the points in mind
 | Action | Asignee |  
 | ------------------- | ------------ |  
 | Personal Effort Tables will be added to personal wiki          | All          |   
-| Analyze benefits of Discord and Slack  | Hasan Can KELEŞ         |  
+| Analyze benefits of Discord and Slack  | Hasancan KELEŞ          |  
 | Automatizing Issue Templates | Arda SAYGAN|
 
