@@ -26,6 +26,21 @@ Hello! I am **Berkay Bilen**, a senior **Computer Engineering** student at **BoÄ
 - **LinkedIn**: [linkedin.com/in/berkaybilen](https://www.linkedin.com/in/berkaybilen/)  
 - **Email**: [berkaybilenk@gmail.com](mailto:berkaybilenk@gmail.com)  
 
----
-
 Don't hesitate to send a message ğŸ˜Š
+
+---
+# CmpE352 Weekly Journal
+
+<details>
+  <summary>Week 1: February 10 - February 16</summary>
+
+  <br>
+
+  | Task | Time Taken |
+  |------|------------|
+  | Weekly meeting | 90 min |
+  | Created personal wiki | 20 min |
+  | Opened some issues for weekly tasks | 10 min |
+  | Participated and contributed to the meeting about Git and its usage | 60 min |
+
+</details>
