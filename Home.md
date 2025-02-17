@@ -9,3 +9,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Berk GOKTAS](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berk-GOKTAS)
 - [Berkay BILEN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berkay-BILEN)
 - [Yusuf Anıl YAZICI](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI)
+
+## Meeting Notes
+
+- [Meeting Notes - 1](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-1)
