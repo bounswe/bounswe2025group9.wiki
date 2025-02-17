@@ -30,6 +30,9 @@ I'm Hasancan, a Computer Engineering student at Boğaziçi University. My intere
 ### Personal
 I have a strong passion for AI and software development, and I enjoy mentoring others. Outside of work and academics, I like engaging with new technologies and optimizing systems.
 
+## 📌 Personal Effort
+- [Personal Effort: Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Hasancan-Keles)
+
 ### Contact
 - [LinkedIn](https://www.linkedin.com/in/keleshasancan)
 - [GitHub](https://github.com/hasancankeles)
