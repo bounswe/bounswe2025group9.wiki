@@ -12,6 +12,8 @@ I'm Arda, a senior computer engineering student at Boğaziçi University. I'm al
 ### Personal
 I love metal music and enjoy discussing movies and books.
 
+### [Personal Effort](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Arda-SAYGAN)
+
 ### Contact
 - [LinkedIn](https://tr.linkedin.com/in/arda-saygan-9491521b4)
 - [GitHub](https://github.com/ArdaSaygan)
