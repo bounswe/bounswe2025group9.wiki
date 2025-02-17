@@ -16,6 +16,8 @@ When not coding, you’ll find me at the **gym** or vibing to **hip hop** beats.
   
 `Blockchain` `React` `TypeScript` `Solidity` `Move` `Tailwind CSS` 
 
+### [Personal Effort](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Yusuf-Anıl-YAZICI)
+
 ### 📬 Contact   
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/y4z1c1)  
