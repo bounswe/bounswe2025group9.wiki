@@ -8,3 +8,4 @@
 - [Berk GOKTAS](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berk-GOKTAS)
 - [Berkay BILEN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berkay-BILEN)
 - [Yusuf Anıl YAZICI](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI)
+- [Taha Topaloglu](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Taha-Topaloglu)
