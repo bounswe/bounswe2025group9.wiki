@@ -2,6 +2,6 @@
 
 | Task | Time Taken |
 | - | - |
-| Meeting | 90 min |
+| Team Meeting | 90 min |
 | Learning About Git & Github | 150 min |
 
