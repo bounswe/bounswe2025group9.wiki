@@ -25,6 +25,14 @@
     
     This helps to quickly understand the nature of each change and supports tools that generate changelogs automatically.
     
+* **Descriptive Issues**: Use the issue templates shared in the repository to ensure uniformity and enforce the following properties of a well-defined issue:
+
+    * Includes a deadline and an estimate of the effort required, i.e., the time needed to complete the task.
+    * Has a well-defined description that focuses on a single task. Broad ideas and problems should be discussed on the discussion page.
+    * Provides reproduction steps if the issue is a bug report.
+    * Defines clear acceptance criteria; the issue should only be closed when all criteria are met.
+    * Is assigned, even if you will be the one working on it. Avoid assigning multiple people, as that indicates the issue may be too broad.
+    * Is tagged with appropriate labels, such as `pri:` and `effort:`.
 
 ---
 
