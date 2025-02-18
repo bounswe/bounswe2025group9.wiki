@@ -11,7 +11,7 @@ I'm Mete Damar! I'm a junior Computer Engineering student at Boğaziçi Universi
 - I like playing chess.
 
 # Personal Effort
-- You can see my personal effort in this project [here].
+- You can see my personal effort in this project [here](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Mete-DAMAR).
 
 # Contact Me
 - **Email**: medatemar@gmail.com
