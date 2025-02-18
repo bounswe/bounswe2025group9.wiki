@@ -12,3 +12,4 @@
 |---------------------------------------|------------|
 | Creating my personal wiki page        | 45 min     |
 | Adding personal effort page in my wiki page      | 30 min     |
+| Contacting with Slack to get free pro plan for communication       | 30 min     |
