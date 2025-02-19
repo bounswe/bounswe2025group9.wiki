@@ -12,3 +12,6 @@
 - [Nuri Basar](https://github.com/bounswe/bounswe2025group9/wiki/Personal%E2%80%90Wiki:-Nuri-Basar)
 - [Onur Kucuk](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Onur-Kucuk)
 - [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Hasancan-Keles)
+
+## 💻 Meeting Notes
+- [Meeting Notes - 1](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-1)
