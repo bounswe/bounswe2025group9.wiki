@@ -1,6 +1,8 @@
 ## 📚 Contribution Guide
 - [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide)
 - [Git: In a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell)
+- [Example GitHub Repositories](https://github.com/bounswe/bounswe2025group9/wiki/Example-GitHub-Repositories)
+
 ## 👤 Team Members
 - [Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
 - [Arda SAYGAN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Arda-SAYGAN)
