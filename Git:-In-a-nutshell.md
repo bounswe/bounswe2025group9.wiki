@@ -43,6 +43,15 @@ git status
 
 ---
 
+### 📌 Display History As A Tree
+Display commit history as a visual tree.
+
+```bash
+git log --graph --oneline
+```
+
+---
+
 ## 🔹 Resources/ Useful Links
 - [Git-reference](https://git-scm.com/docs) categorizes common commands and gives clear descriptions of each command. 
 - [Oh My Git!](https://ohmygit.org) is an open source game about learning Git. With its visuals and carefully designed levels, it's a fun way to master Git.
