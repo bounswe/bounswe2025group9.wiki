@@ -1,5 +1,3 @@
-# Personal efforts of Berk Goktas every week
-
 ### Week 1: Feb 10 - Feb 16
 
 | Task | Time Taken |
