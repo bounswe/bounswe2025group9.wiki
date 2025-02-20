@@ -43,4 +43,4 @@ git status
 
 ---
 
-### [Some Example Repositories](https://github.com/bounswe/bounswe2025group9/wiki/🌟-Example-GitHub-Repositories)
+### [Some Example Repositories](https://github.com/bounswe/bounswe2025group9/wiki/Example-GitHub-Repositories)
