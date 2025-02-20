@@ -40,3 +40,7 @@ Displays modified files and staged changes.
 ```bash
 git status
 ```
+
+---
+
+### [Some Example Repositories](https://github.com/bounswe/bounswe2025group9/wiki/🌟-Example-GitHub-Repositories)
