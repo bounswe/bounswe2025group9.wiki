@@ -43,4 +43,11 @@ git status
 
 ---
 
+## 🔹 Resources/ Useful Links
+- [Git-reference](https://git-scm.com/docs) categorizes common commands and gives clear descriptions of each command. 
+- [Oh My Git!](https://ohmygit.org) is an open source game about learning Git. With its visuals and carefully designed levels, it's a fun way to master Git.
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
+
+
 ### [Some Example Repositories](https://github.com/bounswe/bounswe2025group9/wiki/Example-GitHub-Repositories)
