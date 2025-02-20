@@ -52,6 +52,27 @@ git log --graph --oneline
 
 ---
 
+### 📌 Changing Branches
+branch, switch and checkout are all useful for branching. First one creates a new branch, second switches to another and third both creates and checks out a new branch.
+
+```bash
+git branch iss53
+```
+
+---
+
+```bash
+git switch iss53
+```
+
+---
+
+```bash
+git checkout iss53
+```
+
+---
+
 ## 🔹 Resources/ Useful Links
 - [Git-reference](https://git-scm.com/docs) categorizes common commands and gives clear descriptions of each command. 
 - [Oh My Git!](https://ohmygit.org) is an open source game about learning Git. With its visuals and carefully designed levels, it's a fun way to master Git.
