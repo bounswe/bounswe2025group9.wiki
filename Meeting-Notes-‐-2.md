@@ -2,10 +2,10 @@
 
 ---
 
-### 📅 **Date**: 2025-02-21  
-### 📍 **Location**: Slack  
-### ⏰ **Time**: 20:00 - 21:00  
-### ⏳ **Duration**: 60 Minutes  
+📅 **Date**: 2025-02-21  
+📍 **Location**: Slack  
+⏰ **Time**: 20:00 - 21:00  
+⏳ **Duration**: 60 Minutes  
 
 ---
 
