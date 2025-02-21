@@ -94,9 +94,9 @@ Keep the following the points in mind
 
 ## 📝 **Action Steps**  
 
-| Action | Asignee |  
-| ------------------- | ------------ |  
-| Personal Effort Tables will be added to personal wiki          | All          |   
-| Analyze benefits of Discord and Slack  | Hasancan KELEŞ          |  
-| Automatizing Issue Templates | Arda SAYGAN|
+| Action | Asignee |  Linked Issues | 
+| ------------------- | ------------ |  ---- |
+| Personal Effort Tables will be added to personal wiki          | All          | [#6](https://github.com/bounswe/bounswe2025group9/issues/6)  |
+| Analyze benefits of Discord and Slack  | Hasancan KELEŞ          |  [#30](https://github.com/bounswe/bounswe2025group9/discussions/30#discussion-7984112)
+| Automatizing Issue Templates | Arda SAYGAN| [#2](https://github.com/bounswe/bounswe2025group9/issues/2) |
 
