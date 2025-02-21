@@ -72,14 +72,6 @@ According to the poll, we decided on the following schedule:
 - **Expectation:** All team members must push at least one commit to the [Git: in a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell) wiki page before the next class.
 - **Resource:** A Git/GitHub usage guide will be prepared and shared to help everyone.
 
-
----
-
-### ✅ **Next Steps**
-1. **Review and vote** for your preferred project by **Saturday at 21:00**.  
-2. **Push a commit** to the GitHub repository before the next lesson.  
-3. **Prepare** any questions or clarifications for the **requirements discussion**.
-
 ---
 
 ## 📝 **Action Steps**  
@@ -88,7 +80,7 @@ According to the poll, we decided on the following schedule:
 | ------------------- | ------------ |  ---- | --- |
 | Review the proposed projects and vote |   All      | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 22 Feb, Sat, 21:00|
 | Discuss pros and cons of the most upvoted project ideas | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 23 Feb, Sun, 21:00|
-| Review requirements once the project is selected  | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 27 Feb, Thu|
+| Discuss and review requirements and elicitation questions once the project is selected  | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 27 Feb, Thu|
 | Contribute to [Git: in a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell) |    All except Yusuf, Arda, Taha, Hasancan, Anıl      |  [#5](https://github.com/bounswe/bounswe2025group9/issues/5)
 
 
