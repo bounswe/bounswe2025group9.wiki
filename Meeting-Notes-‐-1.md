@@ -2,10 +2,10 @@
 
 ---
 
-### 📅 **Date**: 2025-02-16  
-### 📍 **Location**: Lounge + Google Meets  
-### ⏰ **Time**: 17:00  
-### ⏳ **Duration**: 50 Minutes  
+📅 **Date**: 2025-02-16  
+📍 **Location**: Lounge + Google Meets  
+⏰ **Time**: 17:00  
+⏳ **Duration**: 50 Minutes  
 
 ---
 
