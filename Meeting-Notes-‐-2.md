@@ -50,8 +50,7 @@ According to the poll, we decided on the following schedule:
 - **Meeting Frequency:** Two short meetings each week instead of one long one.  
 - **Tentative Schedule:**
   - **Tuesdays:** 20:00 - 21:00
-  - **Thursdays:** 18:00 - 19:00 (before class)
-- **Meeting Poll:** [Vote your availability here](https://www.when2meet.com/?29173894-83gNk)
+  - **Thursdays:** 18:00 - 19:00 
 
 ### 🏗️ Project Selection
 - A discussion board will be created to talk about potential projects and vote on them.
@@ -76,16 +75,21 @@ According to the poll, we decided on the following schedule:
 
 ---
 
-## 📝 **Action Steps**  
-- Vote on the project using the upcoming poll.
-- Contribute to GitHub repository before the next class  
-- Review requirements once the project is selected  
-
----
-
 ### ✅ **Next Steps**
 1. **Review and vote** for your preferred project by **Saturday at 21:00**.  
 2. **Push a commit** to the GitHub repository before the next lesson.  
 3. **Prepare** any questions or clarifications for the **requirements discussion**.
 
 ---
+
+## 📝 **Action Steps**  
+
+| Action | Asignee |  Linked Issues | Deadline | 
+| ------------------- | ------------ |  ---- | --- |
+| Review the proposed projects and vote |   All      | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 22 Feb, Sat, 21:00|
+| Discuss pros and cons of the most upvoted project ideas | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 23 Feb, Sun, 21:00|
+| Review requirements once the project is selected  | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 27 Feb, Thu|
+| Contribute to [Git: in a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell) |    All except Yusuf, Arda, Taha, Hasancan, Anıl      |  [#5](https://github.com/bounswe/bounswe2025group9/issues/5)
+
+
+
