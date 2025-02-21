@@ -17,3 +17,4 @@
 
 ## 💻 Meeting Notes
 - [Meeting Notes - 1](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-1)
+- [Meeting Notes - 2](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-2)
