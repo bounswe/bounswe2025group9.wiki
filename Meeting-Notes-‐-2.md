@@ -58,7 +58,7 @@ According to the poll, we decided on the following schedule:
   - Understandability for all team members
   - Alignment with team interests
 - **Action Item:** Each member should **review proposed projects** and vote for the most suitable ones.
-- **Poll Link:** _(TBD, to be shared)_
+- **Poll Link:** [link](https://take.supersurvey.com/poll5413485x682142CC-161)
 - **Voting Deadline:** **Saturday, 21:00**
 - **Discussion:** We will discuss the most upvoted projects in the related discussion board asynchronously and decide on one of them.
 - **Decision Deadline:** **Sunday, 21:00**
@@ -78,7 +78,7 @@ According to the poll, we decided on the following schedule:
 
 | Action | Asignee |  Linked Issues | Deadline | 
 | ------------------- | ------------ |  ---- | --- |
-| Review the proposed projects and vote |   All      | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 22 Feb, Sat, 21:00|
+| Review the [proposed projects](https://moodle.bogazici.edu.tr/pluginfile.php/1788489/mod_resource/content/2/Conceptual%20Descriptions%20of%20Projects%20to%20be%20Selected%20by%20YOU.pdf) and [vote](https://take.supersurvey.com/poll5413485x682142CC-161) |   All      | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 22 Feb, Sat, 21:00|
 | Discuss pros and cons of the most upvoted project ideas | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 23 Feb, Sun, 21:00|
 | Discuss and review requirements and elicitation questions once the project is selected  | All | [#39](https://github.com/bounswe/bounswe2025group9/discussions/39) | 27 Feb, Thu|
 | Contribute to [Git: in a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell) |    All except Yusuf, Arda, Taha, Hasancan, Anıl      |  [#5](https://github.com/bounswe/bounswe2025group9/issues/5)
