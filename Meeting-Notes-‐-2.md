@@ -45,7 +45,7 @@ Considering social life, Friday, Saturday, and Sunday should be free and are not
 Meeting right after the lecture makes sense, as it allows us to discuss weekly tasks while they are still fresh and to start on assignments promptly.
 It’s an option to have two meetings: a short one after the lecture (Thursday) and a longer one in the middle of the week (Tuesday).
 The Thursday meeting would be for setting tasks, and the Tuesday meeting would be for checking progress.
-We voted on having two meetings on Tuesday and Thursday, and 9 out of 11 people favored this method.[Anıl](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI) created a poll using When2Meet to decide the timing for the two meetings. Results can be found [here](https://www.when2meet.com/?29173894-83gNk).
+We voted on having two meetings on Tuesday and Thursday, and 9 out of 11 people favored this method.[Anıl](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI) created a [poll](https://github.com/bounswe/bounswe2025group9/discussions/39) using When2Meet to decide the timing for the two meetings. Results can be found [here](https://www.when2meet.com/?29173894-83gNk).
 According to the poll, we decided on the following schedule:
 - **Meeting Frequency:** Two short meetings each week instead of one long one.  
 - **Tentative Schedule:**
