@@ -81,3 +81,55 @@ git checkout iss53
 
 
 ### [Some Example Repositories](https://github.com/bounswe/bounswe2025group9/wiki/Example-GitHub-Repositories)
+
+## 🔹 Intermediate Git  
+
+### 📌 Cherry-Picking a Commit  
+`git cherry-pick <commit-hash>` applies a specific commit from another branch onto the current branch. It’s useful when you want to apply a fix or feature without merging the entire branch.  
+
+```bash
+git cherry-pick a1b2c3d
+```
+This applies the commit `a1b2c3d` to the current branch.  
+
+---
+
+### 📌 Merge vs Rebase  
+
+#### **Merge (`git merge`)**  
+Combines changes from another branch into the current branch, creating a new merge commit.  
+✅ Keeps commit history  
+✅ Preserves original branch structure  
+❌ Can cause merge commits (messy history)  
+
+```bash
+git merge feature-branch
+```  
+
+#### **Rebase (`git rebase`)**  
+Moves the current branch on top of another branch, rewriting commit history.  
+✅ Creates a linear history  
+✅ No merge commits  
+❌ Can cause conflicts if used incorrectly  
+
+```bash
+git rebase main
+```  
+
+---
+
+### 📌 Squashing Commits (`git rebase -i`)  
+Squashing combines multiple commits into one, keeping the history cleaner.  
+
+1. Run interactive rebase:  
+   ```bash
+   git rebase -i HEAD~3  # Squash last 3 commits
+   ```
+2. Change `pick` to `squash (s)` for the commits you want to combine.  
+3. Save and close the editor.  
+4. Edit commit message and finalize.  
+
+After squashing, push with force:  
+```bash
+git push origin branch-name --force
+```
