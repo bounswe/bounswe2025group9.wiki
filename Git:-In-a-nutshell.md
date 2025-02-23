@@ -133,6 +133,8 @@ After squashing, push with force:
 ```bash
 git push origin branch-name --force
 ```
+---
+
 ### 📌 Resetting Commits (`git reset`) 
 `git reset` is used to undo local changes. It can modify the staging area (index) and the working directory depending on the options used.
 
@@ -160,6 +162,8 @@ git push origin branch-name --force
   ```bash
   git reset --hard a1b2c3d # Resets to the commit `a1b2c3d` and discards changes
   ```
+
+---
 
 ### 📌 Reverting Commits (`git revert`) 
 Reverting a commit creates a new commit that undoes a previous commit. Unlike reset, it doesn’t modify commit history.
