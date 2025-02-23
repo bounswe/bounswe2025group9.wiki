@@ -133,3 +133,40 @@ After squashing, push with force:
 ```bash
 git push origin branch-name --force
 ```
+### 📌 Resetting Commits (`git reset`) 
+`git reset` is used to undo local changes. It can modify the staging area (index) and the working directory depending on the options used.
+
+#### Main Modes:
+1. Soft Reset `--soft` 
+- Moves HEAD to the specified commit.
+- Keeps changes in the staging area (index)
+- Useful for undoing commits while retaining changes for further edits.
+   ```bash
+   git reset --soft <commit-hash>
+   ```
+2. Mixed Reset (default)
+-  Moves the HEAD pointer to the specified commit.
+- Resets the staging area to match the commit but keeps changes in the working directory.
+   ```bash
+   git reset <commit-hash> # Alternatively, git reset --mixed <commit-hash>
+   ```
+3. Hard Reset `--hard`
+- Moves the HEAD pointer to the specified commit.
+- Resets both the staging area and working directory to match the commit.
+- ⚠️ All changes will be lost, so use with caution.
+  ```bash
+  git reset --hard HEAD~1  # Resets to the previous commit and discards changes
+  ```
+  ```bash
+  git reset --hard a1b2c3d # Resets to the commit `a1b2c3d` and discards changes
+  ```
+
+### 📌 Reverting Commits (`git revert`) 
+Reverting a commit creates a new commit that undoes a previous commit. Unlike reset, it doesn’t modify commit history.
+```bash
+git revert a1b2c3d # Creates a new commit that negates the changes of the commit `a1b2c3d`.
+```
+#### Key Difference From `reset`:
+`git revert` is safer because it does not rewrite history, making it useful for tracking our shared repository.
+
+
