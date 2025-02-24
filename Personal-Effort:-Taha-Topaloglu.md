@@ -12,7 +12,7 @@
 | Task | Time Taken |
 | - | - |
 | Meeting | 40 min |
-| Managing documentation of Github | 40 min |
+| Making additions to documentation of Github page on wiki | 40 min |
 | ... | min |
 
 
