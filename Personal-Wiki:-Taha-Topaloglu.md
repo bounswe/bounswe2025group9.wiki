@@ -8,4 +8,4 @@ I'm Taha Topaloglu, a senior student at Bogazici University's Computer Engineeri
 ## Contact
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/taha-topalo%C4%9Flu-1874a918b/)
 
-## Weekly Effort
+## [Weekly Effort](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Taha-Topaloglu)
