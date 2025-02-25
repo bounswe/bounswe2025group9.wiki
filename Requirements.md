@@ -1,0 +1,11 @@
+#Requirements
+- User shall be able to create an account.
+- User should be able to edit the account.
+- User should be able to maintain dietary preference and budget constraints.
+- Dietitians shall verify their account.
+- User shall be able to see all local groceries and markets and cost of their products.
+- User shall be able to compare local groceries and markets.
+- Users shall be able to search and compare budget-friendly grocery options.
+- Users shall have access to a budget meal planner with shopping lists.
+- Users should be able to learn meal prep techniques through guides, videos, or interactive content.
+- Users shall receive nutrition tips from dietitians and experienced home cooks.
