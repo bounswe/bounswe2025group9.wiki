@@ -4,6 +4,7 @@ Budget Related
 - Can users track their grocery spending over time? 
 - Should users receive notifications when they exceed their budget? 
 - Will the system integrate with third-party budgeting tools? 
+- What specific details should be included in the shopping list (e.g., item name, quantity, price, category, nutritional info)?
 
 Balanced Diet
 - How will the platform ensure that meal recommendations are nutritionally balanced? 
@@ -25,4 +26,4 @@ Local Food Stores
 - Should users be able to see promotions and discounts from nearby stores? 
 - Should the system locate nearby food banks and farmers' markets? 
 - Should users be able to submit and update prices from their local stores? 
-- What is included in "Local Food Stores" and how to locate them?
+- What criteria should food stores meet to be considered 'local' within the context of our platform?
