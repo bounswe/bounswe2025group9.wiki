@@ -22,4 +22,4 @@
 # Use Cases
 - [Scenario 1: BUKOOP](https://github.com/bounswe/bounswe2025group9/wiki/Use%E2%80%90case:-BUKOOP)
 - [Scenerio 2: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
-- [Scenerio 3: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-4-%E2%80%90-For-a-Dietitian)
+- [Scenerio 3: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-3-%E2%80%90-For-a-Dietitian)
