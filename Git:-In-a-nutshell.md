@@ -173,4 +173,28 @@ git revert a1b2c3d # Creates a new commit that negates the changes of the commit
 #### Key Difference From `reset`:
 `git revert` is safer because it does not rewrite history, making it useful for tracking our shared repository.
 
+### 📌 Stashing Your Work (`git stash`)
+Allowing you to “stash” (temporarily save) changes that are not ready to be committed. This is extremely useful when you need to switch branches quickly, or pull in updates without losing your local modifications.
 
+```bash
+git stash # Save uncommitted changes to a new stash
+
+git stash list # List all stashed changes
+
+git stash apply stash@{2} # Apply a specific stash from the list. 
+#If you don't write stash@{number}, you will apply the most recent stash
+
+git stash branch <new branchname> #Creates a branch from a stash
+```
+### What Happens when you run 'git stash'?
+It takes all the changes in your working directory which can be checked by running 'git status' command and staging area (index) and saves them in a special stash “stack” inside .git/refs/stash. After stashing, your working directory and the staging area are reverted back to the state of the last commit, so it looks like you haven’t made any local changes.
+
+Resource Link: [https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning](Stashing and Cleaning)
+
+### 📌 Cleaning Your Working Directory (`git clean`)
+you may not want to stash some work or files in your working directory, but simply get rid of them; that’s what the 'git clean' command is for.
+
+### ‼️ Important Note
+The command designed to remove files from your working directory that are not tracked. This means that if you need them again, There is often no retrieving the content of those files.
+
+Resource Link for stashing and cleaning: [https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning](Stashing and Cleaning)
