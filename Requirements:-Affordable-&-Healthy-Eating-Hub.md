@@ -59,13 +59,6 @@
     - Nutritional values (calories, protein, etc.).
 29. The search functionality should be intuitive and user-friendly.
 
-#### **Admin Features:**
-
-30. Admin users should be able to:
-    - Approve and moderate user-generated content (recipes, reviews, comments).
-    - Add or remove producers or food resources from the directory.
-    - Post official nutrition tips, articles, and other educational content.
-    - Track user engagement and app usage through analytics.
 
 #### **Food Bank & Farmers Market Collaboration:**
 
@@ -75,35 +68,4 @@
     - Special events or promotions that involve food banks or farmers’ markets.
     - Notifications for users about upcoming events, donation opportunities, or special offers from partners.
 
-#### **Notifications & Reminders:**
 
-33. Users should receive notifications for:
-    - New recipes or meal plans posted.
-    - Upcoming food bank or farmers’ market events.
-    - Personalized meal prep or shopping reminders based on their meal plans.
-34. Users should be able to customize their notification preferences.
-
-#### **User Feedback & Ratings:**
-
-35. Users should be able to provide feedback on recipes, meal plans, and food resources.
-36. Users should be able to rate recipes and meal plans based on taste, ease of preparation, and budget.
-
-#### **Security & Privacy:**
-
-37. User data (personal information, meal plans, etc.) should be securely stored and comply with relevant data protection regulations (e.g., GDPR).
-38. Users should have control over their privacy settings and data sharing preferences.
-39. The app should allow users to delete their account and data at any time.
-
-#### **Monetization (Optional):**
-
-40. The app could offer premium features, such as:
-    - Access to exclusive recipes or meal plans.
-    - One-on-one consultations with dietitians or nutrition experts.
-    - Advanced tracking and analytics for meal prep and nutrition.
-
-#### **Technical Requirements:**
-
-41. The app should be available as a web platform and on mobile (iOS & Android).
-42. The app should be able to integrate with external systems, such as payment gateways (for purchasing food items or donating to food banks).
-43. The platform should support multilingual support (if required for a diverse user base).
-44. The app should be scalable and optimized for a growing number of users.
