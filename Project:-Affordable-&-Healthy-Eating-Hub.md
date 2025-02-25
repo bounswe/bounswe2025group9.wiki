@@ -15,6 +15,7 @@
 [link2](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
 # Elicitation Questions
+[link](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:)
 
 # Use Cases
 - [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
