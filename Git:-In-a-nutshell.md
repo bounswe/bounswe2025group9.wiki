@@ -198,3 +198,134 @@ you may not want to stash some work or files in your working directory, but simp
 The command designed to remove files from your working directory that are not tracked. This means that if you need them again, There is often no retrieving the content of those files.
 
 Resource Link for stashing and cleaning: [https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning](Stashing and Cleaning)
+
+### 📌 Git Fetch vs Git Pull (When to use fetch over pull)
+
+Both `git fetch` and `git pull` are used to update your local repository with changes from a remote repository, but they behave differently.
+
+#### `git fetch`
+- Downloads new changes (commits, branches, tags) from the remote repository without modifying your working directory.
+- You can review the updates before merging them.
+- It is useful when you want to check for updates without automatically applying them.
+
+```bash
+git fetch origin
+```
+
+#### `git pull`
+- Downloads changes and automatically merges them into your current branch.
+- Equivalent to `git fetch` + `git merge`.
+- Can lead to unexpected merge conflicts if changes are not reviewed beforehand.
+
+```bash
+git pull origin main
+```
+
+#### ✅ When to use `fetch` instead of `pull`?
+- When working in a team and you want to see updates before merging.
+- When checking for remote changes without modifying your local branch.
+- To avoid potential merge conflicts when pulling unknown changes.
+
+---
+
+### 📌 Git Diff vs Git Show (Inspecting file changes effectively)
+
+#### `git diff`
+- Shows changes between commits, branches, or working directory files.
+- Useful for reviewing modifications before committing.
+
+```bash
+git diff        # Show unstaged changes
+git diff --staged   # Show changes that are staged for commit
+git diff main feature-branch   # Compare two branches
+git diff HEAD~1 HEAD  # Compare last commit with the current state
+```
+
+#### `git show`
+- Displays detailed information about a specific commit, including its changes and metadata.
+- Useful when investigating previous commits.
+
+```bash
+git show <commit-hash>
+```
+
+#### ✅ When to use `git diff` vs `git show`?
+- Use `git diff` when you want to compare changes before committing.
+- Use `git show` when you want to examine a specific commit’s details.
+
+---
+
+### 📌 Git Ignore (.gitignore & .gitkeep)
+
+Git provides `.gitignore` and `.gitkeep` to manage ignored files and track empty directories.
+
+#### `.gitignore` (Ignoring files and directories)
+- Specifies files and folders that should not be tracked by Git.
+- Useful for ignoring compiled files, environment variables, or temporary files.
+
+##### 📌 Example `.gitignore`:
+
+```bash
+# Ignore node_modules and logs
+node_modules/
+logs/
+
+# Ignore all .env files
+*.env
+
+# Ignore system files
+.DS_Store
+```
+
+After defining `.gitignore`, you need to remove previously tracked files manually:
+
+```bash
+git rm --cached <file>
+```
+
+#### `.gitkeep` (Tracking empty directories)
+- Git does not track empty folders by default.
+- If you want to keep an empty directory in your repo, create an empty `.gitkeep` file inside it.
+
+```bash
+touch path/to/directory/.gitkeep
+git add path/to/directory/.gitkeep
+```
+
+#### 🚀 Use Case:
+You want to keep an empty `logs/` directory in the repo, for example your program will create log files and print log messages automatically when it runs.
+Create `logs/.gitkeep` to ensure it is tracked.
+
+---
+
+### 📌 Git Templates (Customize commit messages)
+
+Git templates allow you to enforce structured commit messages by predefining message formats.
+
+#### 1️⃣ Set a Commit Message Template
+You can define a standard commit message template that gets loaded into your commit editor. This helps using a clean and homogenous structure within the project.
+
+```bash
+git config --global commit.template ~/.gitmessage.txt
+```
+
+#### 2️⃣ Example `.gitmessage.txt` Template
+
+```bash
+# Commit message template
+# ----------------------
+# Type (feat, fix, refactor, docs, test): Short description (max 50 chars)
+#
+# Body (Optional) - Explain what this commit changes
+# - Use bullet points for clarity
+# - Keep it concise
+#
+# Related Issue: #ISSUE_NUMBER (Optional)
+```
+
+#### 3️⃣ Enforce Commit Format with Hooks
+You can use Git hooks (e.g., `prepare-commit-msg`) to ensure all commits follow the template.
+
+#### 🚀 Why Use Git Templates?
+- Helps maintain consistent commit messages.
+- Ensures better readability and organization in team projects.
