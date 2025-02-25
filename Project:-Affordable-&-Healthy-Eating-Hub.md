@@ -9,6 +9,8 @@
 >  - Community recipe-sharing with cost breakdowns
 >  - Nutrition tips from dietitians and experienced home cooks
 
+# Requirements
+[link](https://github.com/bounswe/bounswe2025group9/wiki/Requirements:-Affordable-&-Healthy-Eating-Hub)
 
 # Use Cases
 - [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
