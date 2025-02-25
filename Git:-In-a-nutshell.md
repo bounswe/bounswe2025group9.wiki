@@ -297,7 +297,25 @@ You want to keep an empty `logs/` directory in the repo, for example your progra
 Create `logs/.gitkeep` to ensure it is tracked.
 
 ---
+### 📌 Git Hooks
 
+Git hooks are used to automate scripts to run before or after specific Git commands. They are stored in the `.git/hooks` directory.
+
+###  Types of Git Hooks
+Git hooks are categorized into **client-side** and **server-side** hooks. Below are some commonly used hooks:
+
+#### Client-Side Hooks
+- **pre-commit**: Runs before a commit is created. Useful for linting or running tests.
+- **commit-msg**: Checks the commit message format.
+- **pre-push**: Runs before pushing changes to a remote repository. Can be used to ensure all tests pass before pushing.
+- **post-commit**: Runs after a commit is completed. Useful for notifications or logging.
+
+#### Server-Side Hooks
+- **pre-receive**: Runs on the remote repository before accepting pushed commits. Can enforce policies like branch protection.
+- **update**: Similar to `pre-receive`, but runs once per branch.
+- **post-receive**: Runs after changes are accepted. Useful for deployment or notifications.
+
+---
 ### 📌 Git Templates (Customize commit messages)
 
 Git templates allow you to enforce structured commit messages by predefining message formats.
