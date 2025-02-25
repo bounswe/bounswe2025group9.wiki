@@ -41,13 +41,11 @@
     - Directly contact producers for product inquiries.
     - View producers’ information and offerings.
     - Leave feedback or reviews on producers.
-24. There should be a section for “Meet the Producer,” where users can learn more about the individuals behind the products.
 
 #### **Nutrition Tracking:**
 
 25. Users should be able to track their nutrition by logging their meals.
 26. The app should automatically calculate basic nutritional data (calories, macronutrients, etc.) based on the recipes or user inputs.
-27. Users should be able to set and track goals for calories, macronutrients, and micronutrients.
 
 #### **Search & Filter:**
 
@@ -57,15 +55,12 @@
     - Dietary restrictions.
     - Budget range.
     - Nutritional values (calories, protein, etc.).
-29. The search functionality should be intuitive and user-friendly.
 
 
 #### **Food Bank & Farmers Market Collaboration:**
 
-31. The app should have a system to allow food banks and farmers’ markets to partner with BÜKOOP and showcase their contributions.
+31. The app should have a system to allow food banks and farmers’ markets showcase their products.
 32. The platform should allow for:
-    - Product donation tracking.
-    - Special events or promotions that involve food banks or farmers’ markets.
     - Notifications for users about upcoming events, donation opportunities, or special offers from partners.
 
 
