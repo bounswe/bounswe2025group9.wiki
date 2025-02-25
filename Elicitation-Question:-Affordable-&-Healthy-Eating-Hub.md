@@ -14,7 +14,7 @@ Balanced Diet
 - Should the system highlight nutrient-dense, low-cost foods for users? 
 
 Recipes
--Should recipes include a breakdown of costs per serving? 
+- Should recipes include a breakdown of costs per serving? 
 - Will users be able to filter recipes by budget, prep time, and dietary needs?
 - Should users be able to rate and comment on shared recipes? 
 - Can the system generate a grocery list from selected recipes?
