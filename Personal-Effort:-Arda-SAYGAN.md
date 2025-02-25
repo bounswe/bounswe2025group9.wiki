@@ -11,15 +11,14 @@
 
 | Task | Time Taken |
 | - | - |
-|  | min |
-
+| Meeting | 120 min |
+| Study more on Git | 60 min |
 
 
 ### Week 3: Feb 24 - Mar 2
 
 | Task | Time Taken |
 | - | - |
-|  |  min |
 
 
 
