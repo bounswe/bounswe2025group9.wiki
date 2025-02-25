@@ -10,4 +10,6 @@
 >  - Nutrition tips from dietitians and experienced home cooks
 
 
-- [Use Case 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
+# Use Cases
+- [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
+- [Scenario 2: BUKOOP](https://github.com/bounswe/bounswe2025group9/wiki/Use%E2%80%90case:-BUKOOP)
