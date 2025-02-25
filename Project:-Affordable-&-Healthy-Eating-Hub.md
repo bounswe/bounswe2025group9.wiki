@@ -14,4 +14,4 @@
 - [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
 - [Scenario 2: BUKOOP](https://github.com/bounswe/bounswe2025group9/wiki/Use%E2%80%90case:-BUKOOP)
 - [Scenerio 3](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
-- [Scenerio 4: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-3-%E2%80%90-For-a-Dietitian)
+- [Scenerio 4: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-4-%E2%80%90-For-a-Dietitian)
