@@ -10,14 +10,14 @@
 >  - Nutrition tips from dietitians and experienced home cooks
 
 # Requirements
-[link](https://github.com/bounswe/bounswe2025group9/wiki/Requirements:-Affordable-&-Healthy-Eating-Hub)
+[draft 1](https://github.com/bounswe/bounswe2025group9/wiki/Requirements:-Affordable-&-Healthy-Eating-Hub)
 
-[link2](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
+[draft 2](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
-[link 3](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))
+[draft 3](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))
 
 # Elicitation Questions
-[link](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:-Affordable-&-Healthy-Eating-Hub)
+[draft](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:-Affordable-&-Healthy-Eating-Hub)
 
 # Use Cases
 - [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
