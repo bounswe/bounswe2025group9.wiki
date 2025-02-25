@@ -44,3 +44,20 @@ Don't hesitate to send a message 😊
   | Participated and contributed to the meeting about Git and its usage | 60 min |
 
 </details>
+
+<details>
+  <summary>Week 2: February 17 - February 23</summary>
+
+  <br>
+
+  | Task | Time Taken |
+  |------|------------|
+  | Weekly meeting (2 sessions) | 120 min |
+  | Created a discussion, reviewed proposed projects, voted for the most suitable ones, and commented about the most voted ones | 60 min |
+  | Discussed pros and cons of most upvoted project ideas | 45 min |
+  | Discussed and reviewed requirements and elicitation questions | 60 min |
+  | Contributed to Git: in a Nutshell | 40 min |
+  | Added example scenario wiki page | 25 min |
+
+</details>
+
