@@ -53,10 +53,10 @@ Don't hesitate to send a message 😊
   | Task | Time Taken |
   |------|------------|
   | Weekly meeting (2 sessions) | 120 min |
-  | Created a discussion, reviewed proposed projects, voted for the most suitable ones, and commented about the most voted ones | 60 min |
-  | Discussed pros and cons of most upvoted project ideas | 45 min |
+  | Created a discussion, reviewed proposed projects, voted for the most suitable ones| 60 min |
+  | Discussed pros and cons of most upvoted project ideas | 30 min |
   | Discussed and reviewed requirements and elicitation questions | 60 min |
-  | Contributed to Git: in a Nutshell | 40 min |
+  | Contributed to Git: in a Nutshell | 25 min |
   | Added example scenario wiki page | 25 min |
 
 </details>
