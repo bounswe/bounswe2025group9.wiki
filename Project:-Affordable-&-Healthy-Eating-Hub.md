@@ -8,3 +8,6 @@
 >  - Budget meal planner with shopping lists
 >  - Community recipe-sharing with cost breakdowns
 >  - Nutrition tips from dietitians and experienced home cooks
+
+
+- [Scenario 1](https://github.com/bounswe/bounswe2025group9/wiki/Scenerio-1-%E2%80%90-Poor-Ali-wants-Muscles)
