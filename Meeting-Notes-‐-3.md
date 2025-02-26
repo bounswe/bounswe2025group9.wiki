@@ -55,3 +55,13 @@ Elicitation is an important(and first) step of the requirement engineering proce
 - **Recipes**
 - **Local Food Stores**
 
+---
+
+## 📝 **Action Steps**  
+
+| Action | Asignee |  Linked Issues | Deadline | 
+| ------------------- | ------------ |  ---- | --- |
+| Creating draft requirements | Mete Damar, Berk Göktaş, Furkan Bilsel, Nuri Başar | [#41](https://github.com/bounswe/bounswe2025group9/issues/41) | 27 Feb, Thur, 24:00|
+| Creating Scenarios | Arda Saygan, Berkay Bilen, Hasancan Keleş, Yusuf Akın | [#42](https://github.com/bounswe/bounswe2025group9/issues/42) | 27 Feb, Thur, 24:00|
+| Creating Elicitation Questions  | Taha Topaloğlu, Onur Küçük, Yusuf Anıl Yazıcı | [#44](https://github.com/bounswe/bounswe2025group9/issues/44) | 27 Feb, Thur, 24:00|
+
