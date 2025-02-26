@@ -1,0 +1,57 @@
+# 🗒️ **Meeting Notes - 2**  
+
+---
+
+📅 Date: 2025-02-21  
+📍 Location: Google Meets and Slack
+⏰ Time: 20:00 - 21:30  
+⏳ Duration: 90 Minutes  
+
+---
+
+## 👥 **Participants**  
+
+| Member              | Participated |
+| ------------------- | ------------ |
+| Yusuf AKIN          | ✔️           |
+| Nuri BAŞAR          | ✔️           |
+| Berkay BİLEN        | ✔️           |
+| Fatih Furkan BİLSEL | ✔️           |
+| Mete DAMAR          | ✔️           |
+| Berk GÖKTAŞ         | ✔️           |
+| Hasancan KELEŞ      | ✔️           |
+| Onur KÜÇÜK          | ✔️           |
+| Arda SAYGAN         | ✔️           |
+| Taha TOPALOĞLU      | ✔️           |
+| Yusuf Anıl YAZICI   | ✔️           |
+
+---
+
+## 📋 **Agenda**  
+- [X] **Project Selection**  
+- [X] **Requirements Discussion**  
+- [X] **Fixing Meeting Date**  
+- [X] **Review of Git/GitHub Usage**  
+
+---
+
+## 🗣️ **Discussion Summary**  
+
+### **1. Deciding The Project**  
+
+After project descriptions had been posted on Moodle, we as a team decided to look through them and decided on one. Further details on this are already on [Meeting Notes 2](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-2#%EF%B8%8F-project-selection). In order to make sure our arguments are orderly, we opened a [discussion page](https://github.com/bounswe/bounswe2025group9/discussions/39).
+- **Results:** After voting was done and some of our group members offered their opinions, we decided on taking project number 9, Affordable & Healthy Eating Hub.
+
+### **2. Requirements**
+
+In 3 drafts (last one is currently up to date) team members briefly described the characteristics and features of the program.
+- **Functional Requirements:** The ones that describe the functionaly of the software system.
+- **Non-Functional Requirements:** The requirements that are not related to functional aspects.
+
+### **3. Elicitation Questions**
+Elicitation is an important(and first) step of the requirement engineering process. To this end, team members came up with what users can expect from the product and system's boundaries. For this they came up with 4 categories:
+- **Budget Related**
+- **Balanced Diet**
+- **Recipes**
+- **Local Food Stores**
+
