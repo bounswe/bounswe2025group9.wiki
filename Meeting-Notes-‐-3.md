@@ -55,6 +55,12 @@ Elicitation is an important(and first) step of the requirement engineering proce
 - **Recipes**
 - **Local Food Stores**
 
+### **4. Scenarios**
+Last but not least, scenarios are another important part in which they help us simulate what kind of experiences customer or developer may go through and with this we can prepare accordingly.
+- **Scenario 1:** Describes the app and goes into details about how app can help in different scenarios.
+- **Scenario 2:** Describes how a user with low budget can use the app.
+- **Scenario 3:** Step by step describes how another user with low budget can prepare a healthy meal according to their preferences.
+
 ---
 
 ## 📝 **Action Steps**  
