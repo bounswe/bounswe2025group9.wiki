@@ -21,7 +21,7 @@
 | Task | Related Issue | Time Taken |
 | - | - | - |
 | Meeting | [#40](https://github.com/bounswe/bounswe2025group9/issues/40) | 1.5 hours |
-| Writing Elicitation Questions with grouup | [#44](https://github.com/bounswe/bounswe2025group9/issues/44) | 1 hour |
+| Writing Elicitation Questions with group | [#44](https://github.com/bounswe/bounswe2025group9/issues/44) | 1 hour |
 
 
 
