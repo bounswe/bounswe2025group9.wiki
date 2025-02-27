@@ -21,6 +21,7 @@
 | - | - |
 | Meeting on Tuesday |  120 min |
 | Creating [Discussion Threads](https://github.com/bounswe/bounswe2025group9/discussions/43) for Requirements| 40 min |
+| Meeting with the Customer | 90 min |
 
 
 
