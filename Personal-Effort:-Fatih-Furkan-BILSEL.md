@@ -9,7 +9,7 @@
 
 | Task | Time Taken |
 | - | - |
-|  | min |
+| Meeting | 90 min |
 
 
 
@@ -17,7 +17,7 @@
 
 | Task | Time Taken |
 | - | - |
-|  |  min |
+| Meeting | 90 min |
 
 
 
