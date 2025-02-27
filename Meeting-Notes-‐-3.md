@@ -28,10 +28,11 @@
 ---
 
 ## 📋 **Agenda**  
-- [X] **Project Selection**  
-- [X] **Requirements Discussion**  
-- [X] **Fixing Meeting Date**  
-- [X] **Review of Git/GitHub Usage**  
+- [X] **Project selection**  
+- [X] **Sharing tasks for roject**  
+- [X] **Coming up with requirements**  
+- [X] **Writing elicitation questions**  
+- [X] **Creating scenarios**
 
 ---
 
