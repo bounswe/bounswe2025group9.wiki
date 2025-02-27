@@ -1,3 +1,7 @@
+Draft:
+- Is there any component of this project that is for profit? Why should people use this app to share their expertise? (dietitians, food banks, etc.)
+- Should there be a way for people to advertise their products? If so, should there be any terms on advertising? 
+
 Budget Related
 - Should users be able to set a budget in time intervals of their choice(weekly or monthly)?
 - Should the budget planner adjust meal recommendations based on available funds? 
