@@ -29,7 +29,7 @@
 
 ## 📋 **Agenda**  
 - [X] **Project selection**  
-- [X] **Sharing tasks for roject**  
+- [X] **Sharing tasks for project**  
 - [X] **Coming up with requirements**  
 - [X] **Writing elicitation questions**  
 - [X] **Creating scenarios**
