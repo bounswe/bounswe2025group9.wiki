@@ -9,12 +9,7 @@
 >  - Community recipe-sharing with cost breakdowns
 >  - Nutrition tips from dietitians and experienced home cooks
 
-# Requirements
-[draft 1](https://github.com/bounswe/bounswe2025group9/wiki/Requirements:-Affordable-&-Healthy-Eating-Hub)
-
-[draft 2](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
-
-[draft 3](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))
+# [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)) (Draft) 
 
 # Elicitation Questions
 [draft](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:-Affordable-&-Healthy-Eating-Hub)
