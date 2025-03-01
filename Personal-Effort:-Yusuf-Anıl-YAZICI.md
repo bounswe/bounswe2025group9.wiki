@@ -11,16 +11,16 @@
 
 | Task | Time Taken |
 | - | - |
-|  | min |
-
-
+| Meeting | 120 min |
+| Creating Personal Wiki Page| 30 min |
 
 ### Week 3: Feb 24 - Mar 2
 
 | Task | Time Taken |
 | - | - |
-|  |  min |
-
+| Meeting on Tuesday |  120 min |
+| Meeting with the Customer | 90 min |
+| Preparing Meeting Notes and Elicitation Answers | 60 min |
 
 
 ### Week 4: Mar 3 - Mar 9
@@ -28,5 +28,7 @@
 | Task | Time Taken |
 | - | - |
 | |  min |
+
+
 
 
