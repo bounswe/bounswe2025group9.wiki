@@ -11,7 +11,7 @@
 
 # [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)) (Draft) 
 
-# [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:-Affordable-&-Healthy-Eating-Hub) (Draft)
+# [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub) (Draft)
 
 # Use Cases
 - [Scenerio 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
