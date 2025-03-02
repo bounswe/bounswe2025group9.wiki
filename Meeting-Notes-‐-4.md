@@ -41,7 +41,7 @@ We gained clarity about the marketplace nature of the platform, where local sell
 The meeting helped clarify the definition of "local" food stores, the role of dietitians on the platform, and the implementation of budget planning features. The customer also provided specifics regarding recipe formats, product measurements, and the handling of seasonal products.
 These insights will help us refine our requirements and user scenarios to better align with the customer's vision for the platform.
 
-All elicitation questions and their answers can be found at [here](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Question:-Affordable-&-Healthy-Eating-Hub).
+All elicitation questions and their answers can be found at [here](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub).
 
 ---
 
