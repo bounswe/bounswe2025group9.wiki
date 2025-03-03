@@ -11,7 +11,7 @@
 
 | Task | Time Taken |
 | - | - |
-|  | min |
+| Meeting | 120 min |
 
 
 
@@ -19,7 +19,9 @@
 
 | Task | Time Taken |
 | - | - |
-|  |  min |
+| Meeting  | 120 min |
+| Creating Draft Requirements | 60 min |
+| Meeting with the Customer  | 90 min |
 
 
 
