@@ -20,7 +20,7 @@
 | Task | Time Taken |
 | - | - |
 | Meeting  | 120 min |
-| Creating Draft Requirements | 60 min |
+| Creating [Draft Requirements](https://github.com/bounswe/bounswe2025group9/issues/41) | 60 min |
 | Meeting with the Customer  | 90 min |
 
 
