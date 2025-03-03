@@ -12,6 +12,7 @@
 | Task | Time Taken |
 | - | - |
 | Meeting | 120 min |
+| Contributed to Git: in a Nutshell | 30 min |
 
 
 
