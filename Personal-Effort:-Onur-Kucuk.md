@@ -14,7 +14,7 @@
 | Preparing Agenda for Meeting 2| 15 min |
 | Team meeting| 60 min |
 
-### Week 2: Feb 24 - Feb 30
+### Week 3: Feb 24 - Feb 30
 
 | Task | Time Taken |
 | - | - |
