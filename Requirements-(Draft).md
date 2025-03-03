@@ -13,7 +13,6 @@ These define what the system shall do
 1. Users shall be able to  save preferences, meal plans, and recipes.
 2. Users shall be able to rate, comment on, and discuss recipes.
 3. Users shall be able to submit their own budget-friendly recipes with price estimates.
-4. Users should be able to join community groups based on dietary preferences or budget goals.
 
 ## Integration & Data Features
 1. The platform shall integrate with local food bank databases for real-time assistance information. 
