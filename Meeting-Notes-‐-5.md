@@ -69,4 +69,4 @@ The meeting discussed task distribution, problem identification, and action item
 | Reviewing Community and Engagement Features Requirements | Onur Küçük, Nuri Başar | [#61](https://github.com/bounswe/bounswe2025group9/issues/55?issue=bounswe%7Cbounswe2025group9%7C61) | 06 Mar, Thu, 24:00 | Fatih Furkan Bilsel, Hasancan Keleş
 | Reviewing Integration and Data Features Requirements | Berkay Bilen, Fatih Furkan Bilsel| [#62](https://github.com/bounswe/bounswe2025group9/issues/62)| 06 Mar, Thu, 24:00 | Berk Göktaş, Onur Küçük
 | Creating Glossary | Mete Damar, Taha Topaloğlu | [#58](https://github.com/bounswe/bounswe2025group9/issues/58) | 06 Mar, Thu, 24:00 | Nuri Başar, Yusuf Anıl Yazıcı
-| Reviewing Non-Functional Features Requirements | Hasancan Keleş, Yusuf Akın | (#56)[https://github.com/bounswe/bounswe2025group9/issues/55?issue=bounswe%7Cbounswe2025group9%7C56] | 06 Mar, Thu, 24:00 | Taha Topaloğlu, Berkay Bilen
+| Reviewing Non-Functional Features Requirements | Hasancan Keleş, Yusuf Akın | [#56](https://github.com/bounswe/bounswe2025group9/issues/55?issue=bounswe%7Cbounswe2025group9%7C56) | 06 Mar, Thu, 24:00 | Taha Topaloğlu, Berkay Bilen
