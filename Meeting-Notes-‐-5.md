@@ -50,14 +50,14 @@ The meeting discussed task distribution, problem identification, and action item
 6. The meaning of "connect" in user features #6 will be expanded to include features such as posting comments, reviews, and viewing product images.  
 7. Cost breakdowns in user features #4 will be calculated based on average values and further detailed. 
 8. The "preference" in the community and engagement features #1 will be clarified (e.g., saved preferences can be viewed in the profile). 
-8. Data types within the application (e.g., food, recipe, meal plan) will be added to the glossary. T
-9. Technical details related to the implementation of the project such as APIs will be included in the functional section. 
-10. The rating system will be defined (e.g., scale of ratings). 
-11. The "discuss recipes" in the community and engagement features #2 will be removed as it overlaps with "comment on" functionality in the same requirement. 
-12. Forum features will be introduced, including nutrition tips and recipe discussions. Forum posts will be categorized under nutrition tips and recipes. 13. The designated page for product listings will be specified.  
-14. Producers will be able to input their own product prices. 
-15. Nutritional analysis will be added to the glossary. 
-16. Requirements regarding unit conversion (e.g., from tablespoons and cups to grams) will also be specified.
+9. Data types within the application (e.g., food, recipe, meal plan) will be added to the glossary.
+10. Technical details related to the implementation of the project such as APIs will be included in the functional section. 
+11. The rating system will be defined (e.g., scale of ratings). 
+12. The "discuss recipes" in the community and engagement features #2 will be removed as it overlaps with "comment on" functionality in the same requirement. 
+13. Forum features will be introduced, including nutrition tips and recipe discussions. Forum posts will be categorized under nutrition tips and recipes. 14. The designated page for product listings will be specified.  
+15. Producers will be able to input their own product prices. 
+16. Nutritional analysis will be added to the glossary. 
+17. Requirements regarding unit conversion (e.g., from tablespoons and cups to grams) will also be specified.
 ---
 
 ## 📝 **Action Steps**  
