@@ -11,7 +11,7 @@
 | - | - |
 | Meeting | 120 min |
 | Creating Personal Wiki Page | 30 min |
-
+| Contributing git learning page.| 40 min |
 
 ### Week 3: Feb 24 - Mar 2
 
