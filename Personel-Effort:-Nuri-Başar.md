@@ -28,7 +28,7 @@
 
 | Task | Time Taken |
 | - | - |
-| Meeting on Tuesday |   |
+| Meeting on Tuesday | 40 min |
 
 
 
