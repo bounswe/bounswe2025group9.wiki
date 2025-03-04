@@ -62,10 +62,10 @@ The meeting discussed task distribution, problem identification, and action item
 
 ## 📝 **Action Steps**  
 
-| Action | Asignee |  Linked Issues | Deadline | 
-| ------------------- | ------------ |  ---- | --- |
-| Reviewing User Features Requirements | Arda Saygan, Yusuf Anıl Yazıcı, Berk Göktaş |  | 06 Mar, Thu, 24:00 | 
-| Reviewing Community and Engagement Features Requirements | Onur Küçük, Nuri Başar |  | 06 Mar, Thu, 24:00 |
-| Reviewing Integration and Data Features Requirements | Berkay Bilen, Fatih Furkan Bilsel|  | 06 Mar, Thu, 24:00 |
-| Creating Glossary | Mete Damar, Taha Topaloğlu |  | 06 Mar, Thu, 24:00 |
-| Reviewing Non-Functional Features Requirements | Hasancan Keleş, Yusuf Akın |  | 06 Mar, Thu, 24:00 |
+| Action | Asignee |  Linked Issues | Deadline | Reviewers |
+| ------------------- | ------------ |  ---- | --- | ---- |
+| Reviewing User Features Requirements | Arda Saygan, Yusuf Anıl Yazıcı, Berk Göktaş |  | 06 Mar, Thu, 24:00 | Mete Damar, Yusuf Akın
+| Reviewing Community and Engagement Features Requirements | Onur Küçük, Nuri Başar |  | 06 Mar, Thu, 24:00 | Fatih Furkan Bilsel, Hasancan Keleş
+| Reviewing Integration and Data Features Requirements | Berkay Bilen, Fatih Furkan Bilsel|  | 06 Mar, Thu, 24:00 | Berk Göktaş, Onur Küçük
+| Creating Glossary | Mete Damar, Taha Topaloğlu |  | 06 Mar, Thu, 24:00 | Nuri Başar, Yusuf Anıl Yazıcı
+| Reviewing Non-Functional Features Requirements | Hasancan Keleş, Yusuf Akın |  | 06 Mar, Thu, 24:00 | Taha Topaloğlu, Berkay Bilen
