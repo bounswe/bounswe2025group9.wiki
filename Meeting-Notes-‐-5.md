@@ -54,7 +54,8 @@ The meeting discussed task distribution, problem identification, and action item
 10. Technical details related to the implementation of the project such as APIs will be included in the functional section. 
 11. The rating system will be defined (e.g., scale of ratings). 
 12. The "discuss recipes" in the community and engagement features #2 will be removed as it overlaps with "comment on" functionality in the same requirement. 
-13. Forum features will be introduced, including nutrition tips and recipe discussions. Forum posts will be categorized under nutrition tips and recipes. 14. The designated page for product listings will be specified.  
+13. Forum features will be introduced, including nutrition tips and recipe discussions. Forum posts will be categorized under nutrition tips and recipes.
+14. The designated page for product listings will be specified.  
 15. Producers will be able to input their own product prices. 
 16. Nutritional analysis will be added to the glossary. 
 17. Requirements regarding unit conversion (e.g., from tablespoons and cups to grams) will also be specified.
