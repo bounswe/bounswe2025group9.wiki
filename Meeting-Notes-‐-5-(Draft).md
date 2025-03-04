@@ -38,25 +38,26 @@
 
 ## 🗣️ **Discussion Summary**  
 
-Görev dağılımı, problemleri ve yapılacakları tespit etme ve takımlara ayrılarak yapılacakları tamamlama, iki kişilik gruplara ayrılıp bir günde bitirilecek
-Üst başlıklara numara atanacak (user feature 1.1 vs.)
-Bazı şeylere elaboration: search ve filtrelemeden detaylı bahsetilecek, search ve compare ayrı requirementlara ayrılacak, nelere göre search detaylandırılacak (dietary options vs.)
-Budget meal planner ve shopping lists ayrılacak, 
-Acceptance criteria nasıl belirlenecek sorulacak 
+**Meeting Notes**  
 
-dietary preferences, allergies, nutrition -> glossary
-connect ifadesi açılacak -> posta yorum, review, ürünlerin fotoğraflarını görebilecek vs.
-cost breakdown ortalamadan yapılacak, bu da detaylandırılacak
-preference açılacak (saved preferences can be viewed in profile etc.)
-Uygulamadaki veri türlerini glossary’de yazmak, food, recipe, meal plan
-API vs. Teknik detaylar functional kısmında eklenecek
-Rate kaç üzerinden, discuss recipes kaldırılacak (comment on ile aynı şey), nutrition tips, forum özellikleri eklenecek
-forum postları nutrition tips ve recipes
-ürünlerin konulacağı sayfa da belirtilecek
-producer kendi ürününün fiyatını girebilmeli
-nutritional analysis -> glossary
-unitler arası conversion ile ilgili requirements (kaşık, bardaktan grama vs.)
+The meeting discussed task distribution, problem identification, and action items. The work was distributed to five groups to be completed within the deadline.
 
+1. Headings will be assigned numbers (e.g., User Feature 1.1). 
+2. Some aspects, such as search and filtering functionalities, will require further elaboration. The search and comparison features will be separated into different requirements, and searching and filtering criteria (e.g., dietary options) will be detailed. 
+3. Budget meal planning and shopping lists will be handled separately. 
+4. The method for defining acceptance criteria will be clarified. 
+5. A glossary will be created for terms like dietary preferences, allergies, and nutrition. 
+6. The meaning of "connect" in user features #6 will be expanded to include features such as posting comments, reviews, and viewing product images.  
+7. Cost breakdowns in user features #4 will be calculated based on average values and further detailed. 
+8. The "preference" in the community and engagement features #1 will be clarified (e.g., saved preferences can be viewed in the profile). 
+8. Data types within the application (e.g., food, recipe, meal plan) will be added to the glossary. T
+9. Technical details related to the implementation of the project such as APIs will be included in the functional section. 
+10. The rating system will be defined (e.g., scale of ratings). 
+11. The "discuss recipes" in the community and engagement features #2 will be removed as it overlaps with "comment on" functionality in the same requirement. 
+12. Forum features will be introduced, including nutrition tips and recipe discussions. Forum posts will be categorized under nutrition tips and recipes. 13. The designated page for product listings will be specified.  
+14. Producers will be able to input their own product prices. 
+15. Nutritional analysis will be added to the glossary. 
+16. Requirements regarding unit conversion (e.g., from tablespoons and cups to grams) will also be specified.
 ---
 
 ## 📝 **Action Steps**  
