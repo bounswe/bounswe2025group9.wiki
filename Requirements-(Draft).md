@@ -1,164 +1,166 @@
+# Software Requirements Specification (SRS)
 
-# 1. Software Requirements Specification (SRS)
+## Description
 
-## 1.1 Description
+**Affordable & Healthy Eating Hub** 🍏
 
-## 2. Glossary
+A platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible healthy eating.
 
-2.1 **Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
 
-2.2 **Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
+## Glossary
 
-2.3 **Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
+**Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
 
-2.4 **Dietary option**: One of the following: vegetarian, vegan, or celiac.
+**Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
 
-2.5 **Allergies**: User-defined dietary restrictions that prevent ingredient selection.
+**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
 
-2.6 **Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
+**Dietary option**: One of the following: vegetarian, vegan, or celiac.
 
-2.7 **Forum**: A discussion space where users can interact with posts through:
-- 2.7.1 Liking
-- 2.7.2 Commenting
-- 2.7.3 Sharing via a link
+**Allergies**: User-defined dietary restrictions that prevent ingredient selection.
 
-2.8 **Post** :  A user-generated content item shared in the forum, which can be:
-- 2.8.1 Recipe
-- 2.8.2 Nutrition Tip
+**Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
 
-2.9 **Recipe** : A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
+**Forum**: A discussion space where users can interact with posts through:
+- Liking
+- Commenting
+- Sharing via a link
 
-2.10 **Nutrition Tip**:  A post containing dietary advice or food recommendations.
+**Post**: A user-generated content item shared in the forum, which can be:
+- Recipe
+- Nutrition Tip
 
-2.11 **Deal** :  A promotional offer posted by a producer or market, including product details, price, and location.
+**Recipe**: A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
 
-2.12 **Chat** : A direct messaging system between users for private discussions.
+**Nutrition Tip**: A post containing dietary advice or food recommendations.
 
-## 3. Functional Requirements
+**Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
 
-### 3.1 User Requirements
+**Chat**: A direct messaging system between users for private discussions.
 
-#### 3.1.1 User Features
+## 1. Functional Requirements
 
-3.1.1.1 Users shall be able to search grocery options by:
-- 3.1.1.1.1 Name
-- 3.1.1.1.2 Price
-- 3.1.1.1.3 Nutrition scores
-- 3.1.1.1.4 Dietary options
+### 1.1 User Requirements
 
-3.1.1.2 Users shall be able to filter grocery options by:
-- 3.1.1.2.1 Nutrition scores
-- 3.1.1.2.2 Dietary options
-- 3.1.1.2.3 Price
-- 3.1.1.2.4 Allergies
+#### 1.1.1 User Features
 
-3.1.1.3 Users shall be able to view deals.
+1.1.1.1 Users shall be able to search grocery options by:
+- 1.1.1.1.1 Name
+- 1.1.1.1.2 Price
+- 1.1.1.1.3 Nutrition scores
+- 1.1.1.1.4 Dietary options
 
-3.1.1.4 Users shall be able to interact with deals by:
-- 3.1.1.4.1 Commenting
-- 3.1.1.4.2 Sharing via a link
-- 3.1.1.4.3 Viewing images
+1.1.1.2 Users shall be able to filter grocery options by:
+- 1.1.1.2.1 Nutrition scores
+- 1.1.1.2.2 Dietary options
+- 1.1.1.2.3 Price
+- 1.1.1.2.4 Allergies
 
-3.1.1.5 Users shall be able to communicate with deal owners through chat.
+1.1.1.3 Users shall be able to view deals.
 
-3.1.1.6 Users shall be able to create shopping lists.
+1.1.1.4 Users shall be able to interact with deals by:
+- 1.1.1.4.1 Commenting
+- 1.1.1.4.2 Sharing via a link
+- 1.1.1.4.3 Viewing images
 
-3.1.1.7 Shopping lists shall be saved for future use.
+1.1.1.5 Users shall be able to communicate with deal owners through chat.
 
-3.1.1.8 Users shall be able to delete a shopping list.
+1.1.1.6 Users shall be able to create shopping lists.
 
-3.1.1.9.1 Users shall be able to browse forum posts.
+1.1.1.7 Shopping lists shall be saved for future use.
 
-3.1.1.9.2 User shall filter recipe posts by
-	3.1.1.9.2.1 cost
-	3.1.1.9.2.2  nutrition score
-	3.1.1.9.2.3  dietary option
+1.1.1.8 Users shall be able to delete a shopping list.
 
-3.1.1.10 Users shall be able to interact with forum posts by:
-- 3.1.1.10.1 Liking
-- 3.1.1.10.2 Commenting
-- 3.1.1.10.3 Sharing via a link
-- 3.1.1.10.4 Viewing images
-- 3.1.1.10.5 rating 
+1.1.1.9 Users shall be able to browse forum posts.
 
-3.1.1.11 Users shall be able to save favorite recipes for later.
+1.1.1.10 User shall filter recipe posts by
+-	1.1.1.10.1 cost
+-	1.1.1.10.2 nutrition score
+-	1.1.1.10.3 dietary option
 
-3.1.1.12 Users shall be able to submit posts.
+1.1.1.11 Users shall be able to interact with forum posts by:
+- 1.1.1.11.1 Liking
+- 1.1.1.11.2 Commenting
+- 1.1.1.11.3 Sharing via a link
+- 1.1.1.11.4 Viewing images
+- 1.1.1.11.5 rating 
 
-#### 3.1.2 Community & Engagement Features
+1.1.1.12 Users shall be able to save favorite recipes for later.
 
-3.1.2.1 Users shall be able to save preferences, meal plans, and recipes.
+1.1.1.13 Users shall be able to submit posts.
 
-3.1.2.2 Users shall be able to report false information on products and deals.
+#### 1.1.2 Community & Engagement Features
 
-3.1.2.3 The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and interactions.
+1.1.2.1 Users shall be able to save preferences, meal plans, and recipes.
 
-3.1.2.4 Users shall be able to set macronutrient priorities for meal planning.
+1.1.2.2 Users shall be able to report false information on products and deals.
 
-3.1.2.5 Users shall be able to track optional spending history on groceries.
+1.1.2.3 The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and interactions.
 
-### 3.2 System Requirements
+1.1.2.4 Users shall be able to set macronutrient priorities for meal planning.
 
-#### 3.2.1 Integration & Data Features
+1.1.2.5 Users shall be able to track optional spending history on groceries.
 
-3.2.1.1 The platform shall integrate with local food bank databases for real-time assistance information.
+### 1.2 System Requirements
 
-3.2.1.2 The platform shall provide automated nutritional analysis for recipes and meal plans.
+#### 1.2.1 Integration & Data Features
 
-#### 3.2.2 Technical Features
+1.2.1.1 The platform shall integrate with local food bank databases for real-time assistance information.
 
-3.2.2.1 A mobile app shall be available for meal planning and grocery tracking.
+1.2.1.2 The platform shall provide automated nutritional analysis for recipes and meal plans.
 
-3.2.2.2 The system shall provide API support for third-party budgeting tools.
+#### 1.2.2 Technical Features
 
-3.2.2.3 The system shall ensure real-time updates for product availability and pricing.
+1.2.2.1 A mobile app shall be available for meal planning and grocery tracking.
 
-## 4. Non-Functional Requirements
+1.2.2.2 The system shall provide API support for third-party budgeting tools.
 
-### 4.1 Performance & Scalability
+1.2.2.3 The system shall ensure real-time updates for product availability and pricing.
 
-4.1.1 The platform shall support a high number of concurrent users.
+## 2. Non-Functional Requirements
 
-4.1.2 Search queries shall return results in under 3 seconds.
+### 2.1 Performance & Scalability
 
-4.1.3 The system shall support scalable cloud storage for recipe and deal data.
+2.1.1 The platform shall support a high number of concurrent users.
 
-### 4.2 Usability & Accessibility
+2.1.2 Search queries shall return results in under 3 seconds.
 
-4.2.1 The platform shall have a user-friendly and intuitive interface.
+2.1.3 The system shall support scalable cloud storage for recipe and deal data.
 
-4.2.2 The system shall support accessibility features such as screen readers and keyboard navigation.
+### 2.2 Usability & Accessibility
 
-4.2.3 The platform shall provide a multilingual interface.
+2.2.1 The platform shall have a user-friendly and intuitive interface.
 
-### 4.3 Reliability & Availability
+2.2.2 The system shall support accessibility features such as screen readers and keyboard navigation.
 
-4.3.1 The platform shall perform automated backups daily.
+2.2.3 The platform shall provide a multilingual interface.
 
-4.3.2 The system shall be fault-tolerant and recover from failures within 5 minutes.
+### 2.3 Reliability & Availability
 
-4.3.3 The uptime of the platform shall be at least 99.9%.
+2.3.1 The platform shall perform automated backups daily.
 
-### 4.4 Security & Privacy
+2.3.2 The system shall be fault-tolerant and recover from failures within 5 minutes.
 
-4.4.1 User data shall be encrypted in transit and at rest.
+2.3.3 The uptime of the platform shall be at least 99.9%.
 
-4.4.2 User authentication shall be implemented using secure protocols (e.g., OAuth, 2FA).
+### 2.4 Security & Privacy
 
-4.4.3 Personal data shall not be shared without explicit user consent.
+2.4.1 User data shall be encrypted in transit and at rest.
 
+2.4.2 User authentication shall be implemented using secure protocols (e.g., OAuth, 2FA).
 
-4.4.4 Users shall be able to control visibility of their posts and interactions.
+2.4.3 Personal data shall not be shared without explicit user consent.
 
-4.4.5 The platform shall comply with GDPR and relevant data protection laws.
+2.4.4 Users shall be able to control visibility of their posts and interactions.
 
-### 4.5 Compliance & Regulations
+2.4.5 The platform shall comply with GDPR and relevant data protection laws.
 
-4.5.1 The platform shall require sellers to disclose food safety certifications where applicable.
+### 2.5 Compliance & Regulations
 
-4.5.2 The system shall warn users of potential allergens in grocery items and recipes.
+2.5.1 The platform shall require sellers to disclose food safety certifications where applicable.
 
-4.5.3 The platform shall enforce fair pricing policies for sellers.
+2.5.2 The system shall warn users of potential allergens in grocery items and recipes.
 
-4.5.4 A reporting mechanism shall be available for fraudulent or misleading product listings.
+2.5.3 The platform shall enforce fair pricing policies for sellers.
 
+2.5.4 A reporting mechanism shall be available for fraudulent or misleading product listings.
