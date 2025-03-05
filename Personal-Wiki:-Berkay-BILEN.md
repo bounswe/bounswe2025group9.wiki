@@ -61,3 +61,16 @@ Don't hesitate to send a message 😊
 
 </details>
 
+<details>
+  <summary>Week 3: February 24 - March 2</summary>
+
+  <br>
+
+  | Task | Time Taken | Document Link | Issue Link |
+  |------|------------|--------------|------------|
+  | Weekly meeting with the team | 90 min | [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-4) | - |
+  | Meeting with assistant (customer) for elicitation questions and project discussion | 90 min | [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-4) | - |
+  | Creating a draft user scenario | 45 min | [Use Case - For a Dietitian](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-3-%E2%80%90-For-a-Dietitian) | [Issue #42](https://github.com/bounswe/bounswe2025group9/issues/42) |
+
+</details>
+
