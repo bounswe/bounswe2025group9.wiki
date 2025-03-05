@@ -6,38 +6,6 @@
 
 A platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible healthy eating.
 
-
-## Glossary
-
-**Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
-
-**Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
-
-**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
-
-**Dietary option**: One of the following: vegetarian, vegan, or celiac.
-
-**Allergies**: User-defined dietary restrictions that prevent ingredient selection.
-
-**Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
-
-**Forum**: A discussion space where users can interact with posts through:
-- Liking
-- Commenting
-- Sharing via a link
-
-**Post**: A user-generated content item shared in the forum, which can be:
-- Recipe
-- Nutrition Tip
-
-**Recipe**: A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
-
-**Nutrition Tip**: A post containing dietary advice or food recommendations.
-
-**Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
-
-**Chat**: A direct messaging system between users for private discussions.
-
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
@@ -165,3 +133,35 @@ A platform connecting users with affordable, nutritious food options through sma
 2.5.3 The platform shall enforce fair pricing policies for sellers.
 
 2.5.4 A reporting mechanism shall be available for fraudulent or misleading product listings.
+
+
+## Glossary
+
+**Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
+
+**Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
+
+**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
+
+**Dietary option**: One of the following: vegetarian, vegan, or celiac.
+
+**Allergies**: User-defined dietary restrictions that prevent ingredient selection.
+
+**Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
+
+**Forum**: A discussion space where users can interact with posts through:
+- Liking
+- Commenting
+- Sharing via a link
+
+**Post**: A user-generated content item shared in the forum, which can be:
+- Recipe
+- Nutrition Tip
+
+**Recipe**: A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
+
+**Nutrition Tip**: A post containing dietary advice or food recommendations.
+
+**Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
+
+**Chat**: A direct messaging system between users for private discussions.
