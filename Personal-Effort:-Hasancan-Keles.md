@@ -21,3 +21,8 @@
 | Meeting with the customer             | 90 min     |
 | Creating scenarios                    | 45 min     |
 | Reviewing elicitation questions and requirements draft     | 60 min     |
+
+## Week 4: Mar 2 - Mar 8
+| Task                                  | Time Taken |
+|---------------------------------------|------------|
+
