@@ -2,6 +2,24 @@
 
 # Glossary
 
+Grocery option, any food that can be sold in the platform. For example, apple, rice etc.
+Nutrition type, is either carbonhydrates, proteins or fat.
+Nutrition score, a two decimal number given out of 10 for each nutrition type. `Eloborate on how this score is determined`
+Dietary option, is one of the following: vegetarian, vegan, celiac.
+Allergies, ...
+Shopping list, is a list of grocery options, their price, and their nutrition scores
+Forum, is where user shall be able to interreact with various posts, this interaction shall be
+- liking
+- commenting
+- sharing via a link
+Post, are content that is shared in the forum and shall be one of the following
+- recipe
+- nutrition tip
+Recipe
+Nutrition Tip
+Deal, is posted by a producer or market to sell their products. Includes information on which product is sold, for which price, and the location of the market.
+Chat, is done by two users and is consisted of directed messages between users.
+
 # 1. Functional Requirements
 
 These define what the system shall do.
