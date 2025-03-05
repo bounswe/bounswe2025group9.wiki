@@ -78,19 +78,51 @@ A platform connecting users with affordable, nutritious food options through sma
 
 #### 1.2.1 Integration & Data Features
 
-1.2.1.1 The platform shall integrate with local food bank databases for real-time assistance information.
+##### 1.2.1.1 Food Bank & Farmers' Market Integration
 
-1.2.1.2 The platform shall provide automated nutritional analysis for recipes and meal plans.
+1. The system shall integrate with local food bank databases to provide information and latest price and stock updates for each product.
+2. The system shall differentiate sellers through user ratings and reviews.
+3. The system shall re-direct the user to the local food banks’ marketplace page where users can view products and prices from ingredients in recipes or nutrition tips.
+
+##### 1.2.1.2 Nutritional Analysis & Recipe Management
+
+1. The system shall provide automated nutritional analysis for recipes and meal plans.
+2. Every food item shall be stored in the database with its nutritional values, enabling automatic calculations for meals and recipes.
+3. The system shall automatically track allergenic foods and provide vegan, vegetarian, and gluten-free tags for recipes.
+
+##### 1.2.1.3 Ranking & Feedback Mechanisms
+
+1. The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and user interactions.
+
+##### 1.2.1.4 Smart Shopping & Meal Planning
+
+1. The system shall highlight budget-friendly and nutritionally appropriate items.
+2. The system shall allow stores to list and update their own prices, while preventing users from submitting or updating store prices.
+
+##### 1.2.1.5 Unit Conversion for Recipes
+
+1. The system shall automatically convert food quantities in recipes, traditional and quantitative values for recipes shall be displayed, for example:
+    - 1 tablespoon = 12 grams
+    - 1 teaspoon = 4 grams
+    - 1 water glass = 200 ml
+    - 1 tea glass = 100 ml
 
 #### 1.2.2 Technical Features
 
-1.2.2.1 A mobile app shall be available for meal planning and grocery tracking.
+##### 1.2.2.1 Mobile Application
 
-1.2.2.2 The system shall provide API support for third-party budgeting tools.
+1. A mobile app shall be available for meal planning and grocery tracking.
 
-1.2.2.3 The system shall ensure real-time updates for product availability and pricing.
+##### 1.2.2.2 API Support
+
+1. The system shall provide API support for third-party budgeting tools.
+
+##### 1.2.2.3 Real-time Updates
+
+1. The system shall ensure real-time updates for product availability and pricing.
 
 ## 2. Non-Functional Requirements
+
 
 ### 2.1 Performance & Scalability
 
