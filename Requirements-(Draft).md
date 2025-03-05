@@ -139,33 +139,26 @@
 
 4.3.3 The uptime of the platform shall be at least 99.9%.
 
-## 5. Security & Privacy
+### 4.4 Security & Privacy
 
-### 5.1 Data Security
+4.4.1 User data shall be encrypted in transit and at rest.
 
-5.1.1 User data shall be encrypted in transit and at rest.
+4.4.2 User authentication shall be implemented using secure protocols (e.g., OAuth, 2FA).
 
-5.1.2 User authentication shall be implemented using secure protocols (e.g., OAuth, 2FA).
+4.4.3 Personal data shall not be shared without explicit user consent.
 
-5.1.3 Personal data shall not be shared without explicit user consent.
 
-### 5.2 User Privacy
+4.4.4 Users shall be able to control visibility of their posts and interactions.
 
-5.2.1 Users shall be able to control visibility of their posts and interactions.
+4.4.5 The platform shall comply with GDPR and relevant data protection laws.
 
-5.2.2 The platform shall comply with GDPR and relevant data protection laws.
+### 4.5 Compliance & Regulations
 
-## 6. Compliance & Regulations
+4.5.1 The platform shall require sellers to disclose food safety certifications where applicable.
 
-### 6.1 Food Safety Compliance
+4.5.2 The system shall warn users of potential allergens in grocery items and recipes.
 
-6.1.1 The platform shall require sellers to disclose food safety certifications where applicable.
+4.5.3 The platform shall enforce fair pricing policies for sellers.
 
-6.1.2 The system shall warn users of potential allergens in grocery items and recipes.
-
-### 6.2 Marketplace Regulations
-
-6.2.1 The platform shall enforce fair pricing policies for sellers.
-
-6.2.2 A reporting mechanism shall be available for fraudulent or misleading product listings.
+4.5.4 A reporting mechanism shall be available for fraudulent or misleading product listings.
 
