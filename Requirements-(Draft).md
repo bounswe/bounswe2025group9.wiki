@@ -4,46 +4,33 @@
 
 ## 2. Glossary
 
-### 2.1 Grocery option
-Any food item available for sale on the platform, e.g., apple, rice, etc.
+2.1 **Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
+2.2 **Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
 
-### 2.2 Nutrition type
-One of the following categories: carbohydrates, proteins, or fat.
+2.3 **Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
 
-### 2.3 Nutrition score
-A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
+2.4 **Dietary option**: One of the following: vegetarian, vegan, or celiac.
 
-### 2.4 Dietary option
-One of the following: vegetarian, vegan, or celiac.
+2.5 **Allergies**: User-defined dietary restrictions that prevent ingredient selection.
 
-### 2.5 Allergies
-User-defined dietary restrictions that prevent ingredient selection.
+2.6 **Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
 
-### 2.6 Shopping list
-A list containing grocery options, their prices, and their nutrition scores.
-
-### 2.7 Forum
-A discussion space where users can interact with posts through:
+2.7 **Forum**: A discussion space where users can interact with posts through:
 - 2.7.1 Liking
 - 2.7.2 Commenting
 - 2.7.3 Sharing via a link
 
-### 2.8 Post
-A user-generated content item shared in the forum, which can be:
+2.8 **Post** :  A user-generated content item shared in the forum, which can be:
 - 2.8.1 Recipe
 - 2.8.2 Nutrition Tip
 
-### 2.9 Recipe
-A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
+2.9 **Recipe** : A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
 
-### 2.10 Nutrition Tip
-A post containing dietary advice or food recommendations.
+2.10 **Nutrition Tip**:  A post containing dietary advice or food recommendations.
 
-### 2.11 Deal
-A promotional offer posted by a producer or market, including product details, price, and location.
+2.11 **Deal** :  A promotional offer posted by a producer or market, including product details, price, and location.
 
-### 2.12 Chat
-A direct messaging system between users for private discussions.
+2.12 **Chat** : A direct messaging system between users for private discussions.
 
 ## 3. Functional Requirements
 
