@@ -68,7 +68,11 @@ A platform connecting users with affordable, nutritious food options through sma
 
 1.1.2.3 Users shall be able to rate and comment on recipes and user profiles in the forum to reflect the credibility or experience of contributors.
 
-1.1.2.4 Users shall be able to select their preferred macronutrient priorities to plan their meals.
+1.1.2.4 Users shall receive notifications for new comments on their forum posts.
+
+1.1.2.5 The system shall include a community leaderboard showcasing top contributors based on engagement and ratings.
+
+1.1.2.6 Users shall be able to select their preferred macronutrient priorities to plan their meals.
 
 ### 1.2 System Requirements
 
