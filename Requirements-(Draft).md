@@ -60,15 +60,15 @@ A platform connecting users with affordable, nutritious food options through sma
 
 #### 1.1.2 Community & Engagement Features
 
-1.1.2.1 Users shall be able to save preferences, meal plans, and recipes.
+1.1.2.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post
+-	1.1.2.1.1 dietary tip
+-	1.1.2.1.2 recipe
 
-1.1.2.2 Users shall be able to report false information on products and deals.
+1.1.2.2 Users shall be able to report false or misleading information about deals and forum posts for review and potential removal.
 
-1.1.2.3 The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and interactions.
+1.1.2.3 Users shall be able to rate and comment on recipes and user profiles in the forum to reflect the credibility or experience of contributors.
 
-1.1.2.4 Users shall be able to set macronutrient priorities for meal planning.
-
-1.1.2.5 Users shall be able to track optional spending history on groceries.
+1.1.2.4 Users shall be able to select their preferred macronutrient priorities to plan their meals.
 
 ### 1.2 System Requirements
 
