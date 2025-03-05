@@ -1,3 +1,4 @@
+
 # 1. Software Requirements Specification (SRS)
 
 ## 1.1 Description
@@ -65,21 +66,23 @@
 
 3.1.1.8 Users shall be able to delete a shopping list.
 
-3.1.1.9 Users shall be able to browse and filter forum posts.
+3.1.1.9.1 Users shall be able to browse forum posts.
+
+3.1.1.9.2 User shall filter recipe posts by
+	3.1.1.9.2.1 cost
+	3.1.1.9.2.2  nutrition score
+	3.1.1.9.2.3  dietary option
 
 3.1.1.10 Users shall be able to interact with forum posts by:
 - 3.1.1.10.1 Liking
 - 3.1.1.10.2 Commenting
 - 3.1.1.10.3 Sharing via a link
 - 3.1.1.10.4 Viewing images
+- 3.1.1.10.5 rating 
 
 3.1.1.11 Users shall be able to save favorite recipes for later.
 
-3.1.1.12 Users shall be able to rate and review recipes.
-
-3.1.1.13 Users shall be able to submit budget-friendly recipes with price estimates.
-
-3.1.1.14 Users shall be able to receive ingredient substitution suggestions.
+3.1.1.12 Users shall be able to submit posts.
 
 #### 3.1.2 Community & Engagement Features
 
