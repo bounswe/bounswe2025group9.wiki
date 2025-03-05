@@ -6,6 +6,7 @@
 ## 2. Glossary
 
 2.1 **Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
+
 2.2 **Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
 
 2.3 **Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
