@@ -41,6 +41,7 @@ These define what the system shall do.
 4. Users shall be able to interact with a deal by:
    1. commenting
    2. sharing via a link
+   3. viewing the images
 5. For a deal, users shall be able to interact with the deal owner (i.e., market) by creating a chat.
 6. Users shall be able to create shopping lists.
 7. Shopping lists shall be available to use later.
@@ -52,6 +53,8 @@ These define what the system shall do.
     1. liking
     2. commenting
     3. sharing via a link
+    4. viewing the images
+
 11. Users shall be able to browse among recipe posts.
 12. Users shall be able to filter recipe posts by:
     1. cost
