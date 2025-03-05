@@ -55,6 +55,7 @@ A platform connecting users with affordable, nutritious food options through sma
 - 1.1.1.2.2 Dietary options
 - 1.1.1.2.3 Price
 - 1.1.1.2.4 Allergies
+- 1.1.1.2.5 Store ratings
 
 1.1.1.3 Users shall be able to view deals.
 
