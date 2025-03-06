@@ -31,7 +31,7 @@ Table of Contents
 |----------------|------------|--------|----------|-------------|---------------|
 |0.0.1      |  ||  | Initial draft| [8499e82](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/8499e82f5961d8be4cb80bfd93e79ca5af11280d)
 | 0.0.2-NFR      | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
-| 0.1.0     | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|[Arda Saygan](),[Berkay Bilen]()  | Revised all functional requirements| [a098e1f](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a098e1fc9af814ef2b83c783e5f7615c9581826f)
+| 0.1.0     | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|[Arda Saygan](),[Berkay Bilen]()  | Revised all functional requirements| [beb6a2e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/beb6a2ebda50484ac970411cc0b7fb5627d25d8d)
 
 ## Introduction
 **Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
