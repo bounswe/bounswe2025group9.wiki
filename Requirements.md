@@ -5,9 +5,26 @@ Table of Contents
 * [Revision History](#revision-history)
 * [Introduction](#introduction)
 * [Glossary](#glossary)
-* [Requirements]()
+* [Requirements](#requirements)
   * [Functional Requirements](#functional-requirements)
+    * [Food Database](#1-food-database)
+    * [User Profile Management](#2-user-profile-management)
+    * [Recipe Management](#3-recipe-management)
+    * [Blog & Nutrition Tips](#4-blog--nutrition-tips)
+    * [Meal Planner](#5-meal-planner)
+    * [Market](#6-market)
+      * [Producer](#61-producer)
+      * [Consumer](#62-consumer)
+        * [Grocery Search & Filtering](#621-grocery-search--filtering)
+        * [Grocery Interaction](#622-grocery-interaction)
+        * [Shopping List Management](#623-shopping-list-management)
   * [Non-Functional Requirements](#non-functional-requirements)
+    * [Performance & Scalability](#1-performance--scalability)
+    * [Usability & Accessibility](#2-usability--accessibility)
+    * [Reliability & Availability](#3-reliability--availability)
+    * [Security & Privacy](#4-security--privacy)
+    * [Compliance & Regulations](#5-compliance--regulations)
+
 
 ## Revision History
 | Revision Number | Date       | Author | Reviewer | Description | Revision Hash
