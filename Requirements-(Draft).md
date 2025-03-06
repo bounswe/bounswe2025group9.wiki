@@ -4,7 +4,7 @@
 | Revision Number | Date       | Author | Reviewer | Description | Revision Hash
 |----------------|------------|--------|----------|-------------|---------------|
 |0.0.1      |  ||  | Initial draft| [8499e82](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/8499e82f5961d8be4cb80bfd93e79ca5af11280d)
-| 0.0.2-NFR      | 06/03/2025 |@orbistabilizer|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | 
+| 0.0.2-NFR      | 06/03/2025 |@orbistabilizer|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
 ## Description
 
 **Affordable & Healthy Eating Hub** 🍏
