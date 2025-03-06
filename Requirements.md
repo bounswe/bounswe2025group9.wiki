@@ -6,14 +6,15 @@ Table of Contents
 * [Introduction](#introduction)
 * [Glossary](#glossary)
 * [Requirements]()
-  * [1. Functional Requirements](#1-functional-requirements)
-  * [2. Non-Functional Requirements](#2-non-functional-requirements)
+  * [Functional Requirements](#functional-requirements)
+  * [Non-Functional Requirements](#non-functional-requirements)
 
 ## Revision History
 | Revision Number | Date       | Author | Reviewer | Description | Revision Hash
 |----------------|------------|--------|----------|-------------|---------------|
 |0.0.1      |  ||  | Initial draft| [8499e82](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/8499e82f5961d8be4cb80bfd93e79ca5af11280d)
 | 0.0.2-NFR      | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
+| 0.1.0     | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|[Arda Saygan](),[Berkay Bilen]()  | Revised all functional requirements| [a098e1f](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a098e1fc9af814ef2b83c783e5f7615c9581826f)
 
 ## Introduction
 **Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
@@ -151,84 +152,43 @@ I. Users shall be able to create shopping lists with the following capabilities:
 >  a) Shopping lists shall be saved for future use.  
 >  b) Users shall be able to delete a shopping list. 
 
-### 1.2 System Requirements
 
-#### 1.2.1 Integration & Data Features
+## Non-Functional Requirements
 
-##### 1.2.1.1 Food Bank & Farmers' Market Integration
+### 1. Performance & Scalability
 
-1.2.1.1.1 The system shall integrate with local food bank databases to provide information and latest price and stock updates for each product.
+I. The platform shall support at least 50 concurrent users without performance degradation.
 
-1.2.1.1.2 The system shall differentiate sellers through user ratings and reviews.
+II. Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 
-1.2.1.1.3 The system shall re-direct the user to the local food banks’ marketplace page where users can view products and prices from ingredients in recipes or nutrition tips.
 
-##### 1.2.1.2 Nutritional Analysis & Recipe Management
+### 2. Usability & Accessibility
 
-1.2.1.2.1 The system shall provide automated nutritional analysis for recipes and meal plans.
+I. The platform shall provide a basic, clean UI with clear navigation and labels.
 
-1.2.1.2.2 Every food item shall be stored in the database with its nutritional values, enabling automatic calculations for meals and recipes.
+II. The system shall support keyboard navigation for key workflows (e.g., form submission, search).
 
-1.2.1.2.3 The system shall automatically track allergenic foods and provide vegan, vegetarian, and gluten-free tags for recipes.
-1.2.1.2.4 The system shall automatically convert food quantities in recipes, traditional and quantitative values for recipes shall be displayed, for example:
+III. The platform shall support at least 2 languages, with basic text translation only (not full localization).
 
-- 1 tablespoon = 12 grams
-- 1 teaspoon = 4 grams
-- 1 water glass = 200 ml
-- 1 tea glass = 100 ml
+### 3. Reliability & Availability
 
-##### 1.2.1.3 Smart Shopping & Meal Planning
+I. The system shall allow manual database backups to prevent data loss.
 
-1.2.1.3.1 The system shall highlight budget-friendly and nutritionally appropriate items.
+II. The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
 
-1.2.1.3.2 The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and user interactions.
+III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 
-1.2.1.3.3 The system shall allow stores to list and update their own prices, while preventing users from submitting or updating store prices.
+### 4. Security & Privacy
 
-## 2. Non-Functional Requirements
+I. User passwords shall be hashed using **bcrypt** before storage.
 
-### 2.1 Performance & Scalability
+II. The system shall use HTTPS for secure communication if deployed online.
 
-2.1.1 The platform shall support at least 50 concurrent users without performance degradation.
+III. Users shall have basic privacy settings (e.g., ability to make posts private).
 
-2.1.2 Search queries shall return results in under 5 seconds for datasets under 100,000 records.
+### 5 Compliance & Regulations
 
-~~2.1.3 The system shall support scalable cloud storage for recipe and deal data.~~
+I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
 
-### 2.2 Usability & Accessibility
+II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
 
-#### 2.2.1 The platform shall provide a basic, clean UI with clear navigation and labels.
-
-#### 2.2.2 The system shall support keyboard navigation for key workflows (e.g., form submission, search).
-
-#### 2.2.3 The platform shall support at least 2 languages, with basic text translation only (not full localization).
-
-### 2.3 Reliability & Availability
-
-#### 2.3.1 The system shall allow manual database backups to prevent data loss.
-
-#### 2.3.2 The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
-
-#### 2.3.3 The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
-
-### 2.4 Security & Privacy
-
-#### 2.4.1 User passwords shall be hashed using **bcrypt** before storage.
-
-#### 2.4.2 The system shall use HTTPS for secure communication if deployed online.
-
-#### 2.4.3 Users shall have basic privacy settings (e.g., ability to make posts private).
-
-#### ~~2.4.4 Users shall be able to control visibility of their posts and interactions.~~
-
-#### ~~2.4.5 The platform shall comply with GDPR and relevant data protection laws.~~
-
-### 2.5 Compliance & Regulations
-
-2.5.1 Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
-
-2.5.2 The system shall allow sellers to add allergen information manually, but this won’t be enforced.
-
-~~2.5.3 The platform shall enforce fair pricing policies for sellers.~~
-
-2.5.3  A simple reporting button shall allow users to flag suspicious listings.
