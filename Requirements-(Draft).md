@@ -108,10 +108,22 @@ Table of Contents
 1.1.2.1.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post:
 -	1.1.2.1.1.1 Dietary tip
 -	1.1.2.1.1.2 Recipe
+-	1.1.2.1.1.2 Meal plan
+
+1.1.2.1.2 The system shall allow users to attach multimedia to their forum posts by:
+-	1.1.2.1.2.1 Attaching image
+-	1.1.2.1.2.2 Uploading video
 
 ##### 1.1.2.2 Information Reporting & Moderation
 
 1.1.2.2.1 Users shall be able to report false or misleading information about deals and forum posts for review and potential removal.
+
+1.1.2.2.2 The system shall provide a moderation dashboard for administrators to review reported content and take appropriate such as:
+-	1.1.2.2.2.1 Warn user
+-	1.1.2.2.2.2 Remove post
+-	1.1.2.2.2.3 Ban user
+
+1.1.2.2.3 The system shall notify users of the outcome of their report (e.g., content removed, no violation found).
 
 ##### 1.1.2.3 Rating & Feedback
 
@@ -119,7 +131,15 @@ Table of Contents
 
 ##### 1.1.2.4 Notifications
 
-1.1.2.4.1 Users shall receive notifications for new comments on their forum posts.
+1.1.2.4.1 Users shall receive notifications for:
+-	1.1.2.4.1.1 New comments on their forum posts
+-	1.1.2.4.1.2 Replies to their comments
+-	1.1.2.4.1.3 New ratings on their forum posts
+
+1.1.2.4.2 The system shall allow users to customize notification preferences, which can be:
+-	1.1.2.4.2.1 E-mail
+-	1.1.2.4.2.2 In-app notification
+-	1.1.2.4.2.3 Push notification
 
 ##### 1.1.2.5 Ranking
 
