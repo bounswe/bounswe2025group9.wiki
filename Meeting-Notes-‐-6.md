@@ -41,36 +41,6 @@
 ## 🗣️ **Discussion Summary**  
 
 **Meeting Notes**  
-
-yusuf told us about the new system he created to follow revisoin history of he requiremetns
-
-we discused the structure of erquirements file
-functional
-user 
-system
-non functional
-
-we discussed whtether we need titles for user and system
-
-we followed the insturctoins in the slides, noticed that we lack introduction and decsritpion parts
-
-analyzed nefis yemek tarifleri website to see how the product will look like in the end
-
-notice that we lack profile page
-profile page has
-- shared posts
-how should registration be
-
-there could be three databases
-for user, foods and inventory
-
-divide forum posts into recipe and nutrition tips
-user shall reach them from different sections.
-
-to check the completeness of our requirements, we tried to list the requirements from scratch
-
-every one willl create scenarios when requirements are finalised
-
 * **New System for Revision History:** Yusuf introduced a new system to track the revision history of requirements.
 * **Requirements File Structure:** The team discussed the structure of the requirements file, focusing on functional, user, and non-functional aspects. They debated whether titles for user and system sections are necessary.
 * **Missing Sections:** Following the instructions in the slides, the team noticed the absence of an introduction and description in their documentation.
