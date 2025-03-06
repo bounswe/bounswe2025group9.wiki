@@ -1,6 +1,6 @@
 ## 📽️ Project
 - [Project](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
-- [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)) (Draft) 
+- [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))
 
 ## 📚 Contribution Guide
 - [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide)
