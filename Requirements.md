@@ -52,85 +52,85 @@ Table of Contents
 ## Functional Requirements
 
 ### 1. Food Database
-I. The system shall include common food items with nutritional details such as protein, fat, and caloric content.  
-II. Users shall be able to propose new food items that are not already in the system.  
-III. The system shall calculate and display a **nutrition score** for each food item.  
-IV. The system shall support dietary options such as vegetarian, vegan, gluten-free, etc.  
+#### I. The system shall include common food items with nutritional details such as protein, fat, and caloric content.  
+#### II. Users shall be able to propose new food items that are not already in the system.  
+#### III. The system shall calculate and display a **nutrition score** for each food item.  
+#### IV. The system shall support dietary options such as vegetarian, vegan, gluten-free, etc.  
 
 ---
 
 ### 2. User Profile Management
-I. Users shall be able to store and update their allergy information.  
-II. Users shall have the ability to list their personal recipes.  
-III. Users shall be able to store and update their contact information.  
-IV. Users shall be able to view their shopping list.  
-V. Users shall be able to view their inventory items.  
-VI. Users shall be able to view their liked posts.  
-VII. Users shall be able to view their liked recipes.  
-VIII. Users shall be able to choose and display tags such as dietician or store owner.  
-IX. Users shall be able to upload certificates.  
-X. Users shall be able to report other users for invalid certificates or misleading information.  
+#### I. Users shall be able to store and update their allergy information.  
+#### II. Users shall have the ability to list their personal recipes.  
+#### III. Users shall be able to store and update their contact information.  
+#### IV. Users shall be able to view their shopping list.  
+#### V. Users shall be able to view their inventory items.  
+#### VI. Users shall be able to view their liked posts.  
+#### VII. Users shall be able to view their liked recipes.  
+#### VIII. Users shall be able to choose and display tags such as dietician or store owner.  
+#### IX. Users shall be able to upload certificates.  
+#### X. Users shall be able to report other users for invalid certificates or misleading information.  
 
 ---
 
 ### 3. Recipe Management
-I. Recipes shall include a list of ingredients.  
-II. Recipes shall include links to nutritional values for each ingredient, linking to the relevant food database item.  
-III. Recipes shall include detailed preparation steps.  
-IV. Recipes shall include a list of providers for the ingredients, linking to the relevant market listings.  
-V. Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available food database.  
-VI. Users shall be able to filter and sort recipe posts by nutrition score.  
+#### I. Recipes shall include a list of ingredients.  
+#### II. Recipes shall include links to nutritional values for each ingredient, linking to the relevant food database item.  
+#### III. Recipes shall include detailed preparation steps.  
+#### IV. Recipes shall include a list of providers for the ingredients, linking to the relevant market listings.  
+#### V. Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available food database.  
+#### VI. Users shall be able to filter and sort recipe posts by nutrition score.  
 
 ---
 
 ### 4. Blog & Nutrition Tips
-I. Posts shall have tags, and users shall be able to edit those tags.  
-II. Users shall be able to write free-text blog posts.  
-III. Nutrition tips shall be provided to guide users on healthy eating habits.  
-IV. Users shall be able to browse forum posts.  
-V. Users shall be able to filter posts by tags and sort them by rating.  
-VI. Users shall be able to interact with forum posts by:  
+#### I. Posts shall have tags, and users shall be able to edit those tags.  
+#### II. Users shall be able to write free-text blog posts.  
+#### III. Nutrition tips shall be provided to guide users on healthy eating habits.  
+#### IV. Users shall be able to browse forum posts.  
+#### V. Users shall be able to filter posts by tags and sort them by rating.  
+#### VI. Users shall be able to interact with forum posts by:  
 
 >  a) Liking posts  
 >  b) Commenting on posts  
 >  c) Sharing posts via a link  
 
-VII. Posts can have the following tags:  
+#### VII. Posts can have the following tags:  
 
 >  a) Dietary tip  
 >  b) Recipe  
 >  c) Meal plan  
 
-VIII. Users shall have the ability to report posts.  
+#### VIII. Users shall have the ability to report posts.  
 
 ---
 
 ### 5. Meal Planner
-I. Users shall be able to select an optional budget for weekly or monthly meal planning.  
-II. Users shall be able to share their meal plans as a post.  
-III. Users shall be able to generate meal plans based on dietary preferences and restrictions.  
-IV. Users shall be able to save and reuse meal plans.  
-V. Users shall be able to receive nutritional summaries for their meal plans.  
+#### I. Users shall be able to select an optional budget for weekly or monthly meal planning.  
+#### II. Users shall be able to share their meal plans as a post.  
+#### III. Users shall be able to generate meal plans based on dietary preferences and restrictions.  
+#### IV. Users shall be able to save and reuse meal plans.  
+#### V. Users shall be able to receive nutritional summaries for their meal plans.  
 
 ---
 
 ### 6. Market  
 #### 6.1 Producer  
 ##### 6.1.1 Inventory Management  
-I. Users shall be able to maintain an inventory of food items they own, including quantity.  
-II. Users shall be able to publish a list of food items with stock and price information, and optional images.  
-III. Each provider must have a registered location.  
+###### I. Users shall be able to maintain an inventory of food items they own, including quantity.  
+###### II. Users shall be able to publish a list of food items with stock and price information, and optional images.  
+###### III. Each provider must have a registered location.  
 
 #### 6.2 Consumer  
 ##### 6.2.1 Grocery Search & Filtering  
-I. Users shall be able to search grocery options by:  
+###### I. Users shall be able to search grocery options by:  
 
 >  a) Name  
 >  b) Price  
 >  c) Nutrition scores  
 >  d) Dietary options  
 
-II. Users shall be able to filter grocery options by:  
+###### II. Users shall be able to filter grocery options by:  
 
 >  a) Nutrition scores  
 >  b) Dietary options  
@@ -139,7 +139,7 @@ II. Users shall be able to filter grocery options by:
 >  e) Store ratings  
 
 #### 6.2.2 Grocery Interaction  
-I. Users shall be able to interact with inventory items by:  
+##### I. Users shall be able to interact with inventory items by:  
 
 >  a) Rating items  
 >  b) Sharing items via a link  
@@ -147,7 +147,7 @@ I. Users shall be able to interact with inventory items by:
 
 #### 6.2.3 Shopping List Management  
 
-I. Users shall be able to create shopping lists with the following capabilities:  
+##### I. Users shall be able to create shopping lists with the following capabilities:  
 
 >  a) Shopping lists shall be saved for future use.  
 >  b) Users shall be able to delete a shopping list. 
@@ -157,38 +157,38 @@ I. Users shall be able to create shopping lists with the following capabilities:
 
 ### 1. Performance & Scalability
 
-I. The platform shall support at least 50 concurrent users without performance degradation.
+#### I. The platform shall support at least 50 concurrent users without performance degradation.
 
-II. Search queries shall return results in under 5 seconds for datasets under 100,000 records.
+#### II. Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 
 
 ### 2. Usability & Accessibility
 
-I. The platform shall provide a basic, clean UI with clear navigation and labels.
+#### I. The platform shall provide a basic, clean UI with clear navigation and labels.
 
-II. The system shall support keyboard navigation for key workflows (e.g., form submission, search).
+#### II. The system shall support keyboard navigation for key workflows (e.g., form submission, search).
 
-III. The platform shall support at least 2 languages, with basic text translation only (not full localization).
+#### III. The platform shall support at least 2 languages, with basic text translation only (not full localization).
 
 ### 3. Reliability & Availability
 
-I. The system shall allow manual database backups to prevent data loss.
+#### I. The system shall allow manual database backups to prevent data loss.
 
-II. The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
+#### II. The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
 
-III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
+#### III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 
 ### 4. Security & Privacy
 
-I. User passwords shall be hashed using **bcrypt** before storage.
+#### I. User passwords shall be hashed using **bcrypt** before storage.
 
-II. The system shall use HTTPS for secure communication if deployed online.
+#### II. The system shall use HTTPS for secure communication if deployed online.
 
-III. Users shall have basic privacy settings (e.g., ability to make posts private).
+#### III. Users shall have basic privacy settings (e.g., ability to make posts private).
 
 ### 5 Compliance & Regulations
 
-I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
+#### I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
 
-II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
+#### II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
 
