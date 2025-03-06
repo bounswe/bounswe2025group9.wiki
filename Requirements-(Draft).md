@@ -37,37 +37,35 @@ A platform connecting users with affordable, nutritious food options through sma
 - 1.1.1.4.2 Sharing via a link
 - 1.1.1.4.3 Viewing images
 
-1.1.1.5 Users shall be able to communicate with deal owners through chat.
+1.1.1.5 Users shall be able to create shopping lists.
 
-1.1.1.6 Users shall be able to create shopping lists.
+1.1.1.6 Shopping lists shall be saved for future use.
 
-1.1.1.7 Shopping lists shall be saved for future use.
+1.1.1.7 Users shall be able to delete a shopping list.
 
-1.1.1.8 Users shall be able to delete a shopping list.
+1.1.1.8 Users shall be able to browse forum posts.
 
-1.1.1.9 Users shall be able to browse forum posts.
+1.1.1.9 User shall filter recipe posts by
+-	1.1.1.9.1 Cost
+-	1.1.1.9.2 Nutrition score
+-	1.1.1.9.3 Dietary option
 
-1.1.1.10 User shall filter recipe posts by
--	1.1.1.10.1 cost
--	1.1.1.10.2 nutrition score
--	1.1.1.10.3 dietary option
+1.1.1.10 Users shall be able to interact with forum posts by:
+- 1.1.1.10.1 Liking
+- 1.1.1.10.2 Commenting
+- 1.1.1.10.3 Sharing via a link
+- 1.1.1.10.4 Viewing images
+- 1.1.1.10.5 Rating 
 
-1.1.1.11 Users shall be able to interact with forum posts by:
-- 1.1.1.11.1 Liking
-- 1.1.1.11.2 Commenting
-- 1.1.1.11.3 Sharing via a link
-- 1.1.1.11.4 Viewing images
-- 1.1.1.11.5 rating 
+1.1.1.11 Users shall be able to save favorite recipes for later.
 
-1.1.1.12 Users shall be able to save favorite recipes for later.
-
-1.1.1.13 Users shall be able to submit posts.
+1.1.1.12 Users shall be able to submit posts.
 
 #### 1.1.2 Community & Engagement Features
 
 1.1.2.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post
--	1.1.2.1.1 dietary tip
--	1.1.2.1.2 recipe
+-	1.1.2.1.1 Dietary tip
+-	1.1.2.1.2 Recipe
 
 1.1.2.2 Users shall be able to report false or misleading information about deals and forum posts for review and potential removal.
 
@@ -204,5 +202,3 @@ A platform connecting users with affordable, nutritious food options through sma
 **Nutrition Tip**: A post containing dietary advice or food recommendations.
 
 **Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
-
-**Chat**: A direct messaging system between users for private discussions.
