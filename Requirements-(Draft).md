@@ -103,17 +103,27 @@ Table of Contents
 
 #### 1.1.2 Community & Engagement Features
 
-1.1.2.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post
--	1.1.2.1.1 Dietary tip
--	1.1.2.1.2 Recipe
+#####1.1.2.1 Forum & Posts
 
-1.1.2.2 Users shall be able to report false or misleading information about deals and forum posts for review and potential removal.
+1.1.2.1.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post:
+-	1.1.2.1.1.1 Dietary tip
+-	1.1.2.1.1.2 Recipe
 
-1.1.2.3 Users shall be able to rate and comment on recipes and user profiles in the forum to reflect the credibility or experience of contributors.
+#####1.1.2.2 Information Reporting & Moderation
 
-1.1.2.4 Users shall receive notifications for new comments on their forum posts.
+1.1.2.2.1 Users shall be able to report false or misleading information about deals and forum posts for review and potential removal.
 
-1.1.2.5 The system shall include a community leaderboard showcasing top contributors based on engagement and ratings.
+#####1.1.2.3 Rating & Feedback
+
+1.1.2.3.1 Users shall be able to rate and comment on recipes and user profiles in the forum to reflect the credibility or experience of contributors.
+
+#####1.1.2.4 Notifications
+
+1.1.2.4.1 Users shall receive notifications for new comments on their forum posts.
+
+#####1.1.2.5 Ranking
+
+1.1.2.5.1 The system shall include a community leaderboard showcasing top contributors based on engagement and ratings.
 
 1.1.2.6 Users shall be able to select their preferred macronutrient priorities to plan their meals.
 
