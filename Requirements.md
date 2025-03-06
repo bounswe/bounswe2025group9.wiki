@@ -213,4 +213,4 @@ Table of Contents
 #### II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
 
 ### III. The system shall display a basic Terms of Service upon user registration, requiring users to check a box indicating their agreement before completing signup.
-
+ 
