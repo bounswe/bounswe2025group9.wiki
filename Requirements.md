@@ -178,6 +178,7 @@ Table of Contents
 
 #### II. Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 
+#### III. The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
 
 ### 2. Usability & Accessibility
 
@@ -195,9 +196,11 @@ Table of Contents
 
 #### III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 
+#### IV.The system shall automatically restart if the primary process crashes or becomes unresponsive, ensuring minimal downtime without requiring manual intervention.
+
 ### 4. Security & Privacy
 
-#### I. User passwords shall be hashed using **bcrypt** before storage.
+#### I. User passwords shall be hashed using **bcrypt**(?) before storage.
 
 #### II. The system shall use HTTPS for secure communication if deployed online.
 
@@ -208,4 +211,6 @@ Table of Contents
 #### I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
 
 #### II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
+
+### III. The system shall display a basic Terms of Service upon user registration, requiring users to check a box indicating their agreement before completing signup.
 
