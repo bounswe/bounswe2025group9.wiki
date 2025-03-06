@@ -32,4 +32,5 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Meeting Notes - 6](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-6)
 
 ## [Affordable & Healthy Eating Hub](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
+### [About UML's](https://github.com/bounswe/bounswe2025group9/wiki/System-Modeling-with-Unified-Modeling-Language-(UML))
 
