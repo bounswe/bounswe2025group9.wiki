@@ -1,16 +1,53 @@
-# Software Requirements Specification (SRS)
+# **Affordable & Healthy Eating Hub** 🍏 : Software Requirements Specification (SRS)
+
+Table of Contents
+=================
+* [Revision History](#revision-history)
+* [Introduction](#introduction)
+* [Glossary](#glossary)
+* [Requirements]()
+  * [1. Functional Requirements](#1-functional-requirements)
+  * [2. Non-Functional Requirements](#2-non-functional-requirements)
 
 ## Revision History
 | Revision Number | Date       | Author | Reviewer | Description | Revision Hash
 |----------------|------------|--------|----------|-------------|---------------|
 |0.0.1      |  ||  | Initial draft| [8499e82](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/8499e82f5961d8be4cb80bfd93e79ca5af11280d)
-| 0.0.2-NFR      | 06/03/2025 |@orbistabilizer|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
-## Description
+| 0.0.2-NFR      | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
 
-**Affordable & Healthy Eating Hub** 🍏
+## Introduction
+**Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
 
-A platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible healthy eating.
+## Glossary
 
+**Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
+
+**Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
+
+**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
+
+**Dietary option**: One of the following: vegetarian, vegan, or celiac.
+
+**Allergies**: User-defined dietary restrictions that prevent ingredient selection.
+
+**Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
+
+**Forum**: A discussion space where users can interact with posts through:
+- Liking
+- Commenting
+- Sharing via a link
+
+**Post**: A user-generated content item shared in the forum, which can be:
+- Recipe
+- Nutrition Tip
+
+**Recipe**: A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
+
+**Nutrition Tip**: A post containing dietary advice or food recommendations.
+
+**Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
+
+--- 
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
@@ -61,6 +98,8 @@ A platform connecting users with affordable, nutritious food options through sma
 
 1.1.1.12 Users shall be able to submit posts.
 
+1.1.1.13 Users shall be able to select an optional budget for weekly/monthly meal planning.
+
 #### 1.1.2 Community & Engagement Features
 
 1.1.2.1 The system shall provide a forum where users, consisting of community members, dietitians, and experienced home cooks can post
@@ -83,46 +122,48 @@ A platform connecting users with affordable, nutritious food options through sma
 
 ##### 1.2.1.1 Food Bank & Farmers' Market Integration
 
-1. The system shall integrate with local food bank databases to provide information and latest price and stock updates for each product.
-2. The system shall differentiate sellers through user ratings and reviews.
-3. The system shall re-direct the user to the local food banks’ marketplace page where users can view products and prices from ingredients in recipes or nutrition tips.
+1.2.1.1.1 The system shall integrate with local food bank databases to provide information and latest price and stock updates for each product.
+
+1.2.1.1.2 The system shall differentiate sellers through user ratings and reviews.
+
+1.2.1.1.3 The system shall re-direct the user to the local food banks’ marketplace page where users can view products and prices from ingredients in recipes or nutrition tips.
 
 ##### 1.2.1.2 Nutritional Analysis & Recipe Management
 
-1. The system shall provide automated nutritional analysis for recipes and meal plans.
-2. Every food item shall be stored in the database with its nutritional values, enabling automatic calculations for meals and recipes.
-3. The system shall automatically track allergenic foods and provide vegan, vegetarian, and gluten-free tags for recipes.
+1.2.1.2.1 The system shall provide automated nutritional analysis for recipes and meal plans.
 
-##### 1.2.1.3 Ranking & Feedback Mechanisms
+1.2.1.2.2 Every food item shall be stored in the database with its nutritional values, enabling automatic calculations for meals and recipes.
 
-1. The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and user interactions.
+1.2.1.2.3 The system shall automatically track allergenic foods and provide vegan, vegetarian, and gluten-free tags for recipes.
+1.2.1.2.4 The system shall automatically convert food quantities in recipes, traditional and quantitative values for recipes shall be displayed, for example:
 
-##### 1.2.1.4 Smart Shopping & Meal Planning
+- 1 tablespoon = 12 grams
+- 1 teaspoon = 4 grams
+- 1 water glass = 200 ml
+- 1 tea glass = 100 ml
 
-1. The system shall highlight budget-friendly and nutritionally appropriate items.
-2. The system shall allow stores to list and update their own prices, while preventing users from submitting or updating store prices.
+##### 1.2.1.3 Smart Shopping & Meal Planning
 
-##### 1.2.1.5 Unit Conversion for Recipes
+1.2.1.3.1 The system shall highlight budget-friendly and nutritionally appropriate items.
 
-1. The system shall automatically convert food quantities in recipes, traditional and quantitative values for recipes shall be displayed, for example:
-    - 1 tablespoon = 12 grams
-    - 1 teaspoon = 4 grams
-    - 1 water glass = 200 ml
-    - 1 tea glass = 100 ml
+1.2.1.3.2 The system shall implement a ranking system for sellers, dietitians, and recipes based on ratings and user interactions.
+
+1.2.1.3.3 The system shall allow stores to list and update their own prices, while preventing users from submitting or updating store prices.
+
 
 #### 1.2.2 Technical Features
 
 ##### 1.2.2.1 Mobile Application
 
-1. A mobile app shall be available for meal planning and grocery tracking.
+1.2.2.1.1 A mobile app shall be available for meal planning and grocery tracking.
 
 ##### 1.2.2.2 API Support
 
-1. The system shall provide API support for third-party budgeting tools.
+1.2.2.2.1 The system shall provide API support for third-party budgeting tools.
 
 ##### 1.2.2.3 Real-time Updates
 
-1. The system shall ensure real-time updates for product availability and pricing.
+1.2.2.3.1 The system shall ensure real-time updates for product availability and pricing.
 
 ## 2. Non-Functional Requirements
 
@@ -172,33 +213,3 @@ A platform connecting users with affordable, nutritious food options through sma
 ~~2.5.3 The platform shall enforce fair pricing policies for sellers.~~
 
 2.5.3  A simple reporting button shall allow users to flag suspicious listings.
-
-
-## Glossary
-
-**Grocery option**: Any food item available for sale on the platform, e.g., apple, rice, etc.
-
-**Nutrition type**: One of the following categories: carbohydrates, proteins, or fat.
-
-**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
-
-**Dietary option**: One of the following: vegetarian, vegan, or celiac.
-
-**Allergies**: User-defined dietary restrictions that prevent ingredient selection.
-
-**Shopping list**: A list containing grocery options, their prices, and their nutrition scores.
-
-**Forum**: A discussion space where users can interact with posts through:
-- Liking
-- Commenting
-- Sharing via a link
-
-**Post**: A user-generated content item shared in the forum, which can be:
-- Recipe
-- Nutrition Tip
-
-**Recipe**: A structured post containing a list of ingredients, step-by-step instructions, nutrition information, cost breakdown, and optional store recommendations.
-
-**Nutrition Tip**: A post containing dietary advice or food recommendations.
-
-**Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
