@@ -3,7 +3,8 @@
 ## Revision History
 | Revision Number | Date       | Author | Reviewer | Description |
 |----------------|------------|--------|----------|-------------|
-| 0.0.1-NFR      | 06/03/2025 |@orbistabilizer|  | |Removed: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; Revised: 2.*
+|0.0.1      |  ||  | Initial draft
+| 0.0.2-NFR      | 06/03/2025 |@orbistabilizer|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable 
 ## Description
 
 **Affordable & Healthy Eating Hub** 🍏
