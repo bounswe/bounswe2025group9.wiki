@@ -1,3 +1,4 @@
+> ❗ **This document has moved to [here](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)** ❗
 # **Affordable & Healthy Eating Hub** 🍏 : Software Requirements Specification (SRS)
 
 Table of Contents
