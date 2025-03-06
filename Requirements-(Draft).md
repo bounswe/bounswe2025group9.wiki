@@ -129,6 +129,8 @@ Table of Contents
 
 1.1.2.3.1 Users shall be able to rate and comment on recipes and user profiles in the forum to reflect the credibility or experience of contributors.
 
+1.1.2.3.2 The system shall reward top contributors with badges
+
 ##### 1.1.2.4 Notifications
 
 1.1.2.4.1 Users shall receive notifications for:
@@ -144,6 +146,10 @@ Table of Contents
 ##### 1.1.2.5 Ranking
 
 1.1.2.5.1 The system shall include a community leaderboard showcasing top contributors based on engagement and ratings.
+
+1.1.2.5.2 The leaderboard shall categorize contributors by:
+-	1.1.2.5.2.1 Highest-rated users
+-	1.1.2.5.2.2 Most active users
 
 1.1.2.6 Users shall be able to select their preferred macronutrient priorities to plan their meals.
 
