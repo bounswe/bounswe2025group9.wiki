@@ -1,5 +1,9 @@
 # Software Requirements Specification (SRS)
 
+## Revision History
+| Revision Number | Date       | Author | Reviewer | Description |
+|----------------|------------|--------|----------|-------------|
+| 0.0.1-NFR      | 06/03/2025 |@orbistabilizer|  | |
 ## Description
 
 **Affordable & Healthy Eating Hub** 🍏
