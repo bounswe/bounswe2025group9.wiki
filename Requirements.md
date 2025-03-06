@@ -10,7 +10,7 @@ Table of Contents
     * [1. Food Database](#1-food-database)
     * [2. User Profile Management](#2-user-profile-management)
     * [3. Recipe Management](#3-recipe-management)
-    * [4. Blog & Nutrition Tips](#4-blog--nutrition-tips)
+    * [4. Forum & Nutrition Tips](#4-blog--nutrition-tips)
     * [5. Meal Planner](#5-meal-planner)
     * [6. Market](#6-market)
       * [6.1. Producer](#61-producer)
@@ -100,7 +100,7 @@ Table of Contents
 
 ---
 
-### 4. Blog & Nutrition Tips
+### 4. Forum & Nutrition Tips
 #### I. Posts shall have tags, and users shall be able to edit those tags.  
 #### II. Users shall be able to write free-text blog posts.  
 #### III. Nutrition tips shall be provided to guide users on healthy eating habits.  
