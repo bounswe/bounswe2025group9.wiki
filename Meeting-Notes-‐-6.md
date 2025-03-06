@@ -33,7 +33,7 @@
 ## 📋 **Agenda**  
 - [ ]  **Reviewing Current Requirements**
 - [ ] **Finding the Missing Details in Requirements**
-- [ ] ** Discussing What's Expected in Design**
+- [ ] **Discussing What's Expected in Design**
 
 
 ---
@@ -56,3 +56,7 @@
 
 | Action | Asignee |  Linked Issues | Deadline | Reviewers |
 | ------------------- | ------------ |  ---- | --- | ---- |
+| A group of people will summarize what UML us next week. | | | | |
+| Requirements will be structured and finalized | Arda Saygan, Berkay Bilen, Yusuf Akın | | | |
+| Everyone will create a user scenario | All | | | | |
+
