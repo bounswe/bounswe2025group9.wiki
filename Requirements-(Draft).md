@@ -130,49 +130,49 @@ A platform connecting users with affordable, nutritious food options through sma
 
 ### 2.1 Performance & Scalability
 
-2.1.1 The platform shall support a high number of concurrent users.
+2.1.1 The platform shall support at least 50 concurrent users without performance degradation.
 
-2.1.2 Search queries shall return results in under 3 seconds.
+2.1.2 Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 
-2.1.3 The system shall support scalable cloud storage for recipe and deal data.
+~~2.1.3 The system shall support scalable cloud storage for recipe and deal data.~~
 
 ### 2.2 Usability & Accessibility
 
-2.2.1 The platform shall have a user-friendly and intuitive interface.
+2.2.1 The platform shall provide a basic, clean UI with clear navigation and labels.
 
-2.2.2 The system shall support accessibility features such as screen readers and keyboard navigation.
+2.2.2 The system shall support keyboard navigation for key workflows (e.g., form submission, search).
 
-2.2.3 The platform shall provide a multilingual interface.
+2.2.3 The platform shall support at least 2 languages, with basic text translation only (not full localization).
 
 ### 2.3 Reliability & Availability
 
-2.3.1 The platform shall perform automated backups daily.
+2.3.1 The system shall allow manual database backups to prevent data loss.
 
-2.3.2 The system shall be fault-tolerant and recover from failures within 5 minutes.
+2.3.2 The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
 
-2.3.3 The uptime of the platform shall be at least 99.9%.
+2.3.3 The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 
 ### 2.4 Security & Privacy
 
-2.4.1 User data shall be encrypted in transit and at rest.
+2.4.1 User passwords shall be hashed using **bcrypt** before storage.
 
-2.4.2 User authentication shall be implemented using secure protocols (e.g., OAuth, 2FA).
+2.4.2 The system shall use HTTPS for secure communication if deployed online.
 
-2.4.3 Personal data shall not be shared without explicit user consent.
+2.4.3 Users shall have basic privacy settings (e.g., ability to make posts private).
 
-2.4.4 Users shall be able to control visibility of their posts and interactions.
+~~2.4.4 Users shall be able to control visibility of their posts and interactions.~~
 
-2.4.5 The platform shall comply with GDPR and relevant data protection laws.
+~~2.4.5 The platform shall comply with GDPR and relevant data protection laws.~~
 
 ### 2.5 Compliance & Regulations
 
-2.5.1 The platform shall require sellers to disclose food safety certifications where applicable.
+2.5.1 Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
 
-2.5.2 The system shall warn users of potential allergens in grocery items and recipes.
+2.5.2 The system shall allow sellers to add allergen information manually, but this won’t be enforced.
 
-2.5.3 The platform shall enforce fair pricing policies for sellers.
+~~2.5.3 The platform shall enforce fair pricing policies for sellers.~~
 
-2.5.4 A reporting mechanism shall be available for fraudulent or misleading product listings.
+2.5.3  A simple reporting button shall allow users to flag suspicious listings.
 
 
 ## Glossary
