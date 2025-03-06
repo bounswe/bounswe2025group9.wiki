@@ -11,7 +11,7 @@
 
 # [Glossary](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-)) (Draft)
 
-# [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)) (Draft) 
+# [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements) (Draft) 
 
 # [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub) (Draft)
 
