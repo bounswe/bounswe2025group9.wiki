@@ -71,6 +71,15 @@ to check the completeness of our requirements, we tried to list the requirements
 
 every one willl create scenarios when requirements are finalised
 
+* **New System for Revision History:** Yusuf introduced a new system to track the revision history of requirements.
+* **Requirements File Structure:** The team discussed the structure of the requirements file, focusing on functional, user, and non-functional aspects. They debated whether titles for user and system sections are necessary.
+* **Missing Sections:** Following the instructions in the slides, the team noticed the absence of an introduction and description in their documentation.
+* **Website Analysis:** The team analyzed the "Nefis Yemek Tarifleri" website to visualize the final product. They identified the lack of a profile page, which should include shared posts and a registration process.
+* **Database Structure:** It was suggested to have three separate databases for users, foods, and inventory.
+* **Forum Posts Organization:** Forum posts should be divided into recipes and nutrition tips, accessible from different sections.
+* **Completeness Check:** To ensure the requirements are complete, the team attempted to list them from scratch.
+* **Scenario Creation:** Once the requirements are finalized, each team member will create scenarios to further refine and test the requirements.
+
 ---
 
 ## 📝 **Action Steps**  
