@@ -25,7 +25,8 @@
 
 | Task | Time Taken |
 | - | - |
-| |  min |
+| Meeting | 105 min |
+| Reviewing Data Requirements | 60 min |
 
 
 
