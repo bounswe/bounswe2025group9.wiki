@@ -30,9 +30,9 @@ Table of Contents
 | Revision Number | Date       | Author | Reviewer | Description | Revision Hash
 |----------------|------------|--------|----------|-------------|---------------|
 |0.0.1      |  ||  | Initial draft| [8499e82](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/8499e82f5961d8be4cb80bfd93e79ca5af11280d)
-| 0.0.2-NFR      | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
-| 0.1.0     | 06/03/2025 |[ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)|[Arda Saygan](),[Berkay Bilen]()  | Revised all functional requirements| [beb6a2e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/beb6a2ebda50484ac970411cc0b7fb5627d25d8d)
-
+| 0.0.2-NFR      | 06/03/2025 |`Yusuf AKIN`|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
+| 0.1.0     | 06/03/2025 |`Yusuf AKIN`|`Arda Saygan`,`Berkay Bilen`  | Revised all functional requirements| [beb6a2e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/beb6a2ebda50484ac970411cc0b7fb5627d25d8d)
+| 0.1.1     | 08/03/2025 |`Yusuf AKIN`|| Adjusted the phrasing of `1.\*, 2.\*, 3.\*` without significant semantic change, except providing a minimum data requirement of 500 items for `1.I`. Changed the enumeration of NFR's. Marked `8.I` to be deleted as it is not easily verifiable.  Marked `9.II` to be deleted as it looks like a duplicate of `9.IV` | 
 ## Introduction
 **Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
 
@@ -65,37 +65,39 @@ Table of Contents
 
 **Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
 
+**Profession Tags**: `Dieatician` or `Store Owner`.
+
 --- 
 ## Functional Requirements
 
 ### 1. Food Database
-#### I. The system shall include common food items with nutritional details such as protein, fat, and caloric content.  
-#### II. Users shall be able to propose new food items that are not already in the system.  
-#### III. The system shall calculate and display a **nutrition score** for each food item.  
-#### IV. The system shall support dietary options such as vegetarian, vegan, gluten-free, etc.  
+#### I. The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
+#### II. Users shall be able to propose new food items that are not already in the system.
+#### III. The system shall calculate and display a **nutrition score** for each food item.
+#### IV. The system shall support specifying **dietary options** for food items.
 
 ---
 
 ### 2. User Profile Management
-#### I. Users shall be able to store and update their allergy information.  
-#### II. Users shall have the ability to list their personal recipes.  
-#### III. Users shall be able to store and update their contact information.  
-#### IV. Users shall be able to view their shopping list.  
-#### V. Users shall be able to view their inventory items.  
-#### VI. Users shall be able to view their liked posts.  
-#### VII. Users shall be able to view their liked recipes.  
-#### VIII. Users shall be able to choose and display tags such as dietician or store owner.  
-#### IX. Users shall be able to upload certificates.  
+#### I. Users shall be able to store and update their allergy information.
+#### II. Users shall have the ability to list their personal **recipes**.
+#### III. Users shall be able to store and update their contact information.
+#### IV. Users shall be able to view their **shopping list**.
+#### V. Users shall be able to view **inventory items** they have listed.
+#### VI. Users shall be able to view their liked **posts**.
+#### VII. Users shall be able to view their liked **recipes**.
+#### VIII. Users shall be able to choose and display **profession tags** such as dietician or store owner.
+#### IX. Users shall be able to upload certificates supporting their **profession tags**.
 #### X. Users shall be able to report other users for invalid certificates or misleading information.  
 
 ---
 
 ### 3. Recipe Management
 #### I. Recipes shall include a list of ingredients.  
-#### II. Recipes shall include links to nutritional values for each ingredient, linking to the relevant food database item.  
-#### III. Recipes shall include detailed preparation steps.  
-#### IV. Recipes shall include a list of providers for the ingredients, linking to the relevant market listings.  
-#### V. Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available food database.  
+#### II. Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
+#### III. Recipes shall include a way to list and detail preparation steps.
+#### IV. System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
+#### V. Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available market listings.  
 #### VI. Users shall be able to filter and sort recipe posts by nutrition score.  
 
 ---
@@ -172,7 +174,7 @@ Table of Contents
 
 ## Non-Functional Requirements
 
-### 1. Performance & Scalability
+### 7. Performance & Scalability
 
 #### I. The platform shall support at least 50 concurrent users without performance degradation.
 
@@ -180,25 +182,25 @@ Table of Contents
 
 #### III. The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
 
-### 2. Usability & Accessibility
+### 8. Usability & Accessibility
 
-#### I. The platform shall provide a basic, clean UI with clear navigation and labels.
+#### I. ~The platform shall provide a basic, clean UI with clear navigation and labels.~
 
 #### II. The system shall support keyboard navigation for key workflows (e.g., form submission, search).
 
 #### III. The platform shall support at least 2 languages, with basic text translation only (not full localization).
 
-### 3. Reliability & Availability
+### 9. Reliability & Availability
 
 #### I. The system shall allow manual database backups to prevent data loss.
 
-#### II. The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).
+#### II. ~The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).~
 
 #### III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 
 #### IV.The system shall automatically restart if the primary process crashes or becomes unresponsive, ensuring minimal downtime without requiring manual intervention.
 
-### 4. Security & Privacy
+### 10. Security & Privacy
 
 #### I. User passwords shall be hashed using **bcrypt**(?) before storage.
 
@@ -206,7 +208,7 @@ Table of Contents
 
 #### III. Users shall have basic privacy settings (e.g., ability to make posts private).
 
-### 5 Compliance & Regulations
+### 11. Compliance & Regulations
 
 #### I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
 
