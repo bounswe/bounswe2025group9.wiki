@@ -110,15 +110,15 @@ Table of Contents
 #### V. Users shall be able to filter posts by tags and sort them by rating.  
 #### VI. Users shall be able to interact with forum posts by:  
 
->  a) Liking posts  
->  b) Commenting on posts  
->  c) Sharing posts via a link  
+- a) Liking posts  
+- b) Commenting on posts  
+- c) Sharing posts via a link  
 
-#### VII. Posts can have the following tags:  
+#### VII. Posts can have tags that could be used for filtering the following tags:  
 
->  a) Dietary tip  
->  b) Recipe  
->  c) Meal plan  
+- a) Dietary tip  
+- b) Recipe  
+- c) Meal plan  
 
 #### VIII. Users shall have the ability to report posts.  
 
@@ -144,32 +144,32 @@ Table of Contents
 ##### 6.2.1 Grocery Search & Filtering  
 ###### I. Users shall be able to search grocery options by:  
 
->  a) Name  
->  b) Price  
->  c) Nutrition scores  
->  d) Dietary options  
+- a) Name  
+- b) Price  
+- c) Nutrition scores  
+- d) Dietary options  
 
 ###### II. Users shall be able to filter grocery options by:  
 
->  a) Nutrition scores  
->  b) Dietary options  
->  c) Price  
->  d) Allergies  
->  e) Store ratings  
+- a) Nutrition scores  
+- b) Dietary options  
+- c) Price  
+- d) Allergies  
+- e) Store ratings  
 
 #### 6.2.2 Grocery Interaction  
 ##### I. Users shall be able to interact with inventory items by:  
 
->  a) Rating items  
->  b) Sharing items via a link  
->  c) Viewing item details (image, price, stock, etc.)  
+- a) Rating items  
+- b) Sharing items via a link  
+- c) Viewing item details (image, price, stock, etc.)  
 
 #### 6.2.3 Shopping List Management  
 
 ##### I. Users shall be able to create shopping lists with the following capabilities:  
 
->  a) Shopping lists shall be saved for future use.  
->  b) Users shall be able to delete a shopping list. 
+- a) Shopping lists shall be saved for future use.  
+- b) Users shall be able to delete a shopping list. 
 
 
 ## Non-Functional Requirements
