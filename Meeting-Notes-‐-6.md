@@ -1,4 +1,4 @@
-# 🗒️ **Meeting Notes - 6 (DRAFT)**  
+# 🗒️ **Meeting Notes - 6**  
 
 ---
 
@@ -55,7 +55,7 @@
 
 | Action | Asignee |  Linked Issues | Deadline | Reviewers |
 | ------------------- | ------------ |  ---- | --- | ---- |
-| A group of people will summarize what UML us next week. | | | | |
-| Requirements will be structured and finalized | Arda Saygan, Berkay Bilen, Yusuf Akın | | | |
-| Everyone will create a user scenario | All | | | | |
+| A group of people will summarize what UML us next week. | Hasan Can Keles|#69 |08/03/2025|- |
+| Requirements will be structured and finalized | Arda Saygan, Berkay Bilen, Yusuf Akın |#68|08/03/2025| -|
+| Everyone will create a user scenario | All |#42|10/03/2025|-|-|
 
