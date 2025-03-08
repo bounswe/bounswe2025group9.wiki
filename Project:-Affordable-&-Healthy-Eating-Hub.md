@@ -16,6 +16,7 @@
 # [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub) (Draft)
 
 # Use Cases
-- [Scenerio 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
-- [Scenerio 2: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-3-%E2%80%90-For-a-Dietitian)
-- [Scenerio 2: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
+- [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
+- [Scenario 2: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-3-%E2%80%90-For-a-Dietitian)
+- [Scenario 3: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
+- [Scenario 4: Proposing a Product and Adding a Recipe to Weekly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-A-User-with-Celiac-Disease-Shares-a-Gluten%E2%80%90Free-Recipe)
