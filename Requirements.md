@@ -5,25 +5,24 @@ Table of Contents
 * [Revision History](#revision-history)
 * [Introduction](#introduction)
 * [Glossary](#glossary)
-* [Requirements](#requirements)
-  * [Functional Requirements](#functional-requirements)
-    * [1. Food Database](#1-food-database)
-    * [2. User Profile Management](#2-user-profile-management)
-    * [3. Recipe Management](#3-recipe-management)
-    * [4. Forum & Nutrition Tips](#4-blog--nutrition-tips)
-    * [5. Meal Planner](#5-meal-planner)
-    * [6. Market](#6-market)
-      * [6.1. Producer](#61-producer)
-      * [6.2. Consumer](#62-consumer)
-        * [6.2.I. Grocery Search & Filtering](#621-grocery-search--filtering)
-        * [6.2.II. Grocery Interaction](#622-grocery-interaction)
-        * [6.2.III. Shopping List Management](#623-shopping-list-management)
-  * [Non-Functional Requirements](#non-functional-requirements)
-    * [1. Performance & Scalability](#1-performance--scalability)
-    * [2. Usability & Accessibility](#2-usability--accessibility)
-    * [3. Reliability & Availability](#3-reliability--availability)
-    * [4. Security & Privacy](#4-security--privacy)
-    * [5. Compliance & Regulations](#5-compliance--regulations)
+* [1. Functional Requirements](#1-functional-requirements)
+  * [1.1. Food Database](#11-food-database)
+  * [1.2. User Profile Management](#12-user-profile-management)
+  * [1.3. Recipe Management](#13-recipe-management)
+  * [1.4. Forum & Nutrition Tips](#14-forum--nutrition-tips)
+  * [1.5. Meal Planner](#15-meal-planner)
+  * [1.6. Market](#16-market)
+    * [1.6.1. Producer](#161-producer)
+    * [1.6.2. Consumer](#162-consumer)
+      * [1.6.2.1. Grocery Search & Filtering](#1621-grocery-search--filtering)
+      * [1.6.2.2. Grocery Interaction](#1622-grocery-interaction)
+      * [1.6.2.3. Shopping List Management](#1623-shopping-list-management)
+* [2. Non-Functional Requirements](#2-non-functional-requirements)
+  * [2.1. Performance & Scalability](#21-performance--scalability)
+  * [2.2. Usability & Accessibility](#22-usability--accessibility)
+  * [2.3. Reliability & Availability](#23-reliability--availability)
+  * [2.4. Security & Privacy](#24-security--privacy)
+  * [2.5. Compliance & Regulations](#25-compliance--regulations)
 
 
 ## Revision History
@@ -33,6 +32,7 @@ Table of Contents
 | 0.0.2      | 06/03/2025 |`Yusuf AKIN`|  | **Removed**: 2.1.3, 2.4.4 , 2.4.5, 2.5.3 ; **Revised**: Made 2.\* more manageble/simpler and more quantifyable | [c1462fd](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft)/c1462fd6a5e935b5f08275b3197630ea514881a1)
 | 0.1.0     | 06/03/2025 |`Yusuf AKIN`|`Arda Saygan`,`Berkay Bilen`  | Revised all functional requirements| [beb6a2e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/beb6a2ebda50484ac970411cc0b7fb5627d25d8d)
 | 0.1.1     | 08/03/2025 |`Yusuf AKIN`|| Adjusted the phrasing of `1.\*, 2.\*, 3.\*` without significant semantic change, except providing a minimum data requirement of 500 items for `1.I`. Changed the enumeration of NFR's. Marked `8.I` to be deleted as it is not easily verifiable.  Marked `9.II` to be deleted as it looks like a duplicate of `9.IV` | [6a6e705](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/6a6e705658d649fcf00e133ddfbdb525635b355f)
+| 0.1.2     | 09/03/2025 |`Yusuf Anıl Yazıcı`|| Adjusted the enumeration, added dropdown menus for requirement titles. | 
 ## Introduction
 **Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
 
@@ -65,147 +65,231 @@ Table of Contents
 
 **Deal**: A promotional offer posted by a producer or market, including product details, price, and location.
 
-**Profession Tags**: `Dieatician` or `Store Owner`.
+**Profession Tags**: `Dietician` or `Store Owner`.
 
 --- 
-## Functional Requirements
+## 1. Functional Requirements
 
-### 1. Food Database
-#### I. The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
-#### II. Users shall be able to propose new food items that are not already in the system.
-#### III. The system shall calculate and display a **nutrition score** for each food item.
-#### IV. The system shall support specifying **dietary options** for food items.
+<details>
+<summary id="11-food-database">
+1.1. Food Database
+</summary>
 
----
+- 1.1.1 The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
+- 1.1.2 Users shall be able to propose new food items that are not already in the system.
+- 1.1.3 The system shall calculate and display a **nutrition score** for each food item.
+- 1.1.4 The system shall support specifying **dietary options** for food items.
+</details>
 
-### 2. User Profile Management
-#### I. Users shall be able to store and update their allergy information.
-#### II. Users shall have the ability to list their personal **recipes**.
-#### III. Users shall be able to store and update their contact information.
-#### IV. Users shall be able to view their **shopping list**.
-#### V. Users shall be able to view **inventory items** they have listed.
-#### VI. Users shall be able to view their liked **posts**.
-#### VII. Users shall be able to view their liked **recipes**.
-#### VIII. Users shall be able to choose and display **profession tags** such as dietician or store owner.
-#### IX. Users shall be able to upload certificates supporting their **profession tags**.
-#### X. Users shall be able to report other users for invalid certificates or misleading information.  
+<details>
+<summary id="12-user-profile-management">
+1.2. User Profile Management
+</summary>
 
----
+- 1.2.1 Users shall be able to store and update their allergy information.
+- 1.2.2 Users shall have the ability to list their personal **recipes**.
+- 1.2.3 Users shall be able to store and update their contact information.
+- 1.2.4 Users shall be able to view their **shopping list**.
+- 1.2.5 Users shall be able to view **inventory items** they have listed.
+- 1.2.6 Users shall be able to view their liked **posts**.
+- 1.2.7 Users shall be able to view their liked **recipes**.
+- 1.2.8 Users shall be able to choose and display **profession tags** such as dietician or store owner.
+- 1.2.9 Users shall be able to upload certificates supporting their **profession tags**.
+- 1.2.10 Users shall be able to report other users for invalid certificates or misleading information.  
 
-### 3. Recipe Management
-#### I. Recipes shall include a list of ingredients.  
-#### II. Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
-#### III. Recipes shall include a way to list and detail preparation steps.
-#### IV. System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
-#### V. Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available market listings.  
-#### VI. Users shall be able to filter and sort recipe posts by nutrition score.  
+</details>
 
----
 
-### 4. Forum & Nutrition Tips
-#### I. Posts shall have tags, and users shall be able to edit those tags.  
-#### II. Users shall be able to write free-text blog posts.  
-#### III. Nutrition tips shall be provided to guide users on healthy eating habits.  
-#### IV. Users shall be able to browse forum posts.  
-#### V. Users shall be able to filter posts by tags and sort them by rating.  
-#### VI. Users shall be able to interact with forum posts by:  
+<details>
+<summary id="13-recipe-management">
+1.3. Recipe Management
+</summary>
 
-- a) Liking posts  
-- b) Commenting on posts  
-- c) Sharing posts via a link  
+- 1.3.1 Recipes shall include a list of ingredients.  
+- 1.3.2 Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
+- 1.3.3 Recipes shall include a way to list and detail preparation steps.
+- 1.3.4 System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
+- 1.3.5 Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available market listings.  
+- 1.3.6 Users shall be able to filter and sort recipe posts by nutrition score.  
+</details>
 
-#### VII. Posts can have tags that could be used for filtering the following tags:  
 
-- a) Dietary tip  
-- b) Recipe  
-- c) Meal plan  
+<details>
+<summary id="14-forum--nutrition-tips">
+1.4. Forum & Nutrition Tips
+</summary>
 
-#### VIII. Users shall have the ability to report posts.  
+- 1.4.1 Posts shall have tags, and users shall be able to edit those tags.  
+- 1.4.2 Users shall be able to write free-text forum posts.  
+- 1.4.3 Nutrition tips shall be provided to guide users on healthy eating habits.  
+- 1.4.4 Users shall be able to browse forum posts.  
+- 1.4.5 Users shall be able to filter posts by tags and sort them by rating.  
+- 1.4.6 Users shall be able to interact with forum posts by,   
 
----
+    - a) Liking posts  
+    - b) Commenting on posts  
+    - c) Sharing posts via a link  
 
-### 5. Meal Planner
-#### I. Users shall be able to select an optional budget for weekly or monthly meal planning.  
-#### II. Users shall be able to share their meal plans as a post.  
-#### III. Users shall be able to generate meal plans based on dietary preferences and restrictions.  
-#### IV. Users shall be able to save and reuse meal plans.  
-#### V. Users shall be able to receive nutritional summaries for their meal plans.  
+- 1.4.7 Posts can have tags that could be used for filtering the following tags:  
 
----
+    - a) Dietary tip  
+    - b) Recipe  
+    - c) Meal plan  
 
-### 6. Market  
-#### 6.1 Producer  
-##### 6.1.1 Inventory Management  
-###### I. Users shall be able to maintain an inventory of food items they own, including quantity.  
-###### II. Users shall be able to publish a list of food items with stock and price information, and optional images.  
-###### III. Each provider must have a registered location.  
+- 1.4.8 Users shall have the ability to report posts.  
+</details>
 
-#### 6.2 Consumer  
-##### 6.2.1 Grocery Search & Filtering  
-###### I. Users shall be able to search grocery options by:  
+<details>
+<summary id="15-meal-planner">
+1.5. Meal Planner
+</summary>
 
-- a) Name  
-- b) Price  
-- c) Nutrition scores  
-- d) Dietary options  
+- 1.5.1 Users shall be able to select an optional budget for weekly or monthly meal planning.  
+- 1.5.2 Users shall be able to share their meal plans as a post.  
+- 1.5.3 Users shall be able to generate meal plans based on dietary preferences and restrictions.  
+- 1.5.4 Users shall be able to save and reuse meal plans.  
+- 1.5.5 Users shall be able to receive nutritional summaries for their meal plans.  
 
-###### II. Users shall be able to filter grocery options by:  
+</details>
 
-- a) Nutrition scores  
-- b) Dietary options  
-- c) Price  
-- d) Allergies  
-- e) Store ratings  
+<details>
+<summary id="16-market">
+1.6. Market 
+ </summary>
 
-#### 6.2.2 Grocery Interaction  
-##### I. Users shall be able to interact with inventory items by:  
+<details>
+<summary id="161-producer">
+    1.6.1. Producer  
+ </summary>
 
-- a) Rating items  
-- b) Sharing items via a link  
-- c) Viewing item details (image, price, stock, etc.)  
+ <details>
+<summary id="1611-inventory-management">
+   1.6.1.1 Inventory Management  
 
-#### 6.2.3 Shopping List Management  
+ </summary>
 
-##### I. Users shall be able to create shopping lists with the following capabilities:  
+- 1.6.1.1.1 Users shall be able to maintain an inventory of food items they own, including quantity.  
+- 1.6.1.1.2 Users shall be able to publish a list of food items with stock and price information, and optional images.  
+- 1.6.1.1.3 Each provider must have a registered location.  
+</details>
 
-- a) Shopping lists shall be saved for future use.  
-- b) Users shall be able to delete a shopping list. 
+</details>
 
----
+<details>
+<summary id="162-consumer">
+  1.6.2. Consumer  
+ </summary>
 
-## Non-Functional Requirements
 
-### 7. Performance & Scalability
-#### I. The platform shall support at least 50 concurrent users without performance degradation.
-#### II. Search queries shall return results in under 5 seconds for datasets under 100,000 records.
-#### III. The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
+<details>
 
-### 8. Usability & Accessibility
-#### I. ~The platform shall provide a basic, clean UI with clear navigation and labels.~
-#### II. The system shall support keyboard navigation for key workflows (e.g., form submission, search).
-#### III. The platform shall support at least 2 languages, with basic text translation only (not full localization).
+<summary id="1621-grocery-search--filtering">
+1.6.2.1. Grocery Search & Filtering  
+ </summary>
 
----
+- 1.6.2.1.1 Users shall be able to search grocery options by:  
 
-### 9. Reliability & Availability
+    - a) Name  
+    - b) Price  
+    - c) Nutrition scores  
+    - d) Dietary options  
 
-#### I. The system shall allow manual database backups to prevent data loss.
-#### II. ~The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).~
-#### III. The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
-#### IV.The system shall automatically restart if the primary process crashes or becomes unresponsive, ensuring minimal downtime without requiring manual intervention.
+- 1.6.2.1.2 Users shall be able to filter grocery options by:  
 
----
+    - a) Nutrition scores  
+    - b) Dietary options  
+    - c) Price  
+    - d) Allergies  
+    - e) Store ratings  
 
-### 10. Security & Privacy
+</details>
 
-#### I. User passwords shall be hashed using **bcrypt**(?) before storage.
-#### II. The system shall use HTTPS for secure communication if deployed online.
-#### III. Users shall have basic privacy settings (e.g., ability to make posts private).
+<details>
+<summary id="1622-grocery-interaction">
+1.6.2.2. Grocery Interaction  
+ </summary>
 
----
+- 1.6.2.2.1 Users shall be able to interact with inventory items by:  
 
-### 11. Compliance & Regulations
-#### I. Sellers shall be able to upload food safety certifications, but they won’t be verified automatically.
-#### II. The system shall allow sellers to add allergen information manually, but this won’t be enforced.
-#### III. The system shall display a basic Terms of Service upon user registration, requiring users to check a box indicating their agreement before completing signup.
+    - a) Rating items  
+    - b) Sharing items via a link  
+    - c) Viewing item details (image, price, stock, etc.)  
+
+</details>
+
+<details>
+<summary id="1623-shopping-list-management">
+1.6.2.3 Shopping List Management  
+ </summary>
+
+
+- 1.6.2.3.1 Users shall be able to create shopping lists with the following capabilities:  
+
+    - a) Shopping lists shall be saved for future use.  
+    - b) Users shall be able to delete a shopping list. 
+
+</details>
+
+</details>
+
+</details>
+
+## 2. Non-Functional Requirements
+
+<details>
+<summary id="21-performance--scalability">
+2.1. Performance & Scalability
+ </summary>
+
+- 2.1.1 The platform shall support at least 50 concurrent users without performance degradation.
+- 2.1.2 Search queries shall return results in under 5 seconds for datasets under 100,000 records.
+- 2.1.3 The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
+
+</details>
+
+<details>
+<summary id="22-usability--accessibility">
+2.2. Usability & Accessibility
+ </summary>
+
+- 2.2.1 ~The platform shall provide a basic, clean UI with clear navigation and labels.~
+- 2.2.2 The system shall support keyboard navigation for key workflows (e.g., form submission, search).
+- 2.2.3 The platform shall support at least 2 languages, with basic text translation only (not full localization).
+
+</details>
+
+<details>
+<summary id="23-reliability--availability">
+2.3. Reliability & Availability
+ </summary>
+
+
+- 2.3.1 The system shall allow manual database backups to prevent data loss.
+- 2.3.2 ~The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).~
+- 2.3.3 The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
+- 2.3.4 The system shall automatically restart if the primary process crashes or becomes unresponsive, ensuring minimal downtime without requiring manual intervention.
+
+</details>
+
+<details>
+<summary id="24-security--privacy">
+2.4. Security & Privacy
+ </summary>
+
+
+- 2.4.1 User passwords shall be hashed using **bcrypt**(?) before storage.
+- 2.4.2 The system shall use HTTPS for secure communication if deployed online.
+- 2.4.3 Users shall have basic privacy settings (e.g., ability to make posts private).
+
+</details>
+
+<details>
+<summary id="25-compliance--regulations">
+2.5. Compliance & Regulations
+ </summary>
+
+- 2.5.1 Sellers shall be able to upload food safety certifications, but they won't be verified automatically.
+- 2.5.2 The system shall allow sellers to add allergen information manually, but this won't be enforced.
+- 2.5.3 The system shall display a basic Terms of Service upon user registration, requiring users to check a box indicating their agreement before completing signup.
  
+</details>
