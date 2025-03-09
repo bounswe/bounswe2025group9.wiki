@@ -27,8 +27,9 @@
 
 | Task | Time Taken |
 | - | - |
-| |  min |
-
+| [Meeting - 5 ](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/6a6e705658d649fcf00e133ddfbdb525635b355f)| 45 min |
+| [Meeting - 6 ](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-6)| 60 min |
+| [Reviewing User Requirements](https://github.com/bounswe/bounswe2025group9/issues/60) | 60 min |
 
 
 
