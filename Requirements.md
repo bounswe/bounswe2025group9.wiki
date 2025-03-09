@@ -70,8 +70,8 @@ Table of Contents
 --- 
 ## 1. Functional Requirements
 
-<details>
-<summary id="11-food-database">
+<details id="11-food-database">
+<summary>
 1.1. Food Database
 </summary>
 
