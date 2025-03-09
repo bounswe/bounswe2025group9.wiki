@@ -1,9 +1,10 @@
 ## 📽️ Project
 - [Project](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
-- [Glossary](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-))
 - [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
-- ~~[Old Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
+- ~~[Glossary (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-))~~
+- ~~[Requirements (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
+
 
 # Use Cases
 - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
