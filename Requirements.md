@@ -234,6 +234,21 @@ Table of Contents
 
 </details>
 
+</details>
+
+
+<details id="account-management">
+<summary>
+1.7. Account Management
+</summary>
+
+- 1.7.1 Users shall be able to sign up by choosing a unique username and a secure password.
+- 1.7.2 Users shall be able to log in using their username and password.
+- 1.7.3 Users shall be able to log out of their account.
+- 1.7.4 Users shall be able to change their password after logging in.
+</details>
+
+
 ## 2. Non-Functional Requirements
 
 <details>
