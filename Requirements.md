@@ -129,7 +129,9 @@ Table of Contents
 
     - a) Liking posts  
     - b) Commenting on posts  
-    - c) Sharing posts via a link  
+    - c) Sharing posts via a link
+    - d) Unliking liked posts
+  
 
 - 1.4.7 Posts can have tags that could be used for filtering the following tags:  
 
