@@ -35,6 +35,7 @@ Table of Contents
 | 0.1.1     | 08/03/2025 |`Yusuf AKIN`|| Adjusted the phrasing of `1.\*, 2.\*, 3.\*` without significant semantic change, except providing a minimum data requirement of 500 items for `1.I`. Changed the enumeration of NFR's. Marked `8.I` to be deleted as it is not easily verifiable.  Marked `9.II` to be deleted as it looks like a duplicate of `9.IV` | [6a6e705](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/6a6e705658d649fcf00e133ddfbdb525635b355f)
 | 0.1.2     | 09/03/2025 |`Yusuf Anıl Yazıcı`|`Yusuf AKIN`| Adjusted the enumeration, added dropdown menus for requirement titles. | [77f0016](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/77f00162165b90b2940f9c120f3927c43c8a2f14)
 |0.1.3| 10/03/2025 | `Arda Saygan` | | Added 1.7 Account Management, in 1.4.6 added 'unlike' interaction | [c6bc37a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c6bc37a4c61824312e4000f03cc92338d4460383)
+|0.1.4| 11/03/2025 | `Berkay Bilen` |`Yusuf AKIN` `Arda Saygan` | Updated Introduction part | [85bda9e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/85bda9e274d990ceffff965d48a9618b40021605)
 
 ## Introduction
 
