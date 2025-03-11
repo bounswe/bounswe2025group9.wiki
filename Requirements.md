@@ -35,8 +35,31 @@ Table of Contents
 | 0.1.1     | 08/03/2025 |`Yusuf AKIN`|| Adjusted the phrasing of `1.\*, 2.\*, 3.\*` without significant semantic change, except providing a minimum data requirement of 500 items for `1.I`. Changed the enumeration of NFR's. Marked `8.I` to be deleted as it is not easily verifiable.  Marked `9.II` to be deleted as it looks like a duplicate of `9.IV` | [6a6e705](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/6a6e705658d649fcf00e133ddfbdb525635b355f)
 | 0.1.2     | 09/03/2025 |`Yusuf Anıl Yazıcı`|`Yusuf AKIN`| Adjusted the enumeration, added dropdown menus for requirement titles. | [77f0016](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/77f00162165b90b2940f9c120f3927c43c8a2f14)
 |0.1.3| 10/03/2025 | `Arda Saygan` | | Added 1.7 Account Management, in 1.4.6 added 'unlike' interaction | [c6bc37a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c6bc37a4c61824312e4000f03cc92338d4460383)
+
 ## Introduction
-**Affordable & Healthy Eating Hub** is a platform connecting users with affordable, nutritious food options through smart grocery comparisons and meal planning tools. The system combines community recipe sharing with local food resource integration to promote accessible, healthy eating.
+
+### Purpose
+The **Affordable & Healthy Eating Hub** aims to provide a digital platform that promotes budget-friendly and nutritious food choices. It enables users to compare grocery prices in different local food markets nearby, manage meal planning, and engage with a community focused on healthy eating. By integrating smart food selection tools, user-generated recipes, and local food resource connections, the platform enhances accessibility to affordable, nutritious meals.
+
+### Document Conventions
+- Functional requirements are prefixed with **1.** and grouped into relevant categories.
+- Non-functional requirements are prefixed with **2.** and categorized based on performance, usability, security, and compliance aspects.
+- Important definitions and terminology are listed in the **Glossary** section for clarity.
+
+### Product Scope
+The **Affordable & Healthy Eating Hub** is a web-based and mobile application designed to:
+
+- Help users find **affordable yet healthy** grocery options through price comparisons.
+- Allow users to **create and share meal plans**, ensuring balanced nutrition within budget constraints.
+- Provide a **food database** with nutrition information, dietary filters, and allergen warnings.
+- Support a **recipe-sharing platform**, where users can contribute and discover healthy meals.
+- Enable **marketplace interactions**, where local sellers and buyers can connect over grocery items.
+- Foster a **community-driven forum**, where users can exchange nutrition tips and discuss healthy eating habits.
+
+By offering these features, the platform contributes to making **healthy eating accessible and sustainable** for a wide range of users.
+
+#### References:
+[Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub) prepared with customer
 
 ## Glossary
 
