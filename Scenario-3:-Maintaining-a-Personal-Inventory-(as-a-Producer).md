@@ -30,3 +30,9 @@
 - The **marketplace now displays** Mehmet's current inventory with accurate information.
 - Platform users can now **view Mehmet's updated inventory** when searching for grocery options. *(Requirement 1.6.2.1.1)*
 - Customers can **filter and find Mehmet's products** based on their dietary preferences and nutritional requirements. *(Requirement 1.6.2.1.2)*
+## **Mockups**  
+![use-case-3-add-inventory-item](https://github.com/user-attachments/assets/1751dead-c8c5-48e5-8922-7e9b9a0ff560)
+![use-case-3-inventory-management](https://github.com/user-attachments/assets/6651f935-bf64-4983-9f66-f4652b9eb4c6)
+![use-case-3-edit-inventory-item](https://github.com/user-attachments/assets/a699c3ad-abed-4f2f-a37b-ed6c9ce4f2f5)
+
+
