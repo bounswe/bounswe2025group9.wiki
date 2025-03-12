@@ -23,3 +23,9 @@
 - The recipe is now **available in the forum** with proper nutritional information and price estimates.
 - Other students have **engaged with the post**, creating a collaborative environment for budget meal planning.
 - The platform has gained **valuable user-generated content** that aligns with its mission of promoting affordable healthy eating.
+## **Mockups**  
+![use-case-1-recipe-creation-page](https://github.com/user-attachments/assets/3d3b0782-eeb2-45a4-aa02-520319104b2f)
+![use-case-1-ingredient-linking](https://github.com/user-attachments/assets/35367d78-6226-4e90-aece-ba958edea90f)
+![use-case-1-recipe-forum-post](https://github.com/user-attachments/assets/07239db7-5976-4793-878e-6ec0d233d154)
+
+
