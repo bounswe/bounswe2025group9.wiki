@@ -26,3 +26,8 @@
 - The platform now has **expert-created content** that helps students make healthier food choices.
 - Ece has **engaged with the community** by providing valuable nutrition advice on existing recipes.
 - Students and other users can **benefit from professional dietary guidance** within their budget constraints.
+## **Mockups**  
+![use-case-2-dietitian-verification](https://github.com/user-attachments/assets/c10ca1b1-ed59-4fef-899a-466feaaf1d5f)
+![use-case-2-professional-forum-post](https://github.com/user-attachments/assets/4692fea3-4345-44d8-8e0b-081f45f9ac97)
+
+
