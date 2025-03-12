@@ -25,3 +25,12 @@
 - Kadir has **rediscovered his previously saved recipes** and their nutritional information.
 - Kadir is now able to **consider which recipes** might be appropriate for his current lifestyle needs.
 - Kadir has reconnected with the platform and is positioned to **re-engage with healthy eating habits**.
+## **Mockups**  
+
+![login-screen](https://github.com/user-attachments/assets/31072d19-76af-4b53-887d-7a51127b0ebb)
+![password-recovery-request](https://github.com/user-attachments/assets/84ed6671-f9b3-4dd7-8bd0-6bd4e0de32c3)
+![email-sent-confirmation](https://github.com/user-attachments/assets/000eccae-e13f-46c7-964a-9b731f30cdc2)
+![new-password-creation](https://github.com/user-attachments/assets/d5165fd4-f9b5-43be-8eee-2538b82c1f7c)
+![user-profile-liked-recipes](https://github.com/user-attachments/assets/ca393a54-2278-42c8-8bef-41bd61057bcc)
+![recipe-detail-view](https://github.com/user-attachments/assets/7ce805e5-4409-44e0-9b95-ab1c6cf72445)
+
