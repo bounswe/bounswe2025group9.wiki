@@ -84,4 +84,4 @@
 - Users can filter products by various features (natural, organic, etc.) [1.6.2.1.1, 1.6.2.1.2]
 - Recipe measurements in grams with additional units (tablespoon, etc.) [1.3.1]
 - Seasonal product availability managed by sellers [1.6.1.1.2]
-- More detailed meeting transcript can be found on [[meeting notes discussion](https://github.com/bounswe/bounswe2025group9/issues/50)](https://github.com/bounswe/bounswe2025group9/issues/50)
+- More detailed meeting transcript can be found on [meeting notes discussion](https://github.com/bounswe/bounswe2025group9/issues/50)
