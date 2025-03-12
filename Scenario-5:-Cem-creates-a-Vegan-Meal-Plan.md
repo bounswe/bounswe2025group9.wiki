@@ -24,3 +24,12 @@
 ## **Outcome**  
 - Cem now has a **weekly vegan meal plan** optimized for his **budget and nutritional needs**.  
 - His meal plan is now **available as a post in the forum**, allowing other vegan users to benefit from it.
+
+## **Mockups**  
+![use-case-5-meal-planner-setup](https://github.com/user-attachments/assets/6a744ca8-13ae-460b-b83e-0f3135aef1b8)
+![use-case-5-weekly-meal-plan](https://github.com/user-attachments/assets/c6d5869f-22dc-4565-b1c5-b6360525b2e3)
+![use-case-5-saved-meal-plans](https://github.com/user-attachments/assets/782b91bc-177d-4f9f-9a03-7c6b9c96dd62)
+![use-case-5-share-meal-plan](https://github.com/user-attachments/assets/df656328-6bed-45e6-a2cb-6704ce570963)
+
+
+
