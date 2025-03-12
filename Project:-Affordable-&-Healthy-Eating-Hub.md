@@ -21,3 +21,4 @@
 - [Scenario 3: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
 - [Scenario 4: Proposing a Product and Adding a Recipe to Weekly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-A-User-with-Celiac-Disease-Shares-a-Gluten%E2%80%90Free-Recipe)
 - [Scenario 5: Creating a Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
+- [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
