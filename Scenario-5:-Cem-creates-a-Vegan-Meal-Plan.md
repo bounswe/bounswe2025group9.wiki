@@ -1,24 +1,26 @@
+# **Requirement Scenario: Vegan Meal Planning for Budget-Conscious Users**
 
-**Actor:** Registered User (A consumer who is vegna)
+## **Actor**  
+**Registered User:** Cem (A consumer who is vegan)
 
-### User Persona
-* **Name:** Cem
-* **Situation:** Cem goes to gym regularly. But he has only a limited budget. And since he's also vegan, he has a limited choice between products.
-* **Goal:** Cem wants to build muscle, thus he needs a weekly protein-dense meal plan with calorie surplus, while balancing between nutirion and budget and his vegan options.
+## **User Persona**  
+- **Name:** Cem  
+- **Situation:** Cem is a fitness enthusiast who goes to the gym regularly. However, he has a limited budget and, as a vegan, has fewer product choices available.  
+- **Goal:** Cem wants to build muscle by following a **weekly protein-dense meal plan** with a **calorie surplus** while optimizing for **nutrition, budget, and vegan options**.  
 
-### Preconditions
-1. Cem is logged into the Affordable & Healthy Eating Hub.
+## **Preconditions**  
+1. Cem is logged into the **Affordable & Healthy Eating Hub** platform.
 
+## **Main Flow**  
+1. Cem **opens the meal planner**.  
+2. Cem **sets an optional budget** for the weekly meal plan. _(Requirement 1.5.1)_  
+3. Cem **selects "Vegan" as his dietary preference**. _(Glossary: Dietary Option, Requirement 1.5.3)_  
+4. The **system generates a weekly meal plan**, suggesting meals for each day based on Cem's preferences.  
+5. Cem **saves the meal plan** for future reference. _(Requirement 1.5.4)_  
+6. Cem **prepares and eats the meal** on the first day.  
+7. The next day, Cem **reopens the saved meal plan** to follow the next meal. _(Requirement 1.5.4)_  
+8. Cem **shares his meal plan with other vegan users** by posting it on the forum. _(Requirement 1.5.2)_  
 
-### Flow
-1. Cem opens the meal planner. 
-2. Cem selects an optional budget for weekly meal planning. (Requirement 1.5.1)
-3. Cem selects his dietary options as vegan. (Glossary Dietary option and Requirement 1.5.3)
-4. System generates a weekly meal plan, suggesting meals for every day regarding the preferences Cem gave.
-5. Cem saves this meal plan (1.5.4)
-6. Cem cooks the meal on the first day and eats it.
-7. Next day, he opens the meal plan he saved the other day. (1.5.4)
-8. Cem decides to share this meal plan with other vegan users and posts it on forum (1.5.2)
-### Outcome
-* Cem now has a weekly vegan meal plan which optimizes budget.
-* His meal plan can now be found as a post in the forum.
+## **Outcome**  
+- Cem now has a **weekly vegan meal plan** optimized for his **budget and nutritional needs**.  
+- His meal plan is now **available as a post in the forum**, allowing other vegan users to benefit from it.
