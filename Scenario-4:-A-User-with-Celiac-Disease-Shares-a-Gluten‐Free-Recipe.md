@@ -28,3 +28,10 @@
 - The recipe is **tagged appropriately** to be discoverable by other users with celiac disease.
 - Elif has successfully **incorporated the recipe** into her weekly meal plan.
 - Other users with celiac disease can now **benefit from Elif's contribution** to both the Food Database and recipe collection.
+## **Mockups**  
+![use-case-4-food-database-search](https://github.com/user-attachments/assets/dd42b664-c1c0-4970-9a5c-57e227033b20)
+![use-case-4-propose-food-item](https://github.com/user-attachments/assets/001f0da0-971d-4124-bc5c-a0f92eab0080)
+![use-case-4-recipe-creation](https://github.com/user-attachments/assets/5df8bbc1-7009-4362-ba3d-8257cbdd6f45)
+![use-case-4-meal-planner](https://github.com/user-attachments/assets/0305782d-4d09-4c7a-b0e7-4cc8c9c137f2)
+
+
