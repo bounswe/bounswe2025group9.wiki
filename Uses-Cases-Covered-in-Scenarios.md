@@ -12,16 +12,16 @@ You can track the use cases covered in the [scenarios](https://github.com/bounsw
 ## **2. Meal Planning & Recipe Management**
 - [ ] User manages meal planning (creates, saves, and reuses meal plans)
 - [ ] User generates a meal plan based on budget and dietary restrictions
-- [ ] User shares a meal plan as a post
+- [X] User shares a meal plan as a post ([Scenario](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing))
 - [ ] User searches for a recipe
-- [ ] User creates and publishes a recipe
+- [X] User creates and publishes a recipe ([Scenario](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing))
 - [ ] User finds ingredient providers for a recipe
 - [ ] User filters recipes based on nutrition score or cost
 - [ ] User receives nutritional summaries for meal plans
 
 ## **3. Community Interaction (Forum & Social Features)**
-- [ ] User shares a post (Recipe, Nutrition Tip, or Meal Plan)
-- [ ] User comments on a post
+- [X] User shares a post ([Scenario](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing))
+- [X] User comments on a post ([Scenario](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing))
 - [ ] User unlikes a post
 - [ ] User reports a post
 - [ ] User views the sender of a post
