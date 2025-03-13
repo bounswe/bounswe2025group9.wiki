@@ -18,6 +18,7 @@ Table of Contents
       * [1.6.2.2. Grocery Interaction](#1622-grocery-interaction)
       * [1.6.2.3. Shopping List Management](#1623-shopping-list-management)
   * [1.7 Account Management](#17-account-management)
+  * [1.8 Moderator Management](#18-moderator-management)
 * [2. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1. Performance & Scalability](#21-performance--scalability)
   * [2.2. Usability & Accessibility](#22-usability--accessibility)
