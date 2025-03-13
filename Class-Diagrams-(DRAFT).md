@@ -1,3 +1,39 @@
+## Market Listing Related Class Diagrams
+```mermaid
+
+classDiagram
+    class MarketListing {
+        -marketListingId String
+        -foodEntryID Integer
+        -price Double
+        -stockQuantity Integer
+        -description String
+        -imageURL String
+        -createdAt Date
+        -lastModifiedAt Date
+        
+        +updateStock(quantity Integer) void
+        +updatePrice(price Double) void
+    }
+    
+    class Market {
+        -marketID Integer
+        -marketName String
+        -marketOwnerID Integer
+        -description String
+        -location String
+        -contact String
+        -marketListings List~MarketListing~
+        
+        +addListing(listing MarketListing) void
+        +removeListing(listingID Integer) void
+        +getListingByID(listingID Integer): MarketListing
+        +getListings() List~MarketListing~
+    }
+    
+    Market "1" --> "*" MarketListing : has
+
+```
 ## Food Related Class Diagrams
 ```mermaid
 classDiagram
