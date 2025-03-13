@@ -300,15 +300,6 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Warning users 
     - c) Banning users
 * 1.8.7 The system shall maintain a history of previous report records and moderation actions.
-
-
-
-- 1.4.6 Users shall be able to interact with forum posts by,   
-
-    - a) Liking posts  
-    - b) Commenting on posts  
-    - c) Sharing posts via a link
-    - d) Unliking liked posts
 </details>
 
 
