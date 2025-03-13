@@ -5,6 +5,7 @@
 - ~~[Glossary (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-))~~
 - ~~[Requirements (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
 - **Use Cases**:
+  - [Use Case Diagram](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
   - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
   - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
   - [Scenario 2: For a Dietitian](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian)
