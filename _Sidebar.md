@@ -4,6 +4,8 @@
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 - ~~[Glossary (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-))~~
 - ~~[Requirements (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
+- [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
+
 - **Use Cases**:
   - [Use Case Diagram](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
   - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
