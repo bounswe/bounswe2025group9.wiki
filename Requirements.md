@@ -37,7 +37,7 @@ Table of Contents
 |0.1.3| 10/03/2025 | `Arda Saygan` | | Added 1.7 Account Management, in 1.4.6 added 'unlike' interaction | [c6bc37a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c6bc37a4c61824312e4000f03cc92338d4460383)
 |0.1.4| 11/03/2025 | `Berkay Bilen` |`Yusuf AKIN` `Arda Saygan` | Updated Introduction part | [85bda9e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/85bda9e274d990ceffff965d48a9618b40021605)
 |0.1.5| 12/03/2025 | `Arda Saygan` | | Updated glossary by adding meal plans to post types  | [476b5c5](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/476b5c56b332e80aefd085d44b7497f9601a280e)
-
+| 0.1.6 | 14/03/2025 | `Yusuf Anıl Yazıcı` | | Made requirements more specific as per feedback - detailed nutrition score calculation (1.1.3), clarified food item submission process (1.1.2), and allergen selection (1.2.1). **Added**: New Moderator Management section (1.8) with moderator privileges and responsibilities. | |
 ## Introduction
 
 ### Purpose
@@ -104,8 +104,11 @@ By offering these features, the platform contributes to making **healthy eating 
 </summary>
 
 - 1.1.1 The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
-- 1.1.2 Users shall be able to propose new food items that are not already in the system.
-- 1.1.3 The system shall calculate and display a **nutrition score** for each food item.
+- 1.1.2 Users shall be able to propose new food items by providing the food name, category, and basic nutritional information (calories, protein, fat, carbohydrates).
+- 1.1.3 The system shall calculate and display a nutrition score (scale of 0.00-10.00) for each food item based on:
+  *   Protein content (30% of score)
+  *   Carbohydrate quality (30% of score, favoring complex carbs over simple sugars)
+  *   Nutrient balance (40% of score, representing the overall balance of macro and micronutrients)
 - 1.1.4 The system shall support specifying **dietary options** for food items.
 </details>
 
@@ -114,7 +117,7 @@ By offering these features, the platform contributes to making **healthy eating 
 1.2. User Profile Management
 </summary>
 
-- 1.2.1 Users shall be able to store and update their allergy information.
+- 1.2.1 Users shall be able to store and update their allergy information by selecting from common allergens and adding custom entries.
 - 1.2.2 Users shall have the ability to list their personal **recipes**.
 - 1.2.3 Users shall be able to store and update their contact information.
 - 1.2.4 Users shall be able to view their **shopping list**.
@@ -276,6 +279,19 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.7.2 Users shall be able to log in using their username and password.
 - 1.7.3 Users shall be able to log out of their account.
 - 1.7.4 Users shall be able to change their password after logging in.
+</details>
+
+<details id="18-moderator-management">
+<summary>
+1.8. Moderator Management
+</summary>
+
+* 1.8.1 The system shall assign moderator privileges to selected users.
+* 1.8.2 Moderators shall be able to review and approve or reject new food item submissions.
+* 1.8.3 Moderators shall be able to verify and approve profession tags and certificates uploaded by users.
+* 1.8.4 Moderators shall be able to review and take action on reported posts and users.
+* 1.8.5 Moderators shall be able to edit incorrect nutritional information in the food database.
+
 </details>
 
 
