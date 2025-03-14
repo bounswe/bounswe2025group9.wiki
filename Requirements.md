@@ -139,7 +139,15 @@ By offering these features, the platform contributes to making **healthy eating 
 1.2. User Profile Management
 </summary>
 
-- 1.2.1 Users shall be able to store and update their allergy information by selecting from common allergens and adding custom entries.
+- 1.2.1 Allergy Information Storage
+    - Users shall be able to **select multiple allergens** from a predefined list, including but not limited to:  
+      - **Common allergens**: Gluten, lactose, peanuts, soy, shellfish, eggs, tree nuts, sesame, fish.  
+      - **Food additives**: Sulfites, artificial colorants, preservatives.  
+    - Users shall be able to **add custom allergens** by entering a food or ingredient not included in the predefined list.  
+    - When browsing **food items, recipes, or meal plans**, the system shall:  
+      - **Highlight allergen warnings** if an item contains allergens listed by the user.  
+      - **Provide alternative suggestions** (if available) for allergen-free substitutions.  
+      - **Prevent accidental selection** of allergenic ingredients in meal planning.  
 - 1.2.2 Users shall have the ability to list their personal **recipes**.
 - 1.2.3 Users shall be able to store and update their contact information.
 - 1.2.4 Users shall be able to view their **shopping list**.
@@ -203,7 +211,19 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Recipe  
     - c) Meal plan  
 
-- 1.4.8 Users shall have the ability to **report posts** for issues such as spam, misinformation, or inappropriate content.
+- 1.4.8 Post Reporting System
+    - Users shall be able to **report forum posts** for the following reasons:  
+      - **Spam** – Irrelevant, repetitive, or promotional content not related to nutrition.  
+      - **Misinformation** – False or misleading health claims that could be harmful.  
+      - **Inappropriate Content** – Includes but is not limited to:  
+        - Hate speech, offensive language, or personal attacks.  
+        - Promotion of unhealthy or unsafe dietary practices.  
+        - Unauthorized advertisements or self-promotion.  
+    - Reports shall be **processed within 48 hours**, with the following possible actions:  
+      - **Warning to the user** if the violation is minor.  
+      - **Post removal** if it violates community guidelines.  
+      - **Account suspension or ban** for repeated offenses.  
+    - Users shall be able to **track the status** of their reports in a "Reported Posts" section.  
 - 1.4.9 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
 </details>
 
