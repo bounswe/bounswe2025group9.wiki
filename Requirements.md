@@ -154,6 +154,7 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.2.9 Users shall be able to choose and display **profession tags** such as dietician or store owner.
 - 1.2.10 Users shall be able to upload certificates supporting their **profession tags**.
 - 1.2.11 Users shall be able to report other users for invalid certificates or misleading information.  
+- 1.2.12 Users shall be able to see the **warnings**, **post removals**, **bans and suspensions** issued to their accounts and the related reasons.
 
 </details>
 
