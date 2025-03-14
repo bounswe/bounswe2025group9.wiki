@@ -42,6 +42,7 @@ Table of Contents
 |0.1.7| 14/03/2025 | `Onur Küçük` |`Yusuf AKIN` | Made improvements to section 1.8, Moderator Management, by adding 1.8.4, 1.8.5, 1.8.6 and 1.8.7. Review changes:  Rename 1.8 as Moderation| [a57c0b7](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a57c0b736356d518d026dbac1f73a4a3db9e6ecf) |
 |0.1.8| 14/03/2025 | `Berkay Bilen` |`Arda Saygan` | Reviewed documentation and added more detail as demanded by Suzan hoca as mentioned in issue #71 Changed points are : 1.1.4 1.3.5 1.3.6. 1.4.8 1.4.9 1.6.2| [4453f90](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/4453f90c33dbf10d427f08354cbee13001efd7a5)
 |0.1.9| 14/03/2025 | `Fatih Furkan Bilsel` |`Yusuf Anıl Yazıcı` | I gave additional details for sections 1.2.1 and 1.4.8 | [8c6e21b](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/8c6e21bfa38ba3dd27e5be5d1071ce147aa2b097)
+|0.1.10| 14/03/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Restructured requirements for better clarity and referencing: 1) Reformatted 1.1.4 to use lettered list format for dietary options; 2) Split 1.2.1 into separate numbered requirements (1.2.1, 1.2.2) and renumbered subsequent items; 3) Separated recipe cost calculation from filtering options (1.3.5, 1.3.6) and nutrition details (1.3.7, 1.3.8); 4) Divided 1.4.8 Post Reporting System into individual requirements (1.4.8-1.4.12) to improve traceability | 
 ## Introduction
 
 ### Purpose
@@ -125,14 +126,14 @@ By offering these features, the platform contributes to making **healthy eating 
   *   Protein content (30% of score)
   *   Carbohydrate quality (30% of score, favoring complex carbs over simple sugars)
   *   Nutrient balance (40% of score, representing the overall balance of macro and micronutrients)
-- 1.1.4 The system shall support specifying **dietary options** for food items, here are some dietary options:
- - low-fat,
- - high-protein, 
- - vegetarian,
- - vegan, 
- - celiac-friendly,
- - gluten-free,
- - lactose-free
+- 1.1.4 The system shall support the following dietary options:
+    - a) Low-fat
+    - b) High-protein
+    - c) Vegetarian
+    - d) Vegan
+    - e) Celiac-friendly
+    - f) Gluten-free
+    - g) Lactose-free
 </details>
 
 <details>
@@ -140,24 +141,19 @@ By offering these features, the platform contributes to making **healthy eating 
 1.2. User Profile Management
 </summary>
 
-- 1.2.1 Allergy Information Storage
-    - Users shall be able to **select multiple allergens** from a predefined list, including but not limited to:  
-      - **Common allergens**: Gluten, lactose, peanuts, soy, shellfish, eggs, tree nuts, sesame, fish.  
-      - **Food additives**: Sulfites, artificial colorants, preservatives.  
-    - Users shall be able to **add custom allergens** by entering a food or ingredient not included in the predefined list.  
-    - When browsing **food items, recipes, or meal plans**, the system shall:  
-      - **Highlight allergen warnings** if an item contains allergens listed by the user.  
-      - **Provide alternative suggestions** (if available) for allergen-free substitutions.  
-      - **Prevent accidental selection** of allergenic ingredients in meal planning.  
-- 1.2.2 Users shall have the ability to list their personal **recipes**.
-- 1.2.3 Users shall be able to store and update their contact information.
-- 1.2.4 Users shall be able to view their **shopping list**.
-- 1.2.5 Users shall be able to view **inventory items** they have listed.
-- 1.2.6 Users shall be able to view their liked **posts**.
-- 1.2.7 Users shall be able to view their liked **recipes**.
-- 1.2.8 Users shall be able to choose and display **profession tags** such as dietician or store owner.
-- 1.2.9 Users shall be able to upload certificates supporting their **profession tags**.
-- 1.2.10 Users shall be able to report other users for invalid certificates or misleading information.  
+- 1.2.1 Users shall be able to select multiple allergens from a predefined list, including:
+  - a) Common allergens: Gluten, lactose, peanuts, soy, shellfish, eggs, tree nuts, sesame, fish
+  - b) Food additives: Sulfites, artificial colorants, preservatives
+- 1.2.2 Users shall be able to add custom allergens by entering a food or ingredient not included in the predefined list.
+- 1.2.3 Users shall have the ability to list their personal **recipes**.
+- 1.2.4 Users shall be able to store and update their contact information.
+- 1.2.5 Users shall be able to view their **shopping list**.
+- 1.2.6 Users shall be able to view **inventory items** they have listed.
+- 1.2.7 Users shall be able to view their liked **posts**.
+- 1.2.8 Users shall be able to view their liked **recipes**.
+- 1.2.9 Users shall be able to choose and display **profession tags** such as dietician or store owner.
+- 1.2.10 Users shall be able to upload certificates supporting their **profession tags**.
+- 1.2.11 Users shall be able to report other users for invalid certificates or misleading information.  
 
 </details>
 
@@ -171,19 +167,19 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.3.2 Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
 - 1.3.3 Recipes shall include a way to list and detail preparation steps.
 - 1.3.4 System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
- - 1.3.5 The system shall calculate **estimated recipe cost** using grocery prices, averaging the three lowest available prices for each ingredient.
-- Users shall be able to **filter recipes** by:
-  - **Lowest to highest cost**
-  - **Highest to lowest cost**
-  - **Best cost-to-nutrition ratio** (cost divided by nutrition score)
+- 1.3.5 The system shall calculate estimated recipe cost using grocery prices, averaging the three lowest available prices for each ingredient.
+- 1.3.6 Users shall be able to filter recipes by:
+    - a) Lowest to highest cost
+    - b) Highest to lowest cost
+    - c) Best cost-to-nutrition ratio (cost divided by nutrition score)
 
- -1.3.6 Recipes shall have an **aggregated nutrition score**, calculated based on ingredient quality, macronutrient balance, and micronutrient density. 
- Users shall be able to **sort and filter recipes** by:
-  - **Highest to lowest nutrition score** (healthiest recipes first)
-  - **Setting a minimum nutrition score threshold**
-  - **Overall nutrition score**
-  - **Ranking**
-  - **Newest to oldest** (by their posting date)
+- 1.3.7 Recipes shall have an aggregated nutrition score, calculated based on ingredient quality, macronutrient balance, and micronutrient density.
+- 1.3.8 Users shall be able to sort and filter recipes by:
+    - a) Highest to lowest nutrition score (healthiest recipes first)
+    - b) Setting a minimum nutrition score threshold
+    - c) Overall nutrition score
+    - d) Ranking
+    - e) Newest to oldest (by their posting date)
   
 </details>
 
@@ -212,20 +208,18 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Recipe  
     - c) Meal plan  
 
-- 1.4.8 Post Reporting System
-    - Users shall be able to **report forum posts** for the following reasons:  
-      - **Spam** – Irrelevant, repetitive, or promotional content not related to nutrition.  
-      - **Misinformation** – False or misleading health claims that could be harmful.  
-      - **Inappropriate Content** – Includes but is not limited to:  
-        - Hate speech, offensive language, or personal attacks.  
-        - Promotion of unhealthy or unsafe dietary practices.  
-        - Unauthorized advertisements or self-promotion.  
-    - Reports shall be **processed within 48 hours**, with the following possible actions:  
-      - **Warning to the user** if the violation is minor.  
-      - **Post removal** if it violates community guidelines.  
-      - **Account suspension or ban** for repeated offenses.  
-    - Users shall be able to **track the status** of their reports in a "Reported Posts" section.  
-- 1.4.9 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
+- 1.4.8 Users shall be able to report forum posts for the following reasons:
+    - a) Spam – Irrelevant, repetitive, or promotional content not related to nutrition
+    - b) Misinformation – False or misleading health claims that could be harmful
+    - c) Inappropriate Content – Including hate speech, offensive language, promotion of unhealthy practices, or unauthorized advertisements
+- 1.4.9 Reports shall be processed within 48 hours.
+- 1.4.10 Possible moderation actions shall include:
+    - a) Warning to the user for minor violations
+    - b) Post removal for guideline violations
+    - c) Account suspension or ban for repeated offenses
+- 1.4.11 Users shall be able to track the status of their reports in a "Reported Posts" section.
+ 
+- 1.4.12 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
 </details>
 
 <details>
