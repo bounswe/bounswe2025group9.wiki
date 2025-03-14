@@ -79,6 +79,7 @@ classDiagram
 - Meal plan
     @ArdaSaygan
 
+
 ```mermaid
 classDiagram
     class MealPlan {
@@ -88,7 +89,7 @@ classDiagram
         -budgetAmount: float
         -budgetDuration: Frequency
         -dietarOptions: DietaryOption[]
-        -meals: (Meal, WeekDay)[]
+        -meals: MealSchedule[]
         -isPublic: boolean
         -isSaved: boolean
         +MealPlan(Integer mealPlanID, String name, Integer userID, Frequency budgetDuration)
@@ -145,11 +146,20 @@ classDiagram
         +float calulateNutritionScore()
     }
     
-    MealPlan "1" *-- "*" Meal : contains
+    class MealSchedule {
+        -meals : Meal[]
+        -days : WeekDays[]
+        +MealSchedule(Meal[] meals, WeekDays[] days)
+    }
+    
+    MealPlan "1" *-- "*" MealSchedule : contains
     MealPlan "1" o-- "*" DietaryOption : 
     MealPlan "1" o-- "many" Allergy : 
     MealPlan "1" o-- "1" Frequency : 
-    MealPlan "1" o-- "many" WeekDay : 
+    
+    MealSchedule "*" o-- "*" WeekDay
+    MealSchedule "*" o-- "*" Meal
+    
     
     Meal "*" o-- "1" Recipe : references
 
