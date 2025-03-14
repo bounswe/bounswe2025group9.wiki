@@ -45,3 +45,4 @@
 - [Meeting Notes - 4](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-4)
 - [Meeting Notes - 5](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-5)
 - [Meeting Notes - 6](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-6)
+- [Meeting Notes - 7](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-7)
