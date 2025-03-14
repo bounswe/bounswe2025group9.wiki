@@ -1,14 +1,5 @@
-# Classes
+# Classe Diagrams
 
-deadline: cuma aksam
-
-Task : 
-    Create a class for following object with instance attribute, methods described in requirements.
-    If requirements is not clear amend it.
-
-
-@yusuf 
-edit and merge
 
 @berkay
 - User
@@ -19,7 +10,7 @@ edit and merge
 ---
 
 
-# Food Catalog
+## Food Catalog
 
 ```mermaid
 classDiagram
@@ -72,7 +63,7 @@ classDiagram
 
 ---
 
-# Market
+## Market
 ```mermaid
 classDiagram
     class MarketListing {
@@ -109,7 +100,7 @@ classDiagram
 --- 
 
 
-# Recipe
+## Recipe
 ```mermaid
 classDiagram
     class RecipeList {
@@ -140,9 +131,7 @@ classDiagram
 ```
 
 ---
-# Meal plan
-
-
+## Meal plan
 
 ```mermaid
 classDiagram
@@ -231,7 +220,8 @@ classDiagram
 
 ---
 
-# Forum
+## Forum
+
 ```mermaid
 classDiagram
 %% Forum and Post classes for Affordable & Healthy Eating Hub
