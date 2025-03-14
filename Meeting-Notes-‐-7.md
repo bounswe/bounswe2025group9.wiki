@@ -53,7 +53,7 @@
 
 | Action | Asignee |  Linked Issues | Deadline | Reviewers |
 | ------------------- | ------------ |  ---- | --- | ---- |
-| Creating UML Class Diagrams for Forum Related Classes | Hasan Can Keles|#83 |14/03/2025| Yusuf Akin |
+| Creating UML Class Diagrams for Forum Related Classes | Hasancan Keles|#83 |14/03/2025| Yusuf Akin |
 | Creating UML Class Diagrams for Meal Planner Related Classes | Arda Saygan|#82 |14/03/2025| Yusuf Akin |
 | Creating UML Class Diagrams for Recipe Related Classes | Mete Damar|#81 |14/03/2025| Yusuf Akin |
 | Creating UML Class Diagrams for Market & Market Listing Classes | Onur Kucuk|#80 |14/03/2025| Yusuf Akin |
