@@ -83,3 +83,33 @@ classDiagram
     
     FoodCatalog "1" o-- "many" FoodEntry : contains >
 ```
+
+## Recipe Related Class Diagrams
+```mermaid
+classDiagram
+    class RecipeList {
+        -recipes: List<Recipe>
+        +RecipeList()
+        +void addRecipe(Recipe recipe)
+        +void removeRecipe(Integer recipeID)
+        +Recipe? findRecipe(String name)
+        +void listAllRecipes()
+    }
+    class Recipe {
+        -recipeID: Integer
+        -name: String
+        -ingredients: List<String>
+        -instructions: String
+        -prepTime: int
+        -cookTime: int
+        -totalTime: int
+        +Recipe(Integer recipeID, String name, List<String> ingredients, String instructions, int prepTime, int cookTime)
+        +int calculateTotalTime()
+        +void displayRecipe()
+    }
+
+    
+
+    RecipeList "1" *-- "*" Recipe: contains
+
+```
