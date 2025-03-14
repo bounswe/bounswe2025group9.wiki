@@ -32,3 +32,12 @@
 - Vildan has removed an irrelevant post and issued a warning to the violating user.  
 - After repeated violations, Vildan has banned the user to maintain platform integrity.  
 - The system maintains a record of all moderation actions for future reference.
+
+## Mockups
+![use-case-7-moderation-dashboard](https://github.com/user-attachments/assets/fff45716-a841-4383-931c-f22a195594e0)
+![use-case-7-food-item-review](https://github.com/user-attachments/assets/df16429a-d3f6-4749-bae4-c0351cd64ffe)
+![use-case-7-certificate-verification](https://github.com/user-attachments/assets/57ebaa38-840b-417d-ae81-a1df1fbc3f17)
+![use-case-7-report-review](https://github.com/user-attachments/assets/97ac84d4-b258-41cf-a438-61a87b955d9f)
+![use-case-7-moderation-history](https://github.com/user-attachments/assets/97bf7759-fd5b-44dd-84b1-6c9b7a6408cd)
+
+
