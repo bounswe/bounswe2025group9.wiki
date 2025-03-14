@@ -1,5 +1,3 @@
-# Requirement Scenario: Managing and Sharing Inventory as a Local Producer
-
 ## Actor  
 **User Type**: Store owner   
 **Name**: Vildan (A small-scale organic farmer who sells fresh produce directly to local consumers)
