@@ -168,10 +168,45 @@ classDiagram
 ---
 
 @hasancan
-- Forum
-    - Post #recipe
-        // links
-        @elma iyidir
-        
+```mermaid
+classDiagram
+%% Forum and Post classes for Affordable & Healthy Eating Hub
+
+class Forum {
+  - posts : List~Post~
+  + addPost(post : Post) : void
+  + removePost(post : Post) : void
+  + getPosts() : List~Post~
+  + filterPostsByTag(tag : String) : List~Post~
+  + sortPostsByRating() : List~Post~
+}
+
+class Post {
+  - postId : int
+  - content : String
+  - tags : List~String~
+  - postType : String "e.g., Recipe, Nutrition Tip, Meal Plan"
+  - creationDate : Date
+  - likes : List~int~ "User IDs who liked the post"
+  - comments : List~Comment~
+  - rating : double "Aggregated rating based on interactions"
+  + editTags(newTags : List~String~) : void
+  + like(userId : int) : void
+  + unlike(userId : int) : void
+  + addComment(comment : Comment) : void
+  + share() : String
+  + report(reason : String) : void
+}
+
+class Comment {
+  - commentId : int
+  - userId : int
+  - content : String
+  - creationDate : Date
+}
+
+Forum "1" --> "*" Post : contains
+Post "1" --> "*" Comment : has
+```
 ---
 
