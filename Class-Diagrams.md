@@ -18,7 +18,8 @@ edit and merge
     
 ---
 
-@anil
+
+# Food Catalog
 
 ```mermaid
 classDiagram
@@ -71,7 +72,7 @@ classDiagram
 
 ---
 
-@onur
+# Market
 ```mermaid
 classDiagram
     class MarketListing {
@@ -107,8 +108,8 @@ classDiagram
 ```
 --- 
 
-@mete
-## Recipe Related Class Diagrams
+
+# Recipe
 ```mermaid
 classDiagram
     class RecipeList {
@@ -139,8 +140,8 @@ classDiagram
 ```
 
 ---
-- Meal plan
-    @ArdaSaygan
+# Meal plan
+
 
 
 ```mermaid
@@ -230,7 +231,7 @@ classDiagram
 
 ---
 
-@hasancan
+# Forum
 ```mermaid
 classDiagram
 %% Forum and Post classes for Affordable & Healthy Eating Hub
