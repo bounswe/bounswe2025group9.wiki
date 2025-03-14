@@ -1,13 +1,101 @@
 # Classe Diagrams
 
+## User and Moderator
+### @berkay
 
-@berkay
-- User
-    # log in related instance attribute, methods
-- Moderator
-    // reporting related 
+```mermaid
+classDiagram
+    class User {
+        - username: String
+        - passwordHash: String
+        - email: String
+        - fullName: String
+        - dateOfBirth: Date
+        - profilePicture: String
+        - bio: String
+        - createdAt: Date
+        - isActive: Boolean
+        - userAllergens: List<Allergen>
+        - customAllergens: List<String>
+        - shoppingList: List<String>
+        - inventory: List<String>
+        - likedPosts: List<String>
+        - likedRecipes: List<String>
+        - professionTags: List<String>
+        - certificates: List<String>
+        
+        + register(username: String, email: String, password: String): Boolean
+        + login(username: String, password: String): Boolean
+        + logout(): void
+        + updateProfile(fullName: String, bio: String, profilePicture: String): void
+        + changePassword(oldPassword: String, newPassword: String): Boolean
+        + deleteAccount(): Boolean
+        + addAllergen(allergen: Allergen): void
+        + removeAllergen(allergen: Allergen): void
+        + addCustomAllergen(allergen: String): void
+        + removeCustomAllergen(allergen: String): void
+        + addToShoppingList(item: String): void
+        + removeFromShoppingList(item: String): void
+        + addToInventory(item: String): void
+        + removeFromInventory(item: String): void
+        + likePost(postId: String): void
+        + unlikePost(postId: String): void
+        + likeRecipe(recipeId: String): void
+        + unlikeRecipe(recipeId: String): void
+        + addProfessionTag(tag: String): void
+        + removeProfessionTag(tag: String): void
+        + uploadCertificate(certificate: String): void
+        + reportUser(userId: String, reason: String): void
+    }
     
----
+    class Moderator {
+        - moderatorId: String
+        - assignedSections: List<String>
+        
+        + removePost(postId: String): Boolean
+        + warnUser(userId: String, reason: String): void
+        + banUser(userId: String, duration: Int): Boolean
+        + reviewReports(): List<Report>
+    }
+    
+    class ModerationHistory {
+        - historyId: String
+        - moderatorId: String
+        - reportedUserId: String
+        - reportReason: String
+        - actionTaken: String
+        - timestamp: Date
+    }
+    
+    class Report {
+        - reportId: String
+        - postId: String
+        - reportingUserId: String
+        - reportedReason: String
+        - timestamp: Date
+    }
+    
+    class Allergen {
+        Gluten
+        Lactose
+        Peanuts
+        Soy
+        Shellfish
+        Eggs
+        TreeNuts
+        Sesame
+        Fish
+        Sulfites
+        ArtificialColorants
+        Preservatives
+    }
+    
+    User <|-- Moderator
+    User "1" *-- "*" Allergen : has
+    Moderator "1" *-- "*" ModerationHistory
+    Moderator "1" *-- "*" Report
+    Report "1" --> "1" Post
+```
 
 
 ## Food Catalog
