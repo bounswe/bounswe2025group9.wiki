@@ -40,6 +40,7 @@ Table of Contents
 |0.1.5| 12/03/2025 | `Arda Saygan` | | Updated glossary by adding meal plans to post types  | [476b5c5](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/476b5c56b332e80aefd085d44b7497f9601a280e)
 | 0.1.6 | 14/03/2025 | `Yusuf Anıl Yazıcı` | `Onur Küçük` | Made requirements more specific as per feedback - detailed nutrition score calculation (1.1.3), clarified food item submission process (1.1.2), and allergen selection (1.2.1). **Added**: New Moderator Management section (1.8) with moderator privileges and responsibilities. |[1b8251f](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1b8251ffd3731e02ef42ddb2a57c9cbf753bd435)
 |0.1.7| 14/03/2025 | `Onur Küçük` |`Yusuf AKIN` | Made improvements to section 1.8, Moderator Management, by adding 1.8.4, 1.8.5, 1.8.6 and 1.8.7. Review changes:  Rename 1.8 as Moderation| [a57c0b7](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a57c0b736356d518d026dbac1f73a4a3db9e6ecf) |
+|0.1.8| 14/03/2025 | `Berkay Bilen` |`Arda Saygan` | Reviewed documentation and added more detail as demanded by Suzan hoca as mentioned in issue #71 Changed points are : 1.1.4 1.3.5 1.3.6. 1.4.8 1.4.9 1.6.2| [4453f90](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/4453f90c33dbf10d427f08354cbee13001efd7a5)
 ## Introduction
 
 ### Purpose
