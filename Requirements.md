@@ -43,6 +43,7 @@ Table of Contents
 |0.1.8| 14/03/2025 | `Berkay Bilen` |`Arda Saygan` | Reviewed documentation and added more detail as demanded by Suzan hoca as mentioned in issue #71 Changed points are : 1.1.4 1.3.5 1.3.6. 1.4.8 1.4.9 1.6.2| [4453f90](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/4453f90c33dbf10d427f08354cbee13001efd7a5)
 |0.1.9| 14/03/2025 | `Fatih Furkan Bilsel` |`Yusuf Anıl Yazıcı` | I gave additional details for sections 1.2.1 and 1.4.8 | [8c6e21b](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/8c6e21bfa38ba3dd27e5be5d1071ce147aa2b097)
 |0.1.10| 14/03/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Restructured requirements for better clarity and referencing: 1) Reformatted 1.1.4 to use lettered list format for dietary options; 2) Split 1.2.1 into separate numbered requirements (1.2.1, 1.2.2) and renumbered subsequent items; 3) Separated recipe cost calculation from filtering options (1.3.5, 1.3.6) and nutrition details (1.3.7, 1.3.8); 4) Divided 1.4.8 Post Reporting System into individual requirements (1.4.8-1.4.12) to improve traceability | [74c8ff5](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/74c8ff5eb54b4e18ce7b5ccbbb44d1e6bb24974f)
+|0.1.11| 12/03/2025 | `Berk Göktaş` | | Updated requirements adding requirement 1.2.12 | [d3ef2de](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d3ef2de23039a546c14f772f002923fdf3c0beb2)
 ## Introduction
 
 ### Purpose
