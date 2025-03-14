@@ -77,7 +77,83 @@ classDiagram
 
 ---
 - Meal plan
-    @ arda
+    @ArdaSaygan
+
+```mermaid
+classDiagram
+    class MealPlan {
+        -mealPlanID: Integer
+        -name: String
+        -userId: Integer
+        -budgetAmount: float
+        -budgetDuration: Frequency
+        -dietarOptions: DietaryOption[]
+        -meals: (Meal, WeekDay)[]
+        -isPublic: boolean
+        -isSaved: boolean
+        +MealPlan(Integer mealPlanID, String name, Integer userID, Frequency budgetDuration)
+        +void addAllergy(Allergy allergy)
+        +void removeAllergy(Allergy allergy)
+        +void addDietaryOption(DietaryOption option)
+        +void removeDietaryOption(DietaryOption option)
+        +void generatePlan() 
+        +status saveToCollection() 
+        +void shareAsPost()
+        +NutritionalSummary calculateNutritionalSummary() 
+        +float calculateTotalCost() 
+    }
+    
+    class Frequency {
+        <<enumeration>>
+        WEEKLY
+        MONTHLY
+    }
+    
+    class WeekDay {
+        <<enumeration>>
+        MONDAY
+        TUESDAY
+        WEDNESDAY
+        THURSDAY
+        FRIDAY
+        SATURDAY
+        SUNDAY
+    }
+    
+    class DietaryOption {
+        <<enumeration>>
+        VEGAN
+        VEGETARIAN
+        CELIAC
+    }
+    
+    class Allergy {
+        <<enumeration>>
+        PEANUT
+        STRAWBERRY
+        SHRIMP
+    }
+
+    class Meal {
+        -mealID : Integer
+        -name : String
+        -recipe : Recipe
+        -cost: float
+        -nutritionScore : float
+        +Meal(Integer mealID, String name, Recipe recipe)
+        +float calculateCost()
+        +float calulateNutritionScore()
+    }
+    
+    MealPlan "1" *-- "*" Meal : contains
+    MealPlan "1" o-- "*" DietaryOption : 
+    MealPlan "1" o-- "many" Allergy : 
+    MealPlan "1" o-- "1" Frequency : 
+    MealPlan "1" o-- "many" WeekDay : 
+    
+    Meal "*" o-- "1" Recipe : references
+
+```
 
 ---
 
