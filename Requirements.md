@@ -106,12 +106,31 @@ By offering these features, the platform contributes to making **healthy eating 
 </summary>
 
 - 1.1.1 The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
-- 1.1.2 Users shall be able to propose new food items by providing the food name, category, and basic nutritional information (calories, protein, fat, carbohydrates).
+- 1.1.2.1 A user shall be able to propose a new food item by providing the following mandatory fields:
+  - **Food Name**
+  - **Food Category** (e.g., Fruit, Vegetable, Dairy, Meat, Grain)
+  - **Macronutrient Information:**
+    - Calories (kcal per 100g)
+    - Carbohydrates (g per 100g)
+    - Protein (g per 100g)
+    - Fat (g per 100g)
+
+- 1.1.2.2 The user shall be able to provide **optional micronutrient data**, including:
+  - Vitamins (e.g., Vitamin A, C, B12, D in mg/μg per 100g)
+  - Minerals (e.g., Iron, Calcium, Magnesium in mg per 100g)
+
 - 1.1.3 The system shall calculate and display a nutrition score (scale of 0.00-10.00) for each food item based on:
   *   Protein content (30% of score)
   *   Carbohydrate quality (30% of score, favoring complex carbs over simple sugars)
   *   Nutrient balance (40% of score, representing the overall balance of macro and micronutrients)
-- 1.1.4 The system shall support specifying **dietary options** for food items.
+- 1.1.4 The system shall support specifying **dietary options** for food items, here are some dietary options:
+ - low-fat,
+ - high-protein, 
+ - vegetarian,
+ - vegan, 
+ - celiac-friendly,
+ - gluten-free,
+ - lactose-free
 </details>
 
 <details>
@@ -142,8 +161,20 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.3.2 Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
 - 1.3.3 Recipes shall include a way to list and detail preparation steps.
 - 1.3.4 System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
-- 1.3.5 Users shall be able to filter and sort recipe posts by total cost, with functionality to estimate the average price of recipe ingredients from the available market listings.  
-- 1.3.6 Users shall be able to filter and sort recipe posts by nutrition score.  
+ - 1.3.5 The system shall calculate **estimated recipe cost** using grocery prices, averaging the three lowest available prices for each ingredient.
+- Users shall be able to **filter recipes** by:
+  - **Lowest to highest cost**
+  - **Highest to lowest cost**
+  - **Best cost-to-nutrition ratio** (cost divided by nutrition score)
+
+ -1.3.6 Recipes shall have an **aggregated nutrition score**, calculated based on ingredient quality, macronutrient balance, and micronutrient density. 
+ Users shall be able to **sort and filter recipes** by:
+  - **Highest to lowest nutrition score** (healthiest recipes first)
+  - **Setting a minimum nutrition score threshold**
+  - **Overall nutrition score**
+  - **Ranking**
+  - **Newest to oldest** (by their posting date)
+  
 </details>
 
 
@@ -171,7 +202,8 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Recipe  
     - c) Meal plan  
 
-- 1.4.8 Users shall have the ability to report posts.  
+- 1.4.8 Users shall have the ability to **report posts** for issues such as spam, misinformation, or inappropriate content.
+- 1.4.9 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
 </details>
 
 <details>
@@ -222,12 +254,12 @@ By offering these features, the platform contributes to making **healthy eating 
 1.6.2.1. Grocery Search & Filtering  
  </summary>
 
-- 1.6.2.1.1 Users shall be able to search grocery options by:  
+- 1.6.2.1.1 Users shall be able to search and filter grocery options by:  
 
     - a) Name  
-    - b) Price  
-    - c) Nutrition scores  
-    - d) Dietary options  
+    - b) Price (set min-max values)
+    - c) Nutrition scores (filter in a range that can be numeric for example 1-10)
+    - d) Dietary options  (vegetarian, vegan, celiac-friendly)
 
 - 1.6.2.1.2 Users shall be able to filter grocery options by:  
 
