@@ -29,7 +29,17 @@
 
 | Task | Time Taken |
 | - | - |
-| |  min |
+|Created Initial Draft of User Requirments| 50 min|
+|Meetings | 90 min |
+| Reviewed Requirements with Yusuf and Berkay | 120  min |
 
 
+### Week 5: Mar 10 - Mar 16
+
+| Task | Time Taken |
+| - | - |
+|Learned Basics of Use Case, Class and Sequence Diagram| 80 min|
+| Brainstormed on UML Design|  45 min |
+| Meeting |  60 min |
+|Created the Initial Draft of Meal Plan Class Diagram| 60 min|
 
