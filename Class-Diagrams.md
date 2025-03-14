@@ -196,19 +196,47 @@ classDiagram
         +RecipeList()
         +void addRecipe(Recipe recipe)
         +void removeRecipe(Integer recipeID)
-        +Recipe? findRecipe(String name)
+        +Recipe findRecipe(String name)
+        +void sortRecipesByPostDate()
+        +void sortRecipesByCost()
+        +void sortRecipesByNutritionScore()
+        +void filterRecipesAllergens(String allergen)
+        +void filterRecipesDietaryOptions(String dietaryOption)
+        +void sortRecipesByCostToNutritionScoreRatio()
         +void listAllRecipes()
     }
     class Recipe {
         -recipeID: Integer
+        -postDate: Date
         -name: String
-        -ingredients: List<String>
-        -instructions: String
+        -ingredients: List<(FoodEntry,Amount)>
+        -instructions: List<String>
+        -servingSize: int
         -prepTime: int
         -cookTime: int
         -totalTime: int
-        +Recipe(Integer recipeID, String name, List<String> ingredients, String instructions, int prepTime, int cookTime)
+        -nutritionScore: float
+        -totalFatContent: float
+        -totalProteinContent: float
+        -totalCarbonhydrateContent: float
+        -allergens: List<String>
+        -dietaryOptions: List<String>
+        -totalCalorie: int
+        -imageUrl: String
+        -videoUrl: String
+        +Recipe(Integer recipeID, String name, List<(FoodEntry,Amount)> ingredients, String instructions, int prepTime, int cookTime, String imageUrl, String videoUrl)
         +int calculateTotalTime()
+        +float calculateCost()
+        +float calculateCostToNutritionRatio()
+        +float calculateTotalFatContent()
+        +float calculateTotalProteinContent()
+        +float calculateTotalCarbonhydrateContent()
+        +void changeServingSize()
+        +List<String> getAllergens()
+        +List<String> getDietaryOptions()
+        +void changeMeasurementUnit()
+        +void removeIngredient()
+        +void addIngredient()
         +void displayRecipe()
     }
 
