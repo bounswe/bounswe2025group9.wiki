@@ -92,6 +92,10 @@ By offering these features, the platform contributes to making **healthy eating 
 - Nutritional analysis: The declaration and comparison of the nutriontion types except vitamins and minerals in a recipe.
 - Grocery tracking : keep track of past purchased items.
 - Grocery option: Any food item available for sale on the platform, e.g., apple, rice, etc.
+- Micro Nutritions: Nutritions that body needs in small amounts like minerals and vitamins.
+- Macro Nutritions: Nutritions that body needs in large amounts like fat, carbonhydrates, and proteins.
+- Food Item: An object in food databes that includes food name, category, and nutritional information.
+- Food Database: The system that includes the total list of food items with their details like nutrition type and nutrition score which users can propose new items.
 
 --- 
 ## 1. Functional Requirements
