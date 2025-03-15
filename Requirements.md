@@ -44,6 +44,7 @@ Table of Contents
 |0.1.9| 14/03/2025 | `Fatih Furkan Bilsel` |`Yusuf Anıl Yazıcı` | I gave additional details for sections 1.2.1 and 1.4.8 | [8c6e21b](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/8c6e21bfa38ba3dd27e5be5d1071ce147aa2b097)
 |0.1.10| 14/03/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Restructured requirements for better clarity and referencing: 1) Reformatted 1.1.4 to use lettered list format for dietary options; 2) Split 1.2.1 into separate numbered requirements (1.2.1, 1.2.2) and renumbered subsequent items; 3) Separated recipe cost calculation from filtering options (1.3.5, 1.3.6) and nutrition details (1.3.7, 1.3.8); 4) Divided 1.4.8 Post Reporting System into individual requirements (1.4.8-1.4.12) to improve traceability | [74c8ff5](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/74c8ff5eb54b4e18ce7b5ccbbb44d1e6bb24974f)
 |0.1.11| 15/03/2025 | `Berk Göktaş` | | Updated requirements adding requirement 1.2.12 | [d3ef2de](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d3ef2de23039a546c14f772f002923fdf3c0beb2)
+|0.1.12| 15/03/2025 | `Mete Damar`, `Taha Topaloğlu` | `Yusuf Anıl Yazıcı` | Updated glossary. | 
 ## Introduction
 
 ### Purpose
@@ -70,32 +71,58 @@ By offering these features, the platform contributes to making **healthy eating 
 [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub) prepared with customer
 
 ## Glossary
-- Nutrition score: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile. This score is calculated considering calorie density, micronutrient values, and processing levels.
-- Allergens: Possible foods that causes allergenic reactions.
-- Allergies: User-defined dietary restrictions that alerts the user about the selected ingredient in a recipe or shopping list.
-- Recipe: A structured post containing a list of ingredients with units, step-by-step instructions, nutrition analysis, cost breakdown, and optional store recommendations for ingredients.
-- Shopping list : A list in which user can add grocery items for purchase. System will make suggestions according to local stores availability and prices.
-- Meal plan : A plan that balances nutritional needs and user's budget in a given time interval.
-- Nutrition types : nutritions in the food like fat, protein, korbonhydrat, vitamins, and minerals.
-- Local : Stores and/or sellers in the same city as user.
-- User : A user can be a general consumer, dietian or a store owner. A user can be a dietitan by creating a dietitian profile. A user can be a store owner by adding the store and product informations.
-- Dietary option: One of the following: vegetarian, vegan, or celiac.
-- Post: A user-generated content item shared in the forum, which can be meal plan, recipe or nutrition tip.
-- Profession Tags: `Dietician` or `Store Owner`.
-- Market Listing: List that shows the sorted markets by corresponding food item.
-- Nutrition Tip: A post containing dietary advice or food recommendations.
-- Post Tag: `Dietary Tip`, `Recipe` or `Meal Plan`.
-- Cost breakdown : How much ingredients cost per unit/gram.
-- Forum: A discussion space where users can interact with posts through rating, commenting of sharing via a link.
-- Rating : Users can rate the meal plans, recipes, dietitians, and food stores. Users can filter these in respect to their ratings.
-- Price estimate :Estimation of the recipe or ingrediants or shopping list's prices.
-- Nutritional analysis: The declaration and comparison of the nutriontion types except vitamins and minerals in a recipe.
-- Grocery tracking : keep track of past purchased items.
-- Grocery option: Any food item available for sale on the platform, e.g., apple, rice, etc.
-- Micro Nutritions: Nutritions that body needs in small amounts like minerals and vitamins.
-- Macro Nutritions: Nutritions that body needs in large amounts like fat, carbonhydrates, and proteins.
-- Food Item: An object in food databes that includes food name, category, and nutritional information.
-- Food Database: The system that includes the total list of food items with their details like nutrition type and nutrition score which users can propose new items.
+
+**Nutrition score**: A numerical rating (two decimal places, out of 10) assigned to a food item based on its nutritional profile, calculated by considering calorie density, micronutrient values, and processing levels.
+
+**Allergens**: Substances in food that can trigger allergic reactions in sensitive individuals.
+
+**Allergies**: User-defined dietary restrictions that generate alerts when selected ingredients appear in a recipe or shopping list.
+
+**Recipe**: A structured post containing a list of ingredients with units, step-by-step instructions, nutrition analysis, cost breakdown, and optional store recommendations for ingredients.
+
+**Shopping list**: A customizable collection of grocery items that users can compile for purchase, with system-generated suggestions based on local store availability and prices.
+
+**Meal plan**: A structured schedule of meals that balances nutritional needs and the user's budget over a specified time interval.
+
+**Nutrients**: The components in food that provide nourishment, including proteins, carbohydrates, fats, vitamins, and minerals.
+
+**Local**: Stores and/or sellers located within the same city as the user.
+
+**User**: An individual who accesses the platform as a general consumer, dietitian (by creating a dietitian profile), or store owner (by adding store and product information).
+
+**Dietary option**: A specific eating pattern categorized as vegetarian, vegan, or celiac.
+
+**Post**: A user-generated content item shared in the forum, categorized as a meal plan, recipe, or nutrition tip.
+
+**Profession Tags**: Labels that identify users as either a "Dietitian" or "Store Owner."
+
+**Market Listing**: A sorted display of markets organized by corresponding food items.
+
+**Nutrition Tip**: A post containing dietary advice or food recommendations.
+
+**Post Tag**: A classification label for user content, categorized as "Dietary Tip," "Recipe," or "Meal Plan."
+
+**Cost breakdown**: A detailed analysis of ingredient expenses calculated per unit or gram.
+
+**Forum**: A discussion space where users interact with posts through rating, commenting, or sharing via links.
+
+**Rating**: A user-provided evaluation score for meal plans, recipes, dietitians, and food stores that can be used as a filtering criterion.
+
+**Price estimate**: A calculated approximation of the total cost for a recipe, individual ingredients, or a complete shopping list.
+
+**Nutritional analysis**: A detailed declaration and comparison of the macronutrients and micronutrients present in a recipe.
+
+**Grocery tracking**: A feature that maintains a record of previously purchased items.
+
+**Grocery option**: Any food item available for purchase on the platform, such as apples, rice, or other consumables.
+
+**Micronutrients**: Essential nutrients required by the body in small amounts, including vitamins and minerals.
+
+**Macronutrients**: Essential nutrients required by the body in large amounts, including proteins, carbohydrates, and fats.
+
+**Food Item**: A database entry containing a food's name, category, and complete nutritional information.
+
+**Food Catalog**: A comprehensive system containing all food items with their detailed nutritional profiles, which users can propose additions to.
 
 --- 
 ## 1. Functional Requirements
