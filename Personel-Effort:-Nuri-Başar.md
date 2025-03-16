@@ -19,7 +19,7 @@
 | - | - |
 | Meeting on Tuesday |  120 min |
 | Organizing requirements.| 40 min |
-| Meeting with the Customer | 90 min |
+| Meeting with the Customer on Thursday | 90 min |
 | Organizing notes and aligning the answers with our elicitation process. | 90 min |
 
 
@@ -29,6 +29,13 @@
 | Task | Time Taken |
 | - | - |
 | Meeting on Tuesday | 40 min |
+| Reviewing and Correcting Community requirements with Onur KUCUK| 60 min|
+| Meeting on Thursday | 50 min |
 
+### Week 5: Mar 10 - Mar 16
 
-
+| Task | Time Taken |
+| - | - |
+| Created Scenario | 40 min|
+| Meeting on Thursday|  60 min |
+| Deriving use cases and their diagrams | 60 min|
