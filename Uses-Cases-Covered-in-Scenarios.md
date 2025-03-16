@@ -27,10 +27,10 @@ You can track the use cases covered in the [scenarios](https://github.com/bounsw
 - [ ] User views the sender of a post
 
 ## **4. Food Database Management**
-- [ ] User searches for food items in the food database
-- [ ] User proposes a new food item to the database
-- [ ] Admin reviews and updates the food database
-- [ ] System calculates and updates nutrition scores for food items
+- [x] User searches for food items in the food database
+- [x] User proposes a new food item to the database
+- [x] Admin reviews and updates the food database
+- [x] System calculates and updates nutrition scores for food items
 
 ## **5. Market & Seller Interactions**
 - [ ] Local producer shares a product
