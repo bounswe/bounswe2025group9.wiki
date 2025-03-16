@@ -15,6 +15,8 @@
   - [Scenario 5: Creating a Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
   - [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
   - [Scenario 7: Moderator Actions](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Moderator-Actions)
+  - [Scenario 8: Searching for and Proposing a New Food Item][https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item
+
 
 ## 📚 Contribution Guide
 - [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide)
