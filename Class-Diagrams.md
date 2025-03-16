@@ -1,8 +1,6 @@
 # Class Diagrams
 
 ## User and Moderator
-### @berkay
-
 ```mermaid
 classDiagram
     class User {
@@ -96,7 +94,7 @@ classDiagram
     Moderator "1" *-- "*" Report
     Report "1" --> "1" Post
 ```
-
+---
 
 ## Food Catalog
 
