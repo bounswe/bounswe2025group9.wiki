@@ -1,8 +1,8 @@
 # Class Diagrams
 
-## User and Moderator
 ```mermaid
 classDiagram
+namespace User-Types {
     class User {
         - username: String
         - passwordHash: String
@@ -88,19 +88,65 @@ classDiagram
         ArtificialColorants
         Preservatives
     }
-    
-    User <|-- Moderator
-    User "1" *-- "*" Allergen : has
-    Moderator "1" *-- "*" ModerationHistory
-    Moderator "1" *-- "*" Report
-    Report "1" --> "1" Post
-```
----
+}
 
-## Food Catalog
+
+namespace Forum-Objects{
+    %% Forum and Post classes for Affordable & Healthy Eating Hub
+
+    class Forum {
+      - posts : List~Post~
+      + addPost(post : Post) : void
+      + removePost(post : Post) : void
+      + getPosts() : List~Post~
+      + filterPostsByTag(tag : String) : List~Post~
+      + sortPostsByRating() : List~Post~
+    }
+
+    class Post {
+      - postId : int
+      - content : String
+      - tags : List~String~
+      - postType : String "e.g., Recipe, Nutrition Tip, Meal Plan"
+      - creationDate : Date
+      - likes : List~int~ "User IDs who liked the post"
+      - comments : List~Comment~
+      - rating : double "Aggregated rating based on interactions"
+      + editTags(newTags : List~String~) : void
+      + like(userId : int) : void
+      + unlike(userId : int) : void
+      + addComment(comment : Comment) : void
+      + share() : String
+      + report(reason : String) : void
+    }
+
+    class Comment {
+      - commentId : int
+      - userId : int
+      - content : String
+      - creationDate : Date
+    }
+}
+
+
+%% User
+User <|-- Moderator
+User "1" *-- "*" Allergen : has
+Moderator "1" *-- "*" ModerationHistory
+Moderator "1" *-- "*" Report
+Report "1" --> "1" Post
+
+
+%% Forum
+Forum "1" --> "*" Post : contains
+Post "1" --> "*" Comment : has
+```
 
 ```mermaid
 classDiagram
+
+
+namespace Food-Catalog-Objects {
     class FoodEntry {
         -String name
         -String category
@@ -144,15 +190,18 @@ classDiagram
         +FoodEntry getFoodItemById(String id)
         +List~FoodEntry~ getAllFoodItems()
     }
-    
-    FoodCatalog "1" o-- "many" FoodEntry : contains >
+}
+
+%% Food Catalog
+
+FoodCatalog "1" o-- "many" FoodEntry : contains >
+
 ```
 
----
-
-## Market
 ```mermaid
 classDiagram
+
+namespace Market-Objects{
     class MarketListing {
         -marketListingId String
         -foodEntryID Integer
@@ -181,15 +230,21 @@ classDiagram
         +getListingByID(listingID Integer) MarketListing
         +getListings() List~MarketListing~
     }
-    
-    Market "1" --> "*" MarketListing : has
+}
+
+
+
+%% Market
+Market "1" --> "*" MarketListing : has
+
+
 ```
---- 
 
 
-## Recipe
 ```mermaid
 classDiagram
+
+namespace Recipe-Objects{
     class RecipeList {
         -recipes: List<Recipe>
         +RecipeList()
@@ -238,18 +293,9 @@ classDiagram
         +void addIngredient()
         +void displayRecipe()
     }
+}
 
-    
-
-    RecipeList "1" *-- "*" Recipe: contains
-
-```
-
----
-## Meal plan
-
-```mermaid
-classDiagram
+namespace Meal-Plan-Objects{
     class MealPlan {
         -mealPlanID: Integer
         -name: String
@@ -319,63 +365,19 @@ classDiagram
         -days : WeekDays[]
         +MealSchedule(Meal[] meals, WeekDays[] days)
     }
+}
     
-    MealPlan "1" *-- "*" MealSchedule : contains
-    MealPlan "1" o-- "*" DietaryOption : 
-    MealPlan "1" o-- "many" Allergy : 
-    MealPlan "1" o-- "1" Frequency : 
-    
-    MealSchedule "*" o-- "*" WeekDay
-    MealSchedule "*" o-- "*" Meal
-    
-    
-    Meal "*" o-- "1" Recipe : references
+
+%% Recipe
+Meal "*" o-- "1" Recipe : references
+RecipeList "1" *-- "*" Recipe: contains
+
+%% Meal Plan
+MealPlan "1" *-- "*" MealSchedule : contains
+MealPlan "1" o-- "*" DietaryOption : 
+MealPlan "1" o-- "many" Allergy : 
+MealPlan "1" o-- "1" Frequency : 
+MealSchedule "*" o-- "*" WeekDay
+MealSchedule "*" o-- "*" Meal
 
 ```
-
----
-
-## Forum
-
-```mermaid
-classDiagram
-%% Forum and Post classes for Affordable & Healthy Eating Hub
-
-class Forum {
-  - posts : List~Post~
-  + addPost(post : Post) : void
-  + removePost(post : Post) : void
-  + getPosts() : List~Post~
-  + filterPostsByTag(tag : String) : List~Post~
-  + sortPostsByRating() : List~Post~
-}
-
-class Post {
-  - postId : int
-  - content : String
-  - tags : List~String~
-  - postType : String "e.g., Recipe, Nutrition Tip, Meal Plan"
-  - creationDate : Date
-  - likes : List~int~ "User IDs who liked the post"
-  - comments : List~Comment~
-  - rating : double "Aggregated rating based on interactions"
-  + editTags(newTags : List~String~) : void
-  + like(userId : int) : void
-  + unlike(userId : int) : void
-  + addComment(comment : Comment) : void
-  + share() : String
-  + report(reason : String) : void
-}
-
-class Comment {
-  - commentId : int
-  - userId : int
-  - content : String
-  - creationDate : Date
-}
-
-Forum "1" --> "*" Post : contains
-Post "1" --> "*" Comment : has
-```
----
-
