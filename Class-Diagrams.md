@@ -13,7 +13,7 @@ classDiagram
         - bio: String
         - createdAt: Date
         - isActive: Boolean
-        - userAllergens: List<Allergen>
+        - userAllergies: List<Allergen>
         - customAllergens: List<String>
         - shoppingList: List<String>
         - inventory: List<String>
@@ -74,6 +74,7 @@ classDiagram
     }
     
     class Allergen {
+        <<enumeration>>
         Gluten
         Lactose
         Peanuts
