@@ -1,4 +1,4 @@
-# Classe Diagrams
+# Class Diagrams
 
 ## User and Moderator
 ### @berkay
