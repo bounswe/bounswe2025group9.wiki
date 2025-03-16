@@ -1,11 +1,11 @@
-### **Requirement Scenario: Searching for and Proposing a Food Item in the Affordable & Healthy Eating Hub**
+# **Requirement Scenario: Searching for and Proposing a Food Item in the Affordable & Healthy Eating Hub**
 
-#### **Actor**
+## **Actor**
 
 **User Type:** Regular User  
 **Name:** Arda (Health-conscious individual looking for affordable, nutritious food)
 
-#### **User Persona**
+## **User Persona**
 
 - **Name:** Arda
 - **Situation:** Arda is a university student who wants to maintain a healthy diet while staying within a limited budget. He is interested in tracking the nutritional content of foods and exploring new food options that fit his dietary preferences.
@@ -13,7 +13,7 @@
 
 ---
 
-### **Preconditions**
+## **Preconditions**
 
 1. The system contains at least 500 food items with nutritional details. (**Requirement 1.1.1**)
 2. Arda can search for food items using their exact name or sort results based on a macronutrient value such as protein, carbohydrates, or fat. (**Requirement 1.1.2.1**)
@@ -23,7 +23,7 @@
 
 ---
 
-### **Main Flow**
+## **Main Flow**
 
 1. **Arda searches for "Quinoa"** in the food database. (**Requirement 1.1.2.1**)
 2. The system displays the **exact match for Quinoa**, including its nutritional values:
@@ -48,7 +48,7 @@
 
 ---
 
-### **Outcome**
+## **Outcome**
 
 - **Arda successfully finds quinoa** and compares it to other protein-rich foods.
 - **Arda proposes Teff**, which is approved and added to the database, expanding the available healthy food choices.
