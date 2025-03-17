@@ -4,3 +4,5 @@
 
 [hackmd UML page 1.5 & 1.7](https://hackmd.io/@Gyl1wNkpTlOJzG7NQ81ZJQ/H1JGdGmnke)
 
+[HackMD UML Page (all requirements are considered as a use case)](https://hackmd.io/@XRdQ2eHlRl2eMOIWGt7zNQ/HJitAxE2yg)
+
