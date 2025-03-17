@@ -4,7 +4,7 @@
     
 * **Atomic Pull Requests**: PRs should be focused on a single, well-defined issue or feature. This makes reviewing easier and more manageable. Link your PR to the relevant GitHub issue (GitHub supports automatically closing issues when merging a PR by mentioning `Fixes #<issue_number>` in the PR description).
     
-* **Linear History**: To maintain a clean history, always use **squash and merge** when merging a PR. This combines all commits from the branch into a single commit, making it easier to track changes in the history without a lot of noise or unnecessary intermediate commits.
+* **Linear History**: To maintain a clean history, use **squash and merge** or **rebase and merge** when merging a PR. This combines all commits from the branch into a single commit, making it easier to track changes in the history without a lot of noise or unnecessary intermediate commits.
     
 * **PR Reviews**: Every PR should have at least one reviewer to ensure quality and consistency. Ideally, someone familiar with the codebase or the part you're modifying should review your work.
     
