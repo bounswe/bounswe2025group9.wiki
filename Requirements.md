@@ -133,7 +133,7 @@ By offering these features, the platform contributes to making **healthy eating 
 </summary>
 
 - 1.1.1 The system shall include a list of at least 500 common food items with nutritional details, including protein, fat, and caloric content.
-- 1.1.2.1 A user shall be able to propose a new food item by providing the following mandatory fields:
+- 1.1.2.1 A user shall be able to propose a new food item for a moderator to review and approve by providing the following mandatory fields:
   - **Food Name**
   - **Food Category** (e.g., Fruit, Vegetable, Dairy, Meat, Grain)
   - **Macronutrient Information:**
@@ -175,9 +175,12 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.2.6 Users shall be able to view **inventory items** they have listed.
 - 1.2.7 Users shall be able to view their liked **posts**.
 - 1.2.8 Users shall be able to view their liked **recipes**.
-- 1.2.9 Users shall be able to choose and display **profession tags** such as dietician or store owner.
+- 1.2.9 Users shall be able to choose and display **profession tags** such as a dietician or store owner without needing proof.
 - 1.2.10 Users shall be able to upload certificates supporting their **profession tags**.
-- 1.2.11 Users shall be able to report other users for invalid certificates or misleading information.  
+- 1.2.11 Users shall be able to report other users using a report panel so that the moderators can take action, by selecting one of the report options and providing a description in text for the reason of the report: 
+    - a) Invalid certificate - The certificate uploaded in the reported user's profile is not authenticated or does not match the profession claimed.
+    - b) Misleading information - The inventory, contact information, location, or the name of the store is incorrect, or a user profile contains false 
+    information.
 - 1.2.12 Users shall be able to see the **warnings**, **post removals**, **bans and suspensions** issued to their accounts and the related reasons.
 
 </details>
@@ -214,7 +217,7 @@ By offering these features, the platform contributes to making **healthy eating 
 1.4. Forum & Nutrition Tips
 </summary>
 
-- 1.4.1 Posts shall have tags, and users shall be able to edit those tags.  
+- 1.4.1 Posts shall have tags, and the post owners shall be able to edit those tags.  
 - 1.4.2 Users shall be able to write free-text forum posts.  
 - 1.4.3 Nutrition tips shall be provided to guide users on healthy eating habits.  
 - 1.4.4 Users shall be able to browse forum posts.  
@@ -276,8 +279,8 @@ By offering these features, the platform contributes to making **healthy eating 
 
  </summary>
 
-- 1.6.1.1.1 Users shall be able to maintain an inventory of food items they own, including quantity.  
-- 1.6.1.1.2 Users shall be able to publish a list of food items with stock and price information, and optional images.  
+- 1.6.1.1.1 Store owners shall be able to maintain an inventory of food items they own, including quantity.  
+- 1.6.1.1.2 Store owners shall be able to publish a list of food items with stock and price information, and optional images.  
 - 1.6.1.1.3 Each provider must have a registered location.  
 </details>
 
