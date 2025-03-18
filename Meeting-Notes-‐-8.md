@@ -57,7 +57,7 @@
 | Create use case scenarios | Berkay, Fatih, Mete, Onur & Taha | #42 | 20/03/2025 | - |
 | Create sequence diagrams for assigned scenarios | All team members | #85 | 20/03/2025 | - |
 | Detail use case diagram for the sub title 1.1 | Yusuf AKIN | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
-| Detail use case diagram for the sub title 1.2 | Yusuf Anıl YAZICI | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
+| Detail use case diagram for the sub title 1.2 | Yusuf Anıl YAZICI | #95 | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.3 | Berkay BİLEN | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.4 | Nuri BAŞAR | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.5 | Hasancan KELEŞ | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
