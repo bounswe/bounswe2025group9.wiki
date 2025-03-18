@@ -30,3 +30,9 @@
 
 
 
+### Week 5: Mar 10 - Mar 16
+
+| Task | Time Taken |
+| - | - |
+| Meeting on Thursday|  60 min |
+| Created use case diagrams | 100 min|
