@@ -307,8 +307,8 @@ namespace Meal-Plan-Objects{
         -isPublic: boolean
         -isSaved: boolean
         +MealPlan(Integer mealPlanID, String name, Integer userID, Frequency budgetDuration)
-        +void addAllergy(Allergy allergy)
-        +void removeAllergy(Allergy allergy)
+        +void addAllergy(Allergen allergen)
+        +void removeAllergy(Allergen allergen)
         +void addDietaryOption(DietaryOption option)
         +void removeDietaryOption(DietaryOption option)
         +void generatePlan() 
@@ -342,11 +342,20 @@ namespace Meal-Plan-Objects{
         CELIAC
     }
     
-    class Allergy {
+ class Allergen {
         <<enumeration>>
-        PEANUT
-        STRAWBERRY
-        SHRIMP
+        Gluten
+        Lactose
+        Peanuts
+        Soy
+        Shellfish
+        Eggs
+        TreeNuts
+        Sesame
+        Fish
+        Sulfites
+        ArtificialColorants
+        Preservatives
     }
 
     class Meal {
