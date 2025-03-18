@@ -32,4 +32,14 @@
 | [Reviewing User Requirements](https://github.com/bounswe/bounswe2025group9/issues/60) | 60 min |
 
 
+### Week 5: Mar 10 - Mar 16
+
+| Task | Time Taken |
+| - | - |
+| Refactored previous scenarios with creating a [template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template) and created [scenario - 6](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)| 60 min|
+| Created [mockups](https://github.com/bounswe/bounswe2025group9/issues/84) for all scenarios| 120 min|
+| Learned Basics of UML Diagrams| 60 min|
+| [Meeting - 7](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-7) |  60 min |
+| Created the Initial Draft of Food Related Class Diagrams| 60 min|
+
 
