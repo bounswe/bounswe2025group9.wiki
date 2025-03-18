@@ -52,3 +52,13 @@
 
 - **Arda successfully finds quinoa** and compares it to other protein-rich foods.
 - **Arda proposes Teff**, which is approved and added to the database, expanding the available healthy food choices.
+
+## Mockups
+
+![use-case-8-quinoa-search](https://github.com/user-attachments/assets/2f879bc6-055c-4526-adbf-8ac41ea78e21)
+
+![use-case-8-teff-proposal](https://github.com/user-attachments/assets/9be8a194-cd85-43e4-9a73-55b286cc62bc)
+
+![use-case-8-approval-notification](https://github.com/user-attachments/assets/7dba7a31-71df-4ab4-a78d-62a2d6ce09c3)
+
+
