@@ -9,7 +9,7 @@
 >  - Community recipe-sharing with cost breakdowns
 >  - Nutrition tips from dietitians and experienced home cooks
 
-# [Glossary](https://github.com/bounswe/bounswe2025group9/wiki/Glossary-(-Temporary-Draft-))
+# [Glossary](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#glossary)
 
 # [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
