@@ -384,7 +384,7 @@ RecipeList "1" *-- "*" Recipe: contains
 %% Meal Plan
 MealPlan "1" *-- "*" MealSchedule : contains
 MealPlan "1" o-- "*" DietaryOption : 
-MealPlan "1" o-- "many" Allergy : 
+MealPlan "1" o-- "many" Allergen : 
 MealPlan "1" o-- "1" Frequency : 
 MealSchedule "*" o-- "*" WeekDay
 MealSchedule "*" o-- "*" Meal
