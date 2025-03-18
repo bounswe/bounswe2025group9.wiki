@@ -201,41 +201,99 @@ FoodCatalog "1" o-- "many" FoodEntry : contains >
 ```mermaid
 classDiagram
 
-namespace Market-Objects{
-    class MarketListing {
-        -marketListingId String
-        -foodEntryID Integer
-        -price Double
-        -stockQuantity Integer
-        -description String
-        -imageURL String
-        -createdAt Date
-        -lastModifiedAt Date
+    class User {
+        - username: String
+        - passwordHash: String
+        - email: String
+        - fullName: String
+        - dateOfBirth: Date
+        - profilePicture: String
+        - bio: String
+        - createdAt: Date
+        - isActive: Boolean
+        - userAllergies: List<Allergen>
+        - customAllergens: List<String>
+        - shoppingList: List<String>
+        - inventory: List<String>
+        - likedPosts: List<String>
+        - likedRecipes: List<String>
+        - professionTags: List<String>
+        - certificates: List<String>
         
-        +updateStock(quantity Integer) void
-        +updatePrice(price Double) void
+        + register(username: String, email: String, password: String): Boolean
+        + login(username: String, password: String): Boolean
+        + logout(): void
+        + updateProfile(fullName: String, bio: String, profilePicture: String): void
+        + changePassword(oldPassword: String, newPassword: String): Boolean
+        + deleteAccount(): Boolean
+        + addAllergen(allergen: Allergen): void
+        + removeAllergen(allergen: Allergen): void
+        + addCustomAllergen(allergen: String): void
+        + removeCustomAllergen(allergen: String): void
+        + addToShoppingList(item: String): void
+        + removeFromShoppingList(item: String): void
+        + addToInventory(item: String): void
+        + removeFromInventory(item: String): void
+        + likePost(postId: String): void
+        + unlikePost(postId: String): void
+        + likeRecipe(recipeId: String): void
+        + unlikeRecipe(recipeId: String): void
+        + addProfessionTag(tag: String): void
+        + removeProfessionTag(tag: String): void
+        + uploadCertificate(certificate: String): void
+        + reportUser(userId: String, reason: String): void
+    }
+    
+    class Store {
+        -storeID: Integer
+        -storeName: String
+        -storeOwnerID: Integer
+        -description: String
+        -location: String
+        -contactInfo: String
+        -marketListings: List~MarketListing~
+        +addListing(listing: MarketListing) void
+        +removeListing(listingID: Integer) void
+        +getListings() List~MarketListing~
+        +getListingByID(listingID: Integer) MarketListing
+        +searchListings(query String) List~MarketListing~
+        +updateDescription(description: String) void
+        +updateContactInfo(contactInfo: String) void
+    }
+    
+    class MarketListing {
+        -marketListingID: String
+        -foodEntryID: Integer
+        -storeID: Integer
+        -price: Double
+        -stockQuantity: Integer
+        -description: String
+        -imageURL: String
+        -createdAt: Date
+        -lastModifiedAt: Date
+        +updateStock(quantity: Integer) void
+        +updatePrice(price: Double) void
+        +updateDescription(description: String) void
+        +updateImage(imageURL: String) void
     }
     
     class Market {
-        -marketID Integer
-        -marketName String
-        -marketOwnerID Integer
-        -description String
-        -location String
-        -contact String
-        -marketListings List~MarketListing~
+        -marketListings: List~MarketListing~
+        +getAllListings() List~MarketListing~
+        +getListingByID(listingID: Integer) MarketListing
+        +searchListings(query String) List~MarketListing~
+        +filterListingsByPrice(maxPrice: Double)  List~MarketListing~
+        +filterListingsByNutritionScore(minScore: float, maxScore: float)  List~MarketListing~
+        +filterListingsByStoreRating(minScore: float, maxScore: float)  List~MarketListing~
+        +filterListingsByDietaryOption(option: Set~DietaryOption~)  List~MarketListing~
+        +filterListingsByAllergens(allergens: Set~Allergen~ )  List~MarketListing~
         
-        +addListing(listing MarketListing) void
-        +removeListing(listingID Integer) void
-        +getListingByID(listingID Integer) MarketListing
-        +getListings() List~MarketListing~
+
     }
-}
-
-
-
-%% Market
-Market "1" --> "*" MarketListing : has
+    
+    User "1" *-- "*" Store : owns
+    Store "1" *-- "*" MarketListing : contains
+    Market ..> MarketListing : dependency
 
 
 ```
