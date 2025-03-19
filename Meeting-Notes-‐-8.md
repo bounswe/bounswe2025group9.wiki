@@ -8,7 +8,7 @@
 
 ⏰ Time: 20:00 - 21:10
 
-⏳ Duration: 120 Minutes  
+⏳ Duration: 70 Minutes  
 
 ---
 ## 👥 **Participants**  
