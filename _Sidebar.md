@@ -15,6 +15,7 @@
   - [Scenario 7: Moderator Actions](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Moderator-Actions)
   - [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
   - [Scenario 9: Budget-Conscious Grocery Shopping](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-Sam-Creates-a-Budget%E2%80%90Friendly-Meal-Plan)
+  - [Scenario 10: Creating a New Store and Transferring Listings Between Stores](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Creating-a-New-Store-and-Transferring-Listings-Between-Stores)
 
 ## 📝 Diagrams
 - [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
