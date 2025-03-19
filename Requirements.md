@@ -49,7 +49,7 @@ Table of Contents
 |0.1.12| 15/03/2025 | `Mete Damar`, `Taha Topaloğlu` | `Yusuf Anıl Yazıcı` | Updated glossary. | [0b15879](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/0b15879c7198de7924951292ffb6033681b29861)
 |0.1.13| 19/03/2025 | `Berk Göktaş` | `Yusuf Anıl Yazıcı` | Edited 1.6.1.1.1, 1.6.1.1.2, 1.4.1, 1.2.11, 1.2.9, and 1.1.2.1 according to the feedbacks given in Moodle. | [4a99e04](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/4a99e04a2351620082abfebb1fe28de4b24a33f3)
 |0.1.14| 19/03/2025 | `Yusuf Anıl Yazıcı` |  | Edited 1.3.6 and 1.5.3 according to the feedbacks given in Moodle. | [3664b4a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/3664b4a3474e20e153d71c1cc981e2cddc372295)
-|0.1.15| 19/03/2025 | `Onur Küçük` |  | Restructured 1.6.1 into two subsections 1.6.1.1 Inventory & Store Management and 1.6.1.2 Market Listing, revised requirement 1.6.1.1.2 and added 1.6.1.1.4, 1.6.1.1.5 and all requirements under 1.6.1.2 | []()
+|0.1.15| 19/03/2025 | `Onur Küçük` |  | Restructured 1.6.1 into two subsections 1.6.1.1 Inventory & Store Management and 1.6.1.2 Market Listing, revised requirement 1.6.1.1.2 and added 1.6.1.1.4, 1.6.1.1.5 and all requirements under 1.6.1.2 | [1927918](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1927918c5dfe74742ae753f87eb05ac72b97bffb)
 
 ## Introduction
 
