@@ -220,15 +220,15 @@ classDiagram
         - bio: String
         - createdAt: Date
         - isActive: Boolean
-        - userAllergies: List<Allergen>
-        - customAllergens: List<String>
-        - shoppingList: List<String>
-        - inventory: List<String>
-        - likedPosts: List<String>
-        - likedRecipes: List<String>
-        - professionTags: List<String>
-        - certificates: List<String>
-        - ownedStores: List<Store>
+        - userAllergies: List~Allergen~
+        - customAllergens: List~String~
+        - shoppingList: List~String~
+        - inventory: List~String~
+        - likedPosts: List~String~
+        - likedRecipes: List~String~
+        - professionTags: List~String~
+        - certificates: List~String~
+        - ownedStores: List~Store~
         
         + register(username: String, email: String, password: String): Boolean
         + login(username: String, password: String): Boolean
@@ -258,6 +258,8 @@ classDiagram
         + assignItemToStore(item: String, storeID: int): void
         + unassignItemFromStore(item: String, storeID: int): void
 
+
+        
     }
     
     class Store {
