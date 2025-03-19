@@ -1,0 +1,1 @@
+## [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
