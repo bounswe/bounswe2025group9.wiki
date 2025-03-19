@@ -3,10 +3,8 @@
 - [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 - ~~[Requirements (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
-- [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
 
 - **Use Cases**:
-  - [Use Case Diagram](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
   - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
   - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
   - [Scenario 2: For a Dietitian](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian)
@@ -16,6 +14,10 @@
   - [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
   - [Scenario 7: Moderator Actions](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Moderator-Actions)
   - [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
+
+## 📝 Diagrams
+- [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
 
 
 ## 📚 Contribution Guide
