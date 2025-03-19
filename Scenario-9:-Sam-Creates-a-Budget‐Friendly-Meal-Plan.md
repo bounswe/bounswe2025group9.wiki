@@ -31,3 +31,13 @@
 - Other budget-conscious users can **learn from Sam’s experience** through his forum post.  
 - The system helps users make **informed, affordable, and nutritious** grocery choices.  
 
+## **Mockups**
+![use-case-9-meal-planner](https://github.com/user-attachments/assets/29b994dc-d499-4da1-816f-3b867146b556)
+![use-case-9-shopping-list](https://github.com/user-attachments/assets/de79dbab-8058-4b12-9612-bb6730092ee7)
+![use-case-9-forum-post](https://github.com/user-attachments/assets/25002009-9a04-4099-be6e-dafc2c7f0f2d)
+
+
+
+
+
+
