@@ -382,10 +382,13 @@ By offering these features, the platform contributes to making **healthy eating 
 1.7. Account Management
 </summary>
 
-- 1.7.1 Users shall be able to sign up by choosing a unique username and a secure password.
+- 1.7.1 Users shall be able to sign up by giving their mail address, choosing a unique username and a secure password.
 - 1.7.2 Users shall be able to log in using their username and password.
 - 1.7.3 Users shall be able to log out of their account.
 - 1.7.4 Users shall be able to change their password after logging in.
+- 1.7.5 Users shall be able to save their account if they forget their username or password. This should be done by receiving a new password to their registered mail address. 
+- 1.7.6 Users shall receive an authentication mail when they first sign up. When this mail is replied, system shall complete the sign-up procedure.
+
 </details>
 
 <details id="18-moderation">
