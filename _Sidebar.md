@@ -18,6 +18,7 @@
 ## 📝 Diagrams
 - [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams)
 
 
 ## 📚 Contribution Guide
