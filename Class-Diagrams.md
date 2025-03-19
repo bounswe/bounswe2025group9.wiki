@@ -13,14 +13,15 @@ namespace User-Types {
         - bio: String
         - createdAt: Date
         - isActive: Boolean
-        - userAllergies: List<Allergen>
-        - customAllergens: List<String>
-        - shoppingList: List<String>
-        - inventory: List<String>
-        - likedPosts: List<String>
-        - likedRecipes: List<String>
-        - professionTags: List<String>
-        - certificates: List<String>
+        - userAllergies: List~Allergen~
+        - customAllergens: List~String~
+        - shoppingList: List~String~
+        - inventory: List~String~
+        - likedPosts: List~String~
+        - likedRecipes: List~String~
+        - professionTags: List~String~
+        - certificates: List~String~
+        - ownedStores: List~Store~
         
         + register(username: String, email: String, password: String): Boolean
         + login(username: String, password: String): Boolean
@@ -44,16 +45,24 @@ namespace User-Types {
         + removeProfessionTag(tag: String): void
         + uploadCertificate(certificate: String): void
         + reportUser(userId: String, reason: String): void
+        + createStore(name: String, location: String, description: String, imageURL: String): void
+        + getStore(storeID: int): Store
+        + deleteStore(storeID: int): void
+        + assignItemToStore(item: String, storeID: int): void
+        + unassignItemFromStore(item: String, storeID: int): void
+
+
+        
     }
     
     class Moderator {
         - moderatorId: String
-        - assignedSections: List<String>
+        - assignedSections: List~String~
         
         + removePost(postId: String): Boolean
         + warnUser(userId: String, reason: String): void
         + banUser(userId: String, duration: Int): Boolean
-        + reviewReports(): List<Report>
+        + reviewReports(): List~Report~
     }
     
     class ModerationHistory {
@@ -219,6 +228,7 @@ classDiagram
         - likedRecipes: List<String>
         - professionTags: List<String>
         - certificates: List<String>
+        - ownedStores: List<Store>
         
         + register(username: String, email: String, password: String): Boolean
         + login(username: String, password: String): Boolean
@@ -242,6 +252,12 @@ classDiagram
         + removeProfessionTag(tag: String): void
         + uploadCertificate(certificate: String): void
         + reportUser(userId: String, reason: String): void
+        + createStore(name: String, location: String, description: String, imageURL: String): void
+        + getStore(storeID: int): Store
+        + deleteStore(storeID: int): void
+        + assignItemToStore(item: String, storeID: int): void
+        + unassignItemFromStore(item: String, storeID: int): void
+
     }
     
     class Store {
