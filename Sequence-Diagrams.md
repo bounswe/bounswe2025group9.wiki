@@ -24,6 +24,63 @@ sequenceDiagram
 
 ```
 
+## [Scenario 5: Cem Creates a Vegan Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
+```mermaid
+sequenceDiagram
+    actor Cem
+    participant MealPlan
+
+    Cem->>MealPlan: MealPlan("Vegan Meal Plan", Weekly)
+    activate MealPlan
+    MealPlan-->>Cem: 
+    deactivate MealPlan
+    
+    Cem->>MealPlan: addDietaryOption(Vegan)
+    activate MealPlan
+    MealPlan-->>Cem: 
+    deactivate MealPlan
+    
+    Cem->>MealPlan: generateMealPlan()
+    activate MealPlan
+    MealPlan-->>Cem: 
+    deactivate MealPlan
+    
+    Cem->>MealPlan: saveToCollection()
+    activate MealPlan
+    
+    MealPlan->>Database: writeToCollection
+    activate Database
+    Database-->>MealPlan: status
+    deactivate Database
+
+    alt Success (status == 200)
+        MealPlan-->>Cem: Success (Plan Saved)
+        
+    else Error 
+        MealPlan-->>Cem: Error (Failed to Save Plan)
+        deactivate MealPlan
+    end
+    
+
+       
+    Cem->>MealPlan: shareAsPost()
+    activate MealPlan
+    
+    MealPlan->>Database: readFromCollections()
+    activate Database
+    Database-->>MealPlan: (status, MealPlan)
+    deactivate Database
+
+    alt Success (status == 200)
+        MealPlan-->>Cem: MealPlan 
+        
+    else Error 
+        MealPlan-->>Cem: Error (Failed to Retrieve Plan)
+        deactivate MealPlan
+    end
+```
+
+
 ## [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
 
 ```mermaid
