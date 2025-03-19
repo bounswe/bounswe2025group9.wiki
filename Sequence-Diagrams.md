@@ -132,6 +132,78 @@ sequenceDiagram
 <img src="https://ptuml.hackmd.io/svg/lLRRQjj047tNLmn-gGoEGzkNOXgJa3GGw8sapVjQEpQRhYMnkqenfV_UsOlibNMnNK8UZ3JIpEYSCvVrfJPCcMej4vQPGi6Za9pbIKaFHIPAbXiOVIauAaPlHy0qRArlYwUctq-DtiNUjDxU5WN_b1krSIvRgzFlcXacYzNMCzZMbzFjWcc4qKsuSrwrOLsIDt2Fpm9_Ytm5BETmLPQgU2Rh_1wVC3FskKqB3zLYBRGMHQuXVJlzC7qtJhm2S3PlC9s1SYbjM1ILZgrkufaPR0eJ6pPNayKCLcYkfBHFxmok6tds23TDEEi0PYgLmsUXpSUjh7D8IyovPQftSCS9n_exUn0fhMS-0ovqATac3epZ-WJIA4dRA0hI9S7vojPuYafrLpYDRYifRz0m8NLNiaONnKQ_J7zoIZ61ZC9NXTfCW4c9QeMvdi1qEltxdme1zoZZS2PDY03cEX1r594076eInddT8OwzOzVVAG3xlJAFvs869IfDNJAOCnuaY2qdm3v2sXwcQf06iBJzSxYu8C9PXbedzAADhzr3tXjIGVWiV-HW2gY7VjnN4jZL91rPRY7Jalfdqyup6XCSbBH5bbIqIk5nw6hd1jtzCdQq2If5gpKTtLAy1nBwmMqdGWUs4k0ujr3cF7580r7bDjWHZRIRepLJlwwqNtt8qxxv2PKBzQe56PYeslKW_zGjTSzF1HZz9HZuuiiLmCFmkk-at2bElzOnyeXAB3VM-gwA9Vgv_y5M-lmQwG1R2hjKma7o_j11iajXCnnzZeIZrIr7g3TyrlXyHIvtF4fO7yVXEh0RomQeIIFnQPjnADC9XqaK1cbaE7uTwpLowHYBhNZ1FofRA_c-UEtfw9SpzZfYE28ODRAUyUZ_vCklfaYGmKLqfEJU_HKKFr7muNtq6eA7LTIfjrr3IN99L_iN_Hy0" alt="Scenario 7: Moderator Actions" width="1400" height="1400">
 <img src="https://ptuml.hackmd.io/svg/nLPDZzCm4BtxLuno8PLsAs1l4RjQ44Ai108j0ivkF5iP9NQmdQugn7zd9axpqQHLa1PnYkkycNdptapRMn-a2tLP29a7wo3vfWibJGBImqUhq4cw5HLXTAuhQG8atVKOz6dpOuoxnygwq83YSO9eOxKrxxMd5Fi6t9udwAyUOqa-y5ibWzn8Zv2yRK_Dwozx7x0KecC6bpSZcXaut6byZAnykkBUzKu677Sp_C0vOcAE_bcZ3_JaU2Y8Rv-XhHuVS3bJEjJEm0SAUXK9t0Y5n-7ZqiCa6IZjgqBkH-K76SxrxR70l2EUnkUTMYf0PsC6MmoWC4XT-DaylUFTwRGOlohhAVoY9QRDbYtkBr3Te_JMN43G9IalosgzNlyUTBr8i9RlC4myWzSv3o2yo8XpQNS8dotxMGI8gq1XkLRe8LYYqo2OhW0uEs0Cv4nfxEsKn02dfaoHLo7MWccITau0JWuQoHJgKRFSKxo5wslmTPwZ9_U2gt6rIC0quOxQvbIoel9J_ltwPb3OBSYeRreUS4DV3pwF4mzyvXfOq8u_a7MrmvcIyrpHEJ8cJTvH7AeZyuZwG1UgODHW55vcy5tIM38vqHIVJi8Z0se6d9q3Xd6QT3BPoPsHLULivJJxcLiJq32nfNFIVWloKXlL5ABiaDRTvl36hCHJ6SI7fignFyDjwZMyok2DF2_XHYvHa53p0buz__kTEfJiPL9r_07w_wlL24m4JRDPvzrc6BkjpOETi_n9JMyv_PkbF3Wojv7DLWfnIq_-W_87" alt=" Scenario 7: Moderator Actions" width="1400" height="1000">
 
+## [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
+
+### Use Case 1: Searching, Displaying, and Sorting Food Items
+```mermaid
+sequenceDiagram
+    actor Client
+    Client->>FoodCatalog: searchByName("Quinoa")
+    activate FoodCatalog
+    FoodCatalog->>Database: query("Quinoa")
+    activate Database
+    Database-->>FoodCatalog: listOfFoodEntries
+    deactivate Database
+    FoodCatalog-->>Client: return FoodEntry details
+    deactivate FoodCatalog
+    alt Sorting Action
+        Client->>Client: sort list by proteinContent
+    end
+```
+
+### Use Case 2: Proposing and Approving a New Food Item
+```mermaid
+sequenceDiagram
+    actor Client
+    %% Step 1: Search for "Teff" and get no results
+    Client->>FoodCatalog: searchByName("Teff")
+    activate FoodCatalog
+    FoodCatalog->>Database: query("Teff")
+    activate Database
+    Database-->>FoodCatalog: noResults
+    deactivate Database
+    FoodCatalog-->>Client: emptyResult
+    deactivate FoodCatalog
+
+    %% Step 2: Create new FoodEntry submission for "Teff"
+    Client->>FoodEntry: new FoodEntry("Teff", "Grain", servingSize, calories, protein, fat, carbs)
+    activate FoodEntry
+    FoodEntry->>FoodEntry: calculateNutritionScore()
+    deactivate FoodEntry
+
+    %% Step 3: Submit the new food item to the catalog
+    Client->>FoodCatalog: addFoodItem(newFoodEntry)
+    activate FoodCatalog
+    FoodCatalog->>Database: insert(newFoodEntry, status="Pending Review")
+    activate Database
+    Database-->>FoodCatalog: insertionSuccess
+    deactivate Database
+    FoodCatalog-->>Client: submissionReceived
+    deactivate FoodCatalog
+
+    %% Step 4: Moderator reviews and approves the submission
+    Moderator->>FoodCatalog: approveFoodSubmission(newFoodEntry)
+    activate FoodCatalog
+    FoodCatalog->>ModerationHistory: logApproval(newFoodEntry)
+    activate ModerationHistory
+    ModerationHistory-->>FoodCatalog: logCreated
+    deactivate ModerationHistory
+    FoodCatalog->>Database: updateStatus(newFoodEntry, "Approved")
+    activate Database
+    Database-->>FoodCatalog: updateSuccess
+    deactivate Database
+    FoodCatalog-->>Moderator: approvalConfirmed
+    deactivate FoodCatalog
+
+    %% Step 5: Notification to the client
+    alt Notification Success
+        FoodCatalog-->>Client: notify("Teff is now available")
+    else Error
+        FoodCatalog-->>Client: errorResponse("Approval Failed")
+    end
+```
+
+
 ## [Scenario 9: Budget-Conscious Grocery Shopping](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-Sam-Creates-a-Budget%E2%80%90Friendly-Meal-Plan)
 
 ```mermaid
