@@ -29,6 +29,6 @@
 
 ## **Outcome**  
 - Lisa has successfully **opened a second store** and assigned inventory without duplication.  
-- The platform now **lists unique market offerings** for each store.  
+- The platform now **contains unique market listings** for each store.  
 - Customers in the **East Side neighborhood** can purchase fresh groceries locally.  
 - Lisa’s grocery business **expands to serve a wider customer base**, increasing her reach and sales potential.
