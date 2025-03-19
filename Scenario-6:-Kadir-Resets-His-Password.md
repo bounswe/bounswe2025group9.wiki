@@ -13,7 +13,7 @@
 1. Kadir **opens the platform** after a long absence.  
 2. Kadir **attempts to log in** with his username but realizes he can't remember his password. *(Requirement 1.7.2)*  
 3. After a failed login attempt, Kadir **mutters a curse** under his breath and looks for password recovery options.  
-4. Kadir **selects the "Forgot Password" option** and follows the procedure to reset his password.  
+4. Kadir **selects the "Forgot Password" option** and follows the procedure to reset his password.  *(Requirement 1.7.5)*
 5. Kadir **creates a new secure password** and successfully resets his credentials. *(Requirement 1.7.4)*  
 6. Kadir **logs in** with his username and new password. *(Requirement 1.7.2)*  
 7. Kadir **navigates to his user profile** to review his previously saved content.  
