@@ -62,6 +62,6 @@
 | Detail use case diagram for the sub title 1.4 | Nuri BAŞAR | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.5 | Hasancan KELEŞ | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.6 | Onur KÜÇÜK | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
-| Detail use case diagram for the sub title 1.7 | Arda SAYGAN | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
+| Detail use case diagram for the sub title 1.7 | Arda SAYGAN | [#101](https://github.com/bounswe/bounswe2025group9/issues/101) | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Detail use case diagram for the sub title 1.8 | Berk GÖKTAŞ | - | 20/03/2025 | Taha, Nuri, Berk, Furkan |
 | Review & finalize all use case diagram sections | Taha, Nuri, Berk, Furkan | #88 | 20/03/2025 | - |
