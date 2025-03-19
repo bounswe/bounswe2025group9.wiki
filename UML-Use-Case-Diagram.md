@@ -12,6 +12,8 @@ By @berkaybilen
 ### [1.5 Meal Planner](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#15-meal-planner)
 [HackMd - 1.5 Meal Planner](https://hackmd.io/@01A00uBBQA6FCiP4yRLIlQ/Syi1bquhyl)
 
+<img width="460" alt="Screenshot 2025-03-19 at 22 06 44" src="https://github.com/user-attachments/assets/e5c7106e-04b4-4957-b6d9-5001c1268a0d" />
+
 
 ### [1.7 Account Management](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#17-account-management)
 [HackMd - 1.7 Account Management ](https://hackmd.io/@ArdaSaygan/Hk1Xyduhkx/edit)
