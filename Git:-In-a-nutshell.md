@@ -189,7 +189,7 @@ git stash branch <new branchname> #Creates a branch from a stash
 ### What Happens when you run 'git stash'?
 It takes all the changes in your working directory which can be checked by running 'git status' command and staging area (index) and saves them in a special stash “stack” inside .git/refs/stash. After stashing, your working directory and the staging area are reverted back to the state of the last commit, so it looks like you haven’t made any local changes.
 
-Resource Link: [https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning](Stashing and Cleaning)
+Resource Link: [Stashing and Cleaning](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning)
 
 ### 📌 Cleaning Your Working Directory (`git clean`)
 you may not want to stash some work or files in your working directory, but simply get rid of them; that’s what the 'git clean' command is for.
@@ -197,7 +197,7 @@ you may not want to stash some work or files in your working directory, but simp
 ### ‼️ Important Note
 The command designed to remove files from your working directory that are not tracked. This means that if you need them again, There is often no retrieving the content of those files.
 
-Resource Link for stashing and cleaning: [https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning](Stashing and Cleaning)
+Resource Link for stashing and cleaning: [Stashing and Cleaning](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning)
 
 ### 📌 Git Fetch vs Git Pull (When to use fetch over pull)
 
