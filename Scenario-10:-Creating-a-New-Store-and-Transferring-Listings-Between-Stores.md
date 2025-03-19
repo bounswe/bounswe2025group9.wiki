@@ -24,8 +24,9 @@
 4. Lisa **reviews her inventory**, thinking about what products should be available at each store.  *(Requirement 1.6.1.1.1)*
 5. She decides that the East Side store will focus more on fresh produce and dairy, while her original store will keep more of the dry goods and bulk pantry items.
 6. She selects fresh fruits, vegetables, and dairy products from her existing inventory and assigns them to the new store. As she does this, the system automatically removes these items from her original store’s listings to avoid duplicates. *(Requirement 1.6.1.1.2)* & *(Requirement 1.6.1.1.5)*  
-7. She then adjusts pricing and stock levels for the East Side store’s new listings and uploads fresh images to make them more appealing. *(Requirement 1.6.1.2.2)*  
-8. To celebrate, Lisa shares a post on the community forum, announcing the grand opening of her second store *(Requirement 1.4.2)* 
+7. She then adjusts pricing and stock levels for the East Side store’s new listings and uploads fresh images to make them more appealing. *(Requirement 1.6.1.2.2)*
+8. The marketplace updates to reflect the new store and its listings. *(Requirement 1.6.1.2.3)*
+9. To celebrate, Lisa shares a post on the community forum, announcing the grand opening of her second store *(Requirement 1.4.2)* 
 
 ## **Outcome**  
 - Lisa has successfully **opened a second store** and assigned inventory without duplication.  
