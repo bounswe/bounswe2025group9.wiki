@@ -13,6 +13,8 @@ Table of Contents
   * [1.5. Meal Planner](#15-meal-planner)
   * [1.6. Market](#16-market)
     * [1.6.1. Producer](#161-producer)
+      * [1.6.1.1. Inventory & Store Management](#1611-inventory-store--management)
+      * [1.6.1.2. Market Listing](#1612-market-listing)
     * [1.6.2. Consumer](#162-consumer)
       * [1.6.2.1. Grocery Search & Filtering](#1621-grocery-search--filtering)
       * [1.6.2.2. Grocery Interaction](#1622-grocery-interaction)
@@ -47,6 +49,7 @@ Table of Contents
 |0.1.12| 15/03/2025 | `Mete Damar`, `Taha Topaloğlu` | `Yusuf Anıl Yazıcı` | Updated glossary. | [0b15879](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/0b15879c7198de7924951292ffb6033681b29861)
 |0.1.13| 19/03/2025 | `Berk Göktaş` | `Yusuf Anıl Yazıcı` | Edited 1.6.1.1.1, 1.6.1.1.2, 1.4.1, 1.2.11, 1.2.9, and 1.1.2.1 according to the feedbacks given in Moodle. | [4a99e04](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/4a99e04a2351620082abfebb1fe28de4b24a33f3)
 |0.1.14| 19/03/2025 | `Yusuf Anıl Yazıcı` |  | Edited 1.3.6 and 1.5.3 according to the feedbacks given in Moodle. | [3664b4a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/3664b4a3474e20e153d71c1cc981e2cddc372295)
+|0.1.15| 19/03/2025 | `Onur Küçük` |  | Restructured 1.6.1 into two subsections 1.6.1.1 Inventory & Store Management and 1.6.1.2 Market Listing, revised requirement 1.6.1.1.2 and added 1.6.1.1.4, 1.6.1.1.5 and all requirements under 1.6.1.2 | []()
 
 ## Introduction
 
@@ -277,14 +280,37 @@ By offering these features, the platform contributes to making **healthy eating 
  </summary>
 
  <details>
-<summary id="1611-inventory-management">
-   1.6.1.1 Inventory Management  
+<summary id="1611-inventory-store-management">
+   1.6.1.1 Inventory & Store Management  
 
  </summary>
 
 - 1.6.1.1.1 Store owners shall be able to maintain an inventory of food items they own, including quantity.  
-- 1.6.1.1.2 Store owners shall be able to publish a list of food items with stock and price information, and optional images.  
-- 1.6.1.1.3 Each provider must have a registered location.  
+- 1.6.1.1.2 Store owners shall be able to assign and unassign a list of food items from their inventories to a specific store they own.  
+- 1.6.1.1.3 Each store owner must have a registered location.
+- 1.6.1.1.4 Store owners shall be able to create and manage multiple stores, by providing following fields:
+    - a) Store name
+    - b) Store location 
+    - c) Contact information (phone number, email)
+    - d) Store description (optional)
+- 1.6.1.1.5 Each store shall list only a subset of items from the user's inventory that's not listed in any other store of that store owner.
+
+</details>
+
+<details>
+<summary id="1612-market-listing">
+   1.6.1.2 Market Listing
+
+ </summary>
+
+- 1.6.1.2.1 Each market listing shall belong to exactly one store and reference an item from the store owner's inventory.
+- 1.6.1.2.2 Each market listing shall include the following information:
+    - a) Price 
+    - b) Stock 
+    - c) Description (optional)
+    - d) Image (optional)
+- 1.6.1.2.3 The Market shall display all available listings from all stores.
+
 </details>
 
 </details>
