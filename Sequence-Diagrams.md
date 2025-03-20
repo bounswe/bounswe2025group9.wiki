@@ -250,6 +250,105 @@ sequenceDiagram
     
     deactivate MealPlanner
 ```
+
+## [Scenario 10: Creating a New Store](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Creating-a-New-Store)
+
+```mermaid
+sequenceDiagram
+    actor Lisa
+    participant Store
+    participant MarketListing
+    participant Database
+    
+    Lisa->>Store: createStore("Lisa's Fresh Market - East Side", "150 Greenway Ave", "Bringing fresh...", "store_image.jpg")
+    activate Store
+    
+    Store->>Database: saveStoreData(storeData)
+    activate Database
+    Database-->>Store: status
+    deactivate Database
+    
+    alt Success (status == 200)
+        Store-->>Lisa: Success (Store Created)
+    else Error
+        Store-->>Lisa: Error (Failed to Create Store)
+    end
+    deactivate Store
+    
+    Lisa->>Store: getListings(storeID)
+    activate Store
+    Store->>Database: fetchListingsData(storeID)
+    activate Database
+    Database-->>Store: (status, listingsData)
+    deactivate Database
+    Store-->>Lisa: List~MarketListing~
+    deactivate Store
+    
+    loop For each selected product
+        Lisa->>MarketListing: updateStock(reducedQuantity)
+        activate MarketListing
+        MarketListing->>Database: updateStockInDatabase(listingID, reducedQuantity)
+        activate Database
+        Database-->>MarketListing: status
+        deactivate Database
+        MarketListing-->>Lisa: 
+        deactivate MarketListing
+        
+        Lisa->>Store: addListing(newListing)
+        activate Store
+        Store->>Database: saveListingData(newListing)
+        activate Database
+        Database-->>Store: status
+        deactivate Database
+        Store-->>Lisa: 
+        deactivate Store
+        
+        Lisa->>Store: removeListing(originalListingID)
+        activate Store
+        Store->>Database: deleteListingData(originalListingID)
+        activate Database
+        Database-->>Store: status
+        deactivate Database
+        
+        alt Success (status == 200)
+            Store-->>Lisa: Success (Item Transferred)
+        else Error
+            Store-->>Lisa: Error (Failed to Transfer Item)
+        end
+        deactivate Store
+    end
+    
+    Lisa->>MarketListing: updatePrice(newPrice)
+    activate MarketListing
+    MarketListing->>Database: updateListingData(listingID, updatedPrice)
+    activate Database
+    Database-->>MarketListing: status
+    deactivate Database
+    MarketListing-->>Lisa: 
+    deactivate MarketListing
+    
+    Lisa->>MarketListing: updateImage(newImageURL)
+    activate MarketListing
+    MarketListing->>Database: updateListingData(listingID, updatedImage)
+    activate Database
+    Database-->>MarketListing: status
+    deactivate Database
+    MarketListing-->>Lisa: 
+    deactivate MarketListing
+    
+    Lisa->>Database: createPost("Grand Opening Announcement")
+    activate Database
+    Database-->>Lisa: status
+    
+    alt Success (status == 200)
+        Database-->>Lisa: Success (Post Created)
+    else Error
+        Database-->>Lisa: Error (Failed to Create Post)
+    end
+    deactivate Database
+
+```
+
 ## [Scenario 11: Changing The User Profile](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-11:-Changing-The-User-Profile)
 ```mermaid
 sequenceDiagram
