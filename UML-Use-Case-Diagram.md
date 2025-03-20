@@ -14,6 +14,9 @@ By @berkaybilen
 
 <img width="460" alt="Screenshot 2025-03-19 at 22 06 44" src="https://github.com/user-attachments/assets/e5c7106e-04b4-4957-b6d9-5001c1268a0d" />
 
+### [1.6 Market](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#16-market)
+[HackMd - 1.6 Market](https://hackmd.io/@onurkck928/HkvOQa_2ye)
+![dLVRRjim37ttLmXvMBU7_C1G10rwMGkiwv1kUrTj9H7gIo0hxRfr_pw9b6tAak8s1Pf4v3cKH54yzbchkTBxginAiTPCDqp9pLQpGYgHQzdKsGbRvhfHRSRj5vlTcq_1xfvheMQCjmp6CEmGvqtTxYldxWPPbjc8lDwKWisMwtMZ2lvWVdzWruANUll2BhcMzOPTxn_OdDrozIWqkssAVI](https://github.com/user-attachments/assets/712ce91a-2730-45c7-8f90-cb0f951baed1)
 
 ### [1.7 Account Management](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#17-account-management)
 [HackMd - 1.7 Account Management ](https://hackmd.io/@ArdaSaygan/Hk1Xyduhkx/edit)
