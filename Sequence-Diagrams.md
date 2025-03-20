@@ -250,3 +250,109 @@ sequenceDiagram
     
     deactivate MealPlanner
 ```
+## [Scenario 11: Changing The User Profile](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-11:-Changing-The-User-Profile)
+```mermaid
+sequenceDiagram
+    actor Sarah
+    participant LoginPage
+    participant AuthorizationAPI
+    participant Database
+    participant ProfileManager
+
+    %% User logs in
+    Sarah->>LoginPage: login(username, password)
+    activate LoginPage
+
+    LoginPage->>AuthorizationAPI: authenticateUser(username, password)
+    activate AuthorizationAPI
+    AuthorizationAPI->>Database: verifyCredentials(username, password)
+    activate Database
+    Database-->>AuthorizationAPI: returnLoginStatus(success/failure)
+    deactivate Database
+    AuthorizationAPI-->>LoginPage: returnAuthStatus(success/failure)
+    deactivate AuthorizationAPI
+    
+    alt status == success
+        LoginPage-->>Sarah: loginSuccess()
+        Sarah->>ProfileManager: redirectToProfileSettings()
+    else status == failure
+        LoginPage-->>Sarah: loginErrorMessage()
+    end
+    deactivate LoginPage
+
+    %% User updates contact information
+    Sarah->>ProfileManager: updateContactInfo(sharedEmail, sharedPhone)
+    activate ProfileManager
+    ProfileManager->>Database: saveContactInfo(userId, sharedEmail, sharedPhone)
+    activate Database
+    Database-->>ProfileManager: returnUpdateStatus(success)
+    deactivate Database
+    ProfileManager-->>Sarah: confirmationMessage()
+    deactivate ProfileManager
+
+    %% User updates dietary preferences
+    Sarah->>ProfileManager: selectAllergen("Gluten")
+    activate ProfileManager
+    ProfileManager->>Database: addPredefinedAllergen(userId, "Gluten")
+    activate Database
+    Database-->>ProfileManager: returnAllergenUpdateStatus(success)
+    deactivate Database
+    ProfileManager-->>Sarah: confirmationMessage()
+    deactivate ProfileManager
+
+    Sarah->>ProfileManager: addCustomAllergen("Coconut Oil")
+    activate ProfileManager
+    ProfileManager->>Database: saveCustomAllergen(userId, "Coconut Oil")
+    activate Database
+    Database-->>ProfileManager: returnCustomAllergenStatus(success)
+    deactivate Database
+    ProfileManager-->>Sarah: confirmationMessage()
+    deactivate ProfileManager
+
+    %% User selects a recipe
+    Sarah->>ProfileManager: getPersonalRecipes(userId)
+    activate ProfileManager
+    ProfileManager->>Database: fetchPersonalRecipes(userId)
+    activate Database
+    Database-->>ProfileManager: returnRecipes(recipeList)
+    deactivate Database
+    ProfileManager-->>Sarah: displayPersonalRecipes()
+    deactivate ProfileManager
+
+    Sarah->>ProfileManager: getLikedRecipes(userId)
+    activate ProfileManager
+    ProfileManager->>Database: fetchLikedRecipes(userId)
+    activate Database
+    Database-->>ProfileManager: returnLikedRecipes(likedRecipeList)
+    deactivate Database
+    ProfileManager-->>Sarah: displayLikedRecipes()
+    deactivate ProfileManager
+
+    Sarah->>ProfileManager: selectRecipe(recipeId)
+    activate ProfileManager
+    ProfileManager->>Database: getRecipeDetails(recipeId)
+    activate Database
+    Database-->>ProfileManager: returnRecipeDetails(recipe)
+    deactivate Database
+    ProfileManager-->>Sarah: displayRecipeDetails()
+    deactivate ProfileManager
+
+    %% User updates the shopping list
+    Sarah->>ProfileManager: addRecipeToShoppingList(recipeId)
+    activate ProfileManager
+    ProfileManager->>Database: updateShoppingList(userId, recipeIngredients)
+    activate Database
+    Database-->>ProfileManager: returnShoppingListUpdateStatus(success)
+    deactivate Database
+    ProfileManager-->>Sarah: confirmationMessage()
+    deactivate ProfileManager
+
+    Sarah->>ProfileManager: getShoppingList(userId)
+    activate ProfileManager
+    ProfileManager->>Database: fetchShoppingList(userId)
+    activate Database
+    Database-->>ProfileManager: returnShoppingList(shoppingList)
+    deactivate Database
+    ProfileManager-->>Sarah: displayShoppingList()
+    deactivate ProfileManager
+```
