@@ -51,6 +51,59 @@ sequenceDiagram
     end
 ```
 
+## [Scenario 3: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
+
+```mermaid
+sequenceDiagram
+    actor Client as Mehmet
+    Client->>InventoryPage: request(view inventory)
+    activate InventoryPage
+    
+    InventoryPage->>InventorySystem: fetch inventory list
+    activate InventorySystem
+    InventorySystem-->>InventoryPage: current inventory list
+    deactivate InventorySystem
+    InventoryPage-->>Client: response(inventory list)
+    
+    Client->>InventoryPage: request(add new item with details)
+    activate InventoryPage
+    InventoryPage->>FoodDatabase: query nutritional info (if applicable)
+    activate FoodDatabase
+    FoodDatabase-->>InventoryPage: nutritional information
+    deactivate FoodDatabase
+    InventoryPage->>InventorySystem: add new item (name, price, quantity, tags, image)
+    activate InventorySystem
+    InventorySystem-->>InventoryPage: confirmation(new item added)
+    deactivate InventorySystem
+    
+    Client->>InventoryPage: request(update item (price & quantity))
+    activate InventoryPage
+    InventoryPage->>InventorySystem: update item details
+    activate InventorySystem
+    InventorySystem-->>InventoryPage: confirmation(item updated)
+    deactivate InventorySystem
+    
+    Client->>InventoryPage: request(remove item)
+    activate InventoryPage
+    InventoryPage->>InventorySystem: remove item
+    activate InventorySystem
+    InventorySystem-->>InventoryPage: confirmation(item removed)
+    deactivate InventorySystem
+    
+    InventoryPage->>PublicListing: update public store listing
+    activate PublicListing
+    PublicListing-->>InventoryPage: confirmation(listing updated)
+    deactivate PublicListing
+    
+    alt success
+        InventoryPage-->>Client: response(operations successful)
+    else error
+        InventoryPage-->>Client: errorResponse(error)
+        deactivate InventoryPage
+    end
+
+```
+
 
 ## [Scenario 5: Cem Creates a Vegan Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
 ```mermaid
