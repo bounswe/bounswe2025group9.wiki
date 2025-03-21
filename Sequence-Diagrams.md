@@ -24,6 +24,34 @@ sequenceDiagram
 
 ```
 
+## [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
+
+```mermaid
+sequenceDiagram
+    actor Client as Can
+    Client->>RecipeCreationPage: request(recipeData)
+    activate RecipeCreationPage
+    
+    RecipeCreationPage->>FoodDatabase: query(nutritionalInfo)
+    activate FoodDatabase
+    FoodDatabase-->>RecipeCreationPage: result(nutritionalInfo)
+    deactivate FoodDatabase
+    
+    RecipeCreationPage->>RecipeCreationPage: process(recipeData, nutritionalInfo)
+    RecipeCreationPage->>RecipeForum: post(recipe with cost breakdown, instructions, tags)
+    activate RecipeForum
+    RecipeForum-->>RecipeCreationPage: confirmation(posted)
+    deactivate RecipeForum
+    
+    alt success
+        RecipeCreationPage-->>Client: response(recipe posted confirmation)
+    else error
+        RecipeCreationPage-->>Client: errorResponse(error)
+        deactivate RecipeCreationPage
+    end
+```
+
+
 ## [Scenario 5: Cem Creates a Vegan Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
 ```mermaid
 sequenceDiagram
