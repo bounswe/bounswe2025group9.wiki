@@ -8,11 +8,13 @@
 By @berkaybilen
 [HackMd - 1.3 Recipe Management](https://hackmd.io/w32zXuFUQuCkoUDom_dnTg)
 <img src="https://ptuml.hackmd.io/svg/ZPN9Rjim48RlV8f1BcaFpWC4Xf4YSOC0IL14IE-iD949qA90ZjAwoxk7MxZ4iciV36du_RDnI5qPufgchMGINmX8WHRzXg0J6biIQc2CjwGqF1lKyR7P6S8jOuxWGoyHpfwm5IF20nzuZriSA49dy8U1_Vc_J_V244Jq1eaBQJu3D-3iyRq0xuPUOoUiiqnPMq5yqpXopLsQq12EcNCh1VWuaHOEunA-SpcX0VK2QzvkYYX9xEcWlkQodIGdX2-zvNhxr5NUcbPfz4g7pYhNXiJM2w-LeSIwbu3U23DAlYjIiPMfLz6X3XKr6_KpMOBcAv9DVhykp_l5a4kaXIJKiVMHyQPegQWVkvneCELKCv925rmkFz2DqbG5TOOgf2VAWCwGmxqlry6SjQZkt3QkbLDdD_K9fPy6in5ZY52C5YmMg_SXWajOBaMGhLO7IJT69w8-eHFOD2OVs0Ixx8uu3QtDNXoQz_j00YUWiPNhNuH3zvz6NboiqWXxD-XLCnKxifhUVJoFs16_CRjR751pANw7Cx-VPJ5WiFoxMAHvykxwIXxZpqfoXsOrHUALjAZbeFQWx4XCBtGtS9gCyhfC2_jdEYrzF7dXUgudScuXdSN2Nbml_nYxiZlalX_i3G00" alt="1.3 Recipe Management" width="2500" height="700">
-
+### [1.4 Forum & Nutrition Tips](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#14-forum--nutrition-tips)
+[HackMd - 1.4 Forum & Nutrition Tips](https://hackmd.io/@XRdQ2eHlRl2eMOIWGt7zNQ/ryuVHEypkx/edit)
+<img width="460" alt="Screenshot 2025-03-19 at 22 06 44" src="https://github.com/user-attachments/assets/78e076a0-85a4-4252-9c73-d8ff61b5c9df" />
 ### [1.5 Meal Planner](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#15-meal-planner)
 [HackMd - 1.5 Meal Planner](https://hackmd.io/@01A00uBBQA6FCiP4yRLIlQ/Syi1bquhyl)
 
-<img width="460" alt="Screenshot 2025-03-19 at 22 06 44" src="https://github.com/user-attachments/assets/e5c7106e-04b4-4957-b6d9-5001c1268a0d" />
+<img width="400" height="500" alt="Screenshot 2025-03-19 at 22 06 44" src="https://github.com/user-attachments/assets/e5c7106e-04b4-4957-b6d9-5001c1268a0d" />
 
 ### [1.6 Market](https://github.com/bounswe/bounswe2025group9/wiki/Requirements#16-market)
 [HackMd - 1.6 Market](https://hackmd.io/@onurkck928/HkvOQa_2ye)
