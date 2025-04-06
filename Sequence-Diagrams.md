@@ -104,7 +104,110 @@ sequenceDiagram
 
 ```
 
-
+## [Scenario 4: A User with Celiac Disease Shares a Gluten‐Free Recipe](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-A-User-with-Celiac-Disease-Shares-a-Gluten%E2%80%90Free-Recipe)
+```mermaid
+sequenceDiagram
+    actor Elif
+    participant FoodCatalog as FoodCatalog
+    participant FoodEntry as FoodEntry
+    participant Moderator as Moderator
+    participant Recipe as Recipe
+    participant RecipeList as RecipeList
+    participant Forum as Forum
+    participant Post as Post
+    participant MealPlan as MealPlan
+    
+    %% Search for the flour
+    Elif->>FoodCatalog: searchByName("New Gluten-Free Flour")
+    activate FoodCatalog
+    FoodCatalog-->>Elif: emptyList (Not Found)
+    deactivate FoodCatalog
+    
+    %% Propose new food item
+    Elif->>FoodCatalog: addFoodItem(newFlour)
+    activate FoodCatalog
+    
+    FoodCatalog->>FoodEntry: new FoodEntry("New Gluten-Free Flour", "Grain")
+    activate FoodEntry
+    FoodEntry->>FoodEntry: updateNutritionalInfo(calories, protein, fat, carbs)
+    FoodEntry->>FoodEntry: addDietaryOption("Celiac-friendly")
+    FoodEntry->>FoodEntry: calculateNutritionScore()
+    FoodEntry-->>FoodCatalog: newFoodEntry
+    deactivate FoodEntry
+    
+    FoodCatalog->>Moderator: reviewFoodItem(newFoodEntry)
+    activate Moderator
+    Moderator-->>FoodCatalog: approved
+    deactivate Moderator
+    
+    FoodCatalog-->>Elif: confirmation
+    deactivate FoodCatalog
+    
+    %% Create recipe
+    Elif->>Recipe: new Recipe(name: "Gluten-Free Flatbread")
+    activate Recipe
+    Recipe-->>Elif: newRecipe
+    deactivate Recipe
+    
+    %% Add ingredients to recipe
+    Elif->>Recipe: addIngredient(newFlour, amount)
+    activate Recipe
+    Recipe->>FoodCatalog: getFoodItemById(flourId)
+    activate FoodCatalog
+    FoodCatalog-->>Recipe: flourEntry
+    deactivate FoodCatalog
+    Recipe-->>Elif: ingredientAdded
+    deactivate Recipe
+    
+    %% Add more ingredients (abbreviated)
+    Elif->>Recipe: addIngredient(otherIngredients...)
+    
+    %% Add preparation steps
+    Elif->>Recipe: instructions = ["Mix dry ingredients", "Add water", "Knead dough", "Roll out", "Cook in pan"]
+    
+    %% Calculate nutrition and cost
+    Elif->>Recipe: calculateTotalProteinContent()
+    activate Recipe
+    Recipe-->>Elif: proteinContent
+    deactivate Recipe
+    
+    Elif->>Recipe: calculateCost()
+    activate Recipe
+    Recipe->>Market: getListingsByFoodEntryId(flourId)
+    activate Market
+    Market-->>Recipe: listings
+    deactivate Market
+    Recipe-->>Elif: recipeCost
+    deactivate Recipe
+    
+    %% Post recipe to forum
+    Elif->>Forum: addPost(newRecipePost)
+    activate Forum
+    Forum->>Post: new Post(content: recipe, tags: ["Recipe", "Gluten-Free"])
+    activate Post
+    Post-->>Forum: newPost
+    deactivate Post
+    Forum-->>Elif: postConfirmation
+    deactivate Forum
+    
+    %% Add to meal plan
+    Elif->>MealPlan: generatePlan()
+    activate MealPlan
+    MealPlan-->>Elif: emptyPlan
+    deactivate MealPlan
+    
+    Elif->>MealPlan: addMeal(recipe, days)
+    activate MealPlan
+    MealPlan->>MealPlan: calculateNutritionalSummary()
+    MealPlan-->>Elif: updatedPlan
+    deactivate MealPlan
+    
+    %% Save meal plan
+    Elif->>MealPlan: saveToCollection()
+    activate MealPlan
+    MealPlan-->>Elif: savedConfirmation
+    deactivate MealPlan
+```
 ## [Scenario 5: Cem Creates a Vegan Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
 ```mermaid
 sequenceDiagram
