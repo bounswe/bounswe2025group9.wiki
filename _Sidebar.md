@@ -30,6 +30,7 @@
 - [Git: In a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell)
 - [Example GitHub Repositories](https://github.com/bounswe/bounswe2025group9/wiki/Example-GitHub-Repositories)
 - [System Modeling & UML](https://github.com/bounswe/bounswe2025group9/wiki/System-Modeling-with-Unified-Modeling-Language-(UML))
+- [Frontend Tutorial](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Tutorial)
 
 ## 👤 Team Members
 - [Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
