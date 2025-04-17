@@ -2,7 +2,6 @@
 - [Project](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
 - [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
-- ~~[Requirements (Draft)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-(Draft))~~
 
 - **Use Cases**:
   - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
