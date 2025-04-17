@@ -1,74 +1,93 @@
+# 🗒️ **Meeting Notes - 10** 
+ 
+---
 
-we plan to complete design tasks later, 
-we want to go further in implementation
+📅 Date: 2025-04-17  
 
-talking about project planning
-there are lots of issues and they are hard to track
-let's use roadmap more
+📍 Location: Lounge and Slack
 
-don't forget to add your issues to a project and milestone, this is crucial for tracking
+⏰ Time: 18:00 - 19:00
 
-we schedule our issues on a roadmap
+⏳ Duration: 60 mins
 
-should we open a new project? instead we can filter issues with backend/ frontend 
-task: how to arrange the duration of iteration in roadmap. Right now it's two weeks by default. We want it to make one week. 
+---
 
-which features to involve in the milestones
-we should choose a subset and sort them according to priority
-every member is expected to implement an endpoint and use external api
-
-- account management is essential (standalone task)
-  should be in every app
-- food catalog (two people task)
-  external api ->
-	- nutrition database, 
-	- find spot image of food
-	nutrition score calculation 
-- forum
-  a screen to display all posts
-  search bar
-
-the following people will be leasers and trackers of the these tasks
-these leaders will be responsible for creating the tasks and distributing it to others in their team
-
-mobile -> onur kucuk, yusuf akin, mete
-food catalog -> berkay, 
-forum -> arda
-dockerization -> nuri
-deployment -> furkan
-
-frontend -> anil, arda, hasancan, berk
-backend -> taha, furkan, berkay, nuri
-
-back/front teams will distribute account management/ food catalog/ forum tasks in their team
-some 
-
-| task               | front | back         |
-| ------------------ | ----- | ------------ |
-| account management |       | fatih furkan |
-| food catalog       |       | berkay       |
-| forum              | arda  | taha         |
-| dockerization      |       | nuri         |
-| deployment         |       | furkan       |
-
-
-account management -> fatih furkan bilsel
-
-yusuf will be like a joker card that tracks the whole project
-
-we can use digital ocean for deployment
-
-create tasks and put them onto backlog. 
-If you see unassigned issues in the backlog, take the initiative to take that issue.
-
-
-communication channels between teams
-should we use github discussion or slack?
-slack is easier to use but discussion is easier to track
-
-change the meetings schedule, 
-for this week, we will continue the main meetings
-there will be also team meetings between main meetings
-
-notes: there will be no presentation in the soft milestone
-
+## 👥 **Participants**  
+| Member              | Participated |
+| ------------------- | ------------ |
+| Yusuf AKIN          |     ✅      |
+| Nuri BAŞAR          |     ✅      |
+| Berkay BİLEN        |     ✅     |
+| Fatih Furkan BİLSEL |     ✅      |
+| Mete DAMAR          |     ✅      |
+| Berk GÖKTAŞ         |     ✅      |
+| Hasancan KELEŞ      |     ✅      |
+| Onur KÜÇÜK          |     ✅      |
+| Arda SAYGAN         |     ✅      |
+| Taha TOPALOĞLU      |     ✅      |
+| Yusuf Anıl YAZICI   |     ✅      |
+---
+## 📋 **Agenda**  
+- [x]  **Project planning and implementation approach**
+- [x]  **Issue tracking and roadmap usage**
+- [x]  **Team structure and task distribution**
+- [x]  **Feature prioritization and milestone planning**
+---
+## 🗣️ **Discussion Summary**  
+* **Project Implementation Focus:** The team has decided to focus more on implementation rather than design tasks at this stage.
+* **Issue Tracking Improvements:** 
+  - Currently facing difficulties tracking the numerous issues
+  - Agreement to utilize the roadmap feature more effectively
+  - All team members must add their issues to appropriate projects and milestones for better tracking
+* **Project Organization:**
+  - Discussion on whether to open a new project or filter existing issues by backend/frontend
+  - Need to adjust iteration duration in roadmap from two weeks to one week
+* **Feature Prioritization:**
+  - Team will select a subset of features and prioritize them
+  - Every member is expected to implement an endpoint and use external APIs
+* **Core Features:**
+  - Account management (essential standalone task for every app)
+  - Food catalog (two-person task)
+    - Will utilize external APIs for nutrition database and food images
+    - Will include nutrition score calculation
+  - Forum functionality
+    - Including screen to display all posts
+    - Search bar implementation
+* **Team Structure:**
+  - Mobile team: Onur Küçük, Yusuf Akın, Mete
+  - Food catalog lead: Berkay
+  - Forum lead: Arda
+  - Dockerization lead: Nuri
+  - Deployment lead: Furkan
+  - Frontend team: Anıl, Arda, Hasancan, Berk
+  - Backend team: Taha, Furkan, Berkay, Nuri
+  - Specific task assignments:
+    - Account management: Fatih Furkan Bilsel
+    - Food catalog: Berkay
+    - Forum: Arda (frontend), Taha (backend)
+    - Dockerization: Nuri
+    - Deployment: Furkan
+  - Yusuf will serve as an overall project tracker
+* **Development Environment:**
+  - Team will use Digital Ocean for deployment
+* **Team Coordination:**
+  - Discussion on using GitHub Discussions vs. Slack for team communication
+  - Slack considered easier to use, but GitHub Discussions better for tracking
+  - Main team meetings will continue this week
+  - Additional team-specific meetings will be held between main meetings
+* **Project Management:**
+  - Team members should create tasks and add them to the backlog
+  - Everyone encouraged to take initiative on unassigned issues in the backlog
+* **Milestones:**
+  - No presentation will be required for the soft milestone
+---
+## 📝 **Action Steps**  
+| Action | Assignee | Linked Issues | Deadline | Reviewers |
+| ------ | -------- | ------------- | -------- | --------- |
+| Adjust roadmap iteration duration to one week | Not specified | N/A | Not specified | N/A |
+| Create and distribute account management tasks | Fatih Furkan | N/A | Not specified | N/A |
+| Create and distribute food catalog tasks | Berkay | N/A | Not specified | N/A |
+| Create and distribute forum tasks | Arda, Taha | N/A | Not specified | N/A |
+| Setup Digital Ocean for deployment | Furkan | N/A | Not specified | N/A |
+| Implement dockerization | Nuri | N/A | Not specified | N/A |
+| Create backlog tasks for all features | All team members | N/A | Not specified | N/A |
