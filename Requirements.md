@@ -51,6 +51,7 @@ Table of Contents
 |0.1.14| 19/03/2025 | `Yusuf Anıl Yazıcı` |  | Edited 1.3.6 and 1.5.3 according to the feedbacks given in Moodle. | [3664b4a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/3664b4a3474e20e153d71c1cc981e2cddc372295)
 |0.1.15| 19/03/2025 | `Onur Küçük` |  | Restructured 1.6.1 into two subsections 1.6.1.1 Inventory & Store Management and 1.6.1.2 Market Listing, revised requirement 1.6.1.1.2 and added 1.6.1.1.4, 1.6.1.1.5 and all requirements under 1.6.1.2 | [1927918](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1927918c5dfe74742ae753f87eb05ac72b97bffb)
 |0.1.16| 19/03/2025 | `Arda Saygan` | `Onur Küçük` | Modified 1.7.5 and 1.7.6, add mail address information while signing up and described account saving procedure. | [5bffc3](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/5bffc3f5571e15dc6d1d392dc76390722d21db7b)
+|0.1.17| 17/04/2025 | `Berkay Bilen` | `Arda Saygan` | Modified 1.3.5 according to Moodle feedback  | [d255409](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d255409179daff172374dac6fc00fe473c5eb204)
 
 ## Introduction
 
