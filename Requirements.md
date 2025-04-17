@@ -202,7 +202,9 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.3.2 Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
 - 1.3.3 Recipes shall include a way to list and detail preparation steps.
 - 1.3.4 System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
-- 1.3.5 The system shall calculate estimated recipe cost using grocery prices, averaging the three lowest available prices for each ingredient.
+- 1.3.5 The system shall provide an estimated recipe cost by estimating prices of each ingredient based on the following strategy :
+  - a) If there are 3 or more listings for an ingredient within the selected location scope (e.g., neighborhood), the system shall average the three lowest prices within that scope.
+  - b) If there are fewer than 3 listings, the system shall expand the scope to a broader area (e.g., city) to complete the calculation.
 - 1.3.6 Users shall be able to filter recipes by costs (calculated as the sum of ingredient costs, where each ingredient cost is the average of its 3 nearest Market Listings):
     - a) Lowest to highest cost
     - b) Highest to lowest cost
