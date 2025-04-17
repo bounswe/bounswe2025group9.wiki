@@ -54,8 +54,8 @@
 |-----------------------------------------------|----------------------------------|---------------|-------------|-----------|
 | Create a GitHub milestone for April 25         | Arda Saygan                      | [#113](https://github.com/bounswe/bounswe2025group9/issues/113)             | 2025-04-15  | Yusuf, Anıl         |
 | Prepare and distribute design tasks            | Arda Saygan                      | -             | 2025-04-15  | -         |
-| Create backend tutorial & documentation        | Yusuf Akın & Berkay Bilen        | -             | 2025-04-15  | -         |
-| Create frontend tutorial & documentation       | Yusuf Anıl Yazıcı                | -             | 2025-04-15  | -         |
+| Create backend tutorial & documentation        | Yusuf Akın & Berkay Bilen        | [#111](https://github.com/bounswe/bounswe2025group9/issues/111)             | 2025-04-15  |    -      |
+| Create frontend tutorial & documentation       | Yusuf Anıl Yazıcı                | [#110](https://github.com/bounswe/bounswe2025group9/issues/110)            | 2025-04-15  | -         |
 | Individual research on web development | Everyone                    | -             | 2025-04-15  | -         |
 
 
