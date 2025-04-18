@@ -100,7 +100,7 @@ Tailwind CSS is a **utility-first CSS framework** that lets you build custom des
    - **Variant:** TypeScript
 
 3. Install Tailwind CSS
-   Follow the official Tailwind + Vite Installation Guide
+   Follow the [official Tailwind + Vite Installation Guide](https://tailwindcss.com/docs/installation/using-vite)
 
 ## 💡 Example Project
 
