@@ -33,3 +33,9 @@
 - The platform now **contains unique market listings** for each store.  
 - Customers in the **East Side neighborhood** can purchase fresh groceries locally.  
 - Lisa’s grocery business **expands to serve a wider customer base**, increasing her reach and sales potential.
+
+## **Mockups**
+![use-case-10-create-new-store](https://github.com/user-attachments/assets/0dc16f03-b887-4368-ad89-d9d3ce54adca)
+
+![use-case-10-transfer-inventory](https://github.com/user-attachments/assets/062f5c4e-e439-4495-a130-01392e0cb784)
+
