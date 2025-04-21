@@ -23,7 +23,7 @@
 | **1** | Finish bootstrap & merge to `main` | —                                      | —                                       | —                                       |
 | **2** | `Home.tsx` – hero + CTA buttons    | `/login` page with `AuthForm` (static) | `/foods` route – hard‑coded grid        | `/forum` route – hard‑coded list        |
 | **3** | `apiClient.ts` + MSW handlers      | Wire login + signup POST               | Replace grid data with `GET /api/foods` | Replace list data with `GET /api/posts` |
-| **4** | First Jest test + testing doc      | Add form validation (zod)              | Add click → `FoodModal`                 | Add `LikeButton` (local state)          |
+| **4** | First Jest test + testing doc      | Add form validation (zod)              | Add click → `FoodModal`                 | Add `LikeButton` (using `/api/like`)    |
 | **5** | Review & merge PRs; unify styles   | Jest test: invalid email shows error   | Jest test: modal opens                  | Jest test: like increments              |
 | **6** | Dark‑mode toggle, polish           | Bug‑fix                                | Bug‑fix                                 | Bug‑fix                                 |
 | **7** | `npm run build` ✔, Lighthouse > 90 | —                                      | —                                       | —                                       |
@@ -62,10 +62,13 @@ src/
 ## 4 · Mock API Endpoints (MSW)
 
 ```txt
-GET  /api/foods   →  [ { id, name, calories } ]
-GET  /api/posts   →  [ { id, title, likes } ]
-POST /api/login   ←  { email, password }
-POST /api/signup  ←  { email, password, username }
+GET  /api/foods                 →  [ { id, name, category, nutrition, likes, ... } ]
+GET  /api/posts                 →  [ { id, title, content, author, likes, ... } ]
+POST /api/login                 ←  { email, password }
+POST /api/signup                ←  { email, password, username }
+POST /api/foods/propose         ←  { name, category, nutrition, dietaryTags, ... }
+POST /api/like                  ←  { itemId, itemType }
+GET  /api/likes/:type/:id       →  { itemId, itemType, likes }
 ```
 
 Handlers live in **`src/mocks/handlers.ts`**.
@@ -85,7 +88,7 @@ Run with `npm test`.
 
 ## 6 · Stretch (optional)
 
-- Propose Food page (`/foods/new`)
+- [x] Propose Food page (`/foods/new`)
 - CommentList on Post detail (`/forum/:id`)
 - [x] Dark‑mode persisted in `localStorage`
 
