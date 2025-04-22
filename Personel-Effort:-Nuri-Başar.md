@@ -39,3 +39,33 @@
 | Created Scenario | 40 min|
 | Meeting on Thursday|  60 min |
 | Deriving use cases and their diagrams | 60 min|
+
+### Week 6: Mar 17 - Mar 23
+
+| Task | Time Taken |
+| - | - |
+| Preparing for the Midterm Exam ||
+| Meeting on Tuesday | 60 min |
+| Deriving sequence diagram from scenario 4 | 60 min|
+
+### Week 8: Apr 7 - Apr 13
+
+| Task | Time Taken |
+| - | - |
+| Meeting on Thursday | 60 min |
+
+### Week 8: Apr 14 - Apr 20
+
+| Task | Time Taken |
+| - | - |
+| Meeting on Thursday | 60 min |
+| Learning django usage | 40 min |
+| Implementing Login feature | 80 min |
+
+### Week 8: Apr 14 - Apr 20
+
+| Task | Time Taken |
+| - | - |
+| Correcting mistakes in sequence diagram | 60 min |
+| Meeting on Tuesday| min |
+
