@@ -1,4 +1,6 @@
 ## 📽️ Project
+<img width="250" alt="nutrihublogo" src="https://github.com/user-attachments/assets/f44d84fe-ac8d-44e2-b643-bbebab4e09ef" />
+
 - [Project](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
 - [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
