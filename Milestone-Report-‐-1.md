@@ -105,11 +105,66 @@ Follow these steps to view and run the frontend locally:
 ## 5. Mobile
 
 ### 5.1 Mobile Architecture
-*(Explain how to run and view the frontend project locally. Include necessary setup steps.)*
 
+The mobile application for the Nutrihub is a native iOS and Android app built with React Native, Expo and TypeScript. It provides users with a dedicated mobile experience for accessing the platform's features, complementing the web frontend. This initial implementation concentrates on establishing the core UI, mirroring the web design where practical. Full API integration and testing are planned for the next milestone.
+
+
+* **Framework:** React Native / Expo SDK 
+* **Language:** TypeScript
+* **Navigation:** React Navigation (using Native Stack and Bottom Tabs)
+* **State Management:** React Context API (currently for Authentication and Theming)
+* **API Client:** Axios (planned for API interactions, not integrated yet)
+* **Testing:** Jest + React Native Testing Library (Planned for testing, not integrated yet.)
+
+The project structure within `src/` is modular, promoting separation of concerns:
+
+    * `src/screens/`: Main application screens (Login, Home, Forum, Food).
+    * `src/components/`: Reusable UI components, organized into `common/`, `food/`, `forum/`, `home/`.
+    * `src/navigation/`: Navigators (`AppNavigator`, `MainTabNavigator`) and type definitions (`types.ts`).
+    * `src/context/`: Global state management (AuthContext, ThemeContext).
+    * `src/constants/`: Theme definitions (`theme.ts`).
+    * `src/services/`: (Placeholder for API client).
 
 ### 5.2 Viewing Instructions
-*(Explain how to run and view the mobile app locally. Include necessary setup steps.)*
 
+Follow these steps to view and run the mobile application locally using the Expo Go app:
+
+1.  **Prerequisites:**
+    * Install Node.js (LTS version recommended). Download from [https://nodejs.org/](https://nodejs.org/). `npm` is included.
+    * Install the **Expo Go** app on your physical iOS or Android device from the App Store or Google Play Store.
+    * Ensure your mobile device and computer are connected to the **same Wi-Fi network**.
+
+2.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/bounswe/bounswe2025group9.git
+    ```
+
+3.  **Navigate to the Mobile Project Directory:**
+    ```bash
+    cd mobile/nutrihub
+    ```
+
+4.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+5.  **Run the development server:**
+    ```bash
+    npx expo start
+    ```
+    This command starts the Metro Bundler development server and displays a QR code in the terminal.
+
+6.  **Open the App:**
+    * Open the **Expo Go** app on your mobile device.
+    * Scan the QR code shown in your computer's terminal using the Expo Go app.
+    * The app bundle will be downloaded from the development server to Expo Go, and the Nutrihub app should launch.
+
+
+7.  **Important Notes:**
+    * The app connects to the Metro development server running on the local computer via Wi-Fi.
+    * Authentication state for the login screen and Theme preference are persisted using AsyncStorage.
+    * Currently, screens displaying lists (Food, Forum) use **hardcoded data** as API integration is pending.
+    * Testing setup (Jest, React Native Testing Library) and API integration is planned for future implementation.
 
 
