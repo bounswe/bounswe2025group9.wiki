@@ -109,7 +109,7 @@ The backend of the Affordable and Healthy Hub project is built using **Django** 
 #### Technology Stack:
 - **Framework:** Django 5.2
 - **API Framework:** Django REST Framework 3.16
-- **Database:** SQLite (Development) / MySQL (Production)
+- **Database:**  MySQL
 - **Authentication:** JWT (JSON Web Tokens) using djangorestframework-simplejwt
 - **Testing:** Django's built-in testing framework
 
