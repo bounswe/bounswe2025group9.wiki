@@ -163,4 +163,25 @@ Follow these steps to view and run the mobile application locally using the Expo
     * Currently, screens displaying lists (Food, Forum) use **hardcoded data** as API integration is pending.
     * Testing setup (Jest, React Native Testing Library) and API integration is planned for future implementation.
 
+## 6. Deployment
 
+### 6.1 Dockerization
+
+We have dockerized our app and shared its image on Docker Hub, which can found [here](https://hub.docker.com/r/ardasaygan77/frontned). For this milestone, we aimed to only dockerize the frontend. We will gradually dockerize all app using multi-stage builds. 
+
+To pull the image
+```bash
+docker pull ardasaygan77/frontned
+```
+
+to run it in a container
+```bash
+docker run -p 5173:5173 frontend
+```
+
+After this, our app can be found at  `http://localhost:5173`
+
+
+#### 6.2 Deployment
+
+We will deploy our app via Digital Ocean. We have applied for a $200 credit via Github Student Developer Kit and we are waiting for approval. 
