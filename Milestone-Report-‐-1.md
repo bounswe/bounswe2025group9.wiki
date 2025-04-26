@@ -103,7 +103,78 @@ Follow these steps to view and run the frontend locally:
 ## 4. Backend
 
 ### 4.1 Backend Architecture
-*(Describe the backend structure: server, database, APIs, authentication methods, etc.)*
+
+The backend of the Affordable and Healthy Hub project is built using **Django** and **Django REST Framework**, providing a robust and scalable foundation for our API services. The architecture follows Django's best practices with a clear separation of concerns and modular design.
+
+#### Technology Stack:
+- **Framework:** Django 5.2
+- **API Framework:** Django REST Framework 3.16
+- **Database:** SQLite (Development) / MySQL (Production)
+- **Authentication:** JWT (JSON Web Tokens) using djangorestframework-simplejwt
+- **Testing:** Django's built-in testing framework
+
+#### Key Architectural Components:
+- **API Layer:** RESTful endpoints for food database, forum, and user management
+- **Authentication System:** JWT-based authentication for secure user sessions
+- **Database Models:** Structured data models for users, foods, and forum posts
+- **Development Environment:** Docker-based database setup for consistent development
+
+
+### 4.2 Development Setup
+
+Follow these steps to set up and run the backend locally:
+
+1. **Create and activate virtual environment**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements-dev.txt
+   ```
+
+3. **Set up environment variables**
+   ```bash
+   source setup.sh
+   ```
+
+4. **Start the database**
+   ```bash
+   docker-compose up -d
+   ```
+
+5. **Run migrations**
+   ```bash
+   python manage.py migrate
+   ```
+
+6. **Start the development server**
+   ```bash
+   ./manage.py runserver 9000
+   ```
+
+### 4.3 Testing
+
+The backend includes comprehensive testing using Django's testing framework:
+
+```bash
+# Run all tests
+./manage.py test
+
+# Run specific API tests
+python ./backend/manage.py test api
+```
+
+
+### 4.4 API Documentation
+
+The API endpoints are documented in the Postman collection (`352.postman_collection.json`), which can be imported into Postman for testing and reference. The collection includes endpoints for:
+- User authentication
+- Account management
+And will cover more endpoints in the future milestones.
+
 
 ---
 
