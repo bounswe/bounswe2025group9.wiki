@@ -1,32 +1,28 @@
 # 📍 Milestone Report - 1
 
 ## Introduction
-*(Insert an instructions text here.)*
+(to be written)
 
 
 ## 1. Requirements
 
-### 1.1 Requirements Specification
-*(Insert a detailed list of functional and non-functional requirements here.)*
+### 1.1 [Software Requirements Specification](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
-### 1.2 Elicitation Questions
-*(Insert the questions asked during requirement elicitation and answers received.)*
+### 1.2 [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 
-### 1.3 Scenarios
-*(Insert the user scenarios describing how the system will be used.)*
+
+### 1.3 [Scenarios](https://github.com/bounswe/bounswe2025group9/wiki/Scenarios)
 
 ---
 
 ## 2. Design
 
-### 2.1 Use Case Diagrams
-*(Insert use case diagrams showing the system's functionalities.)*
+### 2.1 [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
 
-### 2.2 Class Diagrams
-*(Insert class diagrams representing system structure.)*
+### 2.2 [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
 
-### 2.3 Sequence Diagrams
-*(Insert sequence diagrams illustrating the workflow of major use cases.)*
+### 2.3 [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams-(Use-Cases))
+
 
 ---
 
