@@ -1,7 +1,16 @@
 # 📍 Milestone Report - 1
 
 ## Introduction
-(to be written)
+
+### Milestone Goals
+In this milestone, our main goals were to clearly define the project's requirements, create the design diagrams, and set up our development environment. We selected a few important features to implement first, which helped our team become familiar with the tools and methods we'll be using.
+
+The features we focused on for this milestone include:
+- Food Database (Requirement 1.1)
+- Forum & Nutrition Tips (Requirement 1.4)
+- Account Management (Requirement 1.7)
+
+You can find more details about the requirements selected to be implemented [here](https://github.com/bounswe/bounswe2025group9/milestone/1).
 
 
 ## 1. Requirements
