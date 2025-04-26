@@ -43,3 +43,39 @@
 | Created the Initial Draft of Food Related Class Diagrams| 60 min|
 
 
+### Week 6: Mar 17 - Mar 23
+| Task | Time Taken |
+| - | - |
+| Created a sequence diagram for the [scenario - 6](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password) | 60 min |
+| [meeting - 8](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-8) | 70 min |
+| Detailed use case diagram for the sub title 1.2 | 60 min |
+
+### Week 7: Mar 24 - Mar 30
+| Task | 
+| - | 
+| Academic Boycott |
+
+
+### Week 8: Mar 31 - Apr 6
+| Task | 
+| - | 
+| Holiday |
+
+### Week 9: Apr 7 - Apr 13
+| Task | Time Taken |
+| - | - |
+| [meeting - 9](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-9) | 70 min |
+| Created a [frontend tutorial documentation and an example repo](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Tutorial) | 120 min|
+
+### Week 10: Apr 14 - Apr 20
+| Task | Time Taken |
+| - | - |
+|[meeting - 10](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-10)|60 min|
+|Initialized the frontend structure| 120 min|
+
+### Week 11: Apr 21 - Apr 27
+| Task | Time Taken |
+| - | - |
+|[frontend meeting - 1](https://github.com/bounswe/bounswe2025group9/wiki/Front%E2%80%90End-Meeting-Notes-%E2%80%90-1)|75 min |
+|Distributed frontend tasks| 30 min|
+|Documented frontend section for the first milestone report|30 min|
