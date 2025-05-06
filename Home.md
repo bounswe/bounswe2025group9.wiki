@@ -35,8 +35,9 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Meeting Notes - 9](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-9)
 - [Meeting Notes - 10](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-10)
 - [Meeting Notes - 11](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-11)
+- [Meeting Notes - 12](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-12)
 
-### 🪨 Milstone Reports:
+### 🪨 Milestone Reports:
 
 - [Milestone Report 1](https://github.com/bounswe/bounswe2025group9/wiki/Milestone-Report-%E2%80%90-1)
 
