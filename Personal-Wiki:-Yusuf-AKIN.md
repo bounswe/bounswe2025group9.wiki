@@ -29,8 +29,11 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 |Week 9: Apr 7 - Apr 13|[meeting - 9](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-9) | 70 min |
 |Week 10: Apr 14 - Apr 20| [Bootstraped the backend development setup](https://github.com/bounswe/bounswe2025group9/pull/112)| 120 min|
 ||[meeting - 10](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-10)|60 min|
-|| Code review [\#118](https://github.com/bounswe/bounswe2025group9/pull/118), [\#121](https://github.com/bounswe/bounswe2025group9/pull/121), [\#123](https://github.com/bounswe/bounswe2025group9/pull/123)| 60 min|
-|Week 11: Apr 21 - Apr 27|-|
+|| Code review [\#118](https://github.com/bounswe/bounswe2025group9/pull/118), [\#121](https://github.com/bounswe/bounswe2025group9/pull/121), [\#123](https://github.com/bounswe/bounswe2025group9/pull/123),[\#124](https://github.com/bounswe/bounswe2025group9/pull/124)| 180 min|
+|Week 11: Apr 21 - Apr 27|Code review [#138](https://github.com/bounswe/bounswe2025group9/pull/138), [#149](https://github.com/bounswe/bounswe2025group9/pull/149)| 30 min|
+| |Meetings | 90 min |
+
+
 
 ## 📬 Contact
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)](https://github.com/orbitstabilizer)  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yusuf-akin-946641224/) 
