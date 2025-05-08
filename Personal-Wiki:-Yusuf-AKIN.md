@@ -32,7 +32,9 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 || Code review [\#118](https://github.com/bounswe/bounswe2025group9/pull/118), [\#121](https://github.com/bounswe/bounswe2025group9/pull/121), [\#123](https://github.com/bounswe/bounswe2025group9/pull/123),[\#124](https://github.com/bounswe/bounswe2025group9/pull/124)| 180 min|
 |Week 11: Apr 21 - Apr 27|Code review [#138](https://github.com/bounswe/bounswe2025group9/pull/138), [#149](https://github.com/bounswe/bounswe2025group9/pull/149)| 30 min|
 | |[Meeting - 11](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-11)| 90 min |
-
+|Week 12: Apr 28 - May 4| Spring Break | - |
+|Week 13: May 5 - May 11| [Bootstrap forum app](https://github.com/bounswe/bounswe2025group9/pull/204) | 120 min |
+| |[Meeting - 12](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-12)| 90 min |
 
 
 ## 📬 Contact
