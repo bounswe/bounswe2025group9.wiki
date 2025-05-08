@@ -22,6 +22,7 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 | Week 4: Mar 3 - Mar 9| Restructured the requirements by [grouping relevant functional groups [beb6a2e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/beb6a2ebda50484ac970411cc0b7fb5627d25d8d) | 180  min | 
 | |Meetings | 90 min |
 | Week 5: Mar 10 - Mar 16|[Meeting - 7](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-7) |  60 min |
+| | Revised all class diagrams | 120 min | 
 |Week 6: Mar 17 - Mar 23| Created a sequence diagram for the [scenario - 8](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item) | 60 min |
 || [meeting - 8](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-8) | 70 min |
 |Week 7: Mar 24 - Mar 30| Academic Boycott | - |
