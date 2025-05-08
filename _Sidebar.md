@@ -33,6 +33,7 @@
 - [Frontend Tutorial](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Tutorial)
 - [Frontend Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Roadmap)
 - [Frontend Styling Guide](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Styling-Guide)
+- [Writing Endpoints](https://github.com/bounswe/bounswe2025group9/wiki/Writing-Endpoints-in-Django-Rest-Framework-(DRF))
 
 ## 👤 Team Members
 - [Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
