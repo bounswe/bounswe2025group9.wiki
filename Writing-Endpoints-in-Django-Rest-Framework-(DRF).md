@@ -36,51 +36,24 @@ Every React project has multiple apps inside it. In our case these are `accounts
 Create a view that inherits from `APIView`. Define HTTP method handlers (`get`, `post`, etc.) as methods.
 
 ```python
-from django.shortcuts import render
-from rest_framework.response import Response
 from rest_framework.views import APIView
-from foods.models import FoodEntry
-from rest_framework.permissions import IsAuthenticated, AllowAny
+from rest_framework.response import Response
+from rest_framework.permissions import AllowAny
+from .models import FoodEntry
+from .serializers import FoodEntrySerializer
 
 class FoodCatalog(APIView):
     permission_classes = [AllowAny]
 
     def get(self, request):
         """
-        GET /foods
-        Fetch and return a list of all food entries in the system.
+        GET /foods/get_foods
+        Returns all FoodEntry objects from the database as JSON.
         """
+        queryset = FoodEntry.objects.all()
+        serializer = FoodEntrySerializer(queryset, many=True)
+        return Response(serializer.data)
 
-        return Response(
-            [
-                {
-                    "name": "Apple",
-                    "category": "Fruit",
-                    "servingSize": 100,
-                    "caloriesPerServing": 52,
-                    "proteinContent": 0.3,
-                    "fatContent": 0.2,
-                    "carbohydrateContent": 14,
-                    "allergens": [],
-                    "dietaryOptions": ["Vegan", "Vegetarian"],
-                    "nutritionScore": 95,
-                    "imageUrl": "",
-                },
-                {
-                    "name": "Chicken Breast",
-                    "category": "Meat",
-                    "servingSize": 100,
-                    "caloriesPerServing": 165,
-                    "proteinContent": 31,
-                    "fatContent": 3.6,
-                    "carbohydrateContent": 0,
-                    "allergens": [],
-                    "dietaryOptions": ["Paleo"],
-                    "nutritionScore": 85,
-                    "imageUrl": "",
-                },
-            ]
-        )
 ```
 
 ---
@@ -88,12 +61,11 @@ class FoodCatalog(APIView):
 ## 2. Set `permission_classes`
 
 Use the `permission_classes` attribute to define access control.
+- If the method is required to be user authentication(that means if a user must be logged in for that functionality you must use IsAuthenticated.
 
 ```python
 permission_classes = [AllowAny]  # or [IsAuthenticated]
 ```
-
-This ensures security and proper access control for your API.
 
 ---
 
@@ -149,3 +121,66 @@ curl http://localhost:8081/foods/get_foods
 
 If running inside a container, ensure the correct port mapping is applied (e.g., `-p 8081:8081`).
 
+## Models
+Here is an example model class that you can find in repo. Models are the Python classes that stands for DB tables, that we add fields, their types, and other attributes and constraints. If you need to add any seperate table object in your endpoint you can create it as follows, then we will handle DB migrations.
+
+```python
+from django.db import models
+
+class FoodEntry(models.Model):
+    name = models.CharField(max_length=100)
+    category = models.CharField(max_length=50)
+    serving_size = models.PositiveIntegerField(help_text="In grams")
+    calories_per_serving = models.FloatField()
+    protein_content = models.FloatField()
+    fat_content = models.FloatField()
+    carbohydrate_content = models.FloatField()
+    allergens = models.JSONField(default=list, blank=True)  # e.g., ["Peanuts", "Gluten"]
+    dietary_options = models.JSONField(default=list, blank=True)  # e.g., ["Vegan", "Vegetarian"]
+    nutrition_score = models.PositiveIntegerField()
+    image_url = models.URLField(blank=True)
+
+    def __str__(self):
+        return self.name
+```
+
+## 6. Serializers
+Here is an example serializer that maps helps mapping raw data into Python object, which is useful when we convert request parameters into a model object so that we can use ORM to use it in database operations.
+
+```python
+from rest_framework import serializers
+from .models import FoodEntry
+
+class FoodEntrySerializer(serializers.ModelSerializer):
+    class Meta:
+        model = FoodEntry
+        fields = '__all__'  # or list only specific fields
+
+```
+ ## 7. ORMs
+Here are the exampe ORM methods that you can used to fetch, delete, or insert data into database that will probably be used in your services or APIs mostly.
+
+```python
+# fetches all the data 
+foods = FoodEntry.objects.all() 
+
+# fetches all the data with a constraint with a field etc. for example here all rows which has category fruit will be fetched.
+fruits = FoodEntry.objects.filter(category="Fruit") 
+
+# here is basically an insertion into DB.
+FoodEntry.objects.create(
+    name="Avocado",
+    category="Fruit",
+    serving_size=100,
+    calories_per_serving=160,
+    protein_content=2.0,
+    fat_content=15.0,
+    carbohydrate_content=9.0,
+    allergens=[],
+    dietary_options=["Vegan", "Vegetarian"],
+    nutrition_score=92,
+    image_url="https://example.com/avocado.jpg"
+)
+
+
+``` 
