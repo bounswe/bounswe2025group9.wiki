@@ -35,24 +35,39 @@ Every React project has multiple apps inside it. In our case these are `accounts
 
 Create a view that inherits from `APIView`. Define HTTP method handlers (`get`, `post`, etc.) as methods.
 
+Also don't forget to add different HTTP status' in your response. For example if no record is found return an error message so that client will understand there is no data, etc. This is not the best example but you got the point.
+
+You can find information about HTTP codes at the end of this document.
+
 ```python
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from rest_framework.permissions import AllowAny
+from rest_framework.permissions import IsAuthenticated
+from rest_framework import status
 from .models import FoodEntry
 from .serializers import FoodEntrySerializer
 
 class FoodCatalog(APIView):
-    permission_classes = [AllowAny]
+    permission_classes = [IsAuthenticated]
 
     def get(self, request):
         """
         GET /foods/get_foods
-        Returns all FoodEntry objects from the database as JSON.
+        Returns all FoodEntry instances from the database.
+        - 200 OK if any foods exist
+        - 404 Not Found if no entries are available
+        Requires JWT token in Authorization header.
         """
-        queryset = FoodEntry.objects.all()
-        serializer = FoodEntrySerializer(queryset, many=True)
-        return Response(serializer.data)
+        foods = FoodEntry.objects.all()
+
+        if foods.exists():
+            serializer = FoodEntrySerializer(foods, many=True)
+            return Response(serializer.data, status=status.HTTP_200_OK)
+        else:
+            return Response(
+                {"detail": "No food entries found."},
+                status=status.HTTP_404_NOT_FOUND
+            )
 
 ```
 
@@ -182,5 +197,42 @@ FoodEntry.objects.create(
     image_url="https://example.com/avocado.jpg"
 )
 
-
 ``` 
+## Common HTTP Status Codes in REST APIs
+
+Below are the five most frequently used HTTP status codes, especially in Django REST Framework APIs:
+
+---
+
+### 1. 200 OK
+- **Meaning:** The request was successful.
+- **Use case:** Standard response for successful `GET`, `PUT`, or `DELETE` operations.
+- **Example:** Returning a list of food entries.
+
+---
+
+### 2. 201 Created
+- **Meaning:** A new resource was successfully created.
+- **Use case:** After a successful `POST` request (e.g., creating a new user or food item).
+- **Example:** Returning the newly created food entry.
+
+---
+
+### 3. 400 Bad Request
+- **Meaning:** The request is malformed or missing required data.
+- **Use case:** When the client sends invalid JSON or fails validation checks.
+- **Example:** Missing `name` field in the payload.
+
+---
+
+### 4. 401 Unauthorized
+- **Meaning:** Authentication is required or token is invalid.
+- **Use case:** JWT token is missing or expired.
+- **Example:** User attempts to access a protected endpoint without logging in.
+
+---
+
+### 5. 404 Not Found
+- **Meaning:** The requested resource could not be found.
+- **Use case:** Trying to retrieve or delete a food entry that doesn't exist.
+- **Example:** `GET /foods/999` when ID 999 doesn't exist.
