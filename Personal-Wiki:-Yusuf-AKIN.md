@@ -13,7 +13,7 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 | - | - | - |
 |Week 1: Feb 10 - Feb 16 | [ Meeting 1](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-1) | 50 min |
 | | Created personal wiki and opened related issues | 30 min |
-| | Wrote the [Contribution the Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide) | 60 min |
+| | Wrote the [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide) | 60 min |
 | | Recorded/Published [Git Walk-Through](https://github.com/bounswe/bounswe2025group9/discussions/22) | 120 min |
 |Week 2: Feb 17 - Feb 23 | [Meeting 2](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-2) | 60 min |
 | | Requirements and elicitation questions| 60 min |
