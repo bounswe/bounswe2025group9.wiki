@@ -25,6 +25,7 @@
 
 ## 📚 Contribution Guide
 - [Contribution Guide](https://github.com/bounswe/bounswe2025group9/wiki/Contribution-Guide)
+- [Mobile App Development and Contribution](https://github.com/bounswe/bounswe2025group9/wiki/NutriHub-Mobile-App-Development-Documentation)
 
 ## 🔬 Research
 - [Git: In a Nutshell](https://github.com/bounswe/bounswe2025group9/wiki/Git:-In-a-nutshell)
@@ -34,6 +35,7 @@
 - [Frontend Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Roadmap)
 - [Frontend Styling Guide](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Styling-Guide)
 - [Writing Endpoints](https://github.com/bounswe/bounswe2025group9/wiki/Writing-Endpoints-in-Django-Rest-Framework-(DRF))
+
 
 ## 👤 Team Members
 - [Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
