@@ -17,6 +17,7 @@
   - [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
   - [Scenario 9: Budget-Conscious Grocery Shopping](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-Sam-Creates-a-Budget%E2%80%90Friendly-Meal-Plan)
   - [Scenario 10: Creating a New Store](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Creating-a-New-Store)
+  - [Scenario 10: User Profile Management](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-11:-Changing-The-User-Profile)
 
 ## 📝 Diagrams
 - [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
