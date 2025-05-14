@@ -15,3 +15,4 @@ I love playing football, basketball, trivia games, and chess. I enjoy windsurfin
 - [GitHub](https://github.com/berkgoktash)
 
 ## [CmpE352 Weekly Efforts](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Berk-GOKTAS)
+## [Personal Contribution Report](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-Report:-Berk-GOKTAS)
