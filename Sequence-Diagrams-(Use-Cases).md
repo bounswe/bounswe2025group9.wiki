@@ -1,4 +1,6 @@
 # Sequence Diagrams for Each Use Case
+
+These diagrams are an improved version of [the previous diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams).
 ## Template
 
 ```mermaid
