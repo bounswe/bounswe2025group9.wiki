@@ -23,13 +23,7 @@
 ## [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 
 
-# Design 
-## [Use Case Diagrams]
-
-## [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
-
 ## Scenarios
-- [Use Cases Covered in the Scenarios](https://github.com/bounswe/bounswe2025group9/wiki/Uses-Cases-Covered-in-Scenarios)
 - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
 - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
 - [Scenario 2: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian)
@@ -41,3 +35,10 @@
 - [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
 - [Scenario 9: Sam Creates a Budget‐Friendly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-Sam-Creates-a-Budget%E2%80%90Friendly-Meal-Plan)
 - [Scenario 10: Creating a New Store](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Creating-a-New-Store)
+
+# Design 
+## [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
+
+## [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
+
+## [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams-(Use-Cases))
