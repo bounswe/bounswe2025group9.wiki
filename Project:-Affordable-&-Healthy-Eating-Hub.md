@@ -17,11 +17,18 @@
 >  - Community recipe-sharing with cost breakdowns
 >  - Nutrition tips from dietitians and experienced home cooks
 
-# [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
+# Requirements
+## [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
-# [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
+## [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 
-# Use Cases
+
+# Design 
+## [Use Case Diagrams]
+
+## [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
+
+## Scenarios
 - [Use Cases Covered in the Scenarios](https://github.com/bounswe/bounswe2025group9/wiki/Uses-Cases-Covered-in-Scenarios)
 - [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
 - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
