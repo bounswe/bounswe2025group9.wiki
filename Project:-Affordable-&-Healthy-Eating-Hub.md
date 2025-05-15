@@ -18,7 +18,7 @@
 >  - Nutrition tips from dietitians and experienced home cooks
 
 # Requirements
-## [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
+## [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 
 ## [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 
