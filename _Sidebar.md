@@ -68,4 +68,8 @@
 - [Meeting Notes - 11](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-11)
 - [Meeting Notes - 12](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-12)
 
+## 🗿 Milestones
+- [1st Milestone](https://github.com/bounswe/bounswe2025group9/milestone/1?closed=1)
+- [1.5 Milestone](https://github.com/bounswe/bounswe2025group9/milestone/3?closed=1)
+- [2nd Milestone](https://github.com/bounswe/bounswe2025group9/milestone/2?closed=1) 
 
