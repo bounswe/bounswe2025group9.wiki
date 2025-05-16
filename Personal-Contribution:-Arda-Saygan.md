@@ -1,6 +1,8 @@
 
 ### 📋 Arda's Personal Contribution
 
+**Summary:** Actively contributed to team organization and communication. Focused on the Food Catalog screen, working on both frontend (UI improvements, filtering, sorting, pagination) and backend (endpoints, API integration). Participated in all parts of requirements/design. Also explored React, Docker, and Django REST, sharing my knowledge in the Wiki.
+
  | Contribution Summary                                              | Related PRs / Issues / Links                                  |
 |-------------------------------------------------------------------|---------------------------------------------------------------|
 | Created a template for issues  | [#2](https://github.com/bounswe/bounswe2025group9/issues/2) [#26](https://github.com/bounswe/bounswe2025group9/pull/26) |
