@@ -1,3 +1,5 @@
+### 👤 Team Member: Berkay Bilen
+
 | Contribution                                                                                          | Artifact / Link                                                                                                      |
 |-------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
 | Prepared the `FoodProposal` model and its corresponding admin interface                              | [Issue #234](https://github.com/bounswe/bounswe2025group9/issues/234), [PR #248](https://github.com/bounswe/bounswe2025group9/pull/248/files) |
@@ -11,3 +13,13 @@
 | Submitted a hotfix for a critical issue affecting food proposals                                      | [Issue #325](https://github.com/bounswe/bounswe2025group9/issues/325), [PR #326](https://github.com/bounswe/bounswe2025group9/pull/326)       |
 | Assisted teammates in endpoint debugging and fixes                                                    | [Issue #188](https://github.com/bounswe/bounswe2025group9/issues/188), [PR #253](https://github.com/bounswe/bounswe2025group9/pull/253)       |
 | Participated as reviewer for backend tasks and API development                                        | [Issue #186](https://github.com/bounswe/bounswe2025group9/issues/186)                                                                          |
+| Created and maintained personal wiki page                                                             | [Issue #9](https://github.com/bounswe/bounswe2025group9/issues/9), [Personal Wiki](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berkay-BILEN) |
+| Participated in team meeting and documented notes                                                     | [Issue #17](https://github.com/bounswe/bounswe2025group9/issues/17), [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-1) |
+| Authored scenario for dietitian use case                                                              | [Issue #42](https://github.com/bounswe/bounswe2025group9/issues/42), [Use Case Wiki](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian) |
+| Reviewed requirements document and added review comments                                              | [Issue #62](https://github.com/bounswe/bounswe2025group9/issues/62) |
+| Contributed to SRS by writing the introduction section                                                | [Issue #66](https://github.com/bounswe/bounswe2025group9/issues/66) |
+| Authored food-related system requirements                                                             | [Issue #71](https://github.com/bounswe/bounswe2025group9/issues/71) |
+| Explored and documented integration options for FatSecret API                                         | [Issue #72](https://github.com/bounswe/bounswe2025group9/issues/72) |
+| Created class diagrams for user module                                                                | [Issue #77](https://github.com/bounswe/bounswe2025group9/issues/77) |
+| Reviewed use case diagrams and provided feedback                                                      | [Issue #102](https://github.com/bounswe/bounswe2025group9/issues/102) |
+| Contributed to shared documentation on writing endpoints in DRF                                       | [DRF Endpoint Guide](https://github.com/bounswe/bounswe2025group9/wiki/Writing-Endpoints-in-Django-Rest-Framework-(DRF)) |
