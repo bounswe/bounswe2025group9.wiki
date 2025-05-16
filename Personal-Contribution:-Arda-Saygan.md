@@ -14,6 +14,7 @@ Created Class Diagrams for Meal Planner Related Classes | [#82](https://github.c
 Created and Reviewed Use Case Diagram for FR 1.7 | [#101](https://github.com/bounswe/bounswe2025group9/issues/101) |
 Set up the milestone page | [#113](https://github.com/bounswe/bounswe2025group9/issues/113) |
 Learned basics of React | [#114](https://github.com/bounswe/bounswe2025group9/issues/114) |
+Created initial Dockerfile for frontend | [#125](https://github.com/bounswe/bounswe2025group9/issues/125), [125-feat/dockerization](https://github.com/bounswe/bounswe2025group9/tree/feat/125-dockerization), [Image in DockerHub](https://hub.docker.com/r/ardasaygan77/frontned) |
 Improved the FE for Food Catalog Page| [#141](https://github.com/bounswe/bounswe2025group9/issues/141) [#163](https://github.com/bounswe/bounswe2025group9/pull/163)|
 Detected Bugs in Jest | [#146](https://github.com/bounswe/bounswe2025group9/issues/146) |
 Wrote the Requirements and Design part of the 1st Milestone Report | [#170](https://github.com/bounswe/bounswe2025group9/issues/170), [#171](https://github.com/bounswe/bounswe2025group9/issues/171) |
@@ -30,8 +31,6 @@ Implemented `suggest_recipe` endpoint, which uses `https://www.themealdb.com ` e
 Updated `GET \foods` endpoint and Implemented sorting by NutriScore, Carbs, etc. functionality in Food Catalog FE  | [#287](https://github.com/bounswe/bounswe2025group9/issues/287), [#299](https://github.com/bounswe/bounswe2025group9/pull/299) | 
 Added dietary filters to the food catalog BE and FE (branch wasn't merged afterwards)|[#293](https://github.com/bounswe/bounswe2025group9/pull/293)|
 
-
-dockerized frontend
 
 add your research
 
