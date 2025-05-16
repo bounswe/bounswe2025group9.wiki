@@ -17,7 +17,7 @@ Learned basics of React | [#114](https://github.com/bounswe/bounswe2025group9/is
 Created initial Dockerfile for frontend | [#125](https://github.com/bounswe/bounswe2025group9/issues/125), [125-feat/dockerization](https://github.com/bounswe/bounswe2025group9/tree/feat/125-dockerization), [Image in DockerHub](https://hub.docker.com/r/ardasaygan77/frontned) |
 Improved the FE for Food Catalog Page| [#141](https://github.com/bounswe/bounswe2025group9/issues/141) [#163](https://github.com/bounswe/bounswe2025group9/pull/163)|
 Detected Bugs in Jest | [#146](https://github.com/bounswe/bounswe2025group9/issues/146) |
-Wrote the Requirements and Design part of the 1st Milestone Report | [#170](https://github.com/bounswe/bounswe2025group9/issues/170), [#171](https://github.com/bounswe/bounswe2025group9/issues/171) |
+Wrote the Requirements and Design part of the 1st Milestone Report | [#170](https://github.com/bounswe/bounswe2025group9/issues/170), [#171](https://github.com/bounswe/bounswe2025group9/issues/171) [See Revision History of our SRS](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)|
 Wrote endpoint for `GET /foods` | [#187](https://github.com/bounswe/bounswe2025group9/issues/187), [#205](https://github.com/bounswe/bounswe2025group9/pull/205)|
 Reported and Fixed Backend Bug due to missing Dockerfile | [#199](https://github.com/bounswe/bounswe2025group9/issues/199), [#200](https://github.com/bounswe/bounswe2025group9/issues/200) |
 Added filtering option to `GET \foods` endpoint | [#207](https://github.com/bounswe/bounswe2025group9/issues/207), [#218](https://github.com/bounswe/bounswe2025group9/pull/218)|
