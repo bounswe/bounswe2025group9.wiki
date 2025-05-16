@@ -9,8 +9,8 @@
 | Contributed to our Contribution Guide| [#20](https://github.com/bounswe/bounswe2025group9/issues/20) |
 | Created Scenario 5 and reviewed other scenarios| [#42](https://github.com/bounswe/bounswe2025group9/issues/42), [#43](https://github.com/bounswe/bounswe2025group9/discussions/43), [Scenario 5](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan/_history)|
 Reviewed and Corrected SRS | [#55](https://github.com/bounswe/bounswe2025group9/issues/55) [#60](https://github.com/bounswe/bounswe2025group9/issues/60), [#68](https://github.com/bounswe/bounswe2025group9/issues/68) |
-Served as the communicator | [#70](https://github.com/bounswe/bounswe2025group9/issues/70) |
-Created Class Diagrams for Meal Planner Related Classes | [#82](https://github.com/bounswe/bounswe2025group9/issues/82), [#87](https://github.com/bounswe/bounswe2025group9/issues/87) |
+Served as the communicator | [#70](https://github.com/bounswe/bounswe2025group9/issues/70), [#87](https://github.com/bounswe/bounswe2025group9/issues/87)  |
+Created Class Diagrams for Meal Planner Related Classes | [#82](https://github.com/bounswe/bounswe2025group9/issues/82)|
 Created and Reviewed Use Case Diagram for FR 1.7 | [#101](https://github.com/bounswe/bounswe2025group9/issues/101) |
 Set up the milestone page | [#113](https://github.com/bounswe/bounswe2025group9/issues/113) |
 Learned basics of React | [#114](https://github.com/bounswe/bounswe2025group9/issues/114) |
