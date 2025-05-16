@@ -7,7 +7,7 @@
 | Set my personal Wiki | [#7](https://github.com/bounswe/bounswe2025group9/issues/7) |
 | Documented and organized team meetings | [#17](https://github.com/bounswe/bounswe2025group9/issues/17), [#35](https://github.com/bounswe/bounswe2025group9/issues/35), [#36](https://github.com/bounswe/bounswe2025group9/issues/36), [#67](https://github.com/bounswe/bounswe2025group9/issues/67)|
 | Contributed to our Contribution Guide| [#20](https://github.com/bounswe/bounswe2025group9/issues/20) |
-| Created and reviewed scenarios| [#42](https://github.com/bounswe/bounswe2025group9/issues/42), [#43](https://github.com/bounswe/bounswe2025group9/discussions/43)|
+| Created Scenario 5 and reviewed other scenarios| [#42](https://github.com/bounswe/bounswe2025group9/issues/42), [#43](https://github.com/bounswe/bounswe2025group9/discussions/43), [Scenario 5](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan/_history)|
 Reviewed and Corrected SRS | [#55](https://github.com/bounswe/bounswe2025group9/issues/55) [#60](https://github.com/bounswe/bounswe2025group9/issues/60), [#68](https://github.com/bounswe/bounswe2025group9/issues/68) |
 Served as the communicator | [#70](https://github.com/bounswe/bounswe2025group9/issues/70) |
 Created Class Diagrams for Meal Planner Related Classes | [#82](https://github.com/bounswe/bounswe2025group9/issues/82), [#87](https://github.com/bounswe/bounswe2025group9/issues/87) |
