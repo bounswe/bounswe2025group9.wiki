@@ -30,7 +30,7 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 
 ### Key Decisions  
 
-- **Technology Stack:** React (web), React Native (mobile), Django REST, PostgreSQL  
+- **Technology Stack:** React (web), React Native (mobile), Django REST, MySQL  
 - **Nutrition-Score Algorithm:** 0–10 = 0.30 × protein + 0.30 × carb-quality + 0.40 × nutrient-balance  
 - **Data Source:** FatSecret API (scraped & manually validated); 
 - **DevOps:** GitFlow branching, Docker Compose, GitHub Actions CI, DigitalOcean for production preview  
