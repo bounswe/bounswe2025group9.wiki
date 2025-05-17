@@ -1,8 +1,8 @@
 I contributed end‑to‑end across the stack:
 
-**Backend **: shipped new endpoints (auth, fuzzy post search, random‑meal, recipe CRUD, manual food proposal), integrated Open Food Facts, added tests and bug fixes.
-**Frontend **: built auth pages, recipe flow, food catalog with pagination, and drove a style‑consistency audit.
-**Docs/Coordination **: updated the README, Postman collection, diagrams, meeting notes, and handled issue triage.
+* Backend: shipped new endpoints (auth, fuzzy post search, random‑meal, recipe CRUD, manual food proposal), integrated Open Food Facts, added tests and bug fixes.
+* Frontend: built auth pages, recipe flow, food catalog with pagination, and drove a style‑consistency audit.
+* Docs/Coordination: updated the README, Postman collection, diagrams, meeting notes, and handled issue triage.
 
 | Contribution Summary                                                                                                                                                           | Related PRs / Issues / Links                                                                                                                                          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
