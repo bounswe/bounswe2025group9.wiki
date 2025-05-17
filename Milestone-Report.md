@@ -69,7 +69,7 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 | **Yusuf Anıl Yazıcı** | [Personal Contribution: Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution:-Yusuf-Anıl-Yazıcı) |
 | **Taha Topaloğlu** | [Personal Contribution: Taha Topaloglu](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution:-Taha-Topaloglu) |
 | **Nuri Başar** | [Personal Contribution: Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/Personel-Contribution:-Nuri-Ba%C5%9Far)  |
-| **Onur Küçük** |  |
+| **Onur Küçük** | [Personal Contribution: Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-:-Onur-K%C3%BC%C3%A7%C3%BCk) |
 | **Hasancan Keleş** | [Personal Contribution: Hasancan Keles Personal contribution](https://github.com/bounswe/bounswe2025group9/wiki/Hasancan-Keles's-Personal-Contributions) |
 | **Mete Damar** | [Personal Contribution: Mete Damar](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-Report:-Mete-Damar) |
 
@@ -143,9 +143,9 @@ These practices were effective and will be retained, with minor refinements in t
 | **Mock-ups & Scenarios** | [Scenarios](https://github.com/bounswe/bounswe2025group9/wiki/Scenarios) |
 | **Research Notes** | [Researches Notes](https://github.com/bounswe/bounswe2025group9/wiki/%F0%9F%94%AC-Research) |
 | **Meeting notes** | [Meetings](https://github.com/bounswe/bounswe2025group9/wiki/%F0%9F%92%BB-Meetings) |
-| **Web app** | [`/frontend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/frontend) – live demo at [nutrihub.fit](https://nutrihub.fit/) |
-| **Mobile app** | [`/mobile` directory](https://github.com/bounswe/bounswe2025group9/tree/main/mobile) – React-Native |
-| **Backend API** | [`/backend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/backend) – Django |
+| **Web app** | [`/frontend`](https://github.com/bounswe/bounswe2025group9/tree/main/frontend) – live demo at [nutrihub.fit](https://nutrihub.fit/) |
+| **Mobile app** | [`/mobile`](https://github.com/bounswe/bounswe2025group9/tree/main/mobile) – React-Native |
+| **Backend API** | [`/backend`](https://github.com/bounswe/bounswe2025group9/tree/main/backend) – Django |
 | **Demo video** | [Website](https://www.youtube.com/watch?v=Uglpcuw_Zg0) and [Mobile](https://drive.google.com/file/d/1FJ-BgY_uusbCjsC7Lncxc12e4Ob1NKFR/view?usp=sharing) |
 
 ---
