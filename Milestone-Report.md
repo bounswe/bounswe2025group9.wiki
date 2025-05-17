@@ -138,7 +138,7 @@ These practices were effective and will be retained, with minor refinements in t
 | **Sequence Diagrams** | [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams-(Use-Cases)) | 
 | **Mock-ups & Scenarios** |  |
 | **Research notes** |  |
-| **Meeting notes (12)** |  |
+| **Meeting notes** | [Meetings](https://github.com/bounswe/bounswe2025group9/wiki/%F0%9F%92%BB-Meetings) |
 | **Web app** | [`/frontend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/frontend) – live demo at [nutrihub.fit](https://nutrihub.fit/) |
 | **Mobile app** | [`/mobile` directory](https://github.com/bounswe/bounswe2025group9/tree/main/mobile) – React-Native |
 | **Backend API** | [`/backend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/backend) – Django |
