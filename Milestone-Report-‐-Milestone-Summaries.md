@@ -20,25 +20,24 @@ Present the requirements and initial design of the application to the customer. 
 <details>
 <summary><b>Achievements</b></summary>
 
-- Developed a comprehensive glossary of project-specific terms and definitions.
-- Documented detailed functional and non-functional requirements for the system.
-- Created a complete Software Requirements Specification (SRS) document.
-- Formulated and conducted elicitation questions to understand stakeholder needs.
-- Designed comprehensive use case diagrams illustrating system interactions.
+- Formulated and conducted **elicitation questions** to understand stakeholder needs.
 - Researched and selected appropriate communication platforms for team collaboration.
-- Established a contribution guide detailing coding standards and workflow processes.
-- Designed a class diagram representing the system's architecture and relationships.
-- Created visual mockups of the user interface for key application screens.
-- Developed detailed scenarios describing typical user interactions with the system.
-- Created and populated a database with nutritional information for 500 common food items.
-- Designed and implemented initial frontend page layouts and components.
-- Set up the basic mobile application environment and development workflow.
-- Implemented a testing structure for frontend components and functionality.
-- Created and documented mock APIs for development and testing purposes.
-- Completed the MySQL database migration for persistent data storage.
-- Established the base structure for the backend API architecture.
-- Implemented core login and signup functionality in the backend.
-- Researched containerization methods and deployment strategies using Docker.
+- Established a **contribution guide** detailing coding standards and workflow processes.
+- Documented detailed functional and non-functional requirements for the system.
+- Developed a comprehensive **glossary** of project-specific terms and definitions.
+- Created a complete **Software Requirements Specification (SRS)** document.
+- Designed comprehensive **use case diagrams** illustrating system interactions.
+- Designed **class diagrams** representing the system's architecture and relationships.
+- Created **visual mockups** of the user interface for key application screens.
+- Developed detailed **scenarios** describing typical user interactions with the system.
+- Designed and implemented **initial frontend page** layouts and components.
+- Set up the **basic mobile application environment** and development workflow.
+- Implemented a **testing structure for frontend components** and functionality.
+- Created and documented **mock APIs** for development and testing purposes.
+- Completed the **MySQL database migration** for persistent data storage.
+- Established the base structure for the **backend API architecture**.
+- Implemented core **login and signup** functionality in the backend.
+- **Researched containerization** methods and deployment strategies using Docker.
 </details>
 
 ---
@@ -57,11 +56,11 @@ Speed up implementations and retain momentum lost due to unexpected events. Impl
 <summary><b>Achievements</b></summary>
 
 - Bootstrapped the backend forum application with essential structure and core functionality.
-- Implemented common API endpoints and established connections with the frontend application.
-- Added a comprehensive nutrition scoring system to the database for food item evaluation.
+- Implemented **common API endpoints** and established connections with the frontend application.
+- Added a comprehensive **nutrition scoring system to the database** for food item evaluation.
 - Developed backend support for tagging posts with relevant categories and keywords.
-- Created an administrative panel for system management and content moderation.
-- Implemented backend pagination to improve performance when displaying large data sets.
+- Instantiated the native Django **administrative panel** for system management and content moderation.
+- Implemented **backend pagination** to improve performance when displaying large data sets.
 </details>
 
 ---
@@ -84,14 +83,13 @@ Final stage of the project for the semester. Implement selected requirements and
 <details>
 <summary><b>Achievements</b></summary>
 
-- Implemented user authentication requirements ensuring users must log in to access protected features.
-- Refactored the entire codebase to improve structure, enhance reusability, and maintain consistency.
-- Successfully integrated all backend endpoints with both frontend and mobile applications.
-- Populated the food database with comprehensive and accurate nutritional information.
-- Created a Dockerfile for containerized deployment to simplify installation and scaling.
-- Developed recipe models in the backend and integrated recipe functionality with the frontend.
-- Generated and tested a deployable APK package for the mobile application.
-- Established consistent styling guidelines and implementation across web frontend and mobile interfaces.
+- **Refactored** the entire codebase to improve structure, enhance reusability, and maintain consistency.
+- Successfully **integrated backend endpoints** with both frontend and mobile applications.
+- **Populated the food database** with comprehensive and accurate nutritional information.
+- Created a Dockerfile for **containerized deployment** to simplify installation and scaling.
+- Developed** recipe models** in the backend and integrated recipe functionality with the frontend.
+- Generated and tested a deployable **APK package** for the mobile application.
+- Established **consistent styling** guidelines and implementation across web frontend and mobile interfaces.
 - Ensured functional consistency and feature parity between web and mobile platforms.
 </details>
 
