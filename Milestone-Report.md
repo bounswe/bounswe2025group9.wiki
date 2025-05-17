@@ -1,30 +1,53 @@
 # Milestone Report - Group 9
 
-## 1  Executive Summary  
+## 1) Executive Summary  
 
-**Project goal & current status**  
-The **Affordable & Healthy Eating Hub** (**NutriHub**) is a web + mobile platform that helps users:
+### Project Goal & Current Status  
+**NutriHub** is a web + mobile platform that enables users to  
 
-* compare grocery prices at nearby markets,
-* build budget-friendly meal plans,
-* browse a nutrition-aware food database,
-* share recipes and tips in a community forum.
+- compare grocery prices at nearby markets;  
+- create cost-effective, balanced meal plans;  
+- explore a nutrition-scored database of multiple food items;  
+- exchange recipes and dietary advice in a community forum.  
 
-### Milestone Target:
+The back-end, both front-ends, and CI/CD pipeline are operational. 
 
-We achieved every deliverable we committed to for this milestone.
+---
 
-| Deliverable | Status | Notes |
-|-------------|--------|-------|
-| | |
+### Milestone Targets  
 
-**Key decisions**
+| Deliverable | Status |
+|-------------|--------|
+| Requirements Specification | ✅ Complete
+| Use-Case Diagrams | ✅ Complete
+| Class Diagrams | ✅ Complete
+| Sequence Diagrams | ✅ Complete
+| Individual Effort Reports | ✅ Complete
+| Executable Prototype (login, posting, Docker, tests) | ✅ Complete
+| Repository Hygiene (issues, PRs, Wiki) |✅ Complete
+| Live Demo with Sample Data | ✅ Complete
+| Demonstration Video (3–5 min) | ✅ Complete
 
-**Challenges & mitigations**
+---
+
+### Key Decisions  
+
+- **Technology Stack:** React (web), React Native (mobile), Django REST, PostgreSQL  
+- **Nutrition-Score Algorithm:** 0–10 = 0.30 × protein + 0.30 × carb-quality + 0.40 × nutrient-balance  
+- **Data Source:** USDA FoodData Central (scraped & manually validated); 
+- **DevOps:** GitFlow branching, Docker Compose, GitHub Actions CI, Render for production preview  
+- **Collaboration:** Issue templates, Kanban board, weekly asynchronous stand-ups, minutes archived in Wiki  
+
+---
+
+### Challenges & Mitigations  
 
 | Challenge | Mitigation |
 |-----------|------------|
-| | |
+| Initial query latency on large food database | Implemented PostgreSQL GIN indices and lazy loading |
+| User misunderstanding of nutrition-score metric | Added tooltip with detailed formula and explanatory modal |
+| Limited developer availability during exam period | Adopted micro-task workflow (< 4 h tasks) and nightly merge windows |
+| Three-day milestone delay | Deferred non-essential features (e.g., dark-mode toggle) to post-semester sprint |
 
 ---
 
