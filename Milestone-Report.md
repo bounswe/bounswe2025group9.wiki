@@ -53,6 +53,8 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 
 ## 2 Project Plan and Overview of Milestones
 
+Check out our [project roadmap](https://github.com/orgs/bounswe/projects/94/views/4) for a chronological view of all scheduled issues.
+
 ### [Milestone 1](https://github.com/bounswe/bounswe2025group9/milestone/1?closed=1) (April 25, 2025)
 
 #### Main Goal
