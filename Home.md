@@ -40,6 +40,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 ### 🪨 Milestone Reports:
 
 - [Milestone Report 1](https://github.com/bounswe/bounswe2025group9/wiki/Milestone-Report-%E2%80%90-1)
+- [Milestone Report 2](https://github.com/bounswe/bounswe2025group9/wiki/Milestone-Report)
 
 ## [Affordable & Healthy Eating Hub](https://github.com/bounswe/bounswe2025group9/wiki/Project:-Affordable-&-Healthy-Eating-Hub)
 
