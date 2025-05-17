@@ -147,7 +147,7 @@ These practices were effective and will be retained, with minor refinements in t
 | **Mobile app** | [`/mobile`](https://github.com/bounswe/bounswe2025group9/tree/main/mobile) – React-Native |
 | **Backend API** | [`/backend`](https://github.com/bounswe/bounswe2025group9/tree/main/backend) – Django |
 | **Demo video** | [Website](https://www.youtube.com/watch?v=Uglpcuw_Zg0) and [Mobile](https://drive.google.com/file/d/1FJ-BgY_uusbCjsC7Lncxc12e4Ob1NKFR/view?usp=sharing) |
-
+|**API Documentation** | [Swagger API Docs](https://nutrihub.fit/docs/)|
 ---
 
 *Prepared by Group 9 – CMPE 352 Software Engineering, Spring 2025.*
