@@ -71,7 +71,7 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 | **Nuri Başar** | [Personal Contribution: Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/Personel-Contribution:-Nuri-Ba%C5%9Far)  |
 | **Onur Küçük** |  |
 | **Hasancan Keleş** | [Personal Contribution: Hasancan Keles Personal contribution](https://github.com/bounswe/bounswe2025group9/wiki/Hasancan-Keles's-Personal-Contributions) |
-| **Mete Damar** |  |
+| **Mete Damar** | [Personal Contribution: Mete Damar](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-Report:-Mete-Damar) |
 
 ---
 
