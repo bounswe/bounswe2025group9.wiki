@@ -74,7 +74,7 @@ We achieved every deliverable we committed to for this milestone.
 | **Web app** | [`/frontend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/frontend) – live demo at [nutrihub.fit](https://nutrihub.fit/) |
 | **Mobile app** | [`/mobile` directory](https://github.com/bounswe/bounswe2025group9/tree/main/mobile) – React-Native |
 | **Backend API** | [`/backend` directory](https://github.com/bounswe/bounswe2025group9/tree/main/backend) – Django |
-| **Demo video** | [website](https://www.youtube.com/watch?v=Uglpcuw_Zg0) and [mobile](https://drive.google.com/file/d/1FJ-BgY_uusbCjsC7Lncxc12e4Ob1NKFR/view?usp=sharing) |
+| **Demo video** | [Website](https://www.youtube.com/watch?v=Uglpcuw_Zg0) and [Mobile](https://drive.google.com/file/d/1FJ-BgY_uusbCjsC7Lncxc12e4Ob1NKFR/view?usp=sharing) |
 
 ---
 
