@@ -18,15 +18,13 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 
 | Deliverable | Status |
 |-------------|--------|
-| Requirements Specification | ✅ Complete
-| Use-Case Diagrams | ✅ Complete
-| Class Diagrams | ✅ Complete
-| Sequence Diagrams | ✅ Complete
-| Individual Effort Reports | ✅ Complete
-| Executable Prototype (login, posting, Docker, tests) | ✅ Complete
-| Repository Hygiene (issues, PRs, Wiki) |✅ Complete
-| Live Demo with Sample Data | ✅ Complete
-| Demonstration Video (3–5 min) | ✅ Complete
+| [Requirements Specification](https://github.com/bounswe/bounswe2025group9/wiki/Requirements) | ✅ Complete |
+| [Use-Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram) | ✅ Complete |
+| [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams) | ✅ Complete |
+| [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams-%28Use-Cases%29) | ✅ Complete |
+| [Live Demo](https://nutrihub.fit/login) | ✅ Complete |
+| [Demonstration Video (3–5 min)](https://www.youtube.com/watch?v=Uglpcuw_Zg0) | ✅ Complete |
+
 
 ---
 
@@ -34,9 +32,9 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 
 - **Technology Stack:** React (web), React Native (mobile), Django REST, PostgreSQL  
 - **Nutrition-Score Algorithm:** 0–10 = 0.30 × protein + 0.30 × carb-quality + 0.40 × nutrient-balance  
-- **Data Source:** USDA FoodData Central (scraped & manually validated); 
+- **Data Source:** FatSecret API (scraped & manually validated); 
 - **DevOps:** GitFlow branching, Docker Compose, GitHub Actions CI, Render for production preview  
-- **Collaboration:** Issue templates, Kanban board, weekly asynchronous stand-ups, minutes archived in Wiki  
+- **Collaboration:** Issue templates, Github Project, weekly asynchronous stand-ups, minutes archived in Wiki  
 
 ---
 
