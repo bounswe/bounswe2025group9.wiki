@@ -1,5 +1,14 @@
  | Contribution Summary                                              | Related PRs / Issues / Links                                  |
 |-------------------------------------------------------------------|---------------------------------------------------------------|
+| The draft requirements are created and added to the Wiki page. | [Issue #41](https://github.com/bounswe/bounswe2025group9/issues/41) |
+| Assigning reviewers for [Meeting Notes 5](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-5). | [Issue #59](https://github.com/bounswe/bounswe2025group9/issues/59)  |
+| Documenting [Meeting Notes 5](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-5)  | [Issue #57](https://github.com/bounswe/bounswe2025group9/issues/57)  |
+| Requirements under User Features are examined and detailed according to SRS slides and elicitation questions | [Issue #60](https://github.com/bounswe/bounswe2025group9/issues/60)  |
+| Derive use cases from the Software Requirements Specification |  [Issue #75](https://github.com/bounswe/bounswe2025group9/issues/75)  |
+| Use case diagrams are finalized. |  [Issue #88](https://github.com/bounswe/bounswe2025group9/issues/88)  |
+| Sequence diagram for [Scenario 7](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Moderator-Actions) are created. |  [Issue #96](https://github.com/bounswe/bounswe2025group9/issues/96)  |
+| Reviewed the use case diagram and made a detailed version for [1.8. Moderation](https://github.com/bounswe/bounswe2025group9/issues/88). |  [Issue #97](https://github.com/bounswe/bounswe2025group9/issues/97)  |
+| Update Requirements According to the Feedback | [Issue #100](https://github.com/bounswe/bounswe2025group9/issues/100)  |
 | Added pagination logic, like button functionality, a separate "add post" page to choose from recipes and nutrition tips, a post details page, comment visibility, and functionality.         | [PR #147](https://github.com/bounswe/bounswe2025group9/pull/147), [Issue #142](https://github.com/bounswe/bounswe2025group9/issues/142) |
 | Fetched recipe ingredients using mock API requests, and created like count stability between post details and forum sections for posts, added a new /POST mock API endpoint to create new posts. Ingredient search feature for recipe creation. | [PR #166](https://github.com/bounswe/bounswe2025group9/pull/166) |
 | Calculated the nutrition scores using nutrition_score.py and updated the foods.json file accordingly. | [PR #219](https://github.com/bounswe/bounswe2025group9/pull/219), [Issue #215](https://github.com/bounswe/bounswe2025group9/issues/215) |
