@@ -10,7 +10,6 @@
 - explore a nutrition-scored database of multiple food items;  
 - exchange recipes and dietary advice in a community forum.  
 
-The back-end, both front-ends, and CI/CD pipeline are operational. 
 
 ---
 
