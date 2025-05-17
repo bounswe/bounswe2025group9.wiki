@@ -30,4 +30,28 @@
 
 | Task | Time Taken |
 | - | - |
-| |  min |
+| Meeting  | 60 min |
+| Documenting [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-%E2%80%90-5) | 15 min |
+
+### Week 5: Mar 9 - Mar 16
+
+| Task | Time Taken |
+| - | - |
+| Meeting  | 60 min |
+| Reviewing User Requirements | 60 min |
+| Creating Use Case Diagram for Moderation | 60 min |
+
+### Week 5: Mar 16 - Mar 23
+
+| Task | Time Taken |
+| - | - |
+| Meeting  | 60 min |
+| Creating Sequence Diagrams for Moderation | 60 min |
+| Reviewed Use Case and Class Diagrams for Moderation | 60 min |
+
+### Week 5: Mar 23 - Mar 30
+
+| Task | Time Taken |
+| - | - |
+| Meeting  | 60 min |
+
