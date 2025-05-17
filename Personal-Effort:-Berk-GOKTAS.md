@@ -49,9 +49,48 @@
 | Creating Sequence Diagrams for Moderation | 60 min |
 | Reviewed Use Case and Class Diagrams for Moderation | 60 min |
 
-### Week 5: Mar 23 - Mar 30
+### Week 6-7: Mar 23 - Apr 6
+
+| Task | Time Taken |
+| - | - |
+| Academic Boycott and Holiday| |
+
+### Week 8: Apr 6 - Apr 14
 
 | Task | Time Taken |
 | - | - |
 | Meeting  | 60 min |
+
+### Week 8: Apr 14 - Apr 21
+
+| Task | Time Taken |
+| - | - |
+| Meeting  | 60 min |
+| Added Basic Components to Forum Frontend (https://github.com/bounswe/bounswe2025group9/issues/139) | 240 min |
+
+### Week 8: Apr 21 - Apr 28
+
+| Task | Time Taken |
+| - | - |
+| Spring Break  | |
+
+### Week 8: Apr 28 - May 6
+
+| Task | Time Taken |
+| - | - |
+| Meeting | 60 min |
+| Documenting Meeting Notes | 15 min |
+
+### Week 8: May 6 - May 13
+
+| Task | Time Taken |
+| - | - |
+| Meeting | 60 min |
+| Creating Recipe Model and endpoints in backend | 60 min |
+| Connecting the backend forum and frontend | 240 min |
+| Filling the app with mock data for the presentation | 120 min |
+
+
+
+
 
