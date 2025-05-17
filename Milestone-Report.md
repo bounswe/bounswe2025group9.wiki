@@ -258,7 +258,7 @@ This enabled a consistent and reproducible local development setup.
 ### Frontend and Mobile Development
 
 - **Frontend** used **React with TypeScript**, bundled via **Vite**.
-- **Mobile app** was developed using **Expo**, simplifying development and testing on mobile devices.
+- **Mobile app** was developed using **Expo** and **React Native with TypeScript**, simplifying development and testing on mobile devices.
 
 ### Lessons Learned
 
