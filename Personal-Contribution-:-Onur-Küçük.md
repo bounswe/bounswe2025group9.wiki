@@ -1,6 +1,7 @@
 ### 📋 Onur's Personal Contribution
 
 **Summary:** 
+Focused on leading mobile app development, while also communicating with the frontend team and contributing to backend (writing a backend endpoint and External API endpoint). Actively participated in improving designs (By contributing to SRS, use-case diagrams and scenarios), team discussions and meetings.
 
  | Contribution Summary                                              | Related PRs / Issues / Links                                  |
 |-------------------------------------------------------------------|---------------------------------------------------------------|
