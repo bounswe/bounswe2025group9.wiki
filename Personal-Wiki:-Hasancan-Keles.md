@@ -32,6 +32,7 @@ I have a strong passion for AI and software development, and I enjoy mentoring o
 
 ## 📌 Personal Effort
 - [Personal Effort: Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Effort:-Hasancan-Keles)
+- [Hasancan Keles Personal Contribution Report](https://github.com/bounswe/bounswe2025group9/wiki/Hasancan-Keles's-Personal-Contributions)
 
 ### Contact
 - [LinkedIn](https://www.linkedin.com/in/keleshasancan)
