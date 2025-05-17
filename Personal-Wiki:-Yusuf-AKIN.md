@@ -68,7 +68,7 @@ Hi 👋, I am Yusuf AKIN, a senior at Bogazici University double majoring in Com
 | Implemented external API consumption via Foodish to fetch random food images | [#322](https://github.com/bounswe/bounswe2025group9/pull/322) |
 | Edited and published team demo video co-presenting final product features | [YouTube Demo](https://www.youtube.com/watch?v=Uglpcuw_Zg0) |
 | Created final tagged release | [Release](https://github.com/bounswe/bounswe2025group9/releases) |
-| Created swagger doc + hosted (collaborated for fix) | [8d90ae](https://github.com/bounswe/bounswe2025group9/pull/329/commits/8d90aee110a6cd8d3169f7d0c6b5e3e9118ffe7c)
+| Created swagger doc + hosted (collaborated for fix) | [#329](https://github.com/bounswe/bounswe2025group9/pull/329), [8d90ae](https://github.com/bounswe/bounswe2025group9/pull/329/commits/8d90aee110a6cd8d3169f7d0c6b5e3e9118ffe7c)
 
 
 
