@@ -134,7 +134,7 @@ These practices were effective and will be retained, with minor refinements in t
 
 | Artefact | Location |
 |----------|----------|
-| **Communication Plan** |  |
+| **Communication Plan** | We initially used the GitHub Discussions section to communicate, but soon realized that WhatsApp was more efficient for staying in touch, so we switched to it. For our meetings, we used Slack until our free usage limit was reached, and then we switched to Google Meet |
 | **Requirements** | [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements) |
 | **Elicitation Questions** | [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)|
 | **UML Use Case Diagrams** | [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram) |
