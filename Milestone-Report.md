@@ -44,10 +44,7 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 
 | Challenge | Mitigation |
 |-----------|------------|
-| Initial query latency on large food database | Implemented PostgreSQL GIN indices and lazy loading |
-| User misunderstanding of nutrition-score metric | Added tooltip with detailed formula and explanatory modal |
-| Limited developer availability during exam period | Adopted micro-task workflow (< 4 h tasks) and nightly merge windows |
-| Three-day milestone delay | Deferred non-essential features (e.g., dark-mode toggle) to post-semester sprint |
+
 
 ---
 
