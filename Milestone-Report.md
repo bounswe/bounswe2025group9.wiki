@@ -63,7 +63,7 @@ The back-end, both front-ends, and CI/CD pipeline are operational.
 | **Berk Göktaş** | [Personal Contribution Report: Berk GOKTAS](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-Report:-Berk-GOKTAS) |
 | **Berkay Bilen** | [Personal Contribution: Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution-%E2%80%90-Berkay-Bilen) |
 | **Yusuf Anıl Yazıcı** | [Personal Contribution: Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution:-Yusuf-Anıl-Yazıcı) |
-| **Taha Topaloğlu** | |
+| **Taha Topaloğlu** | [Personal Contribution: Taha Topaloglu](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Contribution:-Taha-Topaloglu) |
 | **Nuri Başar** | [Personal Contribution: Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/Personel-Contribution:-Nuri-Ba%C5%9Far)  |
 | **Onur Küçük** |  |
 | **Hasancan Keleş** | |
