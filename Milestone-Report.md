@@ -54,7 +54,57 @@ We achieved every deliverable we committed to for this milestone.
 ---
 
 ## 4  Evaluation of Tools & Processes  
+We adopted a structured and consistent development process, utilizing GitHub infrastructure, Docker, and pre-commit tooling to manage our team project effectively.
 
+### Git Workflow and Version Control
+
+We followed a strict Git strategy:
+
+- **No direct pushes to main**: All changes were made through feature branches and Pull Requests (PRs).
+- **Atomic PRs**: Each PR addressed a single issue or feature and linked to a corresponding GitHub Issue using Fixes #<issue_number>.
+- **Linear commit history**: Merges used squash or rebase to keep history clean and readable.
+- **Mandatory PR reviews**: Every PR required at least one reviewer familiar with the related module.
+
+Additional conventions we used:
+
+- **Branch naming**: feat/<desc>, fix/<desc>, chore/<desc>
+- **Semantic commit messages**: feat:, fix:, docs:, refactor:, etc.
+- **Deleting stale branches** after merge
+- **Well-defined issues**: Included deadline, estimated effort, clear description, reproduction steps if applicable, acceptance criteria, single assignee, and appropriate labels (pri:, effort:)
+
+### Project Management
+
+- We used **GitHub Issues** with templates to standardize and organize tasks and bug reports.
+- We used **GitHub Discussions** to coordinate and record architecture and design decisions.
+
+This allowed for async communication and clearer project direction.
+
+### Backend Development
+
+- **Pre-commit hook** with black for auto-formatting ensured consistent style across the team.
+- **Postman collection** was maintained to document and test backend endpoints.
+- Modularized backend using **Django REST Framework** with separate apps (forum, accounts, foods).
+- Fully **dockerized backend** with a standalone docker-compose file integrating:
+  - Backend
+  - Frontend build
+  - Nginx reverse proxy
+
+This enabled a consistent and reproducible local development setup.
+
+### Frontend and Mobile Development
+
+- **Frontend** used **React with TypeScript**, bundled via **Vite**.
+- **Mobile app** was developed using **Expo**, simplifying development and testing on mobile devices.
+
+### Lessons Learned
+
+- Git discipline, issue templates, and atomic PRs significantly improved code quality and collaboration.
+- Auto-formatting via black reduced noise in commits and kept reviews focused on logic, not style.
+- Docker simplified onboarding and local development.
+- Maintaining the Postman collection helped backend/frontend integration.
+- GitHub Discussions provided a central place for design decisions.
+
+These practices were effective and will be retained, with minor refinements in task tracking and CI planned for future work.
 
 ---
 
