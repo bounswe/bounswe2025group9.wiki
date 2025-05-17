@@ -19,7 +19,7 @@ Present the requirements and initial design of the application to the customer. 
 
 <details>
 <summary><b>Achievements</b></summary>
-
+Visit [Milestone 1](https://github.com/bounswe/bounswe2025group9/milestone/1?closed=1) to view related issues and PRS.
 - Formulated and conducted **elicitation questions** to understand stakeholder needs.
 - Researched and selected appropriate communication platforms for team collaboration.
 - Established a **contribution guide** detailing coding standards and workflow processes.
@@ -54,7 +54,7 @@ Speed up implementations and retain momentum lost due to unexpected events. Impl
 
 <details>
 <summary><b>Achievements</b></summary>
-
+Visit [Milestone 1.5](https://github.com/bounswe/bounswe2025group9/milestone/3?closed=1) to view related issues and PRS.
 - Bootstrapped the backend forum application with essential structure and core functionality.
 - Implemented **common API endpoints** and established connections with the frontend application.
 - Added a comprehensive **nutrition scoring system to the database** for food item evaluation.
@@ -82,7 +82,7 @@ Final stage of the project for the semester. Implement selected requirements and
 
 <details>
 <summary><b>Achievements</b></summary>
-
+Visit [Milestone 2](https://github.com/bounswe/bounswe2025group9/milestone/2) to view related issues and PRS.
 - **Refactored** the entire codebase to improve structure, enhance reusability, and maintain consistency.
 - Successfully **integrated backend endpoints** with both frontend and mobile applications.
 - **Populated the food database** with comprehensive and accurate nutritional information.
