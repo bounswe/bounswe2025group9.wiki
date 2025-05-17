@@ -22,19 +22,7 @@
 
 ## [Elicitation Questions](https://github.com/bounswe/bounswe2025group9/wiki/Elicitation-Questions:-Affordable-&-Healthy-Eating-Hub)
 
-
-## Scenarios
-- [Template](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Scenario-Template)
-- [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
-- [Scenario 2: For a Dietition](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian)
-- [Scenario 3: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
-- [Scenario 4: Proposing a Product and Adding a Recipe to Weekly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-A-User-with-Celiac-Disease-Shares-a-Gluten%E2%80%90Free-Recipe)
-- [Scenario 5: Creating a Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Cem-creates-a-Vegan-Meal-Plan)
-- [Scenario 6: Resetting Password](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Kadir-Resets-His-Password)
-- [Scenario 7: Moderator Actions](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Moderator-Actions)
-- [Scenario 8: Searching for and Proposing a New Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Searching-for-and-Proposing-a-New-Food-Item)
-- [Scenario 9: Sam Creates a Budget‐Friendly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-Sam-Creates-a-Budget%E2%80%90Friendly-Meal-Plan)
-- [Scenario 10: Creating a New Store](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Creating-a-New-Store)
+## [Scenarios](https://github.com/bounswe/bounswe2025group9/wiki/Scenarios)
 
 # Design 
 ## [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/UML-Use-Case-Diagram)
