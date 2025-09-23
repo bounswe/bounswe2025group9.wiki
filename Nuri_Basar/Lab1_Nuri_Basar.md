@@ -1,5 +1,3 @@
-# Lab 1 - Nuri Basar - Personal Effort Report
-
 ## What I Have Done in This Lab
 
 During Lab 1, I have completed the following tasks:
