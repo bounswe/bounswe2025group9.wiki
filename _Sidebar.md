@@ -1,0 +1,8 @@
+## 📽️ Project
+<img width="250" alt="nutrihublogo" src="https://github.com/user-attachments/assets/f44d84fe-ac8d-44e2-b643-bbebab4e09ef" />
+
+
+## 💻 Meeting Notes
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Template)
+- [Lab Meeting # 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%231)
+
