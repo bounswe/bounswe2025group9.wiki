@@ -25,3 +25,5 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
  
 ## Meeting Notes
 
+[Weekly Meeting Notes Assignments](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Note-Assignments)
+
