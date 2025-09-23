@@ -14,3 +14,14 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Onur Kucuk](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Onur-Kucuk)
 - [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Hasancan-Keles)
 - [Mete DAMAR](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Mete-DAMAR)
+
+## Planning
+
+### Milestones
+Don't forget to enter your busy time periods here: [Busy-Periods](https://github.com/bounswe/bounswe2025group9/wiki/Busy-Periods)
+Tentative milestone planning: [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
+
+### [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
+ 
+## Meeting Notes
+
