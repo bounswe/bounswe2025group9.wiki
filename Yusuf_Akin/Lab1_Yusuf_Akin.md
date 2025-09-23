@@ -1,0 +1,1 @@
+- Created meeting note assignments table: [wiki](https://github.com/bounswe/bounswe2025group9/issues/351)
