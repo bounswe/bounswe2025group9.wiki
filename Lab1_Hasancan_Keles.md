@@ -1,0 +1,1 @@
+- Opened the [issue](https://github.com/bounswe/bounswe2025group9/issues/350#issue-3445227034) for creating page to input busy times of the members.
