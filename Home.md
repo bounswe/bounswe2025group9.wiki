@@ -1,0 +1,16 @@
+# About Us
+We are Computer Engineering students studying at Boğaziçi University. We are taking the course [**CmpE 451: Project Development in Software Engineering**](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) together. 
+
+
+## 👥 Team Members
+- [ Yusuf AKIN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-AKIN)
+- [Arda SAYGAN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Arda-SAYGAN)
+- [Fatih Furkan BILSEL](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Fatih-Furkan-BILSEL)
+- [Berk GOKTAS](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berk-GOKTAS)
+- [Berkay BILEN](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Berkay-BILEN)
+- [Yusuf Anıl YAZICI](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Yusuf-Anıl-YAZICI)
+- [Taha Topaloglu](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Taha-Topaloglu)
+- [Nuri Basar](https://github.com/bounswe/bounswe2025group9/wiki/Personal%E2%80%90Wiki:-Nuri-Basar)
+- [Onur Kucuk](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Onur-Kucuk)
+- [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Hasancan-Keles)
+- [Mete DAMAR](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Mete-DAMAR)
