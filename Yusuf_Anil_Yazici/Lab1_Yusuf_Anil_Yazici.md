@@ -1,0 +1,3 @@
+- Took meeting notes [#352](https://github.com/bounswe/bounswe2025group9/issues/352).
+- Discussed the general plan for the project.
+- Labeled old wiki pages as `[OLD]`.
