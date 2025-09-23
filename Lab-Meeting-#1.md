@@ -56,7 +56,7 @@
 | Fix semicolon issue in wiki page and clean up | Fatih Furkan BİLSEL & Yusuf AKIN | [#332](https://github.com/bounswe/bounswe2025group9/issues/332) | 23.09.2025 |
 | Arrange meeting with the customer | Arda SAYGAN | [#347](https://github.com/bounswe/bounswe2025group9/issues/347) | 30.09.2025 | 
 | Create personal wiki pages | Everyone | [#337](https://github.com/bounswe/bounswe2025group9/issues/337) | 23.09.2025 ||
-| Create project plan page and add to GitHub projects | Onur KÜÇÜK | TBD | 23.09.2025 | 
+| Create project plan page and add to GitHub projects | Onur KÜÇÜK |[#355](https://github.com/bounswe/bounswe2025group9/issues/355) | 23.09.2025 | 
 
 ---
 ## 📋 **Note Taker Schedule (Circular)**
