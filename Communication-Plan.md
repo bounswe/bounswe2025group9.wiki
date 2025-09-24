@@ -40,5 +40,5 @@ This document outlines the official communication channels, meeting schedule, an
 
 ## 3. Action Items
 
-- **Setting up Discord channel** → @onurkck928  
-- **Holding the meeting hour poll** → @berkgoktash  
+- **Setting up Discord channel** [#356](https://github.com/bounswe/bounswe2025group9/issues/356) → @onurkck928  
+- **Holding the meeting hour poll** [#357](https://github.com/bounswe/bounswe2025group9/issues/356) → @berkgoktash  
