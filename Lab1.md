@@ -15,3 +15,42 @@
 - Created a GitHub page to to input everyone's busy periods [#350](https://github.com/bounswe/bounswe2025group9/issues/350)
 
 ## Fatih Furkan Bilsel
+
+- Created personal contribution folder. [#343 (closed)](https://github.com/bounswe/bounswe2025group9/issues/343)
+- Removed invalid characters for the issue. [#337 (closed)](https://github.com/bounswe/bounswe2025group9/issues/332)
+
+## Yusuf Akın
+
+- Created meeting note assignments table: [wiki](https://github.com/bounswe/bounswe2025group9/issues/351)
+
+## Nuri Başar
+
+- **Reorganized project folder structure** for better maintainability [(#331)](https://github.com/bounswe/bounswe2025group9/issues/331)  
+- **Moved old files to `/archive`**, kept essential templates in root [(#331)](https://github.com/bounswe/bounswe2025group9/issues/331)  
+- **Created personal folder `Nuri_Basar/`** [(#345)](https://github.com/bounswe/bounswe2025group9/issues/345)  
+- **Documented Lab 1 effort** in personal workspace [(#345)](https://github.com/bounswe/bounswe2025group9/issues/345)  
+
+## Yusuf Anıl Yazıcı
+
+- Took meeting notes [#352](https://github.com/bounswe/bounswe2025group9/issues/352).
+- Discussed the general plan for the project.
+- Labeled old wiki pages as `[OLD]`.
+
+## Onur Küçük
+- Proposed team meeting structure which is documented in [Communication Plan Wiki](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
+- Created personal folder for wiki contributions, [#340](https://github.com/bounswe/bounswe2025group9/issues/340)
+- Documented communication plan in [Communication Plan Wiki](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan), [#333](https://github.com/bounswe/bounswe2025group9/issues/333) 
+- Set up action items in [Communication Plan Wiki](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan), [#333](https://github.com/bounswe/bounswe2025group9/issues/333)  
+- Assisted new member with onboarding  
+
+## Hasancan Keleş
+
+- Opened the [issue](https://github.com/bounswe/bounswe2025group9/issues/350#issue-3445227034) for creating page to input busy times of the members.
+- Discussed the choice of communication platform with the other members.
+- Discussed the meeting schedule with the other members.
+
+
+## Osman Selim Yüksel
+
+
+## Mete Damar
