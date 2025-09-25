@@ -6,3 +6,5 @@
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Template)
 - [Lab Meeting #1](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%231)
 
+## ⚙️ Lab Reports
+- [Lab 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab1)
