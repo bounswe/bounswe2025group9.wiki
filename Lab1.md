@@ -52,19 +52,12 @@
 
 ## Osman Selim Yüksel
 
-
-### 1. Onboarding to the team seamlessly
 - **Introduced myself and met with the team members**
 - **Review the team repo with my team mates** to have a decent understanding on the project structure and technical details
 - **Learned about the policies** for handling tasks through the semester
 - **Discussed my role in the project** for future contributions
-
-
-### 2. Personal Workspace Setup
 - **Created my personal folder** (`Osman_Selim_Yuksel/`) under the project structure and documented my lab work
 
-### 3. Discussion over the Semestr Timeline
-- **Contributed to the planning**
 
 
 ## Mete Damar
