@@ -22,7 +22,9 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - Tentative milestone planning: [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
 
 ### [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
- 
+
+### [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
+
 ## Meeting Notes
 
 [Weekly Meeting Notes Assignments](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Note-Assignments)
