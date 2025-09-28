@@ -9,6 +9,8 @@
 ## ⚙️ Lab Reports
 - [Lab 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab1)
 
+## 🧱 [Weekly Reports](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports)
+
 ## Planning
 - [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
 - [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
