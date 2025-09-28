@@ -1,2 +1,12 @@
+
 ### 09-22
-- [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90ArdaSaygan)
+* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90ArdaSaygan)
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90YusufAnilYazici)
+* [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90YusufAkin)
+* [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90OnurKucuk)
+* [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90NuriBasar)
+* [Mete Damar](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90MeteDamar)
+* [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90FatihFurkanBilsel)
+* [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90HasancanKeles)
+* [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90BerkGoktas)
+* [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9022%E2%80%90OsmanSelimYuksel)
