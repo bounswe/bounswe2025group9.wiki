@@ -13,6 +13,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Onur Kucuk](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Onur-Kucuk)
 - [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Hasancan-Keles)
 - [Mete DAMAR](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki:-Mete-DAMAR)
+- [Osman Selim YUKSEL](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki-Osman-Selim-YUKSEL)
 
 ## Planning
 
