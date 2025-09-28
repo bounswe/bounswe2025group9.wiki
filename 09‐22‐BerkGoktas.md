@@ -1,3 +1,3 @@
 - Created issues regarding the lab 1 guidelines [#336](https://github.com/bounswe/bounswe2025group9/issues/336)
 - Created personal contribution folder [#348](https://github.com/bounswe/bounswe2025group9/issues/348)
-- Created a GitHub page to to input everyone's busy periods [#350](https://github.com/bounswe/bounswe2025group9/issues/350)
+- Created a GitHub page to input everyone's busy periods [#350](https://github.com/bounswe/bounswe2025group9/issues/350)
