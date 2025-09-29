@@ -1,2 +1,3 @@
 - Created personal contribution folder. [#343 (closed)](https://github.com/bounswe/bounswe2025group9/issues/343)
 - Removed invalid characters for the issue. [#337 (closed)](https://github.com/bounswe/bounswe2025group9/issues/332)
+- Created this issue. [#353](https://github.com/bounswe/bounswe2025group9/issues/353)
