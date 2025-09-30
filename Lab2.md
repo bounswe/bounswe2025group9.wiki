@@ -14,6 +14,9 @@
 - Created a new [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/New-Requirements-and-Reviewing-for-Ethics-&-Data-Protection) for the new related requirements.
 - Opened [issue #365](https://github.com/bounswe/bounswe2025group9/issues/365).
 
+## Onur Küçük
+- Discussed and suggested new requirements related to ethics and data protection principles.
+- Created the a wiki page documentation for our suggestions. [Wiki page](https://github.com/bounswe/bounswe2025group9/wiki/Improvement-Ideas-with-respect-to-Ethics-&-Data-Protection-Principles)
 
 ## Hasancan Keleş
 - Created the issue about [Updating the Requirements Due to Design Criteria for Inclusive Smart Environments](https://github.com/bounswe/bounswe2025group9/issues/362)
