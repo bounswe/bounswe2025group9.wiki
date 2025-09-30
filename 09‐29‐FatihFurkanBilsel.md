@@ -1,1 +1,0 @@
-- Helped updating the requirements due to W3C Standards Expectations [#361](https://github.com/bounswe/bounswe2025group9/issues/361)
