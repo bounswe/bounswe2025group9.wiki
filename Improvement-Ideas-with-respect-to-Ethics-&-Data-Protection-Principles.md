@@ -1,7 +1,7 @@
 # Ethics & Data Protection Requirements
 
 Ethical design and responsible data use are non-negotiable requirements for this project.  
-The following requirements are derived from the principles of **Privacy by Design**, **Transparency & Accountability**, **Fairness & Non-Discrimination**, and **Security & Protection**.
+The following requirements are derived from the principles of **Privacy by Design**, **Transparency & Accountability**, **Fairness & Non-Discrimination**, and **Security & Protection** listed in the document **Enhancements to projects**.
 
 ---
 
