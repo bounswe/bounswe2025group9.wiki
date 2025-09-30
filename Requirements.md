@@ -132,6 +132,7 @@ By offering these features, the platform contributes to making **healthy eating 
 **Food Item**: A database entry containing a food's name, category, and complete nutritional information.
 
 **Food Catalog**: A comprehensive system containing all food items with their detailed nutritional profiles, which users can propose additions to.
+
 **Flagging**: The process of marking a post or comment as potentially harmful, either by the automated detection system or by a user report.
 
 **Automated detection**: The system’s use of a pre-trained sentiment analysis model to identify harmful patterns in text before publication.
