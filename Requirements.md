@@ -53,6 +53,7 @@ Table of Contents
 |0.1.16| 19/03/2025 | `Arda Saygan` | `Onur Küçük` | Modified 1.7.5 and 1.7.6, add mail address information while signing up and described account saving procedure. | [5bffc3](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/5bffc3f5571e15dc6d1d392dc76390722d21db7b)
 |0.1.17| 17/04/2025 | `Berkay Bilen` | `Arda Saygan` | Modified 1.3.5 according to Moodle feedback  | [d255409](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d255409179daff172374dac6fc00fe473c5eb204)
 |0.2.0| 30/09/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Moved requirements page to a new page  | [f1fd3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/f1fd3efb10bcc197b2f55fc3e9a4ae79465e48e0)
+|1.0.1| 30/09/2025 | `Yusuf Akin` |  | Added requirements for harmful behavior detection, automated flagging, appeals process, and updated glossary accordingly |
 ## Introduction
 
 ### Purpose
@@ -131,6 +132,15 @@ By offering these features, the platform contributes to making **healthy eating 
 **Food Item**: A database entry containing a food's name, category, and complete nutritional information.
 
 **Food Catalog**: A comprehensive system containing all food items with their detailed nutritional profiles, which users can propose additions to.
+**Flagging**: The process of marking a post or comment as potentially harmful, either by the automated detection system or by a user report.
+
+**Automated detection**: The system’s use of a pre-trained sentiment analysis model to identify harmful patterns in text before publication.
+
+**Harmful content**: Any post or comment containing harassment, spamming, exclusionary behavior, misinformation, hate speech, or offensive language.
+
+**Appeal**: A request submitted by a user to contest an automated or moderator decision that flagged their post or comment.
+
+**Appeal status**: The state of an appeal (e.g., pending, accepted, rejected) visible to the user in their account.
 
 --- 
 ## 1. Functional Requirements
@@ -413,6 +423,16 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Warning users 
     - c) Banning users
 * 1.8.7 The system shall maintain a history of previous report records and moderation actions.
+* 1.8.8 The system shall use an *automated detection* model to identify potentially *harmful content* before a post or comment is published.  
+
+* 1.8.9 If a post or comment is *flagged* by the system, the user shall be notified immediately with the reason for the *flag*.  
+
+* 1.8.10 Users shall be able to contest a *flagging* decision by submitting an *appeal*.  
+
+* 1.8.11 Users shall be able to track the *appeal status* in their account.  
+
+* 1.8.12 Moderators shall have the ability to override *flags* (approve or enforce action).  
+
 </details>
 
 
@@ -426,6 +446,7 @@ By offering these features, the platform contributes to making **healthy eating 
 - 2.1.1 The platform shall support at least 50 concurrent users without performance degradation.
 - 2.1.2 Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 - 2.1.3 The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
+- 2.1.4 *Appeals* shall be reviewed by moderators within 48 hours.
 
 </details>
 
