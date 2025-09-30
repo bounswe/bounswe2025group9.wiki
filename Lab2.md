@@ -39,3 +39,10 @@
 - Created new requirements related to W3 Standards. [#361](https://github.com/bounswe/bounswe2025group9/issues/361)
 - Reviewed the new Design Criteria Requirements [#362](https://github.com/bounswe/bounswe2025group9/issues/362#issuecomment-3352260080)
 - Reviewed the new Ethics & Data Protection Requirements  [#363](https://github.com/bounswe/bounswe2025group9/issues/363#issuecomment-3352194159)
+
+## Nuri Başar
+- Reviewed Updating the Requirements Due to Ethics & Data Protection Expectations [#363](https://github.com/bounswe/bounswe2025group9/issues/363)
+- Reviewed and closed Requirements for automated post/comment flagging [#364](https://github.com/bounswe/bounswe2025group9/issues/364) for clarity.
+- Worked on [Updating the Requirements Due to Design Criteria for Inclusive Smart Environments](https://github.com/bounswe/bounswe2025group9/issues/362#issuecomment-3352191415) [#362](https://github.com/bounswe/bounswe2025group9/issues/362)
+
+
