@@ -49,3 +49,7 @@
 - Discussed possible new requirements considering ethics and data protection
 - Worked on [Updating the Requirements Due to Ethics & Data Protection Expectations](https://github.com/bounswe/bounswe2025group9/wiki/Improvement-Ideas-with-respect-to-Ethics-&-Data-Protection-Principles), [#363](https://github.com/bounswe/bounswe2025group9/issues/363)
 - Created the issue [#367](https://github.com/bounswe/bounswe2025group9/issues/367)
+
+## Osman Selim Yüksel
+- Worked on Updating the Requirements Due to Design Criteria for Inclusive Smart Environments [#362](https://github.com/bounswe/bounswe2025group9/issues/362)
+- Reviewed the issue about Updating the Requirements Due to W3C Standards Expectations [#361](https://github.com/bounswe/bounswe2025group9/issues/361)
