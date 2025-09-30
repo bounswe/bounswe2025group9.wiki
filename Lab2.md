@@ -33,3 +33,9 @@
 - Worked on adding w3c standarts to our requirements [#361](https://github.com/bounswe/bounswe2025group9/issues/361#issuecomment-3352062228)
 - Reviewed requirements changes on "design criteria" additions to requirements [#362](https://github.com/bounswe/bounswe2025group9/issues/362#issuecomment-3352270379)
 - Copied the draft requirements from archive [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
+
+## Arda Saygan
+- Took the meeting notes draft
+- Created new requirements related to W3 Standards. [#361](https://github.com/bounswe/bounswe2025group9/issues/361)
+- Reviewed the new Design Criteria Requirements [#362](https://github.com/bounswe/bounswe2025group9/issues/362#issuecomment-3352260080)
+- Reviewed the new Ethics & Data Protection Requirements  [#363](https://github.com/bounswe/bounswe2025group9/issues/363#issuecomment-3352194159)
