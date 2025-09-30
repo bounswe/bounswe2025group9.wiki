@@ -12,3 +12,10 @@
 ## Berkay Bilen
 - Discussed ethics and data protection for the transition from Cmpe352 to Cmpe451, find new requirements regarding issue [#362](https://github.com/orgs/bounswe/projects/126/views/2?pane=issue&itemId=131398539&issue=bounswe%7Cbounswe2025group9%7C363).
 - Created a new [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/New-Requirements-and-Reviewing-for-Ethics-&-Data-Protection) for the new related requirements.
+
+
+## Hasancan Keleş
+- Opened the issue about [Updating the Requirements Due to Design Criteria for Inclusive Smart Environments](https://github.com/bounswe/bounswe2025group9/issues/362)
+- Opened the issue about [Updating the Requirements Due to W3C Standards Expectations](https://github.com/bounswe/bounswe2025group9/issues/361)
+- Opened the issue about [Updating the Requirements Due to Ethics & Data Protection Expectations](https://github.com/bounswe/bounswe2025group9/issues/363)
+- Discussed about the W3C Standards Expectations with Arda Saygan and Yusuf Anıl Yazıcı to resolve the [issue](https://github.com/bounswe/bounswe2025group9/issues/361) about W3C Standards Expectations.
