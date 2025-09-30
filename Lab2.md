@@ -18,4 +18,4 @@
 - Created the issue about [Updating the Requirements Due to Design Criteria for Inclusive Smart Environments](https://github.com/bounswe/bounswe2025group9/issues/362)
 - Created the issue about [Updating the Requirements Due to W3C Standards Expectations](https://github.com/bounswe/bounswe2025group9/issues/361)
 - Created the issue about [Updating the Requirements Due to Ethics & Data Protection Expectations](https://github.com/bounswe/bounswe2025group9/issues/363)
-- Created about the W3C Standards Expectations with Arda Saygan and Yusuf Anıl Yazıcı to resolve the [issue](https://github.com/bounswe/bounswe2025group9/issues/361) about W3C Standards Expectations.
+- Discussed about the W3C Standards Expectations with Arda Saygan and Yusuf Anıl Yazıcı to resolve the [issue](https://github.com/bounswe/bounswe2025group9/issues/361) about W3C Standards Expectations.
