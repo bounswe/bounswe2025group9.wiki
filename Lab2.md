@@ -12,6 +12,7 @@
 ## Berkay Bilen
 - Discussed ethics and data protection for the transition from Cmpe352 to Cmpe451, find new requirements regarding issue [#362](https://github.com/orgs/bounswe/projects/126/views/2?pane=issue&itemId=131398539&issue=bounswe%7Cbounswe2025group9%7C363).
 - Created a new [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/New-Requirements-and-Reviewing-for-Ethics-&-Data-Protection) for the new related requirements.
+- Opened [issue #365](https://github.com/bounswe/bounswe2025group9/issues/365).
 
 
 ## Hasancan Keleş
