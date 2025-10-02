@@ -54,6 +54,8 @@ Table of Contents
 |0.1.17| 17/04/2025 | `Berkay Bilen` | `Arda Saygan` | Modified 1.3.5 according to Moodle feedback  | [d255409](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d255409179daff172374dac6fc00fe473c5eb204)
 |0.2.0| 30/09/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Moved requirements page to a new page  | [f1fd3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/f1fd3efb10bcc197b2f55fc3e9a4ae79465e48e0)
 |1.0.1| 30/09/2025 | `Yusuf Akin` |  | Added requirements for harmful behavior detection, automated flagging, appeals process, and updated glossary accordingly |[db9aeb4](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/db9aeb436dd1e07ff91aa197c6f80b65b530e67a)
+|1.0.2| 02/10/2025 | `Berkay Bilen` | `Onur Küçük` | Expanded Section 2.4, and restructured Section 1.8 Moderation. Added detailed role definitions (General Administrator, System Administrator, Content Administrator, Data Administrator, Community Moderator) to Glossary. | []()
+
 ## Introduction
 
 ### Purpose
@@ -142,6 +144,17 @@ By offering these features, the platform contributes to making **healthy eating 
 **Appeal**: A request submitted by a user to contest an automated or moderator decision that flagged their post or comment.
 
 **Appeal status**: The state of an appeal (e.g., pending, accepted, rejected) visible to the user in their account.
+
+**General Administrator**: Has full access to all system functions, including technical management, content management, data management, and user/community moderation.
+
+**System Administrator**: Has access limited to technical infrastructure, backup operations, and account lifecycle operations.
+
+**Content Administrator**: Has access limited to user-generated content management, including review, approval, and removal of posts, recipes, and comments.
+
+**Data Administrator**: Has access limited to nutritional databases, food datasets, and algorithm parameter management.
+
+**Community Moderator**: Has access limited to community guideline enforcement, report handling, and inappropriate content flagging.
+
 
 --- 
 ## 1. Functional Requirements
@@ -411,28 +424,31 @@ By offering these features, the platform contributes to making **healthy eating 
 1.8. Moderation
 </summary>
 
-* 1.8.1 The system shall assign moderator privileges to selected users.
-* 1.8.2 Moderators shall be able to review and approve or reject new food item submissions.
-* 1.8.3 Moderators shall be able to verify and approve profession tags and certificates uploaded by users.
-* 1.8.4 The system shall provide a moderation dashboard for moderators to review reported posts or users.
-* 1.8.5 Moderators shall be able to view detailed information about reported posts or users, including:
-     - a) Report reason
-     - b) Reporting user details.
-     - c) Timestamp of the report.
-* 1.8.6 Moderators shall be able to take action on reported posts or users by,
-    - a) Removing posts
-    - b) Warning users 
-    - c) Banning users
-* 1.8.7 The system shall maintain a history of previous report records and moderation actions.
-* 1.8.8 The system shall use an *automated detection* model to identify potentially *harmful content* before a post or comment is published.  
-
-* 1.8.9 If a post or comment is *flagged* by the system, the user shall be notified immediately with the reason for the *flag*.  
-
-* 1.8.10 Users shall be able to contest a *flagging* decision by submitting an *appeal*.  
-
-* 1.8.11 Users shall be able to track the *appeal status* in their account.  
-
-* 1.8.12 Moderators shall have the ability to override *flags* (approve or enforce action).  
+- 1.8.1 The system shall assign administrator and moderator privileges to selected users according to their role.  
+- 1.8.2 The system shall support the following roles as defined in the Glossary:  
+  - General Administrator  
+  - System Administrator  
+  - Content Administrator  
+  - Data Administrator  
+  - Community Moderator
+- 1.8.3 The General Administrator shall inherit all privileges of System Administrators, Content Administrators, Data Administrators, and Community Moderators.  
+- 1.8.4 Content Administrators and Community Moderators shall be able to review and approve or reject new food item submissions.  
+- 1.8.5 Community Moderators shall be able to verify and approve profession tags and certificates uploaded by users.  
+- 1.8.6 Community Moderators shall have access to a moderation dashboard to review reported posts or users.  
+- 1.8.7 The system shall display the following details for reported posts or users:  
+  - a) Report reason  
+  - b) Reporting user details  
+  - c) Timestamp of the report  
+- 1.8.8 Community Moderators shall be able to take action on reported posts or users by:  
+  - a) Removing posts  
+  - b) Warning users  
+  - c) Banning users  
+- 1.8.9 The system shall maintain a history of previous report records and moderation actions.  
+- 1.8.10 The system shall use an automated detection model to identify potentially harmful content before a post or comment is published.  
+- 1.8.11 The system shall notify a user immediately when their post or comment is flagged by the system, including the reason for the flag.  
+- 1.8.12 The system shall allow users to contest a flagging decision by submitting an appeal.  
+- 1.8.13 The system shall allow users to track the status of their submitted appeals in their account.  
+- 1.8.14 Community Moderators and General Administrators shall be able to override flags by either approving flagged content or enforcing the action.  
 
 </details>
 
@@ -476,16 +492,53 @@ By offering these features, the platform contributes to making **healthy eating 
 </details>
 
 <details>
-<summary id="24-security--privacy">
-2.4. Security & Privacy
- </summary>
+<summary id="24-security-ethics-data-protection">
+2.4. Security, Data Protection & Ethics
+</summary>
 
-
-- 2.4.1 User passwords shall be hashed using **bcrypt**(?) before storage.
-- 2.4.2 The system shall use HTTPS for secure communication if deployed online.
-- 2.4.3 Users shall have basic privacy settings (e.g., ability to make posts private).
+- 2.4.1 The system shall allow users to post and comment anonymously when the “anonymous posting” option is enabled.  
+- 2.4.2 The system shall make the following profile fields optional during creation and updates:  
+  - Home address  
+  - City  
+  - Postal Code  
+- 2.4.3 The system shall allow shop owners to mark individual products as “hidden,” in which case these products shall not appear in search results, public listings, or user shopping lists.  
+- 2.4.4 The system shall ensure that deleting a user account also deletes all associated data, including:  
+  - User profile information  
+  - Posts and comments  
+  - Recipes submitted  
+  - Shopping lists created  
+  - Inventory items created  
+  - Account preferences  
+- 2.4.5 The system shall display references for all nutrition scores, including:  
+  - The formula used for score calculation  
+  - The source of nutritional data  
+  - The date of the last data update  
+- 2.4.6 The system shall clearly display content sources and their reliability, including:  
+  - For nutritional information: dataset name and organization  
+  - For dietary guidelines: publishing institution and year  
+  - For recipes: author (user or verified contributor)  
+- 2.4.7 The system shall aggregate nutritional values from at least two independent data sources and calculate averages to reduce bias.  
+- 2.4.8 The system shall reevaluate the nutrition score algorithm every 6 months against updated datasets to ensure accuracy and fairness. Reevaluation shall include validation tests comparing the algorithm’s output against reference dietary guidelines.  
+- 2.4.9 User passwords shall be hashed using bcrypt before storage.  
+- 2.4.10 The system shall use HTTPS for secure communication if deployed online.  
+- 2.4.11 The system shall maintain a backup regime consisting of:  
+  - Daily incremental backups of user data  
+  - Weekly full backups of the database  
+  - Backup retention for 6 months  
+  - Encrypted storage of backups  
+- 2.4.12 The system shall keep tamper-resistant log records of the following actions:  
+  - User logins and logout attempts  
+  - Password changes and account recovery requests  
+  - Profile updates  
+  - Post, comment, and recipe creation or deletion  
+  - Shopping list and inventory modifications  
+  - Administrative actions (account suspensions, content removals, data updates)  
+  Logs shall include timestamp, user ID (or admin ID), and action details.  
+- 2.4.13 Users shall have basic privacy settings (e.g., ability to make posts private).  
 
 </details>
+
+
 
 <details>
 <summary id="25-compliance--regulations">
@@ -497,3 +550,4 @@ By offering these features, the platform contributes to making **healthy eating 
 - 2.5.3 The system shall display a basic Terms of Service upon user registration, requiring users to check a box indicating their agreement before completing signup.
  
 </details>
+
