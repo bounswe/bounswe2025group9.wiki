@@ -9,9 +9,9 @@
 ## 👥 **Participants**  
 | Member              | Participated |
 | ------------------- | ------------ |
-| Yusuf AKIN          |     ✅      |
-| Nuri BAŞAR          |     remote    |
-| Berkay BİLEN        |      ✅     |
+| Yusuf AKIN          |     remote     |
+| Nuri BAŞAR          |     ✅    |
+| Berkay BİLEN        |     ✅     |
 | Fatih Furkan BİLSEL |     ✅     |
 | Mete DAMAR          |     ✅     |
 | Berk GÖKTAŞ         |     ✅      |
