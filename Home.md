@@ -20,7 +20,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 ### Milestones
 - Don't forget to enter your busy time periods here: [Busy-Periods](https://github.com/bounswe/bounswe2025group9/wiki/Busy-Periods)
 - Tentative milestone planning: [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
-
+### [Milestone 1 - Requirements Milestone Report](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-Milestone-Report)
 ### [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
 
 ### [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
