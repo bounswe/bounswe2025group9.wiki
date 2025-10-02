@@ -489,11 +489,12 @@ By offering these features, the platform contributes to making **healthy eating 
 2.2. Usability & Accessibility
  </summary>
 
-- 2.2.1 The platform shall provide a clean UI with clear navigation and labels, designed for the widest range of users across ability, language, culture, age, and background, favoring simple, usable solutions (e.g., clear language).
-- 2.2.2 The system shall support keyboard navigation for key workflows (e.g., form submission, search).
-- 2.2.3 The platform shall support at least 2 languages, with basic text translation only (not full localization).
-- 2.2.4 The platform shall implement basic adaptive interfaces that adjust to user devices and contexts (e.g., mobile-optimized layouts for searches).
-- 2.2.5 The system shall be responsive and people-centered, ensuring features like recipe filtering remain accessible across user needs.
+- 2.2.1 The system shall provide meaningful text alternatives for all non-text content in line with WCAG 2.1 Success Criterion 1.1.1. Images, icons, and interactive components shall include descriptive `alt` text or `aria-label`s so their purpose is clear to screen-reader users.  
+- 2.2.2 The interface shall maintain a minimum contrast ratio of 4.5:1 for normal text (3:1 for large text) and allow text resizing up to 200% without loss of content or functionality, in compliance with WCAG 2.1 Success Criteria 1.4.3 and 1.4.4.  
+- 2.2.3 The system shall be fully operable with a keyboard, using correct WAI-ARIA 1.2 roles and focus-management rules. Focusable elements shall display a visible focus indicator and avoid keyboard traps, per WCAG 2.1 Success Criterion 2.1.1.  
+- 2.2.4 The system shall apply BCP 47 language tags (e.g., `en-US`, `tr-TR`, `ar-SA`) to all localized resources for consistent language identification across the application.  
+- 2.2.5 The system shall support both left-to-right (LTR) and right-to-left (RTL) scripts in accordance with W3C Internationalization guidelines.  
+- 2.2.6 The system shall display dates, numbers, and currencies in locale-appropriate formats following W3C Internationalization best practices (e.g., “₺25,00” for Turkish locale, “$25.00” for US locale).  
 </details>
 
 <details>
