@@ -44,6 +44,7 @@ Major updates include:
   - Appeal system for flagged posts with tracking.  
   - Moderator override capability.  
   - Posting and commenting rate-limits with cool-down mechanisms.  
+  - Focus on inclusivity is ensured for reported contents as well as appeals
 
 - **New Section 1.9 Community Impact & Analytics**  
   - Personal impact widget (posts, likes, people helped).  
