@@ -214,6 +214,7 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Misleading information - The inventory, contact information, location, or the name of the store is incorrect, or a user profile contains false 
     information.
 - 1.2.12 Users shall be able to see the **warnings**, **post removals**, **bans and suspensions** issued to their accounts and the related reasons.
+- 1.2.13. Users shall be able to view their personal contributions dashboard, including badges or acknowledgments for positive actions such as recipe shares, or helpful forum posts to recognize their impact on the community.
 
 </details>
 
@@ -282,6 +283,8 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.4.11 Users shall be able to track the status of their reports in a "Reported Posts" section.
  
 - 1.4.12 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
+- 1.4.13 The system shall promote constructive dialogue by limiting post frequencies to discourage monopolization.
+- 1.4.14 Users shall be prompted before sharing a post with a statement such as, "I acknowledge that the content of this post is compliant with community rules, and I accept all responsibility over it."
 </details>
 
 <details>
@@ -449,9 +452,23 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.8.12 The system shall allow users to contest a flagging decision by submitting an appeal.  
 - 1.8.13 The system shall allow users to track the status of their submitted appeals in their account.  
 - 1.8.14 Community Moderators and General Administrators shall be able to override flags by either approving flagged content or enforcing the action.  
+* 1.8.15 The system shall apply fair and transparent processes for resolving conflicts from reports, ensuring moderation decisions respect diverse perspectives.
+* 1.8.16 Moderators shall review appeals with a focus on inclusivity, considering user backgrounds in reported content.
+    
+</details>
 
 </details>
 
+<details id="19-community-features">
+<summary>
+1.9. Community Features
+</summary>
+
+* 1.9.1 The system shall display simple aggregate visibility of community impact in existing user profile sections (e.g., total liked posts/recipes shared by the user and community-wide likes received), allowing users to see how their contributions shaped outcomes like popular nutrition tips.
+* 1.9.2 Users shall be able to highlight positive contributions (e.g., via forum post tags or profile acknowledgments) to recognize impact, such as noting "This meal plan helped 20 users have great meal" when sharing plans as posts.
+* 1.9.3 The system shall encourage cooperation by surfacing high-engagement forum elements (e.g., top-liked posts in tag filters) to guide users toward collaborative participation, without new tools.
+    
+</details>
 
 ## 2. Non-Functional Requirements
 
@@ -472,7 +489,7 @@ By offering these features, the platform contributes to making **healthy eating 
 2.2. Usability & Accessibility
  </summary>
 
-- 2.2.1 ~The platform shall provide a basic, clean UI with clear navigation and labels.~
+- 2.2.1 ~The platform shall provide a clean UI with clear navigation and labels, designed for the widest range of users across ability, language, culture, age, and background, favoring simple, usable solutions (e.g., clear language).~
 - 2.2.2 The system shall support keyboard navigation for key workflows (e.g., form submission, search).
 - 2.2.3 The platform shall support at least 2 languages, with basic text translation only (not full localization).
 
@@ -488,6 +505,8 @@ By offering these features, the platform contributes to making **healthy eating 
 - 2.3.2 ~The system shall restart automatically if it crashes (e.g., via a simple restart script or a cloud function).~
 - 2.3.3 The system shall aim for 95% uptime during testing (allowing for debugging and improvements).
 - 2.3.4 The system shall automatically restart if the primary process crashes or becomes unresponsive, ensuring minimal downtime without requiring manual intervention.
+- 2.2.4 The platform shall implement basic adaptive interfaces that adjust to user devices and contexts (e.g., mobile-optimized layouts for searches).
+- 2.2.5 The system shall be responsive and people-centered, ensuring features like recipe filtering remain accessible across user needs.
 
 </details>
 
