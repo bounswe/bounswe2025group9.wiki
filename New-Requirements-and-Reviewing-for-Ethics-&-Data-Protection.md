@@ -57,7 +57,7 @@ For the given [issue](https://github.com/bounswe/bounswe2025group9/issues/363) w
 
 
 
-#MODERATION
+# MODERATION
 # 1.8 Moderation (Updated with Role-Based Access Control)
 
 ## 1.8.1 Roles and Privileges
