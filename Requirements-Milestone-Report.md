@@ -68,7 +68,7 @@ Major updates include:
   - **2.2.6 Locale-Specific Formatting** for dates, numbers, and currencies.  
 
 
-## 4. Deliverables  
+## 3. Deliverables  
 
 - ✅ [Updated SRS](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
 - ✅ [Project Plan](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
