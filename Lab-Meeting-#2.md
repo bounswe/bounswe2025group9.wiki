@@ -26,7 +26,7 @@
 - [x] work flow discussion (issues waiting to be rewieved, how to use GitHub projects)
 - [x]  Lab 2 Task, analyze the `Enhancements`
 - [x]  How to update requirements according to enchancements
-- []  Next milestone planning
+- [ ]  Next milestone planning
 
 ---
 ## 🗣️ **Discussion Summary**  
