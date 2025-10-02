@@ -57,57 +57,56 @@ For the given [issue](https://github.com/bounswe/bounswe2025group9/issues/363) w
 
 
 
-# MODERATION
-# 1.8 Moderation (Updated with Role-Based Access Control)
+## 1.8 Moderation
 
-## 1.8.1 Roles and Privileges
-The system shall assign administrator and moderator privileges to selected users according to their role:
+### 1.8.1 Roles and Privileges
+- **1.8.1.1** The system shall assign administrator and moderator privileges to selected users according to their role.  
+- **1.8.1.2** The system shall support the following roles:  
+  - **General Administrator:** Full access to all system functions, including technical management, content management, data management, and user/community moderation.  
+  - **System Administrator:** Access limited to technical infrastructure, backup, and account lifecycle operations.  
+  - **Content Administrator:** Access limited to user-generated content management, including review, approval, and removal of posts, recipes, and comments.  
+  - **Data Administrator:** Access limited to nutritional databases, food datasets, and algorithm parameter management.  
+  - **Community Moderator:** Access limited to community guideline enforcement, report handling, and inappropriate content flagging.  
 
-- **General Administrator:** Full access to all system functions, including technical management, content management, data management, and user/community moderation.  
-- **System Administrator:** Limited to technical infrastructure, backup, and account lifecycle operations.  
-- **Content Administrator:** Limited to user-generated content management (review, approval, and removal of posts, recipes, and comments).  
-- **Data Administrator:** Limited to nutritional databases, food datasets, and algorithm parameter management.  
-- **Community Moderator:** Limited to community guideline enforcement, report handling, and inappropriate content flagging.  
+### 1.8.2 Food Item Submissions
+- **1.8.2.1** The system shall allow Content Administrators and Community Moderators to review and approve or reject new food item submissions.  
 
-## 1.8.2 Food Item Submissions
-Content Administrators and Community Moderators shall be able to review and approve or reject new food item submissions.  
+### 1.8.3 Profession Tags and Certificates
+- **1.8.3.1** The system shall allow Community Moderators to verify and approve profession tags and certificates uploaded by users.  
 
-## 1.8.3 Profession Tags and Certificates
-Community Moderators shall verify and approve profession tags and certificates uploaded by users.  
+### 1.8.4 Moderation Dashboard
+- **1.8.4.1** The system shall provide Community Moderators with access to a moderation dashboard to review reported posts or users.  
 
-## 1.8.4 Moderation Dashboard
-Community Moderators shall access a moderation dashboard to review reported posts or users.  
+### 1.8.5 Report Details
+- **1.8.5.1** The system shall display the following details for reported posts or users:  
+  - a) Report reason  
+  - b) Reporting user details  
+  - c) Timestamp of the report  
 
-## 1.8.5 Report Details
-Community Moderators shall be able to view detailed information about reported posts or users, including:  
-- a) Report reason  
-- b) Reporting user details  
-- c) Timestamp of the report  
+### 1.8.6 Actions on Reports
+- **1.8.6.1** The system shall allow Community Moderators to take action on reported posts or users by:  
+  - a) Removing posts  
+  - b) Warning users  
+  - c) Banning users  
 
-## 1.8.6 Actions on Reports
-Community Moderators shall be able to take action on reported posts or users by:  
-- a) Removing posts  
-- b) Warning users  
-- c) Banning users  
+### 1.8.7 Report History
+- **1.8.7.1** The system shall maintain a history of previous report records and moderation actions.  
 
-## 1.8.7 Report History
-The system shall maintain a history of previous report records and moderation actions.  
+### 1.8.8 Automated Detection
+- **1.8.8.1** The system shall use an automated detection model to identify potentially harmful content before a post or comment is published.  
 
-## 1.8.8 Automated Detection
-The system shall use an automated detection model to identify potentially harmful content before a post or comment is published.  
+### 1.8.9 User Notification
+- **1.8.9.1** The system shall notify a user immediately when their post or comment is flagged by the system, including the reason for the flag.  
 
-## 1.8.9 User Notification
-If a post or comment is flagged by the system, the user shall be notified immediately with the reason for the flag.  
+### 1.8.10 Appeals
+- **1.8.10.1** The system shall allow users to contest a flagging decision by submitting an appeal.  
 
-## 1.8.10 Appeals
-Users shall be able to contest a flagging decision by submitting an appeal.  
+### 1.8.11 Appeal Tracking
+- **1.8.11.1** The system shall allow users to track the status of their submitted appeals in their account.  
 
-## 1.8.11 Appeal Tracking
-Users shall be able to track the appeal status in their account.  
+### 1.8.12 Flag Overrides
+- **1.8.12.1** The system shall allow Community Moderators and General Administrators to override flags by either approving flagged content or enforcing the action.  
 
-## 1.8.12 Flag Overrides
-Community Moderators and General Administrators shall have the ability to override flags (approve or enforce action).  
-
-## 1.8.13 General Administrator Privileges
-The General Administrator shall have **all privileges** defined for System Administrators, Content Administrators, Data Administrators, and Community Moderators, in addition to any other system-level authority. 
+### 1.8.13 General Administrator Privileges
+- **1.8.13.1** The General Administrator shall have all privileges defined for System Administrators, Content Administrators, Data Administrators, and Community Moderators, in addition to any other system-level authority.  
 
