@@ -55,7 +55,7 @@ Table of Contents
 |0.2.0| 30/09/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Moved requirements page to a new page  | [f1fd3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/f1fd3efb10bcc197b2f55fc3e9a4ae79465e48e0)
 |1.0.1| 30/09/2025 | `Yusuf Akin` |  | Added requirements for harmful behavior detection, automated flagging, appeals process, and updated glossary accordingly |[db9aeb4](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/db9aeb436dd1e07ff91aa197c6f80b65b530e67a)
 |1.0.2| 02/10/2025 | `Berkay Bilen` | `Onur Küçük` | Expanded Section 2.4, and restructured Section 1.8 Moderation. Added detailed role definitions (General Administrator, System Administrator, Content Administrator, Data Administrator, Community Moderator) to Glossary. | [d95cc76](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d95cc7678306bc62deaa9360ddf8e772fc5a9821)
-|1.0.2| 02/10/2025 | `Osman Selim Yuksel` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
+|1.0.2| 02/10/2025 | `Osman Selim Yuksel` | `Onur Küçük` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
 
 ## Introduction
 
