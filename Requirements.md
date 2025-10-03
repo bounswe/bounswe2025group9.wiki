@@ -13,7 +13,7 @@ Table of Contents
   * [1.5. Meal Planner](#15-meal-planner)
   * [1.6. Market](#16-market)
     * [1.6.1. Producer](#161-producer)
-      * [1.6.1.1. Inventory & Store Management](#1611-inventory-store--management)
+      * [1.6.1.1. Inventory & Store Management](#1611-inventory-store-management)
       * [1.6.1.2. Market Listing](#1612-market-listing)
     * [1.6.2. Consumer](#162-consumer)
       * [1.6.2.1. Grocery Search & Filtering](#1621-grocery-search--filtering)
@@ -25,7 +25,7 @@ Table of Contents
   * [2.1. Performance & Scalability](#21-performance--scalability)
   * [2.2. Usability & Accessibility](#22-usability--accessibility)
   * [2.3. Reliability & Availability](#23-reliability--availability)
-  * [2.4. Security & Privacy](#24-security--privacy)
+  * [2.4. Security & Privacy](#24-security-ethics-data-protection)
   * [2.5. Compliance & Regulations](#25-compliance--regulations)
 
 
@@ -56,7 +56,8 @@ Table of Contents
 |1.0.1| 30/09/2025 | `Yusuf Akin` |  | Added requirements for harmful behavior detection, automated flagging, appeals process, and updated glossary accordingly |[db9aeb4](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/db9aeb436dd1e07ff91aa197c6f80b65b530e67a)
 |1.0.2| 02/10/2025 | `Berkay Bilen` | `Onur Kucuk` | Expanded Section 2.4, and restructured Section 1.8 Moderation. Added detailed role definitions (General Administrator, System Administrator, Content Administrator, Data Administrator, Community Moderator) to Glossary. | [d95cc76](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d95cc7678306bc62deaa9360ddf8e772fc5a9821)
 |1.0.3| 02/10/2025 | `Osman Selim Yuksel` | `Onur Kucuk` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
-|1.0.4| 02/10/2025 | `Onur Kucuk` |  | Updated Section 2.2 Usability & Accessibility based on the final set of requirements determined in the issue [#361](https://github.com/bounswe/bounswe2025group9/issues/361) | [a112c72](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a112c72a6cd6d1cb26fe92141d1d3541216f075b)
+|1.0.4| 02/10/2025 | `Onur Kucuk` | `Nuri Başar` | Updated Section 2.2 Usability & Accessibility based on the final set of requirements determined in the issue [#361](https://github.com/bounswe/bounswe2025group9/issues/361) | [a112c72](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a112c72a6cd6d1cb26fe92141d1d3541216f075b) 
+|1.0.5| 03/10/2025 | `Nuri Başar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [<hash>](<wiki-diff-url>) |
 
 ## Introduction
 
@@ -157,6 +158,19 @@ By offering these features, the platform contributes to making **healthy eating 
 
 **Community Moderator**: Has access limited to community guideline enforcement, report handling, and inappropriate content flagging.
 
+**Acknowledged**: The state of a report once it is logged in the reporter’s *Reported Posts* section with a visible status (e.g., “In review”).  
+
+**Triaged**: The stage where a submitted report is assigned to a Community Moderator or validated/rejected by the automated detection system.  
+
+**Resolution**: The final outcome of a moderation or appeal process, recorded in the system as a decision (e.g., warning, post removal, ban, or dismissal of the report) and visible to the user with a rationale.  
+
+**Neighborhood**: The smallest geographic scope used for grocery price comparisons, typically covering a local area such as a few blocks or streets closest to the user’s location.  
+
+**District**: The intermediate geographic scope used when insufficient listings (<3) are available in the neighborhood. A district may represent an official municipal district or a larger area of the city.  
+
+**City**: The broadest geographic scope used for grocery price comparisons. It includes all available listings within the user’s city boundary.  
+
+**Scope Levels**: The hierarchy of geographic areas used in recipe cost estimation (Neighborhood → District → City) to ensure at least 3 listings are used in price calculations.  
 
 --- 
 ## 1. Functional Requirements
@@ -180,10 +194,14 @@ By offering these features, the platform contributes to making **healthy eating 
   - Vitamins (e.g., Vitamin A, C, B12, D in mg/μg per 100g)
   - Minerals (e.g., Iron, Calcium, Magnesium in mg per 100g)
 
-- 1.1.3 The system shall calculate and display a nutrition score (scale of 0.00-10.00) for each food item based on:
-  *   Protein content (30% of score)
-  *   Carbohydrate quality (30% of score, favoring complex carbs over simple sugars)
-  *   Nutrient balance (40% of score, representing the overall balance of macro and micronutrients)
+- 1.1.3 The system shall calculate and display a nutrition score (scale of 0.00–10.00) for each food item using the formula:  
+  `FoodScore = 0.30 * ProteinZ + 0.30 * CarbQuality + 0.40 * NutrientBalance`  
+
+  - **ProteinZ** = z-score of protein per 100g mapped to 0–10  
+  - **CarbQuality** = `10 − min(10, 10 * (Sugars_g / Carbs_g))`  
+  - **NutrientBalance** = average normalized micronutrient coverage vs. daily values (capped at 100%) 
+  **The score shall be rounded to 2 decimals and shown with a tooltip containing the formula reference.**
+
 - 1.1.4 The system shall support the following dietary options:
     - a) Low-fat
     - b) High-protein
@@ -209,7 +227,9 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.2.6 Users shall be able to view **inventory items** they have listed.
 - 1.2.7 Users shall be able to view their liked **posts**.
 - 1.2.8 Users shall be able to view their liked **recipes**.
-- 1.2.9 Users shall be able to choose and display **profession tags** such as a dietician or store owner without needing proof.
+- 1.2.9 Users shall be able to choose and display profession tags such as Dietitian or Store Owner.  
+  - The tag shall be marked with an **“Unverified” badge** at the first.  
+  - Verified tags require approval by a Community Moderator as specified in **1.8.5**.
 - 1.2.10 Users shall be able to upload certificates supporting their **profession tags**.
 - 1.2.11 Users shall be able to report other users using a report panel so that the moderators can take action, by selecting one of the report options and providing a description in text for the reason of the report: 
     - a) Invalid certificate - The certificate uploaded in the reported user's profile is not authenticated or does not match the profession claimed.
@@ -230,9 +250,13 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.3.2 Recipes shall include links to nutritional values for each ingredient, linking to the relevant food item.  
 - 1.3.3 Recipes shall include a way to list and detail preparation steps.
 - 1.3.4 System shall support a way to display providers for each recipe ingredients that links with the relevant market listings.  
-- 1.3.5 The system shall provide an estimated recipe cost by estimating prices of each ingredient based on the following strategy :
-  - a) If there are 3 or more listings for an ingredient within the selected location scope (e.g., neighborhood), the system shall average the three lowest prices within that scope.
-  - b) If there are fewer than 3 listings, the system shall expand the scope to a broader area (e.g., city) to complete the calculation.
+- 1.3.5 The system shall estimate recipe cost by calculating the average of the three lowest ingredient prices available within the following
+  expanding scopes:  
+  - a) Neighborhood  
+  - b) District  
+  - c) City  
+  * The scope shall expand step-by-step until ≥3 listings are found, or all levels are exhausted.  
+  * The system shall record and display the scope level used in the calculation.
 - 1.3.6 Users shall be able to filter recipes by costs (calculated as the sum of ingredient costs, where each ingredient cost is the average of its 3 nearest Market Listings):
     - a) Lowest to highest cost
     - b) Highest to lowest cost
@@ -277,7 +301,7 @@ By offering these features, the platform contributes to making **healthy eating 
     - a) Spam – Irrelevant, repetitive, or promotional content not related to nutrition
     - b) Misinformation – False or misleading health claims that could be harmful
     - c) Inappropriate Content – Including hate speech, offensive language, promotion of unhealthy practices, or unauthorized advertisements
-- 1.4.9 Reports shall be processed within 48 hours.
+- 1.4.9 Reports submitted by users shall be acknowledged and triaged by the moderation system within 48 hours of submission.
 - 1.4.10 Possible moderation actions shall include:
     - a) Warning to the user for minor violations
     - b) Post removal for guideline violations
@@ -287,6 +311,8 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.4.12 Reported posts shall be sent to **moderators**, who can take actions including **approving, warning, removing, or banning users if necessary**.
 - 1.4.13 The system shall promote constructive dialogue by limiting post frequencies to discourage monopolization.
 - 1.4.14 Users shall be prompted before sharing a post with a statement such as, "I acknowledge that the content of this post is compliant with community rules, and I accept all responsibility over it."
+- 1.4.15 The system shall allow users to post and comment anonymously when the “anonymous posting” option is enabled.  
+  (Note: see Section 2.4 for privacy implications.)
 </details>
 
 <details>
@@ -296,7 +322,11 @@ By offering these features, the platform contributes to making **healthy eating 
 
 - 1.5.1 Users shall be able to select an optional budget for weekly or monthly meal planning.  
 - 1.5.2 Users shall be able to share their meal plans as a post.  
-- 1.5.3 System shall be able to generate meal plans by randomly selecting recipes that match user's dietary preferences and restrictions, ensuring the total macronutrients equal the average nutritional needs of a person. These recipes will be randomly assigned to the meal plan schedule to create balanced daily and weekly meals.
+- 1.5.3 The system shall generate meal plans by deterministically selecting recipes using a seeded pseudo-random algorithm (seed = userId +
+  weekStartISO).  
+  - Filters: dietary preferences, allergens.  
+  - Target macronutrient totals within ±10% of recommended daily needs.  
+  - Meal plans generated with the same seed shall always produce identical results.
 - 1.5.4 Users shall be able to save and reuse meal plans.  
 - 1.5.5 Users shall be able to receive nutritional summaries for their meal plans.  
 
@@ -327,7 +357,9 @@ By offering these features, the platform contributes to making **healthy eating 
     - c) Contact information (phone number, email)
     - d) Store description (optional)
 - 1.6.1.1.5 Each store shall list only a subset of items from the user's inventory that's not listed in any other store of that store owner.
-
+- 1.6.1.1.6 Store owners shall be able to mark individual products as “hidden.”  
+  - Hidden products shall not appear in search results, public listings, or user shopping lists.  
+  (Note: see Section 2.4 for privacy implications.)
 </details>
 
 <details>
@@ -481,7 +513,7 @@ By offering these features, the platform contributes to making **healthy eating 
 - 2.1.1 The platform shall support at least 50 concurrent users without performance degradation.
 - 2.1.2 Search queries shall return results in under 5 seconds for datasets under 100,000 records.
 - 2.1.3 The system shall handle up to 500 new recipe submissions per hour without significant degradation in performance.
-- 2.1.4 *Appeals* shall be reviewed by moderators within 48 hours.
+- 2.1.4 *Appeals* and moderation resolutions (including reports escalated beyond triage in 1.4.9) shall be completed within 48 hours of entering the formal review process.
 
 </details>
 
@@ -516,12 +548,14 @@ By offering these features, the platform contributes to making **healthy eating 
 2.4. Security, Data Protection & Ethics
 </summary>
 
-- 2.4.1 The system shall allow users to post and comment anonymously when the “anonymous posting” option is enabled.  
+- 2.4.1 The platform shall support anonymous posting and commenting to protect user privacy.  
+  - Functional details of this feature are defined in **1.4.15 Forum**.    
 - 2.4.2 The system shall make the following profile fields optional during creation and updates:  
   - Home address  
   - City  
   - Postal Code  
-- 2.4.3 The system shall allow shop owners to mark individual products as “hidden,” in which case these products shall not appear in search results, public listings, or user shopping lists.  
+- 2.4.3 The platform shall respect seller privacy by allowing store owners to hide specific products from public visibility.  
+  - Functional details of this feature are defined in **1.6.1.1.6 Market**.  
 - 2.4.4 The system shall ensure that deleting a user account also deletes all associated data, including:  
   - User profile information  
   - Posts and comments  
