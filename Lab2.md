@@ -50,3 +50,10 @@
 - Discussed possible new requirements considering ethics and data protection
 - Worked on [Updating the Requirements Due to Ethics & Data Protection Expectations](https://github.com/bounswe/bounswe2025group9/wiki/Improvement-Ideas-with-respect-to-Ethics-&-Data-Protection-Principles), [#363](https://github.com/bounswe/bounswe2025group9/issues/363)
 - Created the issue [#367](https://github.com/bounswe/bounswe2025group9/issues/367)
+
+## Osman Selim Yüksel
+- Reviewed Updating the Requirements Due to Ethics & Data Protection Expectations [#363](https://github.com/bounswe/bounswe2025group9/issues/363)
+- Reviewed the issue Requirements for automated post/comment flagging [#364](https://github.com/bounswe/bounswe2025group9/issues/364) for clarity.
+- Reviewed the issue Updating the Requirements Due to W3C Standards Expectations [#364](https://github.com/bounswe/bounswe2025group9/issues/361)
+- Worked on [Updating the Requirements Due to Design Criteria for Inclusive Smart Environments](https://github.com/bounswe/bounswe2025group9/issues/362#issuecomment-3352191415) [#362](https://github.com/bounswe/bounswe2025group9/issues/362)
+- Edited the requirements after lab, based on decisions made on [#362](https://github.com/bounswe/bounswe2025group9/issues/362)
