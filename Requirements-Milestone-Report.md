@@ -19,8 +19,15 @@ For this milestone, our primary goals were to **set the ground for effective tea
 
 During the meeting with the customer, we presented the our previous requirements and design decisions and talked about possible enchancements. The customer provided clarifications on priorities, added new feature expectations, and adjusted some earlier assumptions.  
 
-Key feedback points:  
--  (To be added based on meeting notes)  
+Key feedback points: 
+- **User Personal View in Food Database:** User should be able to add food items that will only be visible to him/her/them without waiting for admin approval. Only food items that will be public should be subject to admin approval.
+- **Target Audiance:** Focus on the needs of the people who will use. Vegan, gym-rat, muslim...
+- **Meal Planner:** It shouldn't be complicated. Firstly, user will choose one of the base plans (made according to the target users) and user will be able to further customize it.
+- **Planning:** Focus on functional features for the milestones. 1 functional feature will be preferred over 2 interface features if time is a constraint. Draw diagrams/mockups if we want to use interfaces without a functionality. **Most Imporntant**: perfecting 1 feature is better than adding another without proper planning of current improvements.
+- **Market:** Market is uncertain – might not be a viable option.
+
+For the detailed customer meeting notes, check [here](https://github.com/bounswe/bounswe2025group9/wiki/1st-Customer-Meeting).
+
 
 
 ## 2. Requirements  
