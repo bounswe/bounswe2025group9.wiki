@@ -42,3 +42,11 @@ Created and contributed to related sub issues:
 - Reviewed the requirements 1.3 Recipe Management and 1.8 Moderation
 - Corrected the requirements 1.3 Recipe Management
 - Created an issue related to 1.3 Recipe Management and 1.8 Moderation [#423](https://github.com/bounswe/bounswe2025group9/issues/423), [#417](https://github.com/bounswe/bounswe2025group9/issues/417), [#414](https://github.com/bounswe/bounswe2025group9/issues/414), [#413](https://github.com/bounswe/bounswe2025group9/issues/413), [#394](https://github.com/bounswe/bounswe2025group9/issues/394), [#392](https://github.com/bounswe/bounswe2025group9/issues/392), [#388](https://github.com/bounswe/bounswe2025group9/issues/388), [#384](https://github.com/bounswe/bounswe2025group9/issues/384), [#383](https://github.com/bounswe/bounswe2025group9/issues/383), [#378](https://github.com/bounswe/bounswe2025group9/issues/378)
+
+### Osman Selim Yüksel
+Created the issue after noticing a migration is needed for one of the sections in SRS: 1.9 [#419](https://github.com/bounswe/bounswe2025group9/issues/419)
+
+Created issues related to requirements (1.7 Account Management)
+- [#395](https://github.com/bounswe/bounswe2025group9/issues/395) – Add account recovery feature
+- [#397](https://github.com/bounswe/bounswe2025group9/issues/397) – Add password change  
+- [#402](https://github.com/bounswe/bounswe2025group9/issues/402) - Add email authentication
