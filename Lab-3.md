@@ -16,3 +16,7 @@ Created issues related to requirements (1.5 Meal Planner)
 - Reviewed the requirements 1.3 Recipe Management and 1.8 Moderation 
 - Created an issue related to 1.3 Recipe Management [#416](https://github.com/bounswe/bounswe2025group9/issues/416)
 - Created issues related to 1.8 Moderation [#385](https://github.com/bounswe/bounswe2025group9/issues/385), [#389](https://github.com/bounswe/bounswe2025group9/issues/389), [#393](https://github.com/bounswe/bounswe2025group9/issues/393), [#399](https://github.com/bounswe/bounswe2025group9/issues/399), [#405](https://github.com/bounswe/bounswe2025group9/issues/405)
+
+### Yusuf Anıl Yazıcı
+- Revised 1.6 Market section with Arda Saygan and discussed it with Customer.
+- Updated the requirements page by removing 1.6 and creating a new requirement 1.1.5 [#400](https://github.com/bounswe/bounswe2025group9/issues/400)
