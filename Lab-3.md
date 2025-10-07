@@ -20,3 +20,14 @@ Created issues related to requirements (1.5 Meal Planner)
 ### Yusuf Anıl Yazıcı
 - Revised 1.6 Market section with Arda Saygan and discussed it with Customer.
 - Updated the requirements page by removing 1.6 and creating a new requirement 1.1.5 [#400](https://github.com/bounswe/bounswe2025group9/issues/400)
+
+
+
+### Hasancan Keleş
+Worked on opening parent issue for the implementation of the requirements 1.4 [#404](https://github.com/bounswe/bounswe2025group9/issues/404).  
+Created and contributed to related sub issues:  
+- [#381](https://github.com/bounswe/bounswe2025group9/issues/381) — Anonymous Posting Option
+- [#380](https://github.com/bounswe/bounswe2025group9/issues/380) — Posting Responsibility Prompt
+- [#379](https://github.com/bounswe/bounswe2025group9/issues/379) — Limiting Post Frequency
+- [#377](https://github.com/bounswe/bounswe2025group9/issues/377) - Moderator Review and Actions
+- [#376](https://github.com/bounswe/bounswe2025group9/issues/376) — Report Status Tracking
