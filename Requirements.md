@@ -254,8 +254,6 @@ By offering these features, the platform contributes to making **healthy eating 
    * Each ingredient’s cost shall be taken directly from its associated food item’s stored price.
    * The total recipe cost shall be dynamically recalculated if ingredient prices are updated.
    * The system shall display both per-ingredient and total recipe costs.
- * The scope shall expand step-by-step until ≥3 listings are found, or all levels are exhausted.  
- * The system shall record and display the scope level used in the calculation.
 - 1.3.6 Users shall be able to filter recipes by costs (calculated as the sum of ingredient costs, where each ingredient cost is the average of its 3 nearest Market Listings):
     - a) Lowest to highest cost
     - b) Highest to lowest cost
