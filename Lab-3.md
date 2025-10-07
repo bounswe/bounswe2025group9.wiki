@@ -62,3 +62,9 @@ Created issues related to requirements (1.7 Account Management)
 [#409](https://github.com/bounswe/bounswe2025group9/issues/409),
 [#411](https://github.com/bounswe/bounswe2025group9/issues/411),
 [#412](https://github.com/bounswe/bounswe2025group9/issues/412) and distributed them in the roadmap, according to the milestones.
+
+
+### Onur Küçük
+- Took the meeting notes for the lab meeting.
+- Reviewed and revised the requirements under section 1.2 User Profile Management [#403](https://github.com/bounswe/bounswe2025group9/issues/403)
+- Created the issues related to the implementation of section 1.2 User Profile Management [#410](https://github.com/bounswe/bounswe2025group9/issues/410), [#415](https://github.com/bounswe/bounswe2025group9/issues/415), [#418](https://github.com/bounswe/bounswe2025group9/issues/418), [#420](https://github.com/bounswe/bounswe2025group9/issues/420), [#421](https://github.com/bounswe/bounswe2025group9/issues/421), [#422](https://github.com/bounswe/bounswe2025group9/issues/422), [#424](https://github.com/bounswe/bounswe2025group9/issues/424), [#425](https://github.com/bounswe/bounswe2025group9/issues/425), [#426](https://github.com/bounswe/bounswe2025group9/issues/426), [#427](https://github.com/bounswe/bounswe2025group9/issues/427), [#428](https://github.com/bounswe/bounswe2025group9/issues/428), [#429](https://github.com/bounswe/bounswe2025group9/issues/429), [#430](https://github.com/bounswe/bounswe2025group9/issues/430), [#431](https://github.com/bounswe/bounswe2025group9/issues/431), [#432](https://github.com/bounswe/bounswe2025group9/issues/432), 
