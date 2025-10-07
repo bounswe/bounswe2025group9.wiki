@@ -32,3 +32,8 @@ Created and contributed to related sub issues:
 - [#379](https://github.com/bounswe/bounswe2025group9/issues/379) — Limiting Post Frequency
 - [#377](https://github.com/bounswe/bounswe2025group9/issues/377) - Moderator Review and Actions
 - [#376](https://github.com/bounswe/bounswe2025group9/issues/376) — Report Status Tracking
+
+### Mete Damar
+- Worked on analyze of 1.4 requirements to find the requirements we should implement
+- Created the issues [#371](https://github.com/bounswe/bounswe2025group9/issues/371), [#372](https://github.com/bounswe/bounswe2025group9/issues/372),  [#373](https://github.com/bounswe/bounswe2025group9/issues/373),  [#374](https://github.com/bounswe/bounswe2025group9/issues/374),  [#375](https://github.com/bounswe/bounswe2025group9/issues/375), 
+- Placed the issues of 1.4 to the roadmap
