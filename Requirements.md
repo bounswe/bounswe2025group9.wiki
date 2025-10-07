@@ -51,7 +51,7 @@ Table of Contents
 |1.0.3| 02/10/2025 | `Osman Selim Yuksel` | `Onur Kucuk` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
 |1.0.4| 02/10/2025 | `Onur Kucuk` | `Nuri Başar` | Updated Section 2.2 Usability & Accessibility based on the final set of requirements determined in the issue [#361](https://github.com/bounswe/bounswe2025group9/issues/361) | [a112c72](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a112c72a6cd6d1cb26fe92141d1d3541216f075b) 
 |1.0.5| 03/10/2025 | `Nuri Başar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
-|1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | |
+|1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | [9d4fa3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/9d4fa3eda49d0ec7a4926aaf710a28f2574c8e41) |
 
 ## Introduction
 
