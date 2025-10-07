@@ -50,3 +50,15 @@ Created issues related to requirements (1.7 Account Management)
 - [#395](https://github.com/bounswe/bounswe2025group9/issues/395) – Add account recovery feature
 - [#397](https://github.com/bounswe/bounswe2025group9/issues/397) – Add password change  
 - [#402](https://github.com/bounswe/bounswe2025group9/issues/402) - Add email authentication
+
+
+### Arda Saygan
+- Distributed main features in SRS between group members to work in parallel. 
+- Participated in discussion about Meal Planner, Profile, fixing Photo quality.
+- With Anıl, reviewed Market Planner requirements. Spoke with customer in order to refine market features.
+- Created issues [#406](https://github.com/bounswe/bounswe2025group9/issues/406), 
+[#407](https://github.com/bounswe/bounswe2025group9/issues/407),
+[#408](https://github.com/bounswe/bounswe2025group9/issues/408),
+[#409](https://github.com/bounswe/bounswe2025group9/issues/409),
+[#411](https://github.com/bounswe/bounswe2025group9/issues/411),
+[#412](https://github.com/bounswe/bounswe2025group9/issues/412) and distributed them in the roadmap, according to the milestones.
