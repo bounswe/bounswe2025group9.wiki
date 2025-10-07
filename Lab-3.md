@@ -37,3 +37,8 @@ Created and contributed to related sub issues:
 - Worked on analyze of 1.4 requirements to find the requirements we should implement
 - Created the issues [#371](https://github.com/bounswe/bounswe2025group9/issues/371), [#372](https://github.com/bounswe/bounswe2025group9/issues/372),  [#373](https://github.com/bounswe/bounswe2025group9/issues/373),  [#374](https://github.com/bounswe/bounswe2025group9/issues/374),  [#375](https://github.com/bounswe/bounswe2025group9/issues/375), 
 - Placed the issues of 1.4 to the roadmap
+
+### Nuri Başar
+- Reviewed the requirements 1.3 Recipe Management and 1.8 Moderation
+- Corrected the requirements 1.3 Recipe Management
+- Created an issue related to 1.3 Recipe Management and 1.8 Moderation [#423](https://github.com/bounswe/bounswe2025group9/issues/423), [#417](https://github.com/bounswe/bounswe2025group9/issues/417), [#414](https://github.com/bounswe/bounswe2025group9/issues/414), [#413](https://github.com/bounswe/bounswe2025group9/issues/413), [#394](https://github.com/bounswe/bounswe2025group9/issues/394), [#392](https://github.com/bounswe/bounswe2025group9/issues/392), [#388](https://github.com/bounswe/bounswe2025group9/issues/388), [#384](https://github.com/bounswe/bounswe2025group9/issues/384), [#383](https://github.com/bounswe/bounswe2025group9/issues/383), [#378](https://github.com/bounswe/bounswe2025group9/issues/378)
