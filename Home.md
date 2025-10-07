@@ -18,6 +18,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 ## Planning
 
 ### Milestones
+- **[CMPE451 Implementation Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/CMPE451-Implementation-Roadmap)** - Comprehensive roadmap for Fall 2025 semester
 - Don't forget to enter your busy time periods here: [Busy-Periods](https://github.com/bounswe/bounswe2025group9/wiki/Busy-Periods)
 - Tentative milestone planning: [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
 ### [Milestone 1 - Requirements Milestone Report](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-Milestone-Report)
