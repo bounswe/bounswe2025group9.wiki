@@ -331,7 +331,7 @@ By offering these features, the platform contributes to making **healthy eating 
 
 <details>
 <summary id="16-market">
-1.6. Market 
+<del>1.6. Market</del>
  </summary>
 
 </details>
