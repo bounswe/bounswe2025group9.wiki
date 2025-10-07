@@ -12,13 +12,6 @@ Table of Contents
   * [1.4. Forum & Nutrition Tips](#14-forum--nutrition-tips)
   * [1.5. Meal Planner](#15-meal-planner)
   * [1.6. Market](#16-market)
-    * [1.6.1. Producer](#161-producer)
-      * [1.6.1.1. Inventory & Store Management](#1611-inventory-store-management)
-      * [1.6.1.2. Market Listing](#1612-market-listing)
-    * [1.6.2. Consumer](#162-consumer)
-      * [1.6.2.1. Grocery Search & Filtering](#1621-grocery-search--filtering)
-      * [1.6.2.2. Grocery Interaction](#1622-grocery-interaction)
-      * [1.6.2.3. Shopping List Management](#1623-shopping-list-management)
   * [1.7 Account Management](#17-account-management)
   * [1.8 Moderation](#18-moderation)
 * [2. Non-Functional Requirements](#2-non-functional-requirements)
@@ -58,6 +51,7 @@ Table of Contents
 |1.0.3| 02/10/2025 | `Osman Selim Yuksel` | `Onur Kucuk` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
 |1.0.4| 02/10/2025 | `Onur Kucuk` | `Nuri Başar` | Updated Section 2.2 Usability & Accessibility based on the final set of requirements determined in the issue [#361](https://github.com/bounswe/bounswe2025group9/issues/361) | [a112c72](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a112c72a6cd6d1cb26fe92141d1d3541216f075b) 
 |1.0.5| 03/10/2025 | `Nuri Başar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
+|1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | |
 
 ## Introduction
 
@@ -210,6 +204,12 @@ By offering these features, the platform contributes to making **healthy eating 
     - e) Celiac-friendly
     - f) Gluten-free
     - g) Lactose-free
+
+- 1.1.5 The system shall fetch food prices from marketfiyati.org API to provide real-time pricing information for food items in the database.
+  - The system shall integrate with the marketfiyati.org API to retrieve current market prices for available food items.
+  - Price data shall be updated automatically on a daily basis to ensure accuracy.
+  - The system shall handle API failures gracefully by using cached price data when the external service is unavailable.
+  - Retrieved prices shall be stored with timestamps to track data freshness and enable price history tracking.
 </details>
 
 <details>
@@ -335,108 +335,6 @@ By offering these features, the platform contributes to making **healthy eating 
 <summary id="16-market">
 1.6. Market 
  </summary>
-
-<details>
-<summary id="161-producer">
-    1.6.1. Producer  
- </summary>
-
- <details>
-<summary id="1611-inventory-store-management">
-   1.6.1.1 Inventory & Store Management  
-
- </summary>
-
-- 1.6.1.1.1 Store owners shall be able to maintain an inventory of food items they own, including quantity.  
-- 1.6.1.1.2 Store owners shall be able to assign and unassign a list of food items from their inventories to a specific store they own.  
-- 1.6.1.1.3 Each store owner must have a registered location.
-- 1.6.1.1.4 Store owners shall be able to create and manage multiple stores, by providing following fields:
-    - a) Store name
-    - b) Store location 
-    - c) Contact information (phone number, email)
-    - d) Store description (optional)
-- 1.6.1.1.5 Each store shall list only a subset of items from the user's inventory that's not listed in any other store of that store owner.
-- 1.6.1.1.6 Store owners shall be able to mark individual products as “hidden.”  
-  - Hidden products shall not appear in search results, public listings, or user shopping lists.  
-  (Note: see Section 2.4 for privacy implications.)
-</details>
-
-<details>
-<summary id="1612-market-listing">
-   1.6.1.2 Market Listing
-
- </summary>
-
-- 1.6.1.2.1 Each market listing shall belong to exactly one store and reference an item from the store owner's inventory.
-- 1.6.1.2.2 Each market listing shall include the following information:
-    - a) Price 
-    - b) Stock 
-    - c) Description (optional)
-    - d) Image (optional)
-- 1.6.1.2.3 The Market shall display all available listings from all stores.
-
-</details>
-
-</details>
-
-<details>
-<summary id="162-consumer">
-  1.6.2. Consumer  
- </summary>
-
-
-<details>
-
-<summary id="1621-grocery-search--filtering">
-1.6.2.1. Grocery Search & Filtering  
- </summary>
-
-- 1.6.2.1.1 Users shall be able to search and filter grocery options by:  
-
-    - a) Name  
-    - b) Price (set min-max values)
-    - c) Nutrition scores (filter in a range that can be numeric for example 1-10)
-    - d) Dietary options  (vegetarian, vegan, celiac-friendly)
-
-- 1.6.2.1.2 Users shall be able to filter grocery options by:  
-
-    - a) Nutrition scores  
-    - b) Dietary options  
-    - c) Price  
-    - d) Allergies  
-    - e) Store ratings  
-
-</details>
-
-<details>
-<summary id="1622-grocery-interaction">
-1.6.2.2. Grocery Interaction  
- </summary>
-
-- 1.6.2.2.1 Users shall be able to interact with inventory items by:  
-
-    - a) Rating items  
-    - b) Sharing items via a link  
-    - c) Viewing item details (image, price, stock, etc.)  
-
-</details>
-
-<details>
-<summary id="1623-shopping-list-management">
-1.6.2.3 Shopping List Management  
- </summary>
-
-
-- 1.6.2.3.1 Users shall be able to create shopping lists with the following capabilities:  
-
-    - a) Shopping lists shall be saved for future use.  
-    - b) Users shall be able to delete a shopping list. 
-
-</details>
-
-</details>
-
-</details>
 
 </details>
 
