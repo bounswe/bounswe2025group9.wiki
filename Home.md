@@ -31,3 +31,5 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 
 [Lab Meeting 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%231)
 
+[Lab Meeting 2](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%232)
+
