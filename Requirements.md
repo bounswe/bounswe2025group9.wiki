@@ -223,11 +223,16 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.2.2 Users shall be able to add custom allergens by entering a food or ingredient not included in the predefined list.
 - 1.2.3 Users shall have the ability to list their personal **recipes**.
 - 1.2.4 Users shall be able to store and update their contact information.
-- 1.2.5 Users shall be able to view their **shopping list**.
-- 1.2.6 Users shall be able to view **inventory items** they have listed.
+- 1.2.5 Users shall be able to **upload, update, and remove a profile photo** to personalize their account.  
+  - a) The system shall support standard image formats (e.g., JPEG, PNG).  
+  - b) The maximum file size for a profile photo shall be **5 MB**.  
+  - c) If no photo is uploaded, a default avatar shall be displayed.  
+- 1.2.6 Users shall be able to **view other users’ profiles** by selecting or clicking on their profile photo or username.  
+  - a) The viewed profile shall display publicly shared information, such as profession tags, recipes, posts, and badges.  
+  - b) Optional profile fields shall follow the rules defined in **2.4.2**, allowing users to choose which personal information to display or hide.
 - 1.2.7 Users shall be able to view their liked **posts**.
 - 1.2.8 Users shall be able to view their liked **recipes**.
-- 1.2.9 Users shall be able to choose and display profession tags such as Dietitian or Store Owner.  
+- 1.2.9 Users shall be able to choose and display profession tags such as Dietitian.  
   - The tag shall be marked with an **“Unverified” badge** at the first.  
   - Verified tags require approval by a Community Moderator as specified in **1.8.5**.
 - 1.2.10 Users shall be able to upload certificates supporting their **profession tags**.
