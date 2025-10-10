@@ -1,0 +1,930 @@
+# Class Diagrams
+```mermaid
+classDiagram
+
+%% User Types
+class User {
+    - userId: String
+    - username: String
+    - passwordHash: String
+    - email: String
+    - fullName: String
+    - dateOfBirth: Date
+    - profilePicture: String
+    - bio: String
+    - createdAt: Date
+    - isActive: Boolean
+    - isVerified: Boolean
+    - status: UserStatus
+    - userAllergies: List~Allergen~
+    - customAllergens: List~String~
+    - shoppingList: List~ShoppingListItem~
+    - likedPosts: List~String~
+    - likedRecipes: List~String~
+    - professionTags: List~ProfessionTag~
+    - certificates: List~Certificate~
+    - impactMetrics: ImpactMetrics
+    - privacySettings: PrivacySettings
+    
+    + register(username, email, password): Boolean
+    + verifyEmail(token): Boolean
+    + login(username, password): Boolean
+    + logout(): void
+    + updateProfile(fullName, bio): void
+    + uploadProfilePhoto(photo): Boolean
+    + removeProfilePhoto(): void
+    + changePassword(oldPassword, newPassword): Boolean
+    + resetPassword(email): Boolean
+    + deleteAccount(): Boolean
+    + addAllergen(allergen): void
+    + removeAllergen(allergen): void
+    + addCustomAllergen(allergen): void
+    + removeCustomAllergen(allergen): void
+    + addToShoppingList(item): void
+    + removeFromShoppingList(itemId): void
+    + likePost(postId): void
+    + unlikePost(postId): void
+    + likeRecipe(recipeId): void
+    + unlikeRecipe(recipeId): void
+    + addProfessionTag(tag, certificate): void
+    + removeProfessionTag(tagId): void
+    + reportUser(userId, reason, description): void
+    + reportPost(postId, reason, description): void
+    + getPublicProfile(): UserProfileDTO
+    + getModerationHistory(): List~ModerationAction~
+    + getImpactMetrics(): ImpactMetrics
+    + toggleMetricVisibility(metric, isVisible): void
+}
+
+class UserStatus {
+    <<enumeration>>
+    ACTIVE
+    PENDING_VERIFICATION
+    SUSPENDED
+    BANNED
+}
+
+class ImpactMetrics {
+    - totalRecipes: int
+    - totalPosts: int
+    - totalLikesReceived: int
+    - totalSharesReceived: int
+    - helpedCount: int
+    - lastUpdated: Date
+    - visibilitySettings: Map~String, Boolean~
+    
+    + updateMetrics(): void
+    + getVisibleMetrics(): Map~String, Object~
+    + setMetricVisibility(metric, isVisible): void
+    + calculateImpactBadge(): String
+}
+
+class PrivacySettings {
+    - showEmail: Boolean
+    - showHomeAddress: Boolean
+    - showCity: Boolean
+    - showPostalCode: Boolean
+    - allowAnonymousPosting: Boolean
+    
+    + updateSettings(settings): void
+    + getPublicFields(): List~String~
+}
+
+class ProfessionTag {
+    - tagId: String
+    - tagType: String
+    - isVerified: Boolean
+    - certificateUrl: String
+    - uploadedAt: Date
+    - verifiedAt: Date
+    - verifiedBy: String
+    
+    + verify(moderatorId): void
+    + reject(moderatorId, reason): void
+}
+
+class Certificate {
+    - certificateId: String
+    - userId: String
+    - fileUrl: String
+    - status: CertificateStatus
+    - uploadedAt: Date
+    - reviewedAt: Date
+    - reviewedBy: String
+    - rejectionReason: String
+}
+
+class CertificateStatus {
+    <<enumeration>>
+    PENDING
+    VERIFIED
+    REJECTED
+}
+
+class Moderator {
+    - moderatorId: String
+    - role: ModeratorRole
+    - assignedSections: List~String~
+    
+    + reviewReport(reportId): ReportDetails
+    + removePost(postId, reason): Boolean
+    + warnUser(userId, reason): void
+    + suspendUser(userId, duration, reason): Boolean
+    + banUser(userId, reason): Boolean
+    + reviewFoodSubmission(submissionId): FoodSubmission
+    + approveFoodSubmission(submissionId): Boolean
+    + rejectFoodSubmission(submissionId, reason): Boolean
+    + verifyCertificate(certificateId): Boolean
+    + rejectCertificate(certificateId, reason): Boolean
+    + reviewAppeal(appealId): AppealDetails
+    + approveAppeal(appealId, justification): Boolean
+    + rejectAppeal(appealId, justification): Boolean
+    + getModerationHistory(): List~ModerationHistory~
+}
+
+class ModeratorRole {
+    <<enumeration>>
+    GENERAL_ADMINISTRATOR
+    SYSTEM_ADMINISTRATOR
+    CONTENT_ADMINISTRATOR
+    DATA_ADMINISTRATOR
+    COMMUNITY_MODERATOR
+}
+
+class ModerationHistory {
+    - historyId: String
+    - moderatorId: String
+    - targetType: String
+    - targetId: String
+    - actionType: ModerationAction
+    - reason: String
+    - timestamp: Date
+    - slaCompliant: Boolean
+    
+    + getDetails(): Map~String, Object~
+}
+
+class ModerationAction {
+    <<enumeration>>
+    WARNING
+    POST_REMOVAL
+    USER_SUSPENSION
+    USER_BAN
+    CERTIFICATE_APPROVED
+    CERTIFICATE_REJECTED
+    FOOD_APPROVED
+    FOOD_REJECTED
+    APPEAL_APPROVED
+    APPEAL_REJECTED
+    FLAG_REMOVED
+}
+
+class Report {
+    - reportId: String
+    - reportType: ReportType
+    - targetId: String
+    - reportingUserId: String
+    - reason: ReportReason
+    - description: String
+    - status: ReportStatus
+    - timestamp: Date
+    - acknowledgedAt: Date
+    - triagedAt: Date
+    - resolvedAt: Date
+    - resolution: String
+    
+    + acknowledge(): void
+    + triage(moderatorId): void
+    + resolve(resolution, moderatorId): void
+}
+
+class ReportType {
+    <<enumeration>>
+    POST_REPORT
+    USER_REPORT
+    COMMENT_REPORT
+}
+
+class ReportReason {
+    <<enumeration>>
+    SPAM
+    MISINFORMATION
+    INAPPROPRIATE_CONTENT
+    INVALID_CERTIFICATE
+    MISLEADING_INFORMATION
+}
+
+class ReportStatus {
+    <<enumeration>>
+    PENDING
+    ACKNOWLEDGED
+    TRIAGED
+    IN_REVIEW
+    RESOLVED
+}
+
+class Appeal {
+    - appealId: String
+    - userId: String
+    - postId: String
+    - originalFlagReason: String
+    - appealReason: String
+    - status: AppealStatus
+    - submittedAt: Date
+    - resolvedAt: Date
+    - resolvedBy: String
+    - resolution: String
+    
+    + submit(): Boolean
+    + approve(moderatorId, justification): void
+    + reject(moderatorId, justification): void
+}
+
+class AppealStatus {
+    <<enumeration>>
+    PENDING
+    ACCEPTED
+    REJECTED
+}
+
+class Allergen {
+    <<enumeration>>
+    GLUTEN
+    LACTOSE
+    PEANUTS
+    SOY
+    SHELLFISH
+    EGGS
+    TREE_NUTS
+    SESAME
+    FISH
+    SULFITES
+    ARTIFICIAL_COLORANTS
+    PRESERVATIVES
+}
+
+class ShoppingListItem {
+    - itemId: String
+    - foodItemId: String
+    - quantity: float
+    - unit: String
+    - addedAt: Date
+    
+    + updateQuantity(quantity): void
+}
+
+%% Forum Objects
+class Forum {
+    - posts: List~Post~
+    
+    + addPost(post): void
+    + removePost(postId): void
+    + getPosts(): List~Post~
+    + filterPostsByTag(tag): List~Post~
+    + sortPostsByRating(): List~Post~
+    + sortPostsByNewest(): List~Post~
+    + sortPostsByTopWeek(): List~Post~
+    + getTopPostsThisWeek(): List~Post~
+}
+
+class Post {
+    - postId: String
+    - authorId: String
+    - content: String
+    - tags: List~PostTag~
+    - postType: PostType
+    - creationDate: Date
+    - lastModifiedAt: Date
+    - likes: List~String~
+    - comments: List~Comment~
+    - helpedCount: int
+    - helpedByUsers: List~String~
+    - rating: float
+    - isAnonymous: Boolean
+    - status: PostStatus
+    - flagReason: String
+    - flaggedAt: Date
+    
+    + editTags(newTags): void
+    + like(userId): void
+    + unlike(userId): void
+    + addComment(comment): void
+    + markAsHelpful(userId): void
+    + share(): String
+    + report(userId, reason, description): void
+    + flag(reason): void
+    + removeFlag(): void
+    + remove(reason): void
+}
+
+class PostType {
+    <<enumeration>>
+    DIETARY_TIP
+    RECIPE
+    MEAL_PLAN
+}
+
+class PostTag {
+    <<enumeration>>
+    DIETARY_TIP
+    RECIPE
+    MEAL_PLAN
+}
+
+class PostStatus {
+    <<enumeration>>
+    PUBLISHED
+    FLAGGED
+    REMOVED
+}
+
+class Comment {
+    - commentId: String
+    - postId: String
+    - userId: String
+    - content: String
+    - creationDate: Date
+    - isAnonymous: Boolean
+    - status: CommentStatus
+    - flagReason: String
+    
+    + flag(reason): void
+    + remove(reason): void
+}
+
+class CommentStatus {
+    <<enumeration>>
+    PUBLISHED
+    FLAGGED
+    REMOVED
+}
+
+%% Relationships
+User <|-- Moderator
+User "1" *-- "1" ImpactMetrics
+User "1" *-- "1" PrivacySettings
+User "1" *-- "*" Allergen
+User "1" *-- "*" ShoppingListItem
+User "1" *-- "*" ProfessionTag
+User "1" *-- "*" Certificate
+Moderator "1" *-- "*" ModerationHistory
+Moderator "1" -- "*" Report
+Moderator "1" -- "*" Appeal
+User "1" -- "*" Report
+User "1" -- "*" Appeal
+Report "1" --> "1" Post
+Appeal "1" --> "1" Post
+Forum "1" --> "*" Post
+Post "1" --> "*" Comment
+User "1" -- "*" Post
+User "1" -- "*" Comment
+```
+
+```mermaid
+classDiagram
+
+class FoodEntry {
+    - foodId: String
+    - name: String
+    - category: FoodCategory
+    - servingSize: float
+    - servingSizeUnit: String
+    - caloriesPerServing: float
+    - proteinContent: float
+    - fatContent: float
+    - carbohydrateContent: float
+    - sugarsContent: float
+    - micronutrients: Map~String, float~
+    - allergens: Set~Allergen~
+    - dietaryOptions: Set~DietaryOption~
+    - nutritionScore: float
+    - imageUrl: String
+    - currentPrice: float
+    - priceTimestamp: Date
+    - priceSource: String
+    - status: FoodStatus
+    - submittedBy: String
+    - submittedAt: Date
+    - approvedBy: String
+    - approvedAt: Date
+    
+    + FoodEntry(name, category)
+    + calculateNutritionScore(): float
+    + updateNutritionalInfo(macros, micronutrients): void
+    + updateServingSize(servingSize, unit): void
+    + addAllergen(allergen): void
+    + removeAllergen(allergen): void
+    + addDietaryOption(option): void
+    + removeDietaryOption(option): void
+    + isDietCompatible(dietType): boolean
+    + getAllCompatibleDiets(): Set~DietaryOption~
+    + isAllergenFree(allergen): boolean
+    + updatePrice(price, timestamp, source): void
+    + getCurrentPrice(): float
+    + isPriceStale(): boolean
+    + approve(moderatorId): void
+    + reject(moderatorId, reason): void
+    + getFullDetails(): Map~String, Object~
+    + getScoreReference(): NutritionScoreReference
+}
+
+class FoodCategory {
+    <<enumeration>>
+    FRUIT
+    VEGETABLE
+    DAIRY
+    MEAT
+    GRAIN
+    LEGUME
+    NUT
+    SEAFOOD
+    BEVERAGE
+    CONDIMENT
+    OIL
+    SWEETENER
+    OTHER
+}
+
+class FoodStatus {
+    <<enumeration>>
+    PENDING
+    APPROVED
+    REJECTED
+    ACTIVE
+    INACTIVE
+}
+
+class DietaryOption {
+    <<enumeration>>
+    LOW_FAT
+    HIGH_PROTEIN
+    VEGETARIAN
+    VEGAN
+    CELIAC_FRIENDLY
+    GLUTEN_FREE
+    LACTOSE_FREE
+}
+
+class Allergen {
+    <<enumeration>>
+    GLUTEN
+    LACTOSE
+    PEANUTS
+    SOY
+    SHELLFISH
+    EGGS
+    TREE_NUTS
+    SESAME
+    FISH
+    SULFITES
+    ARTIFICIAL_COLORANTS
+    PRESERVATIVES
+}
+
+class MacronutrientData {
+    - caloriesPerServing: float
+    - proteinPerServing: float
+    - fatPerServing: float
+    - carbohydratesPerServing: float
+    - sugarsPerServing: float
+    
+    + MacronutrientData(calories, protein, fat, carbs)
+    + setSugars(sugars): void
+    + toMap(): Map~String, float~
+}
+
+class NutritionScoreReference {
+    - formula: String
+    - proteinZ: float
+    - carbQuality: float
+    - nutrientBalance: float
+    - dataSource: String
+    - lastUpdated: Date
+    
+    + NutritionScoreReference(score, dataSource)
+    + getFormula(): String
+    + getFormulaExplanation(): String
+    + getCalculationDetails(): Map~String, Object~
+}
+
+class FoodSubmission {
+    - submissionId: String
+    - submittedBy: String
+    - foodData: FoodEntry
+    - submittedAt: Date
+    - status: SubmissionStatus
+    - reviewedBy: String
+    - reviewedAt: Date
+    - rejectionReason: String
+    
+    + submit(): Boolean
+    + approve(moderatorId): void
+    + reject(moderatorId, reason): void
+    + convertToFoodEntry(): FoodEntry
+}
+
+class SubmissionStatus {
+    <<enumeration>>
+    PENDING
+    APPROVED
+    REJECTED
+}
+
+class FoodCatalog {
+    - foodItems: List~FoodEntry~
+    - categorizedItems: Map~FoodCategory, List~FoodEntry~~
+    - priceCache: Map~String, PriceData~
+    - submissionQueue: List~FoodSubmission~
+    
+    + addFoodItem(item): void
+    + removeFoodItem(foodId): void
+    + submitNewFood(item, userId): FoodSubmission
+    + approveSubmission(submissionId, moderatorId): void
+    + rejectSubmission(submissionId, moderatorId, reason): void
+    + getPendingSubmissions(): List~FoodSubmission~
+    + searchByName(nameQuery): List~FoodEntry~
+    + filterByNutritionScore(minScore, maxScore): List~FoodEntry~
+    + filterByDietaryOption(option): List~FoodEntry~
+    + filterByDietaryOptions(options): List~FoodEntry~
+    + filterByAllergenFree(allergens): List~FoodEntry~
+    + filterByCategory(category): List~FoodEntry~
+    + getFoodItemById(foodId): FoodEntry
+    + getAllFoodItems(): List~FoodEntry~
+    + updatePricesFromAPI(): void
+    + getPrice(foodId): float
+    + isPriceAvailable(foodId): boolean
+}
+
+class PriceData {
+    - foodId: String
+    - price: float
+    - timestamp: Date
+    - source: String
+    - isCached: Boolean
+    
+    + PriceData(foodId, price, source)
+    + isStale(): boolean
+    + getAgeInHours(): int
+}
+
+class PriceService {
+    - apiEndpoint: String
+    - cacheTimeout: int
+    - priceCache: Map~String, PriceData~
+    
+    + fetchPriceFromAPI(foodId): float
+    + getCachedPrice(foodId): float
+    + updateAllPrices(foodItems): void
+    + updateSinglePrice(foodId): void
+    + isPriceCached(foodId): boolean
+    + isPriceStale(foodId): boolean
+    + getPricesForFoodItems(foodIds): List~PriceData~
+    + clearStaleCache(): void
+}
+
+class MarketFiyatiAPI {
+    <<interface>>
+    + fetchPrice(foodName): float
+    + fetchBulkPrices(foodNames): List~PriceData~
+    + isAvailable(): boolean
+}
+
+%% Relationships
+FoodCatalog "1" o-- "*" FoodEntry
+FoodCatalog "1" o-- "*" FoodSubmission
+FoodCatalog "1" --> "1" PriceService
+PriceService "1" --> "1" MarketFiyatiAPI
+PriceService "1" *-- "*" PriceData
+FoodEntry "1" *-- "1" MacronutrientData
+FoodEntry "1" *-- "1" NutritionScoreReference
+FoodEntry "1" o-- "*" Allergen
+FoodEntry "1" o-- "*" DietaryOption
+FoodEntry "1" -- "1" FoodCategory
+FoodEntry "1" -- "1" FoodStatus
+FoodSubmission "1" *-- "1" FoodEntry
+FoodSubmission "1" -- "1" SubmissionStatus
+```
+
+```mermaid
+classDiagram
+
+%% Recipe Objects
+class RecipeList {
+    - recipes: List~Recipe~
+    
+    + RecipeList()
+    + addRecipe(recipe): void
+    + removeRecipe(recipeId): void
+    + findRecipeById(recipeId): Recipe
+    + findRecipeByName(name): Recipe
+    + sortRecipesByPostDate(order): List~Recipe~
+    + sortRecipesByLowestCost(): List~Recipe~
+    + sortRecipesByHighestCost(): List~Recipe~
+    + sortRecipesByNutritionScore(order): List~Recipe~
+    + sortRecipesByCostToNutritionRatio(): List~Recipe~
+    + sortRecipesByRanking(): List~Recipe~
+    + filterRecipesByAllergens(allergens): List~Recipe~
+    + filterRecipesByDietaryOptions(options): List~Recipe~
+    + filterRecipesByMinNutritionScore(threshold): List~Recipe~
+    + getAllRecipes(): List~Recipe~
+}
+
+class SortOrder {
+    <<enumeration>>
+    ASCENDING
+    DESCENDING
+}
+
+class Recipe {
+    - recipeId: String
+    - authorId: String
+    - postDate: Date
+    - lastModifiedAt: Date
+    - name: String
+    - description: String
+    - ingredients: List~RecipeIngredient~
+    - instructions: List~String~
+    - servingSize: int
+    - prepTime: int
+    - cookTime: int
+    - totalTime: int
+    - nutritionScore: float
+    - totalFatContent: float
+    - totalProteinContent: float
+    - totalCarbohydrateContent: float
+    - totalCalories: int
+    - allergens: Set~Allergen~
+    - dietaryOptions: Set~DietaryOption~
+    - totalCost: float
+    - perIngredientCosts: Map~String, float~
+    - imageUrl: String
+    - videoUrl: String
+    - likes: int
+    - rating: float
+    
+    + Recipe(name, authorId, ingredients, instructions)
+    + calculateTotalTime(): int
+    + calculateCost(): float
+    + recalculateCost(): void
+    + calculateCostToNutritionRatio(): float
+    + calculateNutritionScore(): float
+    + calculateTotalFatContent(): float
+    + calculateTotalProteinContent(): float
+    + calculateTotalCarbohydrateContent(): float
+    + calculateTotalCalories(): int
+    + changeServingSize(newServingSize): void
+    + getAllergens(): Set~Allergen~
+    + getDietaryOptions(): Set~DietaryOption~
+    + addIngredient(ingredient): void
+    + removeIngredient(ingredientId): void
+    + updateIngredient(ingredientId, quantity): void
+    + getNutritionAnalysis(): NutritionAnalysis
+    + getCostBreakdown(): CostBreakdown
+    + getFullDetails(): Map~String, Object~
+}
+
+class RecipeIngredient {
+    - ingredientId: String
+    - foodEntry: FoodEntry
+    - quantity: float
+    - unit: String
+    - notes: String
+    
+    + RecipeIngredient(foodEntry, quantity, unit)
+    + calculateCost(): float
+    + calculateCalories(): float
+    + calculateNutrients(): Map~String, float~
+    + getFoodItemName(): String
+    + getFoodItemId(): String
+    + getCurrentPrice(): float
+    + updateQuantity(quantity): void
+}
+
+class NutritionAnalysis {
+    - totalMacros: MacronutrientData
+    - totalMicros: Map~String, float~
+    - perServingMacros: MacronutrientData
+    - perServingMicros: Map~String, float~
+    - nutritionScore: float
+    - ingredientBreakdown: List~IngredientNutrition~
+    
+    + NutritionAnalysis(recipe)
+    + getTotalMacros(): MacronutrientData
+    + getPerServingMacros(): MacronutrientData
+    + getFullAnalysis(): Map~String, Object~
+}
+
+class IngredientNutrition {
+    - ingredientName: String
+    - foodItemId: String
+    - quantity: float
+    - unit: String
+    - macros: MacronutrientData
+    - micros: Map~String, float~
+    - nutritionScore: float
+    
+    + getNutritionalLink(): String
+}
+
+class CostBreakdown {
+    - totalCost: float
+    - perServingCost: float
+    - ingredientCosts: List~IngredientCost~
+    - lastUpdated: Date
+    
+    + CostBreakdown(recipe)
+    + getTotalCost(): float
+    + getPerServingCost(): float
+    + getIngredientCosts(): List~IngredientCost~
+    + isStale(): boolean
+}
+
+class IngredientCost {
+    - ingredientName: String
+    - foodItemId: String
+    - quantity: float
+    - unit: String
+    - pricePerUnit: float
+    - totalCost: float
+    - priceSource: String
+    - priceTimestamp: Date
+    
+    + isPriceStale(): boolean
+}
+
+class MacronutrientData {
+    - calories: float
+    - protein: float
+    - fat: float
+    - carbohydrates: float
+    - sugars: float
+    
+    + MacronutrientData(calories, protein, fat, carbs)
+    + setSugars(sugars): void
+    + toMap(): Map~String, float~
+}
+
+class Allergen {
+    <<enumeration>>
+    GLUTEN
+    LACTOSE
+    PEANUTS
+    SOY
+    SHELLFISH
+    EGGS
+    TREE_NUTS
+    SESAME
+    FISH
+    SULFITES
+    ARTIFICIAL_COLORANTS
+    PRESERVATIVES
+}
+
+class DietaryOption {
+    <<enumeration>>
+    LOW_FAT
+    HIGH_PROTEIN
+    VEGETARIAN
+    VEGAN
+    CELIAC_FRIENDLY
+    GLUTEN_FREE
+    LACTOSE_FREE
+}
+
+%% Meal Plan Objects
+class MealPlan {
+    - mealPlanId: String
+    - name: String
+    - userId: String
+    - weekStartDate: Date
+    - generationSeed: String
+    - budgetAmount: float
+    - budgetDuration: Frequency
+    - dietaryOptions: Set~DietaryOption~
+    - allergens: Set~Allergen~
+    - mealSchedule: List~MealSchedule~
+    - nutritionalSummary: NutritionalSummary
+    - totalCost: float
+    - isPublic: boolean
+    - isSaved: boolean
+    - savedAt: Date
+    - sharedAsPostId: String
+    - createdAt: Date
+    
+    + MealPlan(name, userId, weekStartDate)
+    + setBudget(amount, duration): void
+    + addAllergen(allergen): void
+    + removeAllergen(allergen): void
+    + addDietaryOption(option): void
+    + removeDietaryOption(option): void
+    + generatePlan(): void
+    + calculateGenerationSeed(): String
+    + selectRecipesDeterministically(compatibleRecipes, seed): List~Recipe~
+    + meetsNutritionalTargets(): boolean
+    + save(): void
+    + shareAsPost(): String
+    + calculateNutritionalSummary(): NutritionalSummary
+    + calculateTotalCost(): float
+    + recalculateCosts(): void
+    + clone(newWeekStartDate): MealPlan
+}
+
+class Frequency {
+    <<enumeration>>
+    WEEKLY
+    MONTHLY
+}
+
+class WeekDay {
+    <<enumeration>>
+    MONDAY
+    TUESDAY
+    WEDNESDAY
+    THURSDAY
+    FRIDAY
+    SATURDAY
+    SUNDAY
+}
+
+class Meal {
+    - mealId: String
+    - name: String
+    - recipe: Recipe
+    - servings: int
+    - cost: float
+    - nutritionScore: float
+    
+    + Meal(name, recipe, servings)
+    + calculateCost(): float
+    + calculateNutritionScore(): float
+    + getMacros(): MacronutrientData
+}
+
+class MealSchedule {
+    - scheduleId: String
+    - day: WeekDay
+    - meals: List~Meal~
+    - dailyMacros: MacronutrientData
+    - dailyCost: float
+    
+    + MealSchedule(day)
+    + addMeal(meal): void
+    + removeMeal(mealId): void
+    + calculateDailyMacros(): MacronutrientData
+    + calculateDailyCost(): float
+}
+
+class NutritionalSummary {
+    - totalWeeklyMacros: MacronutrientData
+    - averageDailyMacros: MacronutrientData
+    - dailyBreakdown: Map~WeekDay, MacronutrientData~
+    - targetMacros: MacronutrientData
+    - deviationPercentage: float
+    - isWithinTargets: boolean
+    
+    + NutritionalSummary(mealPlan)
+    + meetsNutritionalTargets(): boolean
+    + calculateDeviation(): float
+    + getFullSummary(): Map~String, Object~
+}
+
+class NutritionalTargets {
+    - dailyCalories: float
+    - dailyProtein: float
+    - dailyFat: float
+    - dailyCarbs: float
+    - tolerancePercentage: float
+    
+    + NutritionalTargets()
+    + isWithinTarget(actual, target): boolean
+    + calculateDeviation(actual, target): float
+}
+
+%% Recipe Relationships
+RecipeList "1" *-- "*" Recipe
+Recipe "1" *-- "*" RecipeIngredient
+RecipeIngredient "*" o-- "1" FoodEntry
+Recipe "1" -- "1" NutritionAnalysis
+Recipe "1" -- "1" CostBreakdown
+NutritionAnalysis "1" *-- "*" IngredientNutrition
+CostBreakdown "1" *-- "*" IngredientCost
+Recipe "*" o-- "*" Allergen
+Recipe "*" o-- "*" DietaryOption
+NutritionAnalysis "*" -- "1" MacronutrientData
+IngredientNutrition "*" -- "1" MacronutrientData
+
+%% Meal Plan Relationships
+MealPlan "1" *-- "*" MealSchedule
+MealPlan "1" o-- "*" DietaryOption
+MealPlan "1" o-- "*" Allergen
+MealPlan "1" o-- "1" Frequency
+MealPlan "1" -- "1" NutritionalSummary
+NutritionalSummary "1" -- "1" NutritionalTargets
+MealSchedule "*" o-- "1" WeekDay
+MealSchedule "1" *-- "*" Meal
+Meal "*" o-- "1" Recipe
+MealSchedule "*" -- "1" MacronutrientData
+
+%% Cross-diagram relationships
+Recipe <-- Meal
+```
