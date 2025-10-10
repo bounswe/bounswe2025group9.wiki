@@ -50,9 +50,10 @@ Table of Contents
 |1.0.2| 02/10/2025 | `Berkay Bilen` | `Onur Kucuk` | Expanded Section 2.4, and restructured Section 1.8 Moderation. Added detailed role definitions (General Administrator, System Administrator, Content Administrator, Data Administrator, Community Moderator) to Glossary. | [d95cc76](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/d95cc7678306bc62deaa9360ddf8e772fc5a9821)
 |1.0.3| 02/10/2025 | `Osman Selim Yuksel` | `Onur Kucuk` | Edited Section 2.2.1 to imply more inclusiveness. Made improvements to sections 1.2, 1.4, 1.8, and 2.2 for community and inclusivity enhancements (Added 1.2.13, 1.4.13 & 1.4.14, 1.8.15 & 1.8.16, 2.2.4 & 2.2.5). Added 1.9 for visibility of impact | [86b7992](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/86b79925bebeb9310ea542c40c19a8301c2c0b1a)
 |1.0.4| 02/10/2025 | `Onur Kucuk` | `Nuri Başar` | Updated Section 2.2 Usability & Accessibility based on the final set of requirements determined in the issue [#361](https://github.com/bounswe/bounswe2025group9/issues/361) | [a112c72](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/a112c72a6cd6d1cb26fe92141d1d3541216f075b) 
-|1.0.5| 03/10/2025 | `Nuri Başar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
+|1.0.5| 03/10/2025 | `Nuri Basar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
 |1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | [9d4fa3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/9d4fa3eda49d0ec7a4926aaf710a28f2574c8e41) |
 |1.1.1| 07/10/2025 | `Onur Kucuk` |  | Replaced requirements 1.2.5 and 1.2.6 to cover uploading profile photo and the ability to view other profiles| [7b7121a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/7b7121aa9b39c378c655fe602abc283a754be887) |
+|1.1.1| 10/10/2025 | `Nuri Basar` |  | Migrating the section 1.9 to under others in STS as defined on the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419)| []() |
 
 ## Introduction
 
@@ -165,7 +166,11 @@ By offering these features, the platform contributes to making **healthy eating 
 
 **City**: The broadest geographic scope used for grocery price comparisons. It includes all available listings within the user’s city boundary.  
 
-**Scope Levels**: The hierarchy of geographic areas used in recipe cost estimation (Neighborhood → District → City) to ensure at least 3 listings are used in price calculations.  
+**Scope Levels**: The hierarchy of geographic areas used in recipe cost estimation (Neighborhood → District → City) to ensure at least 3 listings are used in price calculations.
+
+**Impact metrics: Real-time contribution statistics (posts, recipes, likes, shares).  
+
+**Helped count: Number of users who clicked “This helped me” on a meal-plan post.
 
 --- 
 ## 1. Functional Requirements
@@ -243,6 +248,10 @@ By offering these features, the platform contributes to making **healthy eating 
     information.
 - 1.2.12 Users shall be able to see the **warnings**, **post removals**, **bans and suspensions** issued to their accounts and the related reasons.
 - 1.2.13. Users shall be able to view their personal contributions dashboard, including badges or acknowledgments for positive actions such as recipe shares, or helpful forum posts to recognize their impact on the community.
+- 1.2.14. Display *impact metrics* (total recipes, posts, likes, shares) updated ≤60 s after each interaction.  
+- 1.2.15. Allow users to toggle visibility (Show/Hide) of each impact metric.  
+- 1.2.16. Show a *helped count* for shared meal plans (number of users who clicked “This helped me”), updated ≤60 s.  
+- 1.2.17. Add an *Impact Summary badge* summarizing user contributions.
 
 </details>
 
@@ -316,6 +325,10 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.4.14 Users shall be prompted before sharing a post with a statement such as, "I acknowledge that the content of this post is compliant with community rules, and I accept all responsibility over it."
 - 1.4.15 The system shall allow users to post and comment anonymously when the “anonymous posting” option is enabled.  
   (Note: see Section 2.4 for privacy implications.)
+- 1.4.16. Add a “This helped me” button for meal plan posts; track and display the helped count.  
+- 1.4.17. Add “Top this week” module: top 5 posts by likes in the last 7 days, refreshed every 15 min.  
+- 1.4.18. Extend sorting options (Top 7d by likes/helped, Newest, All-time most liked) — all results ≤5 s for ≤100 k posts.
+
 </details>
 
 <details>
@@ -393,15 +406,6 @@ By offering these features, the platform contributes to making **healthy eating 
 
 <details id="19-community-features">
 <summary>
-1.9. Community Features
-</summary>
-
-* 1.9.1 The system shall display simple aggregate visibility of community impact in existing user profile sections (e.g., total liked posts/recipes shared by the user and community-wide likes received), allowing users to see how their contributions shaped outcomes like popular nutrition tips.
-* 1.9.2 Users shall be able to highlight positive contributions (e.g., via forum post tags or profile acknowledgments) to recognize impact, such as noting "This meal plan helped 20 users have great meal" when sharing plans as posts.
-* 1.9.3 The system shall encourage cooperation by surfacing high-engagement forum elements (e.g., top-liked posts in tag filters) to guide users toward collaborative participation, without new tools.
-    
-</details>
-</details>
 
 
 ## 2. Non-Functional Requirements
@@ -490,6 +494,7 @@ By offering these features, the platform contributes to making **healthy eating 
   - Administrative actions (account suspensions, content removals, data updates)  
   Logs shall include timestamp, user ID (or admin ID), and action details.  
 - 2.4.13 Users shall have basic privacy settings (e.g., ability to make posts private).  
+- 2.4.14. Users can control the public visibility of impact metrics and helped counts (Hide = not shown anywhere).
 
 </details>
 
