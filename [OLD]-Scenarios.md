@@ -1,5 +1,5 @@
   - [Template](https://github.com/bounswe/bounswe2025group9/wiki/%5BOLD%5D-Use-Case-Scenario-Template)
-  - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/Example-Use-Case-Community%E2%80%90Sharing)
+  - [Scenario 1: Community Sharing](https://github.com/bounswe/bounswe2025group9/wiki/%5BOLD%5D-Example-Use-Case-Community%E2%80%90Sharing)
   - [Scenario 2: For a Dietitian](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-2-%E2%80%90-For-a-Dietitian)
   - [Scenario 3: Maintaining a Personal Inventory (as a Producer)](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Maintaining-a-Personal-Inventory-(as-a-Producer))
   - [Scenario 4: Proposing a Product and Adding a Recipe to Weekly Meal Plan](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-A-User-with-Celiac-Disease-Shares-a-Gluten%E2%80%90Free-Recipe)
