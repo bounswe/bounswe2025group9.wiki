@@ -53,7 +53,7 @@ Table of Contents
 |1.0.5| 03/10/2025 | `Nuri Basar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
 |1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | [9d4fa3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/9d4fa3eda49d0ec7a4926aaf710a28f2574c8e41) |
 |1.1.1| 07/10/2025 | `Onur Kucuk` |  | Replaced requirements 1.2.5 and 1.2.6 to cover uploading profile photo and the ability to view other profiles| [7b7121a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/7b7121aa9b39c378c655fe602abc283a754be887) |
-|1.1.1| 10/10/2025 | `Nuri Basar` |  | Migrating the section 1.9 to under others in STS as defined on the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419)| []() |
+|1.1.1| 10/10/2025 | `Nuri Basar` |  | Migrating the section 1.9 to under others in STS as defined in the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419)| [c937ec8](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c937ec8b7c8f3c7e0fd3ae14bf9849b3e697a347) |
 
 ## Introduction
 
