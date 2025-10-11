@@ -77,11 +77,11 @@
 | Define banning behavior (restrict vs full ban)           | Team        | —             | 2025-10-14 |
 | Specify visible user profile details in SRS              | Team        | —             | 2025-10-14 |
 | Merge Content and Community Moderator roles in SRS       | Hasancan    | —             | 2025-10-15 |
-| Decide on handling of General/System Administrator roles | Yusuf, Nuri | —             | 2025-10-15 |
-| Copy archived codes to main repository                   | Anıl           | —           | 2025-10-12 |
+| Decide on handling of General/System Administrator roles | Yusuf, Nuri | -             | 2025-10-15 |
+| Copy archived codes to main repository                   | Anıl           | [#440](https://github.com/bounswe/bounswe2025group9/pull/440)          | 2025-10-12 |
 | Implement assigned features:                             |             |               |            |
-| → Meal Planner                                           | Arda        | —             | 2025-10-18 |
-| → Profile Management                                     | Anıl        | —             | 2025-10-18 |
-| → Forum                                                  | Berkay      | —             | 2025-10-18 |
-| → Moderation                                             | Hasancan    | —             | 2025-10-18 |
+| → Meal Planner                                           | Arda        | check `Impl. 1.5` issues             | <-- |
+| → Profile Management                                     | Anıl        | check `Impl. 1.2` issues             | <-- |
+| → Forum                                                  | Berk       | check `Impl 1.4` issues            | <-- |
+| → Moderation                                             | Hasancan    | check `Impl. 1.8` issues           | <-- |
 
