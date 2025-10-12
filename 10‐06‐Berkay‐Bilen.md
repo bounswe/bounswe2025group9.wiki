@@ -1,5 +1,5 @@
 after lab: 
-- Reviewed the task about moving last semester's codebase (task)[https://github.com/bounswe/bounswe2025group9/issues/442]
+- Reviewed the task about moving last semester's codebase [task](https://github.com/bounswe/bounswe2025group9/issues/442)
 - Studied for weekly meeting's tasks.
 
 during lab:
