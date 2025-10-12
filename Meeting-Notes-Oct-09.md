@@ -64,11 +64,11 @@
 | Update design diagrams with new SRS | TBD | TBD | Oct 21 | TBD |
 | Create scenarios for new accessibility features | Nuri Başar | TBD | Oct 21 | TBD |
 | Revise meal planner requirements | Arda Saygan, Berk GÖKTAŞ | TBD | Oct 21 | TBD |
-| Implement 1.2 User Profile Management (backend) | Fatih Furkan Bilsel | TBD | Oct 21 | TBD |
-| Implement 1.3 Recipe Management (backend) | Berkay Bilen | TBD | Oct 21 | TBD |
-| Implement 1.8 Moderation (backend) | Yusuf Akın | TBD | Oct 21 | TBD |
-| Implement 1.5 Meal Planner interface (frontend) | Arda Saygan, Yusuf Anıl Yazıcı | TBD | Oct 21 | TBD |
-| Implement 1.4 Forum & Nutrition Tips (complete) | Hasancan Keleş, Mete Damar | TBD | Oct 21 | TBD |
+| Supervise 1.2 User Profile Management (backend) | Fatih Furkan Bilsel | TBD | Oct 21 | TBD |
+| Supervise 1.3 Recipe Management (backend) | Berkay Bilen | TBD | Oct 21 | TBD |
+| Supervise 1.8 Moderation (backend) | Yusuf Akın | TBD | Oct 21 | TBD |
+| Supervise 1.5 Meal Planner interface (frontend) | Arda Saygan, Yusuf Anıl Yazıcı | TBD | Oct 21 | TBD |
+| Supervise 1.4 Forum & Nutrition Tips (complete) | Hasancan Keleş, Mete Damar | TBD | Oct 21 | TBD |
 | Identify missing mobile features from last semester | Onur Küçük, Osman Selim Yuksel, Mete Damar | TBD | Oct 21 | TBD |
 | Revise complete feature requirements in milestone doc | Arda Saygan | TBD | Oct 21 | TBD |
 | Setup deployment infrastructure | Yusuf Akın| [#442](https://github.com/bounswe/bounswe2025group9/issues/442) | Oct 21 |Berkay Bilen, Yusuf Anıl Yazıcı, Onur Küçük |
