@@ -3,6 +3,7 @@ after lab:
 - Studied for weekly meeting's tasks.
 
 during lab:
+
 Worked on opening issues for the Meal Planner feature under the parent issue [#387](https://github.com/bounswe/bounswe2025group9/issues/387).  
 Created and contributed to related issues:  
 - [#391](https://github.com/bounswe/bounswe2025group9/issues/391) – Meal Plan Generation UI with Filters & Time Selection  
