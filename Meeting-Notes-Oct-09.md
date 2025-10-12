@@ -71,7 +71,7 @@
 | Implement 1.4 Forum & Nutrition Tips (complete) | Hasancan Keleş, Mete Damar | TBD | Oct 21 | TBD |
 | Identify missing mobile features from last semester | Onur Küçük, Osman Selim Yuksel, Mete Damar | TBD | Oct 21 | TBD |
 | Revise complete feature requirements in milestone doc | Arda Saygan | TBD | Oct 21 | TBD |
-| Setup deployment infrastructure | Yusuf Akın| TBD | Oct 21 | TBD |
+| Setup deployment infrastructure | Yusuf Akın| [#442](https://github.com/bounswe/bounswe2025group9/issues/442) | Oct 21 |Berkay Bilen, Yusuf Anıl Yazıcı, Onur Küçük |
 
 
 
