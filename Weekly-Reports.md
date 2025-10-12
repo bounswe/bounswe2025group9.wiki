@@ -25,3 +25,15 @@
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/09%E2%80%9029%E2%80%90BerkayBilen)
 
 ### 10-06
+
+* [Arda Saygan]()
+* [Yusuf Anıl Yazıcı]()
+* [Yusuf Akın]()
+* [Onur Küçük]()
+* [Nuri Başar]()
+* [Mete Damar]()
+* [Fatih Furkan Bilsel]()
+* [Hasancan Keleş]()
+* [Berk Göktaş]()
+* [Osman Selim Yüksel]()
+* [Berkay Bilen]()
