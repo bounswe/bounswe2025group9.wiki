@@ -9,7 +9,7 @@
 
 ⏰ Time: 9-10 pm
 
-⏳ Duration: 60 Mi
+⏳ Duration: 60 Min
 
 ---
 
