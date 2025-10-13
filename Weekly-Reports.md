@@ -26,7 +26,7 @@
 
 ### 10-06
 
-* [Arda Saygan]()
+* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90ArdaSaygan)
 * [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90YusufAnilYazici)
 * [Yusuf Akın]()
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90OnurKucuk)
