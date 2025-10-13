@@ -29,7 +29,7 @@
 * [Arda Saygan]()
 * [Yusuf Anıl Yazıcı]()
 * [Yusuf Akın]()
-* [Onur Küçük]()
+* [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90OnurKucuk)
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90NuriBasar)
 * [Mete Damar]()
 * [Fatih Furkan Bilsel]()
