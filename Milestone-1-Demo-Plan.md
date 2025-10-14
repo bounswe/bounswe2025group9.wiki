@@ -3,8 +3,7 @@
 ### **Problem**
 
 ### **UX Strategy**
-<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/6fbbc936-57ab-4674-9361-a8a42524f41e" />
-
+We design for everyone, on web and mobile: snappy flows, Light/Dark mode by default, and dietary tags that align with user allergens (plus Halal support) so filtering feels effortless. We keep things inclusive and local-friendly, while privacy & data protection are non-negotiable (clear consent, minimal data, secure by default). The result: fast, trustworthy journeys from food search → price compare → meal plan → share—no clutter, no guesswork.
 ### **Web Demo - Scenario 1**
 ### **Scenario Title**
 Mike Customizes His Halal Meal Plan
