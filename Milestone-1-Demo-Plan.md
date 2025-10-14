@@ -6,6 +6,57 @@
 <img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/6fbbc936-57ab-4674-9361-a8a42524f41e" />
 
 ### **Web Demo - Scenario 1**
+### **Scenario Title**
+Mike Customizes His Halal Meal Plan
+
+### **Actor**
+Mike Tyson 
+
+### **Narrative**
+A world-famous retired heavyweight champion in his late 50s, Mike's life is a testament to discipline and reinvention. As a practicing **Muslim**, his dietary choices must adhere to **halal** standards. Post-career, he is focused on a new fight: maintaining long-term health and vitality. An old injury has left him with **difficulty differentiating certain colors**, making clear, high-contrast digital interfaces essential for him. He values simplicity and direct results, preferring apps that get straight to the point.
+
+### **Goals**
+* To easily find and plan **halal**, nutritious, and simple meals.
+* To track key nutritional information like **calories and macros** without complicated tools.
+* To use an application that is **visually accessible** and easy to navigate.
+* To connect with a community for new ideas and motivation.
+
+### **Pain Points**
+* Difficulty finding apps that cater specifically to **halal** dietary needs.
+* Frustration with cluttered app interfaces that are hard to read due to **low color contrast**.
+* Finding community-generated recipes that are trustworthy and nutritionally sound.
+
+
+### **Preconditions and Scenario Flow**
+Mike has just signed up for the Healthy Eating Hub to bring structure back to his diet. He needs to set up his profile to reflect his religious dietary needs and accessibility requirements. He then wants to customize his meal plan with something he likes.
+
+### **Goal**
+To set up an accessible, halal-compliant profile, generate a meal plan, and then modify it with a food of his own.
+
+### **Steps (User Flow)**
+
+1.  **Onboarding & Setup:**
+    * Mike signs up and logs in for the first time.
+    * During the setup process, he selects key preferences: `Halal` under "Dietary Requirements" and toggles on `High Contrast Mode`.
+
+2.  **Initial Plan Generation:**
+    * On the main dashboard, he taps "Generate My Daily Plan."
+    * The system automatically presents a daily plan where all recipe options are **halal-certified**.
+    * He taps on a "Grilled Lamb Kofta" meal. The app clearly displays its total **calories, protein, carbs, and fat** in large, distinct text.
+
+3.  **Plan Modification:**
+    * Mike doesn’t prefer “Grilled Lamb Kofta” and he wants to edit that meal inside the “Meal Planner."
+    * He taps on the "Grilled Lamb Kofta" meal and selects the "Remove from Plan" option.
+    * An empty slot now appears for the dinner. He taps "Add Meal."
+    * He uses the custom food adding option to add the food he wants and adds it to the plan.
+
+4.  **Plan Saving:**
+    * Mike is satisfied with his meal plan and he wants to save it to check his plan later.
+    * He taps on “Save Meal Plan to the Profile” and saves the meal plan to his profile.
+    * Later that day, he checks his profile and verifies his meal plan.
+
+### **Success Condition**
+Mike's weekly meal plan is now updated to reflect his personal choice, while still adhering to his halal requirement and being perfectly legible on his screen. He also saved his meal plan to his profile which helped him track his diet better. He feels in control and empowered by the app's flexibility and accessibility.
 
 ### **Mobile Demo - Scenario 2**
 
