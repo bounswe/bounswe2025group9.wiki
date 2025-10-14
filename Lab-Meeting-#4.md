@@ -1,7 +1,7 @@
-📅 **Date**: 2025-10-14
-📍 **Location**: BM B4
-⏰ **Time**: 15:00
-⏳ **Duration**: 120 Minutes
+📅 **Date**: 2025-10-14  
+📍 **Location**: BM B4  
+⏰ **Time**: 15:00  
+⏳ **Duration**: 120 Minutes  
 
 ---
 ## 👥 **Participants**
