@@ -3,6 +3,7 @@
 ### **Problem**
 
 ### **UX Strategy**
+<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/6fbbc936-57ab-4674-9361-a8a42524f41e" />
 
 ### **Web Demo - Scenario 1**
 
