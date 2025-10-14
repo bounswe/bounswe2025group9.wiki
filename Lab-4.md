@@ -35,3 +35,7 @@
 - Assisted Yusuf Akin for deployment of project. 
 - Wrote Introduction and Problem part for the [Milestone 1 Demo Plan]() [#465](https://github.com/bounswe/bounswe2025group9/issues/465) 
 - Tested and identified issues about deployed site, issued it to Yusuf [#462](https://github.com/bounswe/bounswe2025group9/issues/462)
+
+### Yusuf AKIN
+- Crated a new digitalocean droplet and successfully deployed the current main branch: https://nutrihub.fit/ [#442](https://github.com/bounswe/bounswe2025group9/issues/442)
+- Refreshed the ssl certificates: [#462](https://github.com/bounswe/bounswe2025group9/issues/462)
