@@ -39,3 +39,9 @@
 ### Yusuf AKIN
 - Crated a new digitalocean droplet and successfully deployed the current main branch: https://nutrihub.fit/ [#442](https://github.com/bounswe/bounswe2025group9/issues/442)
 - Refreshed the ssl certificates: [#462](https://github.com/bounswe/bounswe2025group9/issues/462)
+
+### Osman Selim Yüksel
+
+- Created issue [#460](https://github.com/bounswe/bounswe2025group9/issues/460)
+- Generated mock data for diatery types.
+- Opened PR [#467](https://github.com/bounswe/bounswe2025group9/pull/467)
