@@ -23,3 +23,4 @@
 - [Tentative Milestone Scheduling](https://github.com/bounswe/bounswe2025group9/wiki/Tentative-Milestone-Scheduling)
 - [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
 - [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
+- [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group9/wiki/Milestone-1-Demo-Plan)
