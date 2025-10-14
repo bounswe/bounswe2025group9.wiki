@@ -33,7 +33,7 @@
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90NuriBasar)
 * [Mete Damar]()
 * [Fatih Furkan Bilsel]()
-* [Hasancan Keleş]()
+* [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/Hasancan-Keleş-Week-3-Report)
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90BerkGoktas)
 * [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90OsmanSelimYuksel)
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9006%E2%80%90Berkay%E2%80%90Bilen)
