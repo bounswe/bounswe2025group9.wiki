@@ -90,6 +90,6 @@ Mike's weekly meal plan is now updated to reflect his personal choice, while sti
 5. **Success and Adoption:**
     - Eren is impressed by the raw ingredient's density and the recipe's reliability. He thinks, _"Woww, what a foood, I will eat this more"_.
 
-**Success Condition:** Eren successfully used advanced app features to find a performance-optimizing, high-carb, gluten-free recipe and confirmed its safety and quality through the author's verified professional credentials, giving him complete peace of mind.
+**Success Condition:** Eren successfully used advanced app features to find a performance-optimizing, high-carb, gluten-free recipe [Bánh Xèo](https://github.com/bounswe/bounswe2025group9/blob/main/backend/api/db_initialization/mock/recipes.json#L1647) and confirmed its safety and quality through the author's verified professional credentials, giving him complete peace of mind.
 
 
