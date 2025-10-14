@@ -28,4 +28,10 @@
 - Inspected the status of the mobile codebase to check if it works as intended [#442](https://github.com/bounswe/bounswe2025group9/issues/442)
 - Identified a bug causing mobile codebase to not work on emulators and opened issue for fixing it. [#457](https://github.com/bounswe/bounswe2025group9/issues/457)
 - Updated the SRS to improve the format of newly added requirements under section 1.2 **User Profile Management** [#419](https://github.com/bounswe/bounswe2025group9/issues/419)
-- Reviewed the scenario Arda prepared to be presented in Milestone 1 Demo. 
+- Reviewed the scenario Arda prepared to be presented in Milestone 1 Demo.
+
+
+### Berkay Bilen
+- Assisted Yusuf Akin for deployment of project. 
+- Wrote Introduction and Problem part for the [Milestone 1 Demo Plan]() [#465](https://github.com/bounswe/bounswe2025group9/issues/465) 
+- Tested and identified issues about deployed site, issued it to Yusuf [#462](https://github.com/bounswe/bounswe2025group9/issues/462)
