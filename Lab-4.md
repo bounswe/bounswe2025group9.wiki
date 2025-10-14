@@ -22,3 +22,10 @@
 - Created issues [#459](https://github.com/bounswe/bounswe2025group9/issues/459), [#461](https://github.com/bounswe/bounswe2025group9/issues/461)
 - Generated mock data for meal plans.
 - Opened PR [#464](https://github.com/bounswe/bounswe2025group9/pull/464)
+
+
+### Onur Küçük
+- Inspected the status of the mobile codebase to check if it works as intended [#442](https://github.com/bounswe/bounswe2025group9/issues/442)
+- Identified a bug causing mobile codebase to not work on emulators and opened issue for fixing it. [#457](https://github.com/bounswe/bounswe2025group9/issues/457)
+- Updated the SRS to improve the format of newly added requirements under section 1.2 **User Profile Management** [#419](https://github.com/bounswe/bounswe2025group9/issues/419)
+- Reviewed the scenario Arda prepared to be presented in Milestone 1 Demo. 
