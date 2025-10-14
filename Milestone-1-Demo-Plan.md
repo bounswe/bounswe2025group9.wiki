@@ -1,7 +1,3 @@
-Use this lab session to prepare and rehearse.
-
-Confirm Your Tech Status: First, verify that your web application is deployed and that your mobile application demo is ready.
-
 Define Demo Structure and User Scenarios: Create a shared document with a clear outline for your demo. Crucially, define the specific user scenarios you will walk through for both the web and mobile portions. A good structure might be: Introduction, Problem, UX Strategy, Web Demo (User Scenario 1), Mobile Demo (User Scenario 2).
 
 Design your scenarios to strategically highlight the areas where you are specifically seeking feedback.
