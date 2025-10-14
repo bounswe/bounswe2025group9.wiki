@@ -53,7 +53,7 @@
 ## 📝 **Action Steps**
 | Action | Assignee | Deadline |
 | :--- | :--- | :--- |
-| Populate forum with dietary tip mock data | Osman Selim Yüksel | Milestone 1 |
+| Populate forum with dietary tip mock data | Osman Selim YÜKSEL | Milestone 1 |
 | Populate forum with recipe mock data | Mete DAMAR | Milestone 1 |
 | Populate meal planner with mock data | Nuri BAŞAR | Milestone 1 |
 | Finalize web demo script and flow | Hasancan KELEŞ, Berk GÖKTAŞ | Milestone 1 |
