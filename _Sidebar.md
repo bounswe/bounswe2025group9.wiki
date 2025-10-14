@@ -9,6 +9,7 @@
 - [Lab Meeting #1](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%231)
 - [Lab Meeting #2](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%232)
 - [Lab Meeting #3](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%233)
+- [Lab Meeting #4](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%234)
 
 ## ⚙️ Lab Reports
 - [Lab 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab1)
