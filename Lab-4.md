@@ -39,3 +39,10 @@
 ### Yusuf AKIN
 - Crated a new digitalocean droplet and successfully deployed the current main branch: https://nutrihub.fit/ [#442](https://github.com/bounswe/bounswe2025group9/issues/442)
 - Refreshed the ssl certificates: [#462](https://github.com/bounswe/bounswe2025group9/issues/462)
+
+
+### Arda Saygan
+- reviewed whether our milestone goals cover customer requirements and accessibility/ inclusion requirements.
+- distributed the tasks into team members: Mock Data Creation , Deployment set up, Writing Scenarios
+- Discussed scenario 1 with Berk and Anıl [#456](https://github.com/bounswe/bounswe2025group9/issues/456)
+- Brainstormed and wrote mobile scenario 2 [#466](https://github.com/bounswe/bounswe2025group9/issues/456?issue=bounswe%7Cbounswe2025group9%7C466)
