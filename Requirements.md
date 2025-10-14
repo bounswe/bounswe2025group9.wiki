@@ -53,7 +53,7 @@ Table of Contents
 |1.0.5| 03/10/2025 | `Nuri Basar` | [#370](https://github.com/bounswe/bounswe2025group9/issues/370) | Aligned moderation SLAs and cleaned up cross-refs: rewrote 1.4.9 to use Glossary and point to 2.1.4; moved Anonymous Posting to 1.4.15 and Hidden Products to 1.6.1.1.6 (with privacy cross-refs in 2.4); added Glossary terms (Acknowledged, Triaged, Resolution, Scope Levels); fixed TOC anchors; clarified 1.7.5/1.7.6 wording. | [4236036](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/42360364b5ec55d0007c1b0db5befbb42a870891)|
 |1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | [9d4fa3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/9d4fa3eda49d0ec7a4926aaf710a28f2574c8e41) |
 |1.1.1| 07/10/2025 | `Onur Kucuk` |  | Replaced requirements 1.2.5 and 1.2.6 to cover uploading profile photo and the ability to view other profiles| [7b7121a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/7b7121aa9b39c378c655fe602abc283a754be887) |
-|1.1.2| 10/10/2025 | `Nuri Basar` |  | Migrating the section 1.9 to under others in STS as defined in the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419)| [c937ec8](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c937ec8b7c8f3c7e0fd3ae14bf9849b3e697a347) |
+|1.1.2| 10/10/2025 | `Nuri Basar` | `Onur Kucuk` | Migrating the section 1.9 to under others in STS as defined in the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419) Review note: Updated the format of the requirements 1.2.13 to 1.2.16 to better match the format of existing requirements | [c937ec8](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c937ec8b7c8f3c7e0fd3ae14bf9849b3e697a347) |
 
 ## Introduction
 
@@ -247,11 +247,14 @@ By offering these features, the platform contributes to making **healthy eating 
     - b) Misleading information - The inventory, contact information, location, or the name of the store is incorrect, or a user profile contains false 
     information.
 - 1.2.12 Users shall be able to see the **warnings**, **post removals**, **bans and suspensions** issued to their accounts and the related reasons.
-- 1.2.13. Users shall be able to view their personal contributions dashboard, including badges or acknowledgments for positive actions such as recipe shares, or helpful forum posts to recognize their impact on the community.
-- 1.2.14. Display *impact metrics* (total recipes, posts, likes, shares) updated ≤60 s after each interaction.  
-- 1.2.15. Allow users to toggle visibility (Show/Hide) of each impact metric.  
-- 1.2.16. Show a *helped count* for shared meal plans (number of users who clicked “This helped me”), updated ≤60 s.  
-- 1.2.17. Add an *Impact Summary badge* summarizing user contributions.
+- 1.2.13 Users shall be able to view their personal contributions dashboard, including badges or acknowledgments for positive actions such as recipe shares, or helpful forum posts to recognize their impact on the community.
+- 1.2.14 The system shall display *impact metrics* for each user which are updated no later than 60 seconds after each interaction. These metrics include:
+    - a) Total recipes shared
+    - b) Total posts created
+    - c) Total likes received
+    - d) Total shares received
+- 1.2.15 The system shall display a “**helped count**" for shared meal plans, representing the number of users who clicked the “This helped me” action, updated no later than 60 seconds after each interaction.
+- 1.2.16 The system shall generate and display an Impact Summary badge for each user, summarizing their overall contributions based on their impact metrics.
 
 </details>
 
