@@ -41,3 +41,6 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 [Frontend Meeting 1](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Meeting-%E2%80%90-11-10-2025)
 
 [Lab Meeting 4](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%234)
+
+[Meeting Oct 16](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-16)
+
