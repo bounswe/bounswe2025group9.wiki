@@ -1,8 +1,7 @@
-```markdown
-📅 **Date**: 2025-10-16
-📍 **Location**: BM B4
-⏰ **Time**: 21:00
-⏳ **Duration**: 45 Minutes
+📅 **Date**: 2025-10-16   
+📍 **Location**: BM B4   
+⏰ **Time**: 21:00   
+⏳ **Duration**: 45 Minutes  
 
 ---
 
