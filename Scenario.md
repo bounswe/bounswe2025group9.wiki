@@ -1,0 +1,16 @@
+* [Template](https://github.com/bounswe/bounswe2025group9/wiki/%5BOLD%5D-Use-Case-Scenario-Template)
+* [Scenario 1: Budget-Friendly Recipe Sharing by a Student](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-1:-Budget%E2%80%90Friendly-Recipe-Sharing-by-a-Student)
+* [Scenario 2: Professional Dietitian Verification and Recipe Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-2:-Professional-Dietitian-Verification-and-Recipe-Contribution)
+* [Scenario 3: Adding New Dietary‐Specific Food Item and Recipe](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-3:-Adding-New-Dietary%E2%80%90Specific-Food-Item-and-Recipe)
+* [Scenario 4: Vegan Meal Planning for Budget-Conscious Users](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-4:-Vegan-Meal-Planning-for-Budget%E2%80%90Conscious-Users)
+* [Scenario 5: Returning User Password Recovery and Recipe Review](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-5:-Returning-User-Password-Recovery-and-Recipe-Review)
+* [Scenario 6: Content Moderation and Community Management](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-6:-Content-Moderation-and-Community-Management)
+* [Scenario 7: Searching for and Proposing a Food Item](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-7:-Searching-for-and-Proposing-a-Food-Item)
+* [Scenario 8: Budget-Conscious Recipe Discovery and Meal Planning](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-8:-Budget%E2%80%90Conscious-Recipe-Discovery-and-Meal-Planning)
+* [Scenario 9: User Profile Management and Recipe Selection](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-9:-User-Profile-Management-and-Recipe-Selection)
+* [Scenario 10: Automated Content Flagging and Appeal Process](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-10:-Automated-Content-Flagging-and-Appeal-Process)
+* [Scenario 11: Reporting Inappropriate Content and Tracking Resolution](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-11:-Reporting-Inappropriate-Content-and-Tracking-Resolution)
+* [Scenario 12: Anonymous Community Engagement and Impact Tracking](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-12:-Anonymous-Community-Engagement-and-Impact-Tracking)
+* [Scenario 13: Reporting a User for Invalid Professional Credentials](https://github.com/bounswe/bounswe2025group9/wiki/Scenario-13:-Reporting-a-User-for-Invalid-Professional-Credentials)
+
+
