@@ -44,7 +44,7 @@
 * [Yusuf Anıl Yazıcı]()
 * [Yusuf Akın]()
 * [Onur Küçük]()
-* [Nuri Başar]()
+* [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013-Nuri-Ba%C5%9Far)
 * [Mete Damar]()
 * [Fatih Furkan Bilsel]()
 * [Hasancan Keleş]()
