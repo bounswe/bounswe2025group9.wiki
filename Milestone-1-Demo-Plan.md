@@ -68,9 +68,13 @@ Mike's weekly meal plan is now updated to reflect his personal choice, while sti
 ### **Mobile Demo - Scenario 2**
 
 **Scenario Title:** Eren Discovers a Gluten-free, High-Carb Recipe from a Trusted Expert 
+
 **Actor:** Eren Akın (The User) 
+
 **Narrative:** Eren is performing a high-carb loading strategy for the next N-kolay Istanbul marathon and needs the most carb-dense, gluten-free recipe possible to fuel his glycogen. He finds a promising option but, due to his celiac condition, he must first verify the author's credentials before trusting the recipe. He then examines the main ingredient to confirm its high-carb power. 
+
 **Goal:** To filter, sort, and verify a high-carb, gluten-free recipe by checking the author's professional credentials, and then examining the nutritional details of a key ingredient. 
+
 **Precondition:** User is already signed and logged in. 
 
 **Steps (User Flow):**
