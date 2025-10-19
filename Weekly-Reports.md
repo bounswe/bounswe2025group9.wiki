@@ -41,7 +41,7 @@
 ### 10-13
 
 * [Arda Saygan]()
-* [Yusuf Anıl Yazıcı]()
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013%E2%80%90YusufAnilYazici)
 * [Yusuf Akın]()
 * [Onur Küçük]()
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013-Nuri-Ba%C5%9Far)
