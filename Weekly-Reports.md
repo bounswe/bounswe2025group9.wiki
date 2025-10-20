@@ -50,4 +50,4 @@
 * [Hasancan Keleş]()
 * [Berk Göktaş]()
 * [Osman Selim Yüksel]()
-* [Berkay Bilen]()
+* [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013%E2%80%90BerkayBilen)
