@@ -44,3 +44,4 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 
 [Meeting Oct 16](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-16)
 
+[Mobile Meeting Oct 17](https://github.com/bounswe/bounswe2025group9/wiki/Mobile-Meeting-%231)
