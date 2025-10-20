@@ -1,4 +1,4 @@
-- Kept production with main branch with manual deployment
+- Kept production sync with main branch with manual deployment
 - Added new flags to docker-compose to switch between prod/dev build [#485](https://github.com/bounswe/bounswe2025group9/pull/485)
 - Implemented view for liked posts and recipes in profile [#507](https://github.com/bounswe/bounswe2025group9/pull/507)
 - Mounted backend/media volume and hosted with nginx and replaced mock frontend endpoints with actual backend urls [#503](https://github.com/bounswe/bounswe2025group9/pull/503)
