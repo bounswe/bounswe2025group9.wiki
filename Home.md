@@ -26,22 +26,4 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 
 ### [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
 
-## Meeting Notes
-❗ weekly group meeting is on Thursday 21:00 - 21:30❗ 
-[Weekly Meeting Notes Assignments](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Note-Assignments)
-
-[Lab Meeting 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%231)
-
-[Lab Meeting 2](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%232)
-
-[Lab Meeting 3](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%233)
-
-[Meeting Oct 09](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-09)
-
-[Frontend Meeting 1](https://github.com/bounswe/bounswe2025group9/wiki/Frontend-Meeting-%E2%80%90-11-10-2025)
-
-[Lab Meeting 4](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%234)
-
-[Meeting Oct 16](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-16)
-
-[Mobile Meeting Oct 17](https://github.com/bounswe/bounswe2025group9/wiki/Mobile-Meeting-%231)
+## [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
