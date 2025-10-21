@@ -1,4 +1,4 @@
-❗ Weekly group meeting is on Thursday 21:00 - 21:30❗
+**❗ Weekly group meeting is on Thursday 21:00 - 21:30❗**
  
 **[Weekly Meeting Notes Assignments](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Note-Assignments)**
 
