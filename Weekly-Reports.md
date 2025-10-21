@@ -49,5 +49,5 @@
 * [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013%E2%80%90FatihFurkanBilsel)
 * [Hasancan Keleş]()
 * [Berk Göktaş]()
-* [Osman Selim Yüksel]()
+* [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013-Osman-Selim-Y%C3%BCksel)
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9013%E2%80%90BerkayBilen)
