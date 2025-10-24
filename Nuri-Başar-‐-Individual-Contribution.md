@@ -10,7 +10,7 @@ For **Customer Milestone 1**, my primary contributions included:
 - Creating and organizing **mock data** for meal plans and dietary types for the demo.
 - Conducting **repository cleanup** and **workspace setup** for better collaboration.
 - Writing and reviewing **backend endpoint tests** to verify API functionality.
-- Creating Milestone template and reviewing it before submission.
+- Creating Milestone template, writing sections 3 and 5, and reviewing it before submission.
 
 ### Code-Related Significant Issues
 - **Backend testing and PRs**
