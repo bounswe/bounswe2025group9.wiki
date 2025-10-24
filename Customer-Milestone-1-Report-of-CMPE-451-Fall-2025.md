@@ -111,15 +111,45 @@
 
 ### 4. Reflection on Tools & Processes
 Evaluate tools, frameworks, and processes used:
-- **Version Control:**
-- **Project Management:** 
-- **Collaboration:**   
-- **Design Tools:**  
-- **Development Stack:**   
-- **Testing:**
+#### Version Control:
+Git was actively and effectively used throughout the milestone. The team followed a structured workflow where each change originated from an **issue**, was implemented in a **dedicated branch**, and submitted as a **pull request (PR)** for peer review before merging. Branches were clearly separated by component (backend, frontend, mobile), ensuring cleaner merges and better traceability. Collaborative merge sessions were conducted during milestone preparation to prevent integration conflicts.
+#### Project Management:
+The team maintained **weekly full-group meetings** for progress tracking and planning. Additionally, smaller sub-team meetings (backend, frontend, mobile) were held to focus on component-specific issues. Tasks were tracked through GitHub Issues and Milestones, and ownership was clearly assigned to ensure accountability.
 
-**Reflection:**  
+#### Collaboration:
+Milestone objectives were divided into smaller, manageable tasks that were distributed fairly among team members. Communication channels such as **WhatsApp** and **Discord** were actively used to coordinate urgent updates, discuss blockers, and maintain continuous collaboration. Collective contribution and shared ownership were achieved across all teams.  
+#### Design Tools:
+ Design artifacts, including UML diagrams and mockups, were collaboratively updated using tools like **Draw.io** and **Lucidchart**. The updates ensured alignment between software requirements, design decisions, and implemented features, particularly during integration phases.
+#### Development Stack:
+The development stack included:
+
+* **Frontend:** React + TypeScript
+* **Mobile:** React Native (Expo)
+* **Backend:** Django REST Framework + MySQL
+* **Deployment:** Docker Compose with Nginx and SSL
+
+This stack enabled modular development and parallel progress across all components. Consistent API documentation and shared models ensured smooth communication between frontend, backend, and mobile teams.
+#### Testing:
+Testing was conducted through a combination of automated and manual approaches:
+
+* **Backend:** Postman and unit tests to verify API reliability and data integrity.
+* **Frontend/Mobile:** Manual scenario testing to ensure bug-free demo experience.
+* **Automated Tests:** 11 backend test files and initial Jest/Vitest setups for frontend and mobile.
+
+#### Reflection:
 What worked well? What needs improvement for the next milestone?
+**What worked well:**
+* Milestone scenarios were successfully deployed with smooth feature integration.
+* Database migration and deployment were effectively handled across environments.
+* Collaboration was strong, supported by active communication and clear task ownership.
+
+**Areas for improvement:**
+
+* Physical meetings proved difficult to organize, affecting real-time collaboration during critical stages. Improved scheduling or hybrid setups could increase efficiency.
+* Team members could better flag tasks that are too complex for one person or when unexpected workloads arise, allowing others to step in and assist earlier.
+
+Overall, the team’s tools and processes provided a solid foundation for development. With improved time coordination and proactive communication, the next milestone will be more efficient and balanced.
+
 
 ### 5. Requirements Covered in This Milestone
 
