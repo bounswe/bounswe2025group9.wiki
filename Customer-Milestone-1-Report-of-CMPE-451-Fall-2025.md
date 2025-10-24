@@ -37,15 +37,18 @@ Summarize customer demo feedback and key takeaways.
 - **Action items derived from feedback:**
 
 ### 3. Deliverables Status
+
 | Deliverable | Status | Comments |
 |--------------|---------|----------|
-| Requirements (SRS) | | Reflects current product scope |
-| Design Documents | | Includes sequence and class diagrams |
-| Front-end | | |
-| Mobile App |  | Core features functional |
-| Backend | | Integrated with database and APIs |
-| Deployment | | Available via Docker |
-| Testing | | Unit tests ongoing |
+| Requirements (SRS) | ✅ Complete | Requirements v1.1.2 finalized with 43 functional requirements across 7 categories. Market features (1.6) removed per scope refinement. Reflects current product scope with clear acceptance criteria. |
+| Design Documents | ✅ Complete | Includes comprehensive sequence diagrams, class diagrams, and UML use case diagrams. Models updated to reflect current implementation including FoodProposal, MealPlan, Recipe, and Tag verification workflows. |
+| Front-end | 🟡 Functional | React + TypeScript web application fully deployed. Core features implemented: food catalog with proposals, forum with posts/comments/likes, recipe creation with nutrition tracking, meal planner, user profiles with allergens and profession tags. **Missing:** Recipe cost calculation and filtering features. Responsive design with consistent styling. |
+| Mobile App | 🟡 Functional | React Native (Expo) app with feature parity to web. Implemented: food browsing and proposals, forum interactions, user profile management, allergen selection, profession tags with certificate upload. Clean UI with theme support. **Missing:** Recipe cost features, meal planner optimization for mobile UX |
+| Backend | ✅ Functional | Django REST Framework with MySQL database. Comprehensive API coverage for all implemented features. JWT authentication, file uploads for certificates/images, pagination for performance. **Implemented:** 40+ endpoints across 5 apps (accounts, foods, forum, meal_planner, api). **Missing:** Email service configuration (password reset, verification), recipe cost calculation endpoints, report submission system. |
+| Deployment | ✅ Complete | Docker-compose configuration ready with MySQL 8.0, Django (Gunicorn), and Nginx. Health checks implemented. SSL/TLS certificate support via certbot. |
+| Testing | ✅ Ongoing | **Backend:** 11 test files covering authentication, profiles, allergens, forum (posts/comments/likes/recipes), food proposals. All tests passing. **Frontend:** Vitest setup with component and page tests. **Mobile:** Jest test suite with service and screen tests. **Coverage:** Core features well-tested, need coverage for cost calculation once implemented. Unit tests ongoing with good foundation established. |
+
+---
 
 ### 4. Reflection on Tools & Processes
 Evaluate tools, frameworks, and processes used:
