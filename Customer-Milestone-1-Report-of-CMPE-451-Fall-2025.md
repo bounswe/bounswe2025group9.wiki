@@ -93,7 +93,7 @@ Originally, we intended to complete the core features early and dedicate the rem
 
 | Name | Individual Contribution |
 |--------|--------|
-| Arda Saygan | |
+| Arda Saygan | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Arda-Saygan-%E2%80%90-Individual-Contribution)|
 | Yusuf Anıl Yazıcı | |
 | Yusuf Akın | |
 | Nuri Başar | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Nuri-Ba%C5%9Far-%E2%80%90-Individual-Contribution) |
