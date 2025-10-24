@@ -25,15 +25,15 @@
 ### 1. Project Status Summary
 
 - **Current status:**  
-  Customer Milestone 1 completed with **76% of targeted requirements fully implemented** (31/43 requirements). Application is functionally deployed via Docker with web, mobile, and backend operational. Core features (food database, forum, recipes, authentication) are production-ready. Critical gaps remain in recipe cost calculation, email services, budget features, and advanced moderation. The project is **on track** for MVP milestone with strategic adjustments based on customer feedback.
+  Customer Milestone 1 completed with **76% of targeted requirements fully implemented** (31/43 requirements). Application is functionally deployed via Docker with web, mobile, and backend operational. Core features (food database, forum, recipes, meal planner, registration) are production-ready. Critical gaps remain in recipe cost calculation, authentication (via email services), budget features, and advanced moderation. The project is **on track** for MVP milestone with strategic adjustments based on customer feedback.
 
 - **Major accomplishments:**
   - **Food Database & Proposals:** 500+ food items with complete user proposal and moderator approval workflow
   - **Forum System:** Full-featured community platform with posts, comments, likes, tags, and filtering
   - **Recipe Management:** Robust ingredient tracking with nutritional aggregation and scoring
   - **User Profiles:** Complete allergen management (12 predefined + custom), profession tags with certificate upload
-  - **Authentication:** JWT-based secure login/logout with password change functionality
-  - **Meal Planner:** Functional deterministic generation with dietary filters, exceeding expectations (full implementation vs. planned interfaces)
+  - **Token Issuance:** JWT-based secure login/logout with password change functionality
+  - **Meal Planner:** Functional deterministic generation with dietary filters, exceeding expectations (done viable implementation vs. expected planned interfaces)
   - **Testing Foundation:** 11 backend test files + frontend/mobile test suites with good coverage
   - **Production Deployment:** Docker-compose setup with MySQL, Django, Nginx, SSL/TLS support
 
