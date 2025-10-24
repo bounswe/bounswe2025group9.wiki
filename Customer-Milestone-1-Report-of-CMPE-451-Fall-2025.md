@@ -89,36 +89,25 @@ Originally, we intended to complete the core features early and dedicate the rem
 
 ---
 
-## 👥 Individual Contributions
+## Individual Contributions
 
-Each member should add a subsection below, sorted **alphabetically by surname**.  
-Please provide **links to GitHub issues, pull requests, and commits** for validation.
-
-### [Member Name Surname]
-
-- **Responsibilities:**  
-  (Brief description of assigned areas and general role)
-
-- **Main Contributions:**  
-  (Overview of features or artifacts developed for CM1)
-
-- **Code-related Significant Issues:**  
-  - [#Issue_Number – Title](link) – Description  
-  - [#Issue_Number – Title](link) – Description  
-
-- **Non-code-related Significant Issues:**  
-  - [#Issue_Number – Title](link) – Description  
-
-- **Pull Requests:**  
-  - [#PR_Number – Title](link) – Status: Merged/Reviewed  
-  - Conflict resolution summary (if any)
-
-- **Additional Information:**  
-  (Any extra responsibilities, testing, documentation, or design work)
+| Name | Individual Contribution |
+|--------|--------|
+| Arda Saygan | |
+| Yusuf Anıl Yazıcı | |
+| Yusuf Akın | |
+| Nuri Başar | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Nuri-Ba%C5%9Far-%E2%80%90-Individual-Contribution) |
+| Onur Küçük | |
+| Mete Damar | |
+| Fatih Furkan Bilsel | |
+| Hasancan Keleş | |
+| Berk Göktaş | |
+| Osman Selim Yüksel | |
+| Berkay Bilen | |
 
 ---
 
-## 🚀 Software Pre-release
+## Software Pre-release
 
 A **pre-release version** of the software should be available in the repository’s *Releases* tab.
 
@@ -139,7 +128,7 @@ Your main repository README should include:
 
 ---
 
-## 🧾 Summary Checklist
+## Summary Checklist
 
 | Task | Status |
 |------|---------|
@@ -154,17 +143,3 @@ Your main repository README should include:
 | Docker deployment verified | ☐ |
 
 ---
-
-## 📎 References & Links
-
-- [GitHub Repository](link_here)  
-- [Wiki Home](link_here)  
-- [Project Board](link_here)  
-- [Release Page](link_here)  
-
----
-
-**Prepared by:**  
-Team 9 – *Affordable & Healthy Eating Hub*  
-CMPE451 Fall 2025  
-Boğaziçi University
