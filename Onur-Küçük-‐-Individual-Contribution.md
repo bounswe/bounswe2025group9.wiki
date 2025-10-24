@@ -18,10 +18,14 @@ For **Customer Milestone 1**, my primary contributions were:
 ### Code-Related Significant Issues
 - Conducted version updates and compatibility fixes in the mobile codebase to resolve dependency and runtime issues.  [#457](https://github.com/bounswe/bounswe2025group9/issues/457) 
 - Revised the entire mobile codebase to make it more aligned with our updated requirements. [#434](https://github.com/bounswe/bounswe2025group9/issues/434),
-- Designed, Implemented and refined profile-related interfaces, ensuring integration with backend endpoints. 
+- Designed, Implemented and refined profile-related interfaces, ensuring integration with backend endpoints. [#512](https://github.com/bounswe/bounswe2025group9/issues/512)
 - Worked on profile photo uploading feature by integrating related endpoints into the mobile implementation. [#499](https://github.com/bounswe/bounswe2025group9/issues/499)
 - Implemented the profession tags display and certificate uploading features by integrating with corresponding endpoints. [#429](https://github.com/bounswe/bounswe2025group9/issues/429), [#428](https://github.com/bounswe/bounswe2025group9/issues/428), [PR #546](https://github.com/bounswe/bounswe2025group9/pull/546)
-- Identified and corrected mobile implementation bugs and problems during review, ensuring UI consistency and feature completeness.
+- Identified and corrected mobile implementation bugs and problems during review, ensuring UI consistency and feature completeness:
+    - Profile Navigation bug : [#541](https://github.com/bounswe/bounswe2025group9/issues/541) 
+    - Profile Photo upload bug : [#499](https://github.com/bounswe/bounswe2025group9/issues/499), [#493](https://github.com/bounswe/bounswe2025group9/issues/493)
+    - Dark Mode Text Visibility Issue [#494](https://github.com/bounswe/bounswe2025group9/issues/494)
+    - Home page layout bug : [#492](https://github.com/bounswe/bounswe2025group9/issues/492)
 
 ### Non-Code-Related Significant Issues
 - Leading the Mobile Team meetings during Milestone 1 and distributing tasks [#474](https://github.com/bounswe/bounswe2025group9/issues/474) 
