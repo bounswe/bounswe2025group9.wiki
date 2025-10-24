@@ -29,8 +29,8 @@ For **Customer Milestone 1**, my primary contributions were:
 
 ### Non-Code-Related Significant Issues
 - Leading the Mobile Team meetings during Milestone 1 and distributing tasks [#474](https://github.com/bounswe/bounswe2025group9/issues/474) 
-- Worked on revising requirements related to Ethics & Data Protection, ensuring compliance with project-wide ethical standards.
-- Participated in task planning, breaking down requirements under **User Profile Management (1.2)**  into actionable tasks and creating related GitHub issues.
+- Worked on revising requirements related to Ethics & Data Protection, ensuring compliance with project-wide ethical standards. [#366](https://github.com/bounswe/bounswe2025group9/issues/366), [#370](https://github.com/bounswe/bounswe2025group9/issues/370)
+- Participated in task planning, breaking down requirements under **User Profile Management (1.2)**  into actionable tasks and creating related GitHub issues as well as improving those requirements. [#403](https://github.com/bounswe/bounswe2025group9/issues/403)
 - Provided feedback and coordination for cross-team alignment between mobile, backend, and documentation tasks.
 
 ### Pull Requests Created, Merged, and Reviewed
