@@ -20,7 +20,7 @@ For **Customer Milestone 1**, my primary contributions were:
 - Revised the entire mobile codebase to make it more aligned with our updated requirements. [#434](https://github.com/bounswe/bounswe2025group9/issues/434),
 - Designed, Implemented and refined profile-related interfaces, ensuring integration with backend endpoints. 
 - Worked on profile photo uploading feature by integrating related endpoints into the mobile implementation. [#499](https://github.com/bounswe/bounswe2025group9/issues/499)
-- Implemented the profession tags display and certificate uploading features by integrating with corresponding endpoints. [PR #546](https://github.com/bounswe/bounswe2025group9/pull/546)
+- Implemented the profession tags display and certificate uploading features by integrating with corresponding endpoints. [#429](https://github.com/bounswe/bounswe2025group9/issues/429), [#428](https://github.com/bounswe/bounswe2025group9/issues/428), [PR #546](https://github.com/bounswe/bounswe2025group9/pull/546)
 - Identified and corrected mobile implementation bugs and problems during review, ensuring UI consistency and feature completeness.
 
 ### Non-Code-Related Significant Issues
