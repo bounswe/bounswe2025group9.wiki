@@ -16,9 +16,10 @@ For **Customer Milestone 1**, my primary contributions were:
 - Reviewing other teammates' PR's to identify and solve bugs
 
 ### Code-Related Significant Issues
-- Conducted version updates and compatibility fixes in the mobile codebase to resolve dependency and runtime issues. [#434](https://github.com/bounswe/bounswe2025group9/issues/434), [#457](https://github.com/bounswe/bounswe2025group9/issues/457) 
+- Conducted version updates and compatibility fixes in the mobile codebase to resolve dependency and runtime issues.  [#457](https://github.com/bounswe/bounswe2025group9/issues/457) 
+- Revised the entire mobile codebase to make it more aligned with our updated requirements. [#434](https://github.com/bounswe/bounswe2025group9/issues/434),
 - Implemented and refined profile-related interfaces, ensuring integration with backend endpoints. 
-- 
+- Identified and corrected mobile implementation bugs and problems during review, ensuring UI consistency and feature completeness.
 
 ### Non-Code-Related Significant Issues
 - Leading the Mobile Team meetings during Milestone 1 and distributing tasks [#474](https://github.com/bounswe/bounswe2025group9/issues/474) 
