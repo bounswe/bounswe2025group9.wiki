@@ -68,18 +68,24 @@ List the user stories or requirements addressed in CM1:
 - R5: Basic API integration for recipe search  
 
 ### 6. Impact on Project Plan
-Reflect on how the current progress affects the overall plan.  
-- Tasks delayed and reasons  
-- Adjustments made to next milestone’s goals  
+> Reflect on how the current progress affects the overall plan.  
+> - Tasks delayed and reasons 
+> - Adjustments made to next milestone’s goals 
 
-We realized that our planning focused too much on the first milestone, although it should have been more on requirements and elicitations. 
-Other milestones seem to have much less tasks compared to the first milestone. What we had in mind was that after establishing the basics of the features, we would focus on bug fixing and improvement. However, to be able to present more meaningful scenarios, we decided to leave some of the requirements (on Budget and Moderation features) to the next requirements. This change is also due to the customer feedback, which advised to implement features completely in each milestone, instead of implementing them partially. We will focus on this in the next milestones.
+Our current progress has highlighted some imbalances and improvement areas in the overall project plan. Initially, our planning placed too much emphasis on the first milestone, which focused heavily on feature development rather than on requirements gathering and elicitation. As a result, later milestones appeared comparatively lighter in scope.
 
-We are making the following adjustments to our milestone planning:
-- The planned features **'Budget Calculation for Recipes and Meal Plans'**, **'Reporting and Moderation Actions'** were planned to be viable in the first milestone. These will be viable in the next MVP milestone. Group is expecting have quick progress in `Moderation Actions`, meanwhile `Budget` is a crucial aspect of our application hence group will lock in to make it to the MVP milestone. 
-- We realized some **infrastructure problems in our backend**, which caused problems for the mobile and frontend teams. For example, `Tag` object was not attributed to users, hence when a `Tag` was `verified` it was `verified` for every user, which doesn't make much sense. This is why backend data models and endpoints are being renewed since the last milestone. These preparation will be done before MVP.
-- Another realization we had was that we should have considered **user experience **primarily. For example, although we have implemented the `Meal Planner` for web, it should have been more functional in the mobile setting. We should focus on the usability of our application and empathize with the user. In the next milestones, we will focus more on user experience.
-- Finally, we decided spend more time on integrating our application to **W3C standards**. Although we have been trying to be inclusive as much as possible, we will do this with W3C standards. Related issues will be added in MVP and final milestones.
+Originally, we intended to complete the core features early and dedicate the remaining milestones to bug fixing and incremental improvements. However, following customer feedback, we decided to adjust our approach. The feedback emphasized delivering **complete, functional features in each milestone** rather than partial implementations. Consequently, we postponed some requirements—particularly those related to **Budget** and **Moderation** features—to the upcoming milestones to ensure higher feature completeness and more meaningful deliverables.
+
+#### Adjustments to Milestone Planning
+
+* The features **“Budget Calculation for Recipes and Meal Plans”** and **“Reporting and Moderation Actions”**—originally planned for the first milestone—will now be completed in the upcoming **MVP milestone**. The team expects faster progress on **Moderation Actions**, while **Budget Calculation** remains a crucial element of the application and will receive focused attention to ensure its inclusion in the MVP.
+
+* We identified several **backend infrastructure issues** that affected both the mobile and web teams. For instance, the `Tag` object was not user-specific—meaning when a tag was verified, it was verified for all users, which was not logical. To resolve this, we are currently revising backend data models and endpoints. These structural improvements will be finalized before the MVP milestone.
+
+* Another key realization is the need to **prioritize user experience (UX)**. For example, although the `Meal Planner` has been implemented for the web, it lacks the functionality and usability required for mobile users. Moving forward, we will place greater emphasis on improving UX and ensuring that our design decisions are informed by user empathy and usability testing.
+
+* Finally, we decided to allocate additional time to ensure compliance with **W3C accessibility standards**. While inclusivity has been a focus from the beginning, adhering to W3C guidelines will help us achieve a more accessible and robust application. Related improvements will be incorporated into the **MVP and final milestones**.
+
 
 ---
 
