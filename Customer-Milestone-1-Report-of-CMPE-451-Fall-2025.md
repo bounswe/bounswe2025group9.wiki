@@ -72,6 +72,15 @@ Reflect on how the current progress affects the overall plan.
 - Tasks delayed and reasons  
 - Adjustments made to next milestone’s goals  
 
+We realized that our planning focused too much on the first milestone, although it should have been more on requirements and elicitations. 
+Other milestones seem to have much less tasks compared to the first milestone. What we had in mind was that after establishing the basics of the features, we would focus on bug fixing and improvement. However, to be able to present more meaningful scenarios, we decided to leave some of the requirements (on Budget and Moderation features) to the next requirements. This change is also due to the customer feedback, which advised to implement features completely in each milestone, instead of implementing them partially. We will focus on this in the next milestones.
+
+We are making the following adjustments to our milestone planning:
+- The planned features **'Budget Calculation for Recipes and Meal Plans'**, **'Reporting and Moderation Actions'** were planned to be viable in the first milestone. These will be viable in the next MVP milestone. Group is expecting have quick progress in `Moderation Actions`, meanwhile `Budget` is a crucial aspect of our application hence group will lock in to make it to the MVP milestone. 
+- We realized some **infrastructure problems in our backend**, which caused problems for the mobile and frontend teams. For example, `Tag` object was not attributed to users, hence when a `Tag` was `verified` it was `verified` for every user, which doesn't make much sense. This is why backend data models and endpoints are being renewed since the last milestone. These preparation will be done before MVP.
+- Another realization we had was that we should have considered **user experience **primarily. For example, although we have implemented the `Meal Planner` for web, it should have been more functional in the mobile setting. We should focus on the usability of our application and empathize with the user. In the next milestones, we will focus more on user experience.
+- Finally, we decided spend more time on integrating our application to **W3C standards**. Although we have been trying to be inclusive as much as possible, we will do this with W3C standards. Related issues will be added in MVP and final milestones.
+
 ---
 
 ## 👥 Individual Contributions
