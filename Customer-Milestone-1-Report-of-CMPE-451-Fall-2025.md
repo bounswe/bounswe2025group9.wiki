@@ -426,9 +426,6 @@ Based on customer feedback emphasizing complete, functional features over partia
 These features require substantial infrastructure work and will be delivered as cohesive, production-ready implementations in the MVP milestone rather than incomplete versions in CM1.
 
 ### 6. Impact on Project Plan
-> Reflect on how the current progress affects the overall plan.  
-> - Tasks delayed and reasons 
-> - Adjustments made to next milestone’s goals 
 
 Our current progress has highlighted some imbalances and improvement areas in the overall project plan. Initially, our planning placed too much emphasis on the first milestone, which focused heavily on feature development rather than on requirements gathering and elicitation. As a result, later milestones appeared comparatively lighter in scope.
 
