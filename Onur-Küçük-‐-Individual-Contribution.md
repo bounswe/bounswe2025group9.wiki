@@ -35,6 +35,7 @@ For **Customer Milestone 1**, my primary contributions were:
 - Provided feedback and coordination for cross-team alignment between mobile, backend, and documentation tasks.
 
 ### Pull Requests Created, Merged, and Reviewed
+(These PR's address the issues related to code mentioned above.)
 - Created: [PR #472](https://github.com/bounswe/bounswe2025group9/pull/472), [PR #476](https://github.com/bounswe/bounswe2025group9/pull/476), [PR #495](https://github.com/bounswe/bounswe2025group9/pull/495), [PR #496](https://github.com/bounswe/bounswe2025group9/pull/496) , [PR #500](https://github.com/bounswe/bounswe2025group9/pull/500), [PR #508](https://github.com/bounswe/bounswe2025group9/pull/508), [PR #511](https://github.com/bounswe/bounswe2025group9/pull/511), [PR #525](https://github.com/bounswe/bounswe2025group9/pull/525), [PR #535](https://github.com/bounswe/bounswe2025group9/pull/535), [PR #542](https://github.com/bounswe/bounswe2025group9/pull/542), [PR #546](https://github.com/bounswe/bounswe2025group9/pull/546), [PR #472](https://github.com/bounswe/bounswe2025group9/pull/547)
 - Reviewed: [PR #484](https://github.com/bounswe/bounswe2025group9/issues/484), [PR #491](https://github.com/bounswe/bounswe2025group9/issues/491)
 - **Merge Conflicts**: Minor merge conflicts resolved during integration of profile interface implementations.
