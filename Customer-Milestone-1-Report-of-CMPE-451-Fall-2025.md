@@ -430,7 +430,7 @@ Originally, we intended to complete the core features early and dedicate the rem
 | Onur Küçük | |
 | Arda Saygan | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Arda-Saygan-%E2%80%90-Individual-Contribution)|
 | Yusuf Anıl Yazıcı | |
-| Osman Selim Yüksel | |
+| Osman Selim Yüksel | [Individual Contribution](http://github.com/bounswe/bounswe2025group9/wiki/Initial-Milestone-Contribution-%E2%80%90-Osman-Selim-Yuksel) |
 
 ---
 
