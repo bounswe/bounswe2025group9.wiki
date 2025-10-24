@@ -462,24 +462,3 @@ Originally, we intended to complete the core features early and dedicate the rem
 
 ---
 
-## Software Pre-release
-
-A **pre-release version** of the software should be available in the repository’s *Releases* tab.
-
-| Field | Value |
-|--------|--------|
-| **Release Name** | `0.x.0-beta` |
-| **Tag Name** | `customer-milestone-1_cmpe451-fall2025` |
-| **Release Description** | Brief description of implemented features |
-| **Assets** | `.apk` (Android package), Docker build files, documentation |
-
-**README Requirements:**  
-Your main repository README should include:
-- Step-by-step **build and run instructions**
-- **Docker** build commands
-- **Environment variables** setup
-- Clear separation of web and mobile deployment
-- Instructions clear enough for a new developer to deploy successfully
-
----
-
