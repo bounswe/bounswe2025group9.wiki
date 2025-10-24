@@ -39,4 +39,5 @@ For **Customer Milestone 1**, my primary contributions were:
 - **Merge Conflicts**: Minor merge conflicts resolved during integration of profile interface implementations.
 
 ### Additional Information
-- Colloborated with Arda to on creating the scenario to be presented in the Customer meeting for mobile 
+- Colloborated with Arda on creating the scenario to be presented in the Customer meeting for mobile 
+- I also took main responsibility on preparing the report of our first internal milestone for revising the SRS [#370](https://github.com/bounswe/bounswe2025group9/issues/370)
