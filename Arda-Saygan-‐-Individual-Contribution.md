@@ -10,7 +10,7 @@ In addition to technical contributions, I led the **project planning** process, 
 I also actively engaged in **code reviews**, particularly for the mobile development team, providing feedback by testing and determining the next steps.
 
 - **Code-related Significant Issues:** 
-  - [#391](https://github.com/bounswe/bounswe2025group9/issues/391) - Created Meal Planner Page interface with basic functionality
+  - [#391 - Interface 1.5.3 - Meal Planner Screen](https://github.com/bounswe/bounswe2025group9/issues/391) - Created Meal Planner Page interface with basic functionality
   - [#463 - Docker Compose Error](https://github.com/bounswe/bounswe2025group9/issues/463) - Found a temporary solution for an error related to Docker, which was holding frontend team back. Additionally assisted my friends to overcome this set up issue.
   - [#537 - APK Creation](https://github.com/bounswe/bounswe2025group9/issues/537) - Set up the EAS configuration files and created mobile APK file
 
