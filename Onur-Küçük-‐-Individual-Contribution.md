@@ -2,15 +2,33 @@
 
 ### Responsibilities
 
+I was mainly responsible for mobile development, managing the coordination, implementation, and quality assurance of the mobile application. I led the mobile team, organized meetings, and assigned tasks to ensure smooth collaboration and steady progress. My work included reviewing and updating the existing codebase for compatibility with the current backend, fixing bugs, and ensuring a smooth version transition. I also contributed to requirements analysis and documentation, particularly improving sections on Ethics & Data Protection and User Profile Management (1.2). Additionally, I implemented and designed the interfaces for profile features (both the user’s own and other users’ profiles) and supported the team by reviewing PRs, identifying issues, and ensuring consistency across the mobile module.
+
 ### Main Contributions
+For **Customer Milestone 1**, my primary contributions were:
+
+- Leading the **mobile team**, organizing meetings, and assigning tasks to coordinate development efforts.
+- Reviewing and updating the **mobile codebase** from the previous semester to ensure compatibility with the current backend and resolve existing bugs.
+- Implementing and designing the **profile interfaces** for both the user’s own profile and other users’ profiles within the mobile application.
+- Contributing to **requirements enchancement**, particularly by adding new items related to **Ethics & Data Protection** and revising **User Profile Management (1.2)**.
+- Participating in **task planning**, identifying necessary subtasks for profile-related features, and creating corresponding issues.
+- Reviewing and providing feedback on **pull requests** from teammates to ensure consistency and quality across the mobile module.
+- Reviewing other teammates' PR's to identify and solve bugs
 
 ### Code-Related Significant Issues
-
+- Conducted version updates and compatibility fixes in the mobile codebase to resolve dependency and runtime issues. [#434](https://github.com/bounswe/bounswe2025group9/issues/434), [#457](https://github.com/bounswe/bounswe2025group9/issues/457) 
+- Implemented and refined profile-related interfaces, ensuring integration with backend endpoints. 
+- 
 
 ### Non-Code-Related Significant Issues
-
+- Leading the Mobile Team meetings during Milestone 1 and distributing tasks [#474](https://github.com/bounswe/bounswe2025group9/issues/474) 
+- Worked on revising requirements related to Ethics & Data Protection, ensuring compliance with project-wide ethical standards.
+- Participated in task planning, breaking down requirements under **User Profile Management (1.2)**  into actionable tasks and creating related GitHub issues.
+- Provided feedback and coordination for cross-team alignment between mobile, backend, and documentation tasks.
 
 ### Pull Requests Created, Merged, and Reviewed
-
+- Created: [PR #472](https://github.com/bounswe/bounswe2025group9/pull/472), [PR #476](https://github.com/bounswe/bounswe2025group9/pull/476), [PR #495](https://github.com/bounswe/bounswe2025group9/pull/495), [PR #496](https://github.com/bounswe/bounswe2025group9/pull/496) , [PR #500](https://github.com/bounswe/bounswe2025group9/pull/500), [PR #508](https://github.com/bounswe/bounswe2025group9/pull/508), [PR #511](https://github.com/bounswe/bounswe2025group9/pull/511), [PR #525](https://github.com/bounswe/bounswe2025group9/pull/525), [PR #535](https://github.com/bounswe/bounswe2025group9/pull/535), [PR #542](https://github.com/bounswe/bounswe2025group9/pull/542), [PR #546](https://github.com/bounswe/bounswe2025group9/pull/546), [PR #472](https://github.com/bounswe/bounswe2025group9/pull/547)
+- Reviewed: [PR #484](https://github.com/bounswe/bounswe2025group9/issues/484), [PR #491](https://github.com/bounswe/bounswe2025group9/issues/491)
+- **Merge Conflicts**: Minor merge conflicts resolved during integration of profile interface implementations.
 
 ### Additional Information
