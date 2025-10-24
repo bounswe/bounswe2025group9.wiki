@@ -138,6 +138,7 @@ Testing was conducted through a combination of automated and manual approaches:
 
 #### Reflection:
 What worked well? What needs improvement for the next milestone?
+
 **What worked well:**
 * Milestone scenarios were successfully deployed with smooth feature integration.
 * Database migration and deployment were effectively handled across environments.
@@ -148,7 +149,7 @@ What worked well? What needs improvement for the next milestone?
 * Physical meetings proved difficult to organize, affecting real-time collaboration during critical stages. Improved scheduling or hybrid setups could increase efficiency.
 * Team members could better flag tasks that are too complex for one person or when unexpected workloads arise, allowing others to step in and assist earlier.
 
-Overall, the team’s tools and processes provided a solid foundation for development. With improved time coordination and proactive communication, the next milestone will be more efficient and balanced.
+Overall, the established Git workflow, clear task ownership, and consistent development stack created a solid foundation for parallel development, successfully supporting the milestone goals and resulting in smooth feature integration. Our primary commitment for the next phase is to build on this by formalizing processes for time coordination and early workload flagging. This will transform our existing successful collaboration into a more predictable and highly efficient development cycle.
 
 
 ### 5. Requirements Covered in This Milestone
