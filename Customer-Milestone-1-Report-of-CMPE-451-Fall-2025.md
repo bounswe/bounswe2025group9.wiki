@@ -119,7 +119,7 @@ The team maintained **weekly full-group meetings** for progress tracking and pla
 #### Collaboration:
 Milestone objectives were divided into smaller, manageable tasks that were distributed fairly among team members. Communication channels such as **WhatsApp** and **Discord** were actively used to coordinate urgent updates, discuss blockers, and maintain continuous collaboration. Collective contribution and shared ownership were achieved across all teams.  
 #### Design Tools:
- Design artifacts, including UML diagrams and mockups, were collaboratively updated using tools like **Draw.io** and **Lucidchart**. The updates ensured alignment between software requirements, design decisions, and implemented features, particularly during integration phases.
+Design artifacts, including UML diagrams (class, sequence, and use-case), were created and maintained directly in PlantUML. The team collaboratively edited the diagrams within code blocks to ensure version control compatibility and ease of updates. Visual outputs were then exported from HackMD for documentation and wiki integration. This approach allowed for precise, code-based diagram management while keeping all design assets synchronized with the current system architecture and requirements.
 #### Development Stack:
 The development stack included:
 
