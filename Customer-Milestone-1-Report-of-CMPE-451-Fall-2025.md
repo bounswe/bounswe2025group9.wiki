@@ -486,18 +486,3 @@ Your main repository README should include:
 
 ---
 
-## Summary Checklist
-
-| Task | Status |
-|------|---------|
-| Revised SRS uploaded | ☐ |
-| Revised design diagrams linked | ☐ |
-| Communication and Git policies included | ☐ |
-| Project plan updated | ☐ |
-| Weekly reports compiled | ☐ |
-| Individual contributions section filled | ☐ |
-| Demo-ready software pre-release created | ☐ |
-| .apk file uploaded | ☐ |
-| Docker deployment verified | ☐ |
-
----
