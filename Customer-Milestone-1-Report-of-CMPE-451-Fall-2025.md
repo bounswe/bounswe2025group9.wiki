@@ -420,7 +420,7 @@ Originally, we intended to complete the core features early and dedicate the rem
 
 | Name | Individual Contribution |
 |--------|--------|
-| Yusuf Akın | |
+| Yusuf Akın | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Initial-Milestone-Contribution-%E2%80%90-Yusuf-Akin)|
 | Nuri Başar | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Nuri-Ba%C5%9Far-%E2%80%90-Individual-Contribution) |
 | Berkay Bilen | |
 | Fatih Furkan Bilsel | |
