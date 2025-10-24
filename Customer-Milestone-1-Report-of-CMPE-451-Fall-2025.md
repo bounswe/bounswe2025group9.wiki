@@ -31,10 +31,41 @@
 - **Upcoming goals for next milestone:**  
 
 ### 2. Customer Feedback and Reflections
-Summarize customer demo feedback and key takeaways.  
-- **Positive aspects:** 
+- **Positive aspects:** Based on the demo, customer feedback was overall positive, with particular praise for the platform's focus on trust, accessibility, and seamless feature integration.
+  - The **author verification system** (with "Nutritionist" tags and verified badges) was seen as a major strength. This directly addresses user "pain points" about misinformation and builds immediate confidence in the platform's recipes and advice.
+  - The platform was praised for its deep personalization that goes beyond simple calorie/macronutrients tracking or forum. The ability to set and filter by specific religious (e.g., **Halal**) and lifestyle (e.g., **Vegan**) dietary needs right from setup makes users feel the app is built for them.
+  - The inclusion of a **Dark High-Contrast Mode** was a standout feature. It demonstrates a strong commitment to accessibility and usability for everyone, including users with visual difficulties, which was a key part of Mike's scenario.
+  - The meal planner was highlighted as being flexible. Users appreciated that they could not only generate a plan but also **easily modify it** by removing items and adding foods to their liking, giving them a sense of control.
+  - The clean presentation of data, such as displaying **calories and macros in large, distinct text**, was highly rated. This directly benefits users who need clear information without hassle.
+  - The seamless flow between the **Forum, Recipe, and Food Catalog** was a positive aspect. Eren's scenario clearly showed how a user could go from finding a recipe, to verifying its author, to deep-diving into a single ingredient's nutritional facts, all within one app.
+  - The advanced search capabilities in the forum, such as searching by a tag ("vegan") and then searching the terms in the recipe, and in the meal planner were recognized as a powerful tool for users with specific health and performance goals.
 - **Requested improvements or clarifications:** 
+  - Recommended to use [schema.org](schema.org) format for the recipes via processing and importing the recipes, help easing and automating the post creation process since it takes significantly less effort to determine ingredients related to the serving sizes.
+  - The Meal Planner feature should be implemented for mobile due to several key advantages regarding portability - one can use the meal planner to determine the meal of the day while one is outside where it is infeasible, sometimes impossible to use a laptop or a browser setup.
+  - Making sure we are able to present the mobile using Android emulator on the screen for future demos.
+  - Consider adding micronutrients on food items (Sounded optional, more of a soft recommendation)
+  - Explain the meaning of nutrition score and how it is calculated for food items in UI.
+  - What's healthy differs from person to person - may incorporate some restrictions for certain macronutrients (e.g. global constraints on sugar, salt etc.) and can also include recommendations and food macro/micro constraints for celiacs, for people with diabetes, high blood pressure etc.
+  - We may include a calorie calculator for meal planner (Optional, not really sure that it is explicitly recommended)
 - **Action items derived from feedback:**
+
+  | Action | Assignee | Deadline |
+  | :--- | :--- | :--- |
+  | Implement `schema.org` Recipe Integration | Frontend and Backend Teams| MVP Milestone |
+  | Prioritize Mobile Meal Planner | Mobile Team | MVP Milestone |
+  | Prepare Mobile Demo Setup | Mobile Team | MVP Milestone |
+  | Add Micronutrient Data (Optional) | Backend Team | MVP Milestone |
+  | Explain Nutrition Score in UI | Frontend Team | MVP Milestone |
+  | Implement Personalized Health Constraints | Frontend Team | MVP Milestone |
+  | Evaluate Meal Planner Calorie Calculator (Optional) | Frontend and Backend Team | MVP Milestone |
+
+  - **Implement `schema.org` Recipe Integration:** Develop a processing and import system for recipes using the `schema.org` format to automate post creation and simplify ingredient/serving size management.
+  - **Prioritize Mobile Meal Planner:** Focus development of the Meal Planner feature on the mobile application to ensure portability for users on the go.
+  - **Prepare Mobile Demo Setup:** Configure and test an Android emulator (or similar tool) to ensure the mobile application can be reliably presented on-screen for future demos.
+  - **Add Micronutrient Data:** (Optional) Investigate adding micronutrient details (e.g., vitamins, minerals) to food items.
+  - **Explain Nutrition Score in UI:** Implement a UI element (like a tooltip or info icon) that clearly explains the meaning of the "nutrition score" and its calculation method.
+  - **Implement Personalized Health Constraints:** Enhance the system to support personalized dietary needs, such as global macronutrient restrictions (sugar, salt) and specific constraints for conditions like celiac disease, diabetes, or high blood pressure.
+  - **Evaluate Meal Planner Calorie Calculator:** (Optional) Assess the feasibility and value of adding a calorie calculator feature within the meal planner.
 
 ### 3. Deliverables Status
 
