@@ -452,7 +452,7 @@ Originally, we intended to complete the core features early and dedicate the rem
 | Nuri Başar | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Nuri-Ba%C5%9Far-%E2%80%90-Individual-Contribution) |
 | Berkay Bilen | |
 | Fatih Furkan Bilsel | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Fatih-Furkan-Bilsel-%E2%80%90-Individual-Contribution) |
-| Mete Damar | |
+| Mete Damar | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Mete-Damar-%E2%80%90-Individual-Contribution) |
 | Berk Göktaş | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Berk-G%C3%B6kta%C5%9F-%E2%80%90-Individual-Contribution)|
 | Hasancan Keleş | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Hasancan-Keleş-%E2%80%90-Individual-Contribution) |
 | Onur Küçük | [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Onur-K%C3%BC%C3%A7%C3%BCk-%E2%80%90-Individual-Contribution)|
