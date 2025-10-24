@@ -6,12 +6,10 @@
 ---
 
 - Main Contributions:
-  My primary focus for Customer Milestone 1 was designing and implementing the core backend infrastructure and the Meal Planner feature. I ensured the backend endpoints were fully functional, secure, and correctly integrated with the database, while actively supporting the team's DevOps efforts to achieve successful deployment.
 
-  - Fully developed and implemented the Meal Planner backend API ([PR #504](https://github.com/bounswe/bounswe2025group9/pull/504)). This included defining the data models, implementing CRUD operations, ensuring user-based data isolation, developing the logic for nutrition calculations, and implementing robust validation.
-  - Provided essential DevOps assistance to Yusuf Akın, helping with deployment setup and stability. I performed comprehensive testing on the deployed site, identifying critical deployment and database issues, and reporting them for resolution.
-  - Initiated the detailed planning for the Meal Planner feature by creating several sub-tasks and issues, ensuring comprehensive coverage of the functionality (UI, nutritional display, filtering, etc.).
-  - Contributed to the team's retrospective analysis by writing the "4. Reflection on Tools & Processes" section of the overall Milestone Report.
+  - Fully developed and implemented the Meal Planner backend API ([PR #504](https://github.com/bounswe/bounswe2025group9/pull/504)). This included defining the data models, implementing CRUD operations, ensuring user-based data isolation.
+  - Provided DevOps assistance to Yusuf Akın.
+  - Contributed to the team's analysis by reviewing the "4. Reflection on Tools & Processes" section of the overall Milestone Report.
 
 ---
 
@@ -34,8 +32,3 @@
     - Reviewed **[#503 - Uploading/displaying profile picture](https://github.com/bounswe/bounswe2025group9/pull/503)** (User functionality).
     - Reviewed **[#480 - Updated profile model with new fields and user endpoints](https://github.com/bounswe/bounswe2025group9/pull/480)** (Backend/Database changes).
     - Reviewed **[#470 - Add basic user profile creation endpoint](https://github.com/bounswe/bounswe2025group9/pull/470)** (Backend user functionality).
-
----
-
-- Additional Information:
-  Contributed to the team's strategic analysis by writing the **4. Reflection on Tools & Processes** section in the team's Customer Milestone 1 Report, focusing on areas for process improvement.
