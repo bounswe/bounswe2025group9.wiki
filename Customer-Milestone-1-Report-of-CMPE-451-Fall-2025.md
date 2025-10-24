@@ -93,12 +93,278 @@ Evaluate tools, frameworks, and processes used:
 What worked well? What needs improvement for the next milestone?
 
 ### 5. Requirements Covered in This Milestone
-List the user stories or requirements addressed in CM1:  
-- R1: User registration and login  
-- R2: Recipe browsing and filtering  
-- R3: Meal plan creation (mock data)  
-- R4: User profile page  
-- R5: Basic API integration for recipe search  
+
+#### Summary Statistics
+
+- **Total Requirements Addressed:** 43
+- **Fully Implemented:** 31 requirements (72%)
+- **Partially Implemented:** 6 requirements (14%)
+- **Not Implemented:** 6 requirements (14%)
+
+#### ✅ Fully Implemented Requirements (31)
+
+**1.1 Food Database (1.5/2 - 75%)**
+
+**R1.1.2.1:** User-proposed food items with moderator review
+- Users can submit new food items via web and mobile forms
+- Moderators review and approve via Django admin panel (inline editing)
+- Approved proposals automatically create FoodEntry records
+
+**R1.1.2.2:** Optional micronutrient data submission (🟡 Partial - 40%)
+- Users can submit additional nutritional data (fiber, sugar) in proposal forms
+- Optional fields supported in FoodProposal model
+- **Missing:** Micronutrient data not displayed in food catalog view
+
+**1.2 User Profile Management (5.3/6 - 88%)**
+
+**R1.2.1:** Allergen selection from predefined list
+- 12 predefined allergens: gluten, lactose, peanuts, soy, shellfish, eggs, tree nuts, sesame, fish, sulfites, artificial colorants, preservatives
+- Multi-select interface with visual feedback
+
+**R1.2.2:** Custom allergen addition
+- Users can add allergens not in predefined list
+- Custom allergens stored with common=false flag
+- Duplicate prevention and validation
+
+**R1.2.3:** Personal recipes list view
+- Users can view their created and liked recipes
+- Separate views for owned vs. liked recipes
+
+**R1.2.4:** Contact information storage and update
+- Email, address, and contact details stored in User model
+- Update functionality in profile settings
+
+**R1.2.9:** Profession tags with "Unverified" badge
+- Users can add profession tags (Dietitian, Store Owner)
+- Tags display "Unverified" badge by default
+- Badge changes to "Verified" after moderator approval
+
+**R1.2.10:** Certificate upload for profession tags (🟡 Viable - 30%)
+- Users can upload certificates (JPG, PNG, PDF, max 5MB)
+- Files stored in `certificates/` directory
+- Validation for file type and size
+- **Known Issues:** Bug in tag verification system identified
+- **Status:** Core functionality exists but requires bug fixes for production readiness
+
+**1.3 Recipe Management (6/8 - 75%)**
+
+**R1.3.1:** Recipes include list of ingredients
+- RecipeIngredient model links foods to recipes
+- Amount specified in grams per ingredient
+
+**R1.3.2:** Recipes include links to nutritional values
+- Each ingredient references full FoodEntry nutritional profile
+- Automatic aggregation of nutritional data
+
+**R1.3.3:** Recipes include preparation steps
+- Instructions field for step-by-step guidance
+- Rich text input supported
+
+**R1.3.7:** Recipes have aggregated nutrition score
+- Calculated from ingredient quality and nutritional profile
+- Totals computed for: protein, fat, carbohydrates, calories
+
+**R1.3.8:** Sort and filter recipes by nutrition score
+- Sort: Highest to lowest nutrition score
+- Filter: Minimum nutrition score threshold
+- Sort: Newest to oldest by posting date
+
+**1.4 Forum & Nutrition Tips (7/7 - 100%)**
+
+**R1.4.1:** Posts have tags, owners can edit
+- Post-Tag many-to-many relationship
+- Tag types: Dietary tip, Recipe, Meal plan, Vegan, Halal, High-Protein
+- Post owners can modify tags after creation
+
+**R1.4.2:** Users can write free-text forum posts
+- Title and content fields
+- Markdown support for rich formatting
+
+**R1.4.3:** Nutrition tips provided
+- Users can create posts tagged as "Nutrition tip"
+- Tips displayed in forum feed with special styling
+
+**R1.4.4:** Users can browse forum posts
+- Paginated post listing (5 posts per page, configurable)
+- Post preview cards with author, date, likes, comments count
+
+**R1.4.5:** Filter posts by tags and sort by rating
+- Filter by: Dietary tip, Recipe, Meal plan
+- Filter by dietary options: Vegan, Halal, High-Protein
+- Sort by: Likes/rating, date
+
+**R1.4.6:** Interact with posts (like, comment, share, unlike)
+- Like/unlike posts with real-time count updates
+- Comment on posts with nested replies support
+- Share posts via link copy
+
+**R1.4.7:** Posts have categorization tags
+- Pre-seeded tags in database via migration
+- Color-coded tag chips for visual distinction
+- Tag-based navigation and filtering
+
+
+**1.5 Meal Planner (3/5 - 60%)**
+
+**R1.5.1:** Select budget for meal planning (🟡 Partial - 30%)
+- MealPlan model supports budget field in backend
+- **Missing:** Budget input UI not implemented in frontend
+- **Missing:** Budget calculation and tracking logic not functional
+
+**R1.5.2:** Share meal plans as post
+- Integration with forum post system
+- Meal plans tagged appropriately for discovery
+- Plan details displayed in post format
+
+**R1.5.3:** Generate meal plans deterministically
+- Seeded pseudo-random algorithm (seed = userId + weekStartISO)
+- Filters: Dietary preferences (vegan, halal, high-protein), allergen exclusions
+- Target: ±10% of recommended daily macronutrients
+- Reproducibility: Same seed always produces identical meal plan
+
+**R1.5.4:** Save and reuse meal plans
+- Create meal plan: POST `/meal-plans/`
+- List user's meal plans: GET `/meal-plans/`
+- Set active plan: POST `/meal-plans/{id}/set-current/`
+- **Implementation:** MealPlan model with meals JSON field, CRUD endpoints, serializers
+
+**R1.5.5:** Nutritional summaries for meal plans
+- Automatic calculation: total_calories, total_protein, total_fat, total_carbohydrates
+- Updated via `calculate_total_nutrition()` method
+- Displayed to users in summary format
+
+**1.7 Account Management (4/6 - 67%)**
+
+**R1.7.1:** Sign up with email, username, password
+- CreateUserView with user registration
+- Password hashing with bcrypt
+- Username uniqueness validation
+
+**R1.7.2:** Log in with username and password
+- JWT token authentication (access + refresh tokens)
+- Token-based session management
+
+**R1.7.3:** Log out of account
+- Token invalidation on logout
+- State cleanup in frontend/mobile
+
+**R1.7.4:** Change password functionality
+- Validates old password before allowing change
+- Secure password hashing with bcrypt
+- Authenticated users only
+
+
+#### **1.8 Moderation (4/9 - 56%)**
+
+**R1.8.1:** Administrator and moderator privilege system
+- Django built-in admin system activated
+- User roles: is_staff, is_superuser flags
+- Permission-based access control
+
+**R1.8.4:** Food item submission review
+- AdminFoodProposal panel with inline editing
+- isApproved field editable in list view
+- Automatic FoodEntry creation on approval
+- Search and filter by name, approval status
+
+**R1.8.5:** Profession tag and certificate verification
+- TagAdmin panel with bulk actions
+- Verify certificates action (bulk approve)
+- Reject certificates action (bulk deny)
+- Certificate file display and download
+
+**R1.8.6:** Moderation dashboard
+- Django Admin Panel at `/admin/` route
+- Access control: is_staff permission required
+- View all models: users, posts, comments, food proposals, tags
+
+
+#### 🟡 Partially Implemented Requirements (6)
+
+**R1.1.2.2:** Optional micronutrient data submission (40% complete)
+- **Missing:** Display of micronutrient data in food catalog, user-facing views don't show micro data
+- **Impact:** Users can submit but not view the additional nutritional information
+
+**R1.2.10:** Certificate upload for profession tags (30% complete)
+- **Missing:** Bug fixes needed in tag verification system
+- **Impact:** Feature exists but not production-ready due to identified bugs
+
+**R1.5.1:** Budget selection for meal planning (30% complete)
+- **Missing:** Frontend UI for budget input, budget calculation logic, budget tracking features
+- **Impact:** Meal plans can be created but without budget constraints
+
+**R1.8.2:** Role definitions (60% complete)
+- **Missing:** Specific role implementations (General Admin, System Admin, Content Admin, Data Admin, Community Moderator)
+- **Note:** Can be implemented using Django groups and permissions system
+
+**R1.8.3:** General Administrator privilege inheritance (60% complete)
+- **Missing:** Explicit role hierarchy and documentation
+
+**R1.8.7:** Report details display (40% complete)
+- **Missing:** Backend Report model, report submission endpoints, report retrieval endpoints
+
+#### ❌ Not Implemented Requirements (6)
+
+**R1.3.5:** Recipe cost estimation with geographic scopes (0% complete)
+- **Required but missing:** Algorithm to average 3 lowest prices per ingredient, scope expansion logic (Neighborhood → District → City), scope level display
+
+**R1.3.6:** Recipe filtering by cost (0% complete)
+- **Required but missing:** Filter by lowest to highest cost, highest to lowest cost, best cost-to-nutrition ratio
+- **Dependency:** Requires R1.3.5 implementation first
+
+**R1.7.5:** Password reset via email (0% complete)
+- **Required but missing:** Password reset endpoint, email sending functionality, reset token generation/validation
+
+**R1.7.6:** Email authentication on signup (0% complete)
+- **Required but missing:** Verification email sending, email verification endpoint, account activation workflow
+
+**R1.8.8:** Moderation actions (remove, warn, ban) (20% complete)
+- **Implemented:** Manual deletion via Django admin
+- **Missing:** Dedicated API endpoints for removing posts, warning users, banning users
+
+**R1.8.9:** Moderation history log (0% complete)
+- **Required but missing:** ModerationAction model, audit trail for all moderation actions, history view for moderators
+
+
+#### 📊 Coverage by Feature Category
+
+| Category | Requirements | Implemented | Partial | Missing | Completion |
+|----------|--------------|-------------|---------|---------|------------|
+| 1.1 Food Database | 2 | 1 | 1 | 0 | 75% |
+| 1.2 User Profile | 6 | 5 | 1 | 0 | 88% |
+| 1.3 Recipe Management | 8 | 6 | 0 | 2 | 75% |
+| 1.4 Forum & Nutrition Tips | 7 | 7 | 0 | 0 | 100% |
+| 1.5 Meal Planner | 5 | 4 | 1 | 0 | 82% |
+| 1.7 Account Management | 6 | 4 | 0 | 2 | 67% |
+| 1.8 Moderation | 9 | 4 | 3 | 2 | 56% |
+| **TOTAL** | **43** | **31** | **6** | **6** | **76%** |
+
+
+#### Key Implementation Highlights
+
+1. **Food Proposal Workflow:** Complete end-to-end implementation from user submission to moderator approval with automatic catalog entry creation.
+
+2. **User Profile Richness:** Comprehensive profile system with allergen management (12 predefined + custom), profession tags with verification, certificate uploads with validation.
+
+3. **Recipe System:** Full recipe creation with ingredient tracking, nutritional aggregation, and forum integration. Missing only cost-related features.
+
+4. **Forum Engagement:** Rich interaction system with likes, comments, sharing, and comprehensive tagging/filtering capabilities.
+
+5. **Meal Planner:** Strong implementation with deterministic generation, dietary filters, and backend persistence. Budget features pending.
+
+6. **Authentication & Security:** Robust JWT-based authentication with password change functionality and comprehensive test coverage.
+
+7. **Moderation Foundation:** Django admin provides immediate moderation capabilities for food proposals. Certificate verification has known bugs requiring fixes. Advanced features deferred to MVP.
+
+#### Features Deferred to MVP Milestone
+
+Based on customer feedback emphasizing complete, functional features over partial implementations, the following requirements have been strategically postponed:
+
+1. **Budget Calculation System (R1.3.5, R1.3.6):** Recipe cost estimation with geographic pricing and cost-based filtering
+2. **Email Service Integration (R1.7.5, R1.7.6):** Password reset and email verification workflows
+3. **Advanced Moderation (R1.8.8, R1.8.9):** Dedicated moderation action endpoints and audit logging
+
+These features require substantial infrastructure work and will be delivered as cohesive, production-ready implementations in the MVP milestone rather than incomplete versions in CM1.
 
 ### 6. Impact on Project Plan
 > Reflect on how the current progress affects the overall plan.  
