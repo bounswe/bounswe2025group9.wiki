@@ -252,10 +252,9 @@ What worked well? What needs improvement for the next milestone?
 - Reproducibility: Same seed always produces identical meal plan
 
 **R1.5.4:** Save and reuse meal plans
-- Create meal plan: POST `/meal-plans/`
-- List user's meal plans: GET `/meal-plans/`
-- Set active plan: POST `/meal-plans/{id}/set-current/`
-- **Implementation:** MealPlan model with meals JSON field, CRUD endpoints, serializers
+- Create meal plan
+- List user's meal plans
+- Set active plan
 
 **R1.5.5:** Nutritional summaries for meal plans
 - Automatic calculation: total_calories, total_protein, total_fat, total_carbohydrates
