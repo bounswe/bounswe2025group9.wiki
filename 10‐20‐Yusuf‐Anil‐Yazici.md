@@ -1,0 +1,5 @@
+- fixed meal planner ui [#477](https://github.com/bounswe/bounswe2025group9/issues/477) → [#523](https://github.com/bounswe/bounswe2025group9/pull/523)
+- solved liked posts bug [#514](https://github.com/bounswe/bounswe2025group9/issues/514) → [#517](https://github.com/bounswe/bounswe2025group9/pull/517)
+- made profile pictures circle [#519](https://github.com/bounswe/bounswe2025group9/issues/519) → [#522](https://github.com/bounswe/bounswe2025group9/pull/522) 
+- reviewed key prs [#525](https://github.com/bounswe/bounswe2025group9/pull/525) [#526](https://github.com/bounswe/bounswe2025group9/pull/526) [#520](https://github.com/bounswe/bounswe2025group9/pull/520) 
+- prepared demo scenarios [#456](https://github.com/bounswe/bounswe2025group9/issues/456) 
