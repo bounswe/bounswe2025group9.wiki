@@ -55,7 +55,7 @@
 ### 10-20
 
 * [Arda Saygan]()
-* [Yusuf Anıl Yazıcı]()
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9020%E2%80%90Yusuf%E2%80%90Anil%E2%80%90Yazici)
 * [Yusuf Akın]()
 * [Onur Küçük]()
 * [Nuri Başar]()
