@@ -1,0 +1,2 @@
+- Opened pull request [#553](https://github.com/bounswe/bounswe2025group9/pull/553) that implements an action item we have decided on from the Milestone 1.
+- Reflected on the feedbacks we were given from Milestone 1 and got assigned related implementation tasks.
