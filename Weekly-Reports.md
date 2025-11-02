@@ -65,3 +65,17 @@
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9020%E2%80%90BerkGoktas)
 * [Osman Selim Yüksel]()
 * [Berkay Bilen]()
+
+### 10-27
+
+* [Arda Saygan]()
+* [Yusuf Anıl Yazıcı]()
+* [Yusuf Akın]()
+* [Onur Küçük]()
+* [Nuri Başar]()
+* [Mete Damar]()
+* [Fatih Furkan Bilsel]()
+* [Hasancan Keleş]()
+* [Berk Göktaş]()
+* [Osman Selim Yüksel]()
+* [Berkay Bilen]()
