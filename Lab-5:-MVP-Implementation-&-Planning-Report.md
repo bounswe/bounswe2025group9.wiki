@@ -17,6 +17,33 @@ The objectives are as follows:
 7. Develop **role-based access control** to distinguish between admins, professionals, and standard users.
 8. Create a **feedback and contribution tracking system**, including badges, helped counts, and visible user impact metrics.
 
+## Missing or partially implemented requirements:
+
+>  1.1.2.2 — Micronutrient display in recipe UI  
+> 1.1.5 — Real-time pricing (Market API integration)  
+> 1.2.10 — Certificate upload and verification  
+> 1.2.11 — Report users functionality  
+> 1.2.12 — Visibility of warnings and bans  
+> 1.2.13–1.2.16 — Contribution metrics (helped count, badges)  
+> 1.3.4 — Ingredient price linkage to API  
+> 1.3.6 — Filter recipes by cost  
+> 1.4.8–1.4.12 — Reporting system and moderation actions  
+> 1.4.13 — Limit post frequency  
+> 1.4.14 — User acknowledgment before posting  
+> 1.4.15 — Anonymous posting  
+> 1.5.1 — Budget selection and cost tracking for meal planning  
+> 1.7.5 — Budget selection (UI and logic incomplete)  
+> 1.7.5 — Password reset via email  
+> 1.7.6 — Email verification on signup  
+> 1.7.4 — Change password  
+> 1.8.2 — Role definitions (granularity and permissions)  
+> 1.8.3 — Admin privilege hierarchy  
+> 1.8.4 — Food item submission review  
+> 1.8.5 — Profession tag and certificate verification  
+> 1.8.7 — Report details (reason, reporter, timestamp)  
+> 1.8.8 — Moderation actions (remove, warn, ban)  
+> 1.8.9 — Moderation history tracking  
+> 1.8.10–1.8.16 — Advanced moderation (automation, notifications, appeals)
 ---
 
 ### 1.2 Why are these the right objectives to focus on at this stage?
