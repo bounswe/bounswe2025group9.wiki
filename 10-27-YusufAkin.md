@@ -1,0 +1,1 @@
+- Fix certificate verification logic with new user-tag relationship [#548](https://github.com/bounswe/bounswe2025group9/pull/548)
