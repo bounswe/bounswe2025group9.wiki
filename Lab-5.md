@@ -7,6 +7,9 @@
 ### Fatih Furkan Bilsel
 - Assisted to the preparation of MVP report testing strategy part for backend
 
+### Osman Selim Yuksel
+- Assisted to the preparation of MVP report testing strategy part for mobile
+
 ### Yusuf Anıl Yazıcı
 - discussed the goals, implementation plan and lessons learned for [mvp implementation report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 - created a comprehensive testing report for frontend [#558](https://github.com/bounswe/bounswe2025group9/issues/558)
