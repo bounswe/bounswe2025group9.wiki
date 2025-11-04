@@ -150,6 +150,10 @@ We have **58 total unit tests** with the following status:
 > - [ ] System accurately calculates total recipe cost  
 > - [ ] Ingredient price updates dynamically adjust total cost  
 
+- **Private Food Items**: User gets into the food catalog and wants to create a private food item that will only be visible in his catalog. User clicks on  "Add a new food item". User provides the information for the private food item, and selects "add as private food item". New food item is shown in the food catalog of the user, but not in other users. This food item can be used in this user's recipes. This food item will be shown with a private tag to other users in recipes.
+- **Market Costs in Food Catalog**: User searches a food item in the food catalog. When user selects a food item, they can see the prices of this food item in various markets, retrieved from the MarketFiyati API.
+- **Meal Planner with Budget**:  User creates a meal plan. User can see the total cost of the meal plan, calculated using the market prices information in food items. User selects an optional budget and creates a meal plan. Assume the calculated cost of the meal plan exceeds the budget. User is warned with a message. 
+
 ---
 
 ## 6. Summary
