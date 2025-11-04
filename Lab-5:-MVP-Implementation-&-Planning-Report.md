@@ -234,10 +234,32 @@ We have *148 total unit tests* distributed across all backend apps.
 > - [ ] User can create and view recipes  
 > - [ ] System accurately calculates total recipe cost  
 > - [ ] Ingredient price updates dynamically adjust total cost  
+> - [ ] Users can report posts and moderators can review and take appropriate actions  
+> - [ ] Users can report other users and moderators can review behavior history and take actions  
+> - [ ] Users can submit appeals and moderators can approve or reject them with notifications  
+> - [ ] Users can submit professional certificates and moderators can verify or reject them  
+> - [ ] Users can submit new food items and moderators can approve or reject with feedback  
+> - [ ] Moderators can view a role-based dashboard with pending moderation tasks  
+> - [ ] Users and moderators can view moderation history when accessible  
+> - [ ] Notifications are sent to affected users for all moderation decisions  
+> - [ ] Permissions are enforced based on moderator roles and all actions are logged in an audit trail  
+
 
 - **Private Food Items**: User gets into the food catalog and wants to create a private food item that will only be visible in his catalog. User clicks on  "Add a new food item". User provides the information for the private food item, and selects "add as private food item". New food item is shown in the food catalog of the user, but not in other users. This food item can be used in this user's recipes. This food item will be shown with a private tag to other users in recipes.
 - **Market Costs in Food Catalog**: User searches a food item in the food catalog. When user selects a food item, they can see the prices of this food item in various markets, retrieved from the MarketFiyati API.
 - **Meal Planner with Budget**:  User creates a meal plan. User can see the total cost of the meal plan, calculated using the market prices information in food items. User selects an optional budget and creates a meal plan. Assume the calculated cost of the meal plan exceeds the budget. User is warned with a message. 
+
+- **Report and Review Post**: A user reports another user’s post by selecting a reason. The report appears in the moderators’ dashboard. A moderator reviews the post and decides whether to keep it as is, remove it, warn the user, suspend the user, or ban the user (with reasons). The decision is logged and the user is notified.
+
+- **Report and Review User**: A user reports another user profile. A moderator reviews the case, checks user behavior history, and decides whether to warn, suspend, or ban the reported user. The decision is logged and the user is notified.
+
+- **Flagged or Removed Content Appeal**: When content is removed or the account is actioned, the user submits an appeal. The appeal enters the moderation queue. The moderator reviews and either approves (restores access/content) or rejects the appeal. The user receives a notification with the outcome.
+
+- **Certificate Verification**: A user submits a certificate for professional verification. A moderator reviews the submission and either verifies the profession or rejects it with a reason. The user is notified of the outcome.
+
+- **Food Information Submission Review**: A user submits a food item suggestion. A moderator reviews the data and either approves it for the catalog or rejects it with feedback. The decision is logged and the submitter is notified.
+
+- **View Moderation Dashboard**: A moderator logs in and sees role-based tasks such as pending reports, pending appeals, pending food submissions, and certificate verification requests. Tasks are shown with priorities and deadlines.
 
 ---
 
