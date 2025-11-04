@@ -3,3 +3,6 @@
 - Created the template for [Lab 5 Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) deliverables.
 - I was responsible for writing Section 3 (Lessons Learned & Mitigation) of this [report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report). 
 - I revised the issues that were open and assigned the unassigned issues according to our MVP Implementation Plan.
+
+### Fatih Furkan Bilsel
+- Assisted to the preparation of MVP report testing strategy part for backend
