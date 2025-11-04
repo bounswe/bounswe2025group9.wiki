@@ -40,3 +40,10 @@
 ### Yusuf Akin
 - Worked on 1.2 in the MVP planning discussions.
 - Revised up MVP planning section into its final version.
+
+
+
+### Arda Saygan
+- Helped Hasancan to take meeting notes, listed important points that he might have missed [#554](https://github.com/bounswe/bounswe2025group9/issues/554).
+- Distributed the tasks related to lab report among the team.
+- Collabrated with Berkay and Yusuf for wiring section 5 (Test Acceptance Plan). [#559](https://github.com/bounswe/bounswe2025group9/issues/559)
