@@ -73,28 +73,77 @@ These goals collectively represent the minimum scope required to demonstrate tha
 
 ## 2. Implementation Plan
 
-### 2.1 Critical Points
-> Identify and describe the most critical components of your MVP.  
-> Explain how you determined their importance (e.g., user value, technical dependency, or business impact).
+### 2.1 Critical Points  
 
-### 2.2 Issue Tracking
-> Show how issues are defined, assigned, and managed.  
-> - Tool used: (e.g., GitHub Issues / Jira / Trello)  
-> - Issue assignment and labeling strategy:  
-> - Example issues or links:  
+The critical points for the MVP were identified by focusing on features that most directly affect **user trust**, **usability**, and the **platform’s core value proposition**. These systems must work reliably from day one, as they shape first impressions and determine the platform’s long-term usefulness.
 
-### 2.3 Execution Practice
-> Describe your workflow and development practices:  
-> - Branching model (e.g., Git Flow, feature branches, etc.)  
-> - Code review and PR process  
-> - Communication methods (e.g., Discord, weekly standups)  
-> - Development tools (e.g., IDEs, frameworks, CI/CD)
+- **Recipe Cost Pipeline & Budget Features**  
+  This feature was prioritized because affordability and budget-based planning are central to the platform’s promise. Users come here to plan and cook within their means, so accurate cost calculations are essential for the app to deliver real value.
 
-### 2.4 Progress Tracking
-> Explain how progress is monitored and milestones are ensured:  
-> - Assigned progress tracker: Nuri  
-> - Tools (e.g., GitHub Projects / Trello)  
-> - How updates and task completions are reported  
+- **Moderation and Reporting System**  
+  Community-driven content introduces the risk of misinformation and low-quality submissions. A robust moderation and reporting system was identified as critical to protect both users and the platform’s reputation.  
+  Without it, unreliable user-generated content could quickly erode trust and diminish the app’s credibility. Prioritizing this early allows us to establish moderation workflows and safety norms from the start.
+
+- **Private Food Items**  
+  This feature supports personalization and flexibility. Many early users will want to experiment with personal or regional ingredients not yet available in the shared database.  
+  Allowing users to create and manage **private food items** enables them to customize the experience, test experimental entries safely, and gradually contribute high-quality public data later on.
+
+- **Allergen Tags and Auto-Filter Preferences**  
+  Safety and accessibility were key factors in identifying this feature as core to the MVP. For users with dietary, religious, or allergen restrictions, filtering out unsuitable content is not optional — it’s essential.  
+  Implementing this early ensures inclusivity and allows all users to confidently interact with the platform from the beginning.
+
+- **Reliability of Price and Nutrition Calculations**  
+  Transparent and verifiable data are critical for user trust. Users must be able to understand and verify how cost or nutrition values are calculated.  
+  This transparency underpins confidence in the platform’s recommendations and ensures consistency across recipes and ingredients.
+
+---
+
+### 2.2 Issue Tracking  
+
+Before any development began, we created a set of **well-defined issues** that cover all core requirements and milestones in our GitHub project’s **roadmap**. Each issue represents a concrete, trackable task tied to a specific milestone — including the MVP — and is assigned to relevant team members.  
+
+We use the **Status Board** in GitHub Projects to monitor issue progress throughout development. Issues are organized into workflow columns (*To Do*, *In Progress*, *In Review*, *Done*), giving the team a transparent, real-time view of ongoing work and workload distribution.  
+
+A recurring challenge we faced was that some issues occasionally became stuck in the *Review* phase when reviewers forgot to follow up. To solve this, we designated a team member responsible for **active issue monitoring**.  
+This person checks the **Status Board** every two days to ensure forward movement, follows up with responsible contributors when needed, and provides short summaries of issue activity.  
+This process keeps the team aware of overall momentum and helps identify potential bottlenecks early.
+
+---
+
+### 2.3 Execution Practice  
+
+Our development workflow emphasizes clear communication, consistent collaboration, and smooth integration across subteams.
+
+#### 🤝 Team Coordination & Meetings
+- **Subteams by domain:** *Mobile*, *Backend*, and *Frontend* groups hold short planning meetings to align goals, divide responsibilities, and resolve technical dependencies.  
+- **General meetings:** Regular team-wide syncs are used to coordinate across subteams, discuss blockers, and ensure consistent progress toward milestones.  
+- **Async daily updates:** Members post brief updates in our group chat summarizing completed tasks, next steps, and any blockers.  
+- **Pair programming and code reviews:** Especially used for complex or cross-functional modules (e.g., *Market*, *Moderation*) to share knowledge and ensure code quality.
+
+#### ⚙️ Development Workflow
+Our codebase is managed using **GitHub Projects**, combining a roadmap-driven, issue-based approach.  
+Each milestone is divided into actionable issues tracked through the **Status Board**, ensuring clear accountability and visibility for all contributors.
+
+We follow a **branch-based development model**:
+- `main` holds stable, production-ready code.  
+- Feature branches are created from `main` using a consistent naming convention:  
+  - `feat/<feature-name>` for new features  
+  - `fix/<issue-name>` for bug fixes  
+- Pull requests trigger team discussions, automated checks, and manual testing before merging into `develop`.
+
+This process ensures that integration is smooth, reviewed, and well-documented. Combined with consistent team communication and testing practices, it provides a strong foundation for steady, reliable progress.
+
+---
+
+### 2.4 Progress Tracking  
+
+Progress is continuously monitored through **GitHub Milestones** and **Project Board analytics**.  
+We regularly review the ratio of completed issues versus total issues to evaluate milestone completion and identify areas needing extra focus.
+
+A designated progress tracker — **Nuri** — is responsible for reviewing the Status Board every two days, summarizing completed, ongoing, and pending tasks.  
+These summaries are shared with the team during general meetings and async updates, ensuring everyone remains aligned with current priorities and deadlines.
+
+This structured tracking approach ensures accountability, supports data-driven progress evaluation, and helps the team stay on schedule toward the MVP and future releases.
 
 ---
 
