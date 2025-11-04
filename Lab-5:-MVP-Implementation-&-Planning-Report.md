@@ -79,18 +79,57 @@ These improvements have already resulted in **better coordination, more reliable
 
 ## 4. Testing Strategy
 
-### 4.1 Unit Test Coverage (Current Status)
-> - **Number of tests:**  
-> - **Code coverage (%):**  
-> - **Testing framework used:**  
+### 4.1 Frontend Tests
 
-### 4.2 Test Quality
-> Describe how meaningful your tests are.  
-> Do they catch real issues or only verify basic functionality?
+#### **Quantity: How many tests do you have? What percentage of your codebase is covered?**
 
-### 4.3 Improvements Made / Planned
-> Mention any changes made to testing strategy based on demo feedback or previous issues.  
-> (e.g., stricter PR testing requirements, more integration tests)
+We have **58 total unit tests** with the following status:
+- Passing: 38 tests (65.5%)
+- Failing: 10 tests (17.2%)
+- Skipped: 10 tests (17.2%)
+
+**Coverage:**
+- Overall Codebase: 43% (12 out of 28 testable files)
+- Components: 55% (6 out of 11 components)
+- Pages: 31% (5 out of 16 pages)
+
+| Category | Files Tested | Total Files | Coverage % | Test Count |
+|----------|--------------|-------------|------------|------------|
+| Components | 6 | 11 | 55% | 18 tests |
+| Pages | 5 | 16 | 31% | 38 tests |
+| Core (App) | 1 | 1 | 100% | 2 tests |
+| **Total** | **12** | **28** | **43%** | **58 tests** |
+
+**Tested Areas:**
+- Authentication (Login, Signup) - 15 tests
+- Navigation & Layout (Navbar, Footer, MainLayout) - 9 tests
+- Access Control (ProtectedRoute) - 4 tests
+- UI Components (Logo, ThemeToggle) - 5 tests
+- Home Page - 4 tests
+
+**Coverage Gaps:**
+- Meal Planning (0 tests)
+- Food Management (FoodDetail, ProposeNewFood) - 0 tests
+- Forum Features (PostDetail, CreatePost) - 7 tests (all skipped)
+- User Profiles - 0 tests
+
+---
+
+#### **Quality: Are your tests meaningful? Do they catch real issues?**
+
+**Real Issues Our Tests Catch:**
+- Authentication failures and invalid credentials
+- Weak password acceptance and validation bypasses
+- Unauthorized access to protected pages
+- Form validation errors (empty fields, email format, password requirements)
+- UI/UX issues (missing content, broken layouts, incorrect navigation)
+
+**Real Issues We Cannot Catch (Due to Coverage Gaps):**
+- Meal Planning: Meal plans not saving, incorrect calorie calculations, broken food selection
+- Food Management: Detail pages not loading, failed form submissions, incorrect nutritional data
+- Forum: Posts not loading, broken like/comment functionality, search/filter issues
+- User Profiles: Profile data not loading, failed profile edits, broken image uploads
+
 
 ---
 
