@@ -361,45 +361,94 @@ The environment is fully isolated and supports CI/CD integration for future auto
 ## 5. Acceptance Test Plan
 
 ### 5.1 Business / User Acceptance Criteria
-> Define what success looks like for your MVP from a stakeholder or user perspective.  
-> (e.g., “A user can successfully create, edit, and view recipes with accurate cost estimation.”)
+
+#### 1.1 Food Catalog
+- Users can search and view food items in the catalog with MarketFiyati API prices from various markets
+- Users can create private food items visible only in their catalog
+- Private food items can be used in recipes and are marked with a private tag for other users
+
+#### 1.2 User Profile & Management
+- Users can view and manage their personal recipes from their profile
+- Users can edit their personal information (name, bio, avatar)
+- Users can report other users through a simple UI
+- Profile displays badges for recipe milestones (10/50/100 posted) and engagement (10/50/100 likes received)
+- Badges are visible to all users visiting the profile
+
+#### 1.3 Recipe Management
+- Recipe total costs are automatically calculated using price information from food items
+
+#### 1.5 Meal Planner
+- Users can create meal plans with total cost calculated from market prices
+- Users can set an optional budget and receive warnings when meal plan cost exceeds budget
+
+### 1.8 Moderation
+- Moderators can review reported posts and users with full context (reason, reporter, timestamp)
+- Moderators can take actions: remove content, warn, suspend, or ban users with logged decisions
+- Users can submit appeals for flagged/removed content or account actions
+- Moderators can review and approve/reject appeals with user notifications
+- Moderators can review and verify profession certificates
+- Content/Data Administrators can review and approve/reject food item submissions
+- Role-based moderation dashboard displays pending tasks with priorities
+
+---
 
 ### 5.2 Validation Methods
-> How will you validate that the MVP meets intended goals?  
-> (e.g., user testing sessions, stakeholder reviews, demo scenarios)
+
+#### 1.1 Food Catalog
+- **API Integration Testing:** Verify MarketFiyati API returns accurate price data
+- **Manual Testing:** Create and verify private food items across multiple user accounts
+
+#### 1.2 User Profile & Management
+- **User Testing:** 3-5 users complete core workflows
+- **Stakeholder Demo:** Walkthrough of all features for approval
+- **Manual Testing:** Execute test scenarios and verify expected outcomes
+
+#### 1.3 Recipe Management
+- **Calculation Testing:** Verify recipe cost calculations with sample data
+- **Integration Testing:** Test cost updates when food prices change
+
+#### 1.5 Meal Planner
+- **Functional Testing:** Create meal plans and verify cost calculations
+- **Budget Testing:** Test budget warning triggers with various scenarios
+
+#### 1.8 Moderation
+- **Role-Based Testing:** Test each moderator role with appropriate permissions
+- **Workflow Testing:** Execute complete moderation workflows from report to resolution
+- **Notification Testing:** Verify all user notifications are sent correctly
+
+---
 
 ### 5.3 Key Scenarios / Use Cases
-> List core scenarios that the MVP must handle successfully:  
-> - [ ] User can register and log in  
-> - [ ] User can create and view recipes  
-> - [ ] System accurately calculates total recipe cost  
-> - [ ] Ingredient price updates dynamically adjust total cost  
-> - [ ] Users can report posts and moderators can review and take appropriate actions  
-> - [ ] Users can report other users and moderators can review behavior history and take actions  
-> - [ ] Users can submit appeals and moderators can approve or reject them with notifications  
-> - [ ] Users can submit professional certificates and moderators can verify or reject them  
-> - [ ] Users can submit new food items and moderators can approve or reject with feedback  
-> - [ ] Moderators can view a role-based dashboard with pending moderation tasks  
-> - [ ] Users and moderators can view moderation history when accessible  
-> - [ ] Notifications are sent to affected users for all moderation decisions  
-> - [ ] Permissions are enforced based on moderator roles and all actions are logged in an audit trail  
 
+#### 1.1 Food Catalog
+1. **View Market Prices:** User searches "tomato," selects it, and sees prices from 3+ markets via MarketFiyati API
+2. **Create Private Food Item:** User clicks "Add new food item," enters details, selects "add as private," item appears only in their catalog
+3. **Use Private Item in Recipe:** User creates recipe with their private food item, other users see it marked with "private" tag
 
-- **Private Food Items**: User gets into the food catalog and wants to create a private food item that will only be visible in his catalog. User clicks on  "Add a new food item". User provides the information for the private food item, and selects "add as private food item". New food item is shown in the food catalog of the user, but not in other users. This food item can be used in this user's recipes. This food item will be shown with a private tag to other users in recipes.
-- **Market Costs in Food Catalog**: User searches a food item in the food catalog. When user selects a food item, they can see the prices of this food item in various markets, retrieved from the MarketFiyati API.
-- **Meal Planner with Budget**:  User creates a meal plan. User can see the total cost of the meal plan, calculated using the market prices information in food items. User selects an optional budget and creates a meal plan. Assume the calculated cost of the meal plan exceeds the budget. User is warned with a message. 
+#### 1.2 User Profile & Management
+4. **Manage Recipes:** User views their recipe list in profile and can edit/delete recipes
+5. **Edit Profile:** User updates bio and profile picture, changes persist after refresh
+6. **Report User:** User selects another user, clicks report, chooses reason, submits successfully
+7. **View Badges:** User with 15 recipes and 60 likes sees "10 Recipes" and "50 Likes" badges
+8. **Badge Award:** User posting their 10th recipe automatically receives first badge
+9. **Public Badges:** Other users can see earned badges when visiting the profile
 
-- **Report and Review Post**: A user reports another user’s post by selecting a reason. The report appears in the moderators’ dashboard. A moderator reviews the post and decides whether to keep it as is, remove it, warn the user, suspend the user, or ban the user (with reasons). The decision is logged and the user is notified.
+#### 1.3 Recipe Management
+10. **Recipe Cost Calculation:** User views recipe with 5 ingredients, total cost is displayed based on current food prices
+11. **Cost Update:** Food item price changes, recipe total cost updates automatically
 
-- **Report and Review User**: A user reports another user profile. A moderator reviews the case, checks user behavior history, and decides whether to warn, suspend, or ban the reported user. The decision is logged and the user is notified.
+#### 1.5 Meal Planner
+12. **Create Meal Plan:** User adds 3 recipes to meal planner, total cost is calculated and displayed
+13. **Budget Warning:** User sets $50 budget, adds recipes totaling $65, receives warning message "Meal plan exceeds budget by $15"
 
-- **Flagged or Removed Content Appeal**: When content is removed or the account is actioned, the user submits an appeal. The appeal enters the moderation queue. The moderator reviews and either approves (restores access/content) or rejects the appeal. The user receives a notification with the outcome.
+#### 1.8 Moderation
+14. **Report and Review Post:** User reports a post, moderator sees it in dashboard with reason/timestamp, decides to remove post and warn user, decision is logged and user receives notification
+15. **Report and Review User:** User reports another user's profile, moderator reviews behavior history, suspends user for 7 days with reason, user is notified
+16. **Content Appeal:** User's post is removed, user submits appeal, moderator reviews and approves appeal, content is restored and user is notified
+17. **Certificate Verification:** User submits professional certificate, moderator reviews and verifies profession tag, user receives confirmation notification
+18. **Food Submission Review:** User submits new food item "quinoa," Content Administrator reviews, approves for catalog, submitter is notified
+19. **View Moderation Dashboard:** Community Moderator logs in and sees pending reports (3), appeals (1), certificate requests (2), and food submissions (1) with priority indicators
 
-- **Certificate Verification**: A user submits a certificate for professional verification. A moderator reviews the submission and either verifies the profession or rejects it with a reason. The user is notified of the outcome.
-
-- **Food Information Submission Review**: A user submits a food item suggestion. A moderator reviews the data and either approves it for the catalog or rejects it with feedback. The decision is logged and the submitter is notified.
-
-- **View Moderation Dashboard**: A moderator logs in and sees role-based tasks such as pending reports, pending appeals, pending food submissions, and certificate verification requests. Tasks are shown with priorities and deadlines.
 
 ---
 
