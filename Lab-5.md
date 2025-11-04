@@ -36,3 +36,7 @@
 - Worked on Moderation features in the MVP planning discussions.
 - Wrote Section 5 (Acceptance Test Plan) of the [MVP Implementation & Planning Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) for Moderation (1.8), including merged use cases and criteria.
 - Ensured the alignment between moderation workflows and MVP objectives. [#559](https://github.com/bounswe/bounswe2025group9/issues/559)
+
+### Yusuf Akin
+- Worked on 1.2 in the MVP planning discussions.
+- Revised up MVP planning section into its final version.
