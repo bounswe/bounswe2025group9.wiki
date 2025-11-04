@@ -1,0 +1,3 @@
+- Presented the mobile demo during the Milestone 1 presentation
+- Wrote the **6. Impact on Project Plan** part in [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025/5d53a9cc93615b734535fcbf79e80945233b2d17)
+- Revised other parts in the Milestone report and fixed mistakes.
