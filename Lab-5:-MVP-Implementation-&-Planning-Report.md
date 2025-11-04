@@ -256,7 +256,7 @@ All tests are executed with Jest and React Native Testing Library, following a s
 - Profile screen interactions and image uploads
 - Mobile meal planner (planned for next milestone)
 
-#### Quality:
+#### Quality (Are your tests meaningful? Do they catch real issues?):
 
 ##### Real Issues Our Tests Catch:
 - Authentication failures (invalid credentials, token expiration, async state issues)
