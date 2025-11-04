@@ -216,6 +216,70 @@ We have *148 total unit tests* distributed across all backend apps.
 - Complex multi-user scenarios and race conditions
 - Performance issues under load
 
+### 4.3 Mobile Tests
+
+#### Quantity: How many tests do you have? What percentage of your codebase is covered?
+
+We currently have 9 automated test files containing approximately 130 individual test cases, organized into component, screen, service, and context tests.
+
+All tests are executed with Jest and React Native Testing Library, following a structured convention similar to the web frontend.
+
+##### Test Summary:
+- Passing: 113 tests (87%)
+- Failing: 9 tests (7%) — mostly related to incomplete UI mocks and asynchronous behavior
+- Skipped: 8 tests (6%) — intentionally deferred due to complex UI rendering (e.g., secure text entry toggle, clear button in TextInput)
+
+##### Coverage Overview:
+- Overall Codebase: 42% (measured by Jest coverage report)
+- Core Logic (Services & Context): 65%
+- Components: 48%
+- Screens: 28%
+
+| Category          | Files Tested | Total Files | Coverage % | Test Count |
+|-------------------|--------------|-------------|------------|------------|
+| Components        | 2            | 4           | 48%        | 25 tests   |
+| Screens           | 2            | 7           | 28%        | 20 tests   |
+| Services          | 4            | 6           | 67%        | 45 tests   |
+| Contexts & Hooks  | 1            | 2           | 63%        | 40 tests   |
+| **Total**         | 9            | 19          | 42%        | 130 tests  |
+
+##### Tested Areas:
+- Authentication (login, logout, token handling) – 40 tests
+- API services (forum, auth, client integration) – 45 tests
+- UI components (Button, TextInput) – 25 tests
+- Screens (HomeScreen, LoginScreen) – 20 tests
+- Hooks & form utilities (useForm, context state) – 10 tests
+
+##### Coverage Gaps:
+- Navigation stack and deep link handling
+- Recipe creation and detail flows
+- Profile screen interactions and image uploads
+- Mobile meal planner (planned for next milestone)
+
+#### Quality:
+
+##### Real Issues Our Tests Catch:
+- Authentication failures (invalid credentials, token expiration, async state issues)
+- Incorrect API parameter handling and request errors
+- Inconsistent context state after logout or failed network calls
+- UI regressions such as disabled button interactions, error message rendering, and helper text display
+- API-level data mismatches between mobile and backend responses
+
+##### Real Issues We Cannot Catch (Due to Coverage Gaps):
+- Navigation routing and tab switching behavior in multi-screen flows
+- Form validation and error feedback for recipe creation
+- Media upload handling (profile and certificate images)
+- Complex interactions involving chained API calls (forum post + recipe tag linking)
+
+#### Testing Environment and Tools
+
+- Frameworks: Jest, React Native Testing Library
+- Mocking: Axios, AsyncStorage, Expo icons, React Navigation, and native components
+- Configuration: `jest.config.js` and `jest.setup.js` for consistent mock setup
+- Execution:  
+ `npm test -- --coverage`
+The environment is fully isolated and supports CI/CD integration for future automated test runs.
+
 ---
 
 ## 5. Acceptance Test Plan
