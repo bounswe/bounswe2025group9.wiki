@@ -157,6 +157,64 @@ We have **58 total unit tests** with the following status:
 - Forum: Posts not loading, broken like/comment functionality, search/filter issues
 - User Profiles: Profile data not loading, failed profile edits, broken image uploads
 
+### 4.2 Backend Tests
+
+#### *Quantity: How many tests do you have? What percentage of your codebase is covered?*
+
+We have *148 total unit tests* distributed across all backend apps.
+
+*Coverage:*
+- Overall App Coverage: 80% (4 out of 5 Django apps have tests)
+- Endpoint Coverage: Approximately 75% of API endpoints are tested
+
+| App | Test Files | Total Files | Coverage % | Test Count |
+|-----|------------|-------------|------------|------------|
+| accounts | 6 | 6 | 100% | 70 tests |
+| forum | 5 | 5 | 100% | 23 tests |
+| foods | 1 | 1 | 100% | 47 tests |
+| api | 1 | 1 | 100% | 8 tests |
+| meal_planner | 0 | 1 | 0% | 0 tests |
+| *Total* | *13* | *14* | *80%* | *148 tests* |
+
+*Tested Areas:*
+- Authentication & Authorization (Login, Signup, Token Management) - 11 tests
+- User Profile Management (Profile, Contact Info, Images, Certificates) - 29 tests
+- Password Management - 4 tests
+- Logout - 4 tests
+- Allergens & Tags Management - 24 tests
+- Forum Posts (CRUD operations) - 4 tests
+- Comments - 4 tests
+- Likes - 4 tests
+- Recipes - 7 tests
+- Forum Tags & Filtering - 4 tests
+- Food Catalog (Search, Filter, Category) - 9 tests
+- Food API Integration (FatSecret, Open Food Facts, MealDB) - 15 tests
+- Food Proposals - 18 tests
+- Translation Service - 8 tests
+
+*Coverage Gaps:*
+- Meal Planner (0 tests)
+- Some edge cases in existing features
+- Some tests are failing mainly because of the database migrations
+
+---
+
+#### *Quality: Are your tests meaningful? Do they catch real issues?*
+
+*Real Issues Our Tests Catch:*
+- Authentication failures (invalid credentials, missing tokens, unauthorized access)
+- Authorization violations (users modifying others' content)
+- Data validation errors (missing required fields, invalid formats, constraint violations)
+- API integration failures (external service errors, malformed responses, timeouts)
+- Business logic errors (nutrition calculations, allergen assignments)
+- File upload issues (invalid file types, size limits, missing files)
+- Database constraints (unique violations, foreign key errors)
+
+*Real Issues We Cannot Catch (Due to Coverage Gaps):*
+- Meal Planning: Meal plan creation/update failures, nutrition calculation bugs, concurrent meal plan activation issues
+- Advanced search/filter edge cases in partially tested features
+- Complex multi-user scenarios and race conditions
+- Performance issues under load
 
 ---
 
