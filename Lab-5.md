@@ -10,3 +10,7 @@
 ### Yusuf Anıl Yazıcı
 - discussed the goals, implementation plan and lessons learned for [mvp implementation report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 - created a comprehensive testing report for frontend [#558](https://github.com/bounswe/bounswe2025group9/issues/558)
+
+### Nuri Başar
+- Discussed the objectives, report requirements and the deliverables for MVP Milestone.
+- I was responsible for writing Section 1 (Lessons Learned & Mitigation) of the [report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) with @[hasancankeles](https://github.com/hasancankeles). [#555](https://github.com/bounswe/bounswe2025group9/issues/555)
