@@ -19,6 +19,7 @@
 - [Lab 2](https://github.com/bounswe/bounswe2025group9/wiki/Lab2)
 - [Lab 3](https://github.com/bounswe/bounswe2025group9/wiki/Lab-3)
 - [Lab 4](https://github.com/bounswe/bounswe2025group9/wiki/Lab-4)
+- [Lab 5](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5)
 
 
 ## 🧱 [Weekly Reports](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports)
