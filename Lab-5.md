@@ -7,6 +7,9 @@
 ### Fatih Furkan Bilsel
 - Assisted to the preparation of MVP report testing strategy part for backend
 
+### Onur Küçük
+- Worked on the preparation of MVP report for implementation plan
+
 ### Osman Selim Yuksel
 - Attendend the team discussion for [mvp implementation report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 - Assisted to the preparation of MVP report testing strategy part for mobile
