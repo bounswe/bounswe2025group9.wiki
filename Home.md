@@ -24,7 +24,11 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 ### [Milestone 1 - Requirements Milestone Report](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-Milestone-Report)
 ### [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 ### [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
+### [Lab 5: MVP Implementation & Planning Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 
 ### [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
 
 ## [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
+
+
+
