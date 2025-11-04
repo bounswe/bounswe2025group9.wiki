@@ -3,18 +3,45 @@
 ---
 
 ## 1. Goals / Objectives for MVP
-
 ### 1.1 What are your MVP goals and objectives?
-> Clearly state the key goals your MVP aims to achieve.  
-> (e.g., Implement core recipe management features, enable user authentication, etc.)
+
+The primary goal of our MVP is to deliver a **fully functional and testable version of the Healthy Eating Hub**, focusing on the essential features that demonstrate the platform’s core value to users.  
+The objectives are as follows:
+
+1. Enable users to **create, manage, and share recipes**, including accurate nutritional and cost information.
+2. Implement **real-time pricing integration** using the Market API to dynamically calculate recipe and ingredient costs.
+3. Provide **meal planning with budgeting features**, allowing users to set and monitor spending limits.
+4. Establish a **moderation and reporting system** for community content, including user reports, warnings, and bans.
+5. Support **secure user management**, including signup, login, password reset, and email verification.
+6. Implement **certificate verification and profession tagging** for verified nutrition professionals.
+7. Develop **role-based access control** to distinguish between admins, professionals, and standard users.
+8. Create a **feedback and contribution tracking system**, including badges, helped counts, and visible user impact metrics.
+
+---
 
 ### 1.2 Why are these the right objectives to focus on at this stage?
-> Explain your reasoning — why these functionalities are critical for validating your MVP.
+
+These objectives focus on the **minimum functionality required to validate the core product concept**—a collaborative platform connecting users, nutrition experts, and meal planners through transparent nutritional and cost data.  
+
+- Recipe creation, pricing, and meal planning represent the **core user workflow**, directly tied to the app’s main purpose.  
+- Authentication, verification, and moderation features are **foundational for user trust and platform safety**, especially in a health-related context.  
+- The budgeting and pricing tools are critical for testing **economic usability**—a key differentiator from other recipe-sharing platforms.  
+- Role and certificate management features allow us to **validate expert–user interaction** early, confirming that the platform can scale to verified professionals later.
+
+By focusing on these areas, the MVP ensures that we test **the product’s value, technical feasibility, and user adoption potential** before moving to advanced functionalities such as automation, analytics, or gamified engagement.
+
+---
 
 ### 1.3 Justification
-> Provide justification for focusing on these objectives.  
-> (e.g., These features represent the core user value proposition and enable testing of essential workflows.)
 
+The selected objectives align directly with the **project’s core value proposition**: empowering users to make informed, affordable, and healthy food choices with verified professional guidance.  
+
+- They ensure we **cover all essential user stories** — from account creation to recipe publication and moderation.  
+- They allow **end-to-end validation** of data flow across the backend (API, database) and frontend (React UI).  
+- They emphasize **testable and measurable outcomes**, such as cost calculation accuracy, report functionality, and user authentication success rate.  
+- They set a clear baseline for **iterative improvements** in future milestones, such as automation, recommendation systems, and community analytics.
+
+These goals collectively represent the minimum scope required to demonstrate that the system is both **technically viable** and **valuable to end users**.
 ---
 
 ## 2. Implementation Plan
