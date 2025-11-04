@@ -46,22 +46,34 @@
 
 ## 3. Lessons Learned & Mitigation
 
-> Reflect on your previous milestone. Summarize key lessons and describe how you are addressing them.
-
 ### 3.1 Key Lessons Learned
-> What was the most important lesson from the previous milestone?
+During the previous milestone, the most important lesson we learned was the importance of **clear team communication and early alignment on task responsibilities**. In the initial phase, some minor delays occurred due to overlapping efforts and misunderstandings about individual deliverables.  
+We also realized that **progress tracking** was not sufficient, which caused some tasks to be delayed or unnoticed until later stages.  
+Another major lesson came from our **demo**, where we encountered unexpected bugs that had not been caught earlier. This highlighted weaknesses in our testing process and the need for more rigorous test validation before merging PRs.  
+Lastly, we learned the importance of **planning database structures, API endpoints, and UI/UX designs earlier** to prevent inconsistencies between frontend and backend components.
+
+---
 
 ### 3.2 Mitigation Actions
-> How are you addressing or mitigating issues from previous work?  
-> (e.g., improved testing, clearer ownership, earlier planning)
+To address these issues, we took several actions in the current milestone:
+- **Assigned Nuri as the progress tracker**, responsible for monitoring issues, ensuring timely updates, and tracking milestone completion.  
+- **Strengthened our testing strategy** by increasing the number of tests, improving test documentation, and requiring that **no pull requests (PRs) are merged without adequate test validation**.  
+- **Finalized database schemas and API endpoints early** to ensure smooth integration between frontend and backend.  
+- **Began designing wireframes and user flows earlier**, supported by short, weekly design review meetings to verify functionality and consistency.  
+
+---
 
 ### 3.3 Process Improvements
-> What changes have you made to your workflow?  
-> - Clear role assignment and deadlines  
-> - Weekly structured meetings  
-> - Nuri assigned as progress tracker  
-> - Stronger testing requirements before merging PRs  
-> - Early design and API schema finalization  
+Based on these lessons, we made the following process changes to enhance our workflow:
+- Established **clear task ownership and deadlines** for each team member.  
+- Implemented **structured weekly meetings** to review progress and address blockers.  
+- Improved **communication and coordination** between team members using tools like Trello and Notion.  
+- Introduced **dedicated issue tracking and progress monitoring** led by Nuri.  
+- Enhanced our **testing and validation practices** to ensure higher-quality, more stable releases.  
+- Finalized **architectural and design decisions earlier** to reduce rework and improve efficiency.  
+
+These improvements have already resulted in **better coordination, more reliable progress tracking, and higher development quality** in the current milestone.
+
 
 ---
 
