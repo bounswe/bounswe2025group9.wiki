@@ -51,3 +51,8 @@
 - Generated mock data for recipes [#460](https://github.com/bounswe/bounswe2025group9/issues/460).
 - Contributed and reviewed PR [#464](https://github.com/bounswe/bounswe2025group9/pull/464)
 - Reviewed and closed the issue [#458](https://github.com/bounswe/bounswe2025group9/issues/458)
+
+### Arda Saygan
+- distributed tasks among the team
+- discussed scenarios to be presented in the milestione 1 demo with Anıl [#456](https://github.com/bounswe/bounswe2025group9/issues/456)
+- I created the milestone 1 scenario for mobile demo [#466](https://github.com/bounswe/bounswe2025group9/issues/466)
