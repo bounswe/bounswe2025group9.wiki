@@ -26,7 +26,7 @@
 
 ## Tracking Reports
 - [Review Tracking Report Template](https://github.com/bounswe/bounswe2025group9/wiki/Review-Tracking-Report-Template)
-- [11-03 Week](https://github.com/bounswe/bounswe2025group9/wiki/Week-11%E2%80%9003-Review-Tracking)
+- [11-03 Week](https://github.com/bounswe/bounswe2025group9/wiki/Week-11%E2%80%9003-Review-Tracking-Reports)
 
 ## Planning
 - [CMPE451 Implementation Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/CMPE451-Implementation-Roadmap)
