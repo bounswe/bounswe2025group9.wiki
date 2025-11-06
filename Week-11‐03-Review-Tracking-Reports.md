@@ -4,24 +4,24 @@
 
 | Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
 |-----------|--------|-----------|--------------|----------------|---------------|---------------| 
-| #123 | | @username | @reviewer | 🟡 In Review | 2025-11-05 | |
-| #128 | | @username | @team | 🟡 In Review | 2025-11-04 | |
-| #136 | | @username | @reviewer | 🟢 Reviewed, pending merge (from last report) | 2025-11-03 | |
+| [#558](https://github.com/bounswe/bounswe2025group9/issues/558)| create the frontend test coverage report| @y4z1c1 | @berkgoktash | 🟡 In Review | 2025-11-04 | Added frontend testing report to the [mvp implementation page](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) and labeled as in review 2 days ago|
+| [#557](https://github.com/bounswe/bounswe2025group9/issues/557) | Section 2 for LAB report | @MeteDamar and @onurkck928
+| @ArdaSaygan | 🟡 In Review | 2025-11-04 | |
 
 ### Pull Requests in Review
 
 | PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
 |-------|--------|---------|--------------|----------------|---------------|---------------| 
-| #210 |  | @username | @reviewer | 🟡 In Review | 2025-11-06 | |
-| #217 |  | @username | @reviewer | 🟡 In Review | 2025-11-05 | |
-| #221 |  | @username | @reviewer | 🟢 Reviewed, waiting to merge (from last report) | 2025-11-04 | |
+| [#553](https://github.com/bounswe/bounswe2025group9/pull/553) | feat/Nutrition Score UI changes | @berkgoktash | @y4z1c1 and @orbitstabilizer | 🟡 In Review | 2025-11-02 |  |
 
 ### Summary
 
-- **Total open issues:** `[total number]`  
-- **Total open PRs:** `[total number]`  
-- **Issues currently in review:** `X`  
-- **PRs currently in review:** `Y`  
+- **Total open issues:** 58 
+- **Total open PRs:** 1  
+- **Issues currently in review:** 2
+- **PRs currently in review:** 1 
+
+### Note
+- **There are lots of issues not labeled any project and status. Alert whoever created that issues to correct**
 
 ---
-
