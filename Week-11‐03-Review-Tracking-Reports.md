@@ -5,8 +5,7 @@
 | Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
 |-----------|--------|-----------|--------------|----------------|---------------|---------------| 
 | [#558](https://github.com/bounswe/bounswe2025group9/issues/558)| create the frontend test coverage report| @y4z1c1 | @berkgoktash | 🟡 In Review | 2025-11-04 | Added frontend testing report to the [mvp implementation page](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) and labeled as in review 2 days ago|
-| [#557](https://github.com/bounswe/bounswe2025group9/issues/557) | Section 2 for LAB report | @MeteDamar and @onurkck928
-| @ArdaSaygan | 🟡 In Review | 2025-11-04 | |
+| [#557](https://github.com/bounswe/bounswe2025group9/issues/557) | Section 2 for LAB report | @MeteDamar and @onurkck928 | @ArdaSaygan | 🟡 In Review | 2025-11-04 | |
 
 ### Pull Requests in Review
 
