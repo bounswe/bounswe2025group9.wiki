@@ -21,7 +21,7 @@
 
 ---
 
-## 🧾 Summary
+## Summary
 
 - **Total open issues:** `[total number]`  
 - **Total open PRs:** `[total number]`  
