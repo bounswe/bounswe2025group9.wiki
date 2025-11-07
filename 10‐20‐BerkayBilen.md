@@ -1,0 +1,3 @@
+During the milestone presentations, I noted critiques about our work, identified new features and important aspects, and examined other groups’ presentations to improve ours.
+
+For [Milestone report](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025/80cd9c8f5c72bd6de2ca72af5b1f68d1cf211d40) reviewed and improved section Reflection on Tools & Processes.
