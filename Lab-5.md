@@ -8,7 +8,7 @@
 - Assisted to the preparation of MVP report testing strategy part for backend
 
 ### Onur Küçük
-- Worked on the preparation of MVP report for implementation plan
+- Worked on the preparation of [MVP report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report) for implementation plan [#557](https://github.com/bounswe/bounswe2025group9/issues/557)
 
 ### Mete Damar
 - Worked on the preparation of MVP report for implementation plan
