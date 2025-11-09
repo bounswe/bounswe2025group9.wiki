@@ -1,2 +1,3 @@
 - Attended to meeting: [meeting notes for Nov 06](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-06)
 - Wrote meeting notes for Nov 06
+- Added access control for media files (profile pictures & certificates) with token-based endpoints [#564](https://github.com/bounswe/bounswe2025group9/pull/564), that closes [#550](https://github.com/bounswe/bounswe2025group9/issues/550)
