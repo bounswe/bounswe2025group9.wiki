@@ -17,3 +17,5 @@
 - [Meeting Oct 16](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-16)
 
 - [Mobile Meeting Oct 17](https://github.com/bounswe/bounswe2025group9/wiki/Mobile-Meeting-%231)
+
+- [Meeting Nov 4](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-4)
