@@ -216,6 +216,7 @@ By offering these features, the platform contributes to making **healthy eating 
   - Price data shall be updated automatically on a daily basis to ensure accuracy.
   - The system shall handle API failures gracefully by using cached price data when the external service is unavailable.
   - Retrieved prices shall be stored with timestamps to track data freshness and enable price history tracking.
+- 1.1.6 The user shall be able to compare the nutrition values of two food items selected from the food catalog, according to their macro and micronutrients. 
 </details>
 
 <details>
