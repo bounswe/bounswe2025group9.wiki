@@ -9,3 +9,7 @@
 - reviewed the document hasancan wrote, and fixed some points [documentation](https://github.com/bounswe/bounswe2025group9/wiki/SELENIUM-AND-JEST-DOCUMENTATION)
 - initialized selenium test framework [#571](https://github.com/bounswe/bounswe2025group9/issues/571)
 - continued writing unit tests for frontend [#576](https://github.com/bounswe/bounswe2025group9/pull/576)
+
+### Onur Küçük:
+- Created issues [#571](https://github.com/bounswe/bounswe2025group9/issues/571) and [#572](https://github.com/bounswe/bounswe2025group9/issues/572) to continue our work we started earlier on selenium test suite during lab hours
+- Worked on writing unit tests for frontend and committed my tests in the following PR co-authored with Yusuf Anıl [#576](https://github.com/bounswe/bounswe2025group9/pull/576)
