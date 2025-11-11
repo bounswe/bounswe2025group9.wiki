@@ -1,12 +1,12 @@
-# Frontend Test Automation Guide (Selenium & Jest)
+# Frontend Test Automation Guide (Selenium & Vitest)
 
-This document explains how the Affordable and Healthy Hub frontend project approaches automation with Selenium (end-to-end) and Jest (component/unit). It doubles as onboarding material for contributors who want to extend or maintain the suites.
+This document explains how the NutriHub frontend project approaches automation with Selenium (end-to-end) and Vitest (component/unit). It doubles as onboarding material for contributors who want to extend or maintain the suites.
 
 ---
 
 ## 1. Strategy Overview
-- **Layered coverage**: Selenium validates critical user journeys across the full React → Django → MySQL stack, while Jest guards component logic, hooks, and utilities inside the React/TypeScript codebase.
-- **Shift-left mindset**: Jest runs in watch mode during development and on every pull request, catching regressions quickly. Selenium smoke suites run before merges or on a nightly cadence to guard against integration drift.
+- **Layered coverage**: Selenium validates critical user journeys across the full React → Django → MySQL stack, while Vitest guards component logic, hooks, and utilities inside the React/TypeScript codebase.
+- **Shift-left mindset**: Vitest runs in watch mode during development and on every pull request, catching regressions quickly. Selenium smoke suites run before merges or on a nightly cadence to guard against integration drift.
 - **Traceability**: Each automated scenario maps to a real user goal (sign-up, meal logging, advanced search) so failing tests produce actionable information rather than noise.
 
 ---
@@ -16,18 +16,23 @@ This document explains how the Affordable and Healthy Hub frontend project appro
 ```text
 frontend/
 ├── src/
-│   └── components/
-│       └── __tests__/          # Jest unit/component tests
-├── tests/
-│   └── e2e/
-│       ├── specs/              # *.spec.ts Selenium scenarios
-│       ├── pages/              # Page Object classes (shared locators & actions)
-│       ├── fixtures/           # Test data, API seeding helpers
-│       └── utils/              # Driver bootstrap, wait helpers, reporters
-└── jest.config.ts
+│   ├── components/
+│   ├── pages/
+│   └── test/
+│       ├── components/          # Vitest component tests
+│       ├── pages/               # Vitest page tests
+│       ├── selenium/            # Selenium E2E tests
+│       │   ├── selenium.config.ts
+│       │   ├── Login.selenium.test.ts
+│       │   ├── Signup.selenium.test.ts
+│       │   ├── Forum.selenium.test.ts
+│       │   ├── Foods.selenium.test.ts
+│       │   └── ...
+│       └── setup.ts
+└── vitest.config.ts
 ```
 
-Keep this structure consistent; utilities (auth helpers, FatSecret stubs) should live under `tests/e2e/utils` so they can be imported across specs.
+Keep this structure consistent; utilities (auth helpers, API stubs) should live under `src/test/selenium` so they can be imported across specs.
 
 ---
 
@@ -40,14 +45,14 @@ Keep this structure consistent; utilities (auth helpers, FatSecret stubs) should
 | Browsers    | Chrome/Chromium 121+ (headless supported) |
 | Browser drivers | ChromeDriver matching the installed browser (managed automatically by `selenium-webdriver` when possible) |
 | OS deps     | `zip`, `unzip`, `jq` (for logs/artifacts) |
-| Env vars    | `BASE_URL` (defaults to `http://localhost:8080`), `SELENIUM_GRID_URL` if using a remote grid |
+| Env vars    | `BASE_URL` (defaults to `http://localhost:5173`), `SELENIUM_GRID_URL` if using a remote grid |
 
 Setup steps:
 1. `cd frontend`
 2. `npm install`
 3. Install Chrome/Chromium (or Firefox + GeckoDriver if required).
-4. For deterministic data, run `docker-compose up backend db` or execute the backend fixture script (`backend/scripts/seed_test_data.py`).
-5. Optional: `npm run test:e2e:drivers` to verify driver versions (script can wrap `npx chromedriver --version`).
+4. For Selenium tests, install drivers: `brew install chromedriver` (macOS) or `sudo apt-get install chromium-chromedriver` (Linux).
+5. Optional: Verify driver versions with `chromedriver --version`.
 
 ---
 
@@ -56,91 +61,73 @@ Setup steps:
 ### 4.1 Working Principles
 - **WebDriver protocol**: The JS client issues W3C WebDriver commands to ChromeDriver/GeckoDriver; the driver carries out DOM interactions, navigation, and screenshot capture.
 - **Imperative flow**: Specs open a session via `Builder`, exercise a scenario with `findElement`, `click`, `sendKeys`, and assert DOM/URL/API side effects before closing the session in `afterAll`.
-- **Synchronization**: Prefer explicit waits (`driver.wait(until.elementLocated(...))`) or helper wrappers in `tests/e2e/utils/waits.ts`. Avoid implicit waits—they mask latency issues and can produce flakes when React re-renders.
-- **Page Object Model**: Classes inside `tests/e2e/pages` expose semantic methods (e.g., `LoginPage.loginAs(email, password)`) so selectors live in one place and survive UI refactors.
+- **Synchronization**: Prefer explicit waits (`driver.wait(until.elementLocated(...))`) or helper wrappers. Avoid implicit waits—they mask latency issues and can produce flakes when React re-renders.
 - **Data/control reset**: Hooks like `beforeEach` should clear cookies/localStorage or call backend reset endpoints to keep runs deterministic.
 
 ### 4.2 Running Tests Locally
-1. Ensure the backend/API (and FatSecret mocks) are running: `docker-compose up backend frontend db`.
+1. Ensure the dev server is running: `npm run dev` (defaults to `http://localhost:5173`).
 2. In another terminal: `cd frontend`.
-3. Run the suite with UI: `npm run test:e2e`.
-4. For headless mode (CI parity): `npm run test:e2e -- --headless`.
-5. Optional filters: `npm run test:e2e -- --spec tests/e2e/specs/login.spec.ts`.
+3. Run the suite: `npm test -- src/test/selenium`.
+4. For a single test: `npm test -- src/test/selenium/Login.selenium.test.ts`.
+5. To watch tests run (non-headless), edit `src/test/selenium/selenium.config.ts` and set `headless: false`.
 
 Outputs:
 - Console logs per spec.
-- `tests/e2e/artifacts/<timestamp>/` containing screenshots, HTML dumps, and HAR files when `ARTIFACTS=1` is set.
+- Artifacts/screenshots can be captured on failure by enhancing the config.
 
-### 4.3 Running Tests in CI
-- Use GitHub Actions with the `selenium/standalone-chrome` service container.
-- Example job (condensed):
-
-```yaml
-- name: Run Selenium smoke tests
-  run: |
-    cd frontend
-    npm ci
-    npm run build
-    BASE_URL=http://localhost:8080 npm run test:e2e -- --headless --retries=1
-  env:
-    ARTIFACTS: 1
-```
-
-- Upload `tests/e2e/artifacts` as workflow artifacts on failure; reviewers can inspect screenshots and HAR files.
-- Seed data via a CI step (`python backend/scripts/seed_test_data.py --fixture smoke`) before running specs.
-
-### 4.4 Example Scenario & Expected Outcome
+### 4.3 Example Scenario & Expected Outcome
 
 ```ts
-// frontend/tests/e2e/specs/login.spec.ts
-import { Builder, By, until } from 'selenium-webdriver';
+// frontend/src/test/selenium/Login.selenium.test.ts
+import { describe, it, expect, beforeAll, afterAll } from 'vitest';
+import { WebDriver, By, until } from 'selenium-webdriver';
+import { createDriver, quitDriver, defaultConfig } from './selenium.config';
 
 describe('Login flow', () => {
-  let driver;
+  let driver: WebDriver;
 
   beforeAll(async () => {
-    driver = await new Builder().forBrowser('chrome').build();
-  });
+    driver = await createDriver(defaultConfig);
+  }, 30000);
 
   afterAll(async () => {
-    await driver.quit();
+    await quitDriver(driver);
   });
 
-  it('allows a seeded user to access the dashboard', async () => {
-    await driver.get(process.env.BASE_URL ?? 'http://localhost:8080/');
-    await driver.findElement(By.id('login-email')).sendKeys('demo@nutrihub.fit');
-    await driver.findElement(By.id('login-password')).sendKeys('DemoPass123!');
+  it('allows a user to access the dashboard', async () => {
+    await driver.get(`${defaultConfig.baseUrl}/login`);
+    await driver.findElement(By.id('username')).sendKeys('testuser');
+    await driver.findElement(By.id('password')).sendKeys('TestPass123!');
     await driver.findElement(By.css('button[type=submit]')).click();
-    await driver.wait(until.elementLocated(By.xpath("//h1[contains(.,'Daily Summary')]")), 5000);
-  });
+    await driver.wait(until.elementLocated(By.xpath("//h1[contains(.,'Dashboard') or contains(.,'Forum')]")), 5000);
+  }, 30000);
 });
 ```
 
 **Expected outcome**
-- Browser lands on `/dashboard` within 5 seconds.
-- `Daily Summary` header is visible and matches seeded nutrition data.
+- Browser navigates successfully after login.
+- Target page loads within 5 seconds.
 - Cookies contain a valid session token; screenshot saved only on failure.
 
-### 4.5 Debugging & Practicality
-- **Strengths**: Captures true user behavior (routing, API calls, multilingual layouts) and validates integrations like FatSecret.
+### 4.4 Debugging & Practicality
+- **Strengths**: Captures true user behavior (routing, API calls, layouts) and validates integrations.
 - **Costs/Risks**: Slower feedback (5–20 s per flow), brittle selectors if UI churns, and requires driver maintenance plus seeded data.
 - **Operational tips**:
-  - Turn on verbose logging: `SELENIUM_LOG_LEVEL=DEBUG npm run test:e2e`.
   - Use `driver.manage().logs().get('browser')` to print console errors when assertions fail.
   - Reproduce a failing CI run locally by exporting the same `BASE_URL` and dataset snapshot.
-- **Adoption effort**: Medium. Initial investment covers Page Objects, fixtures, npm scripts, and CI wiring, after which adding scenarios becomes incremental.
-- **Best-fit coverage**: Enrollment/login, profile updates, nutrition logging, meal recommendation filters, uploads.
-- **When to defer**: Pure styling checks or hook-level logic—use Jest/RTL there.
+- **Adoption effort**: Medium. Initial investment covers driver setup, config, and npm scripts, after which adding scenarios becomes incremental.
+- **Best-fit coverage**: Login/signup flows, profile updates, forum interactions, food search, meal planning.
+- **When to defer**: Pure styling checks or hook-level logic—use Vitest/RTL there.
 
 ---
 
-## 5. Jest Component & Utility Suite
+## 5. Vitest Component & Utility Suite
 
 ### 5.1 Working Principles
-- **All-in-one runner**: Jest bundles the runner, assertion library, mocking, and snapshot tooling; jsdom simulates a browser DOM.
+- **All-in-one runner**: Vitest bundles the runner, assertion library, mocking, and snapshot tooling; jsdom simulates a browser DOM.
 - **Isolation model**: Each spec gets its own module registry and fake timers, making results deterministic and fast (<100 ms).
-- **Mocking & dependency control**: `jest.mock`, `jest.spyOn`, and manual mocks let us replace FatSecret adapters, Context providers, or `localStorage` helpers.
-- **Feedback loops**: `jest --watch` reruns only affected specs; `jest --coverage` highlights untested reducers or calculation utilities before reviews.
+- **Mocking & dependency control**: `vi.mock`, `vi.spyOn`, and manual mocks let us replace API adapters, Context providers, or `localStorage` helpers.
+- **Feedback loops**: `npm test -- --watch` reruns only affected specs; `npm test -- --coverage` highlights untested reducers or calculation utilities before reviews.
 
 ### 5.2 Running & CI Commands
 - Local development:
@@ -148,11 +135,11 @@ describe('Login flow', () => {
   - `npm test -- --watch` → reruns changed specs.
   - `npm test -- --coverage` → generates coverage summary at `coverage/lcov-report/index.html`.
 - CI:
-  - `npm ci && npm test -- --runInBand` for deterministic output.
-  - Fail the workflow if coverage on critical directories (`src/hooks`, `src/utils`) drops below the configured threshold (set in `jest.config.ts`).
+  - `npm ci && npm test -- --run` for deterministic output.
+  - Fail the workflow if coverage on critical directories (`src/hooks`, `src/utils`) drops below the configured threshold (set in `vitest.config.ts`).
 
 ### 5.3 Practicality
-- **Strengths**: Zero browser dependencies, blazing-fast feedback, ideal for validation-heavy forms, hook logic, Redux/Context providers, and shared UI primitives (cards, charts).
+- **Strengths**: Zero browser dependencies, blazing-fast feedback, ideal for validation-heavy forms, hook logic, Context providers, and shared UI primitives (cards, charts).
 - **Costs/Risks**: Cannot surface browser-specific issues (service workers, cookie policies) or backend integration bugs.
 - **Best-fit coverage**: Form validation, nutrition calculations, UI state machines, custom hooks, and data formatting utilities.
 - **When to escalate to Selenium**: Anything requiring a true browser engine, cross-tab interactions, storage quirks, or validation of backend-rendered data.
@@ -160,15 +147,18 @@ describe('Login flow', () => {
 Example component test:
 
 ```tsx
-// frontend/src/components/__tests__/NutritionCard.test.tsx
+// frontend/src/test/components/Logo.test.tsx
 import { render, screen } from '@testing-library/react';
-import NutritionCard from '../NutritionCard';
+import { describe, it, expect } from 'vitest';
+import Logo from '../../components/Logo';
 
-test('shows macro totals', () => {
-  render(<NutritionCard carbs={45} protein={30} fat={20} />);
-  expect(screen.getByText(/45 g carbs/i)).toBeInTheDocument();
-  expect(screen.getByText(/30 g protein/i)).toBeInTheDocument();
-  expect(screen.getByText(/20 g fat/i)).toBeInTheDocument();
+describe('Logo Component', () => {
+  it('renders logo image and text correctly', () => {
+    render(<Logo />);
+    expect(screen.getByAltText('NutriHub Logo')).toBeInTheDocument();
+    expect(screen.getByText('Nutri')).toBeInTheDocument();
+    expect(screen.getByText('Hub')).toBeInTheDocument();
+  });
 });
 ```
 
@@ -178,33 +168,27 @@ test('shows macro totals', () => {
 
 ### 6.1 Standard Workflow
 1. **Identify the journey**: open an issue referencing the user story plus acceptance criteria.
-2. **Update fixtures**: extend `tests/e2e/fixtures/seed.ts` or backend seed scripts so deterministic data exists.
-3. **Extend Page Objects**: add selectors/methods under `tests/e2e/pages`. Keep locators semantic (data-testid, aria labels).
-4. **Create the spec**: scaffold `tests/e2e/specs/<feature>.spec.ts`, import the relevant Page Objects/utilities, and write assertions that mirror the acceptance criteria.
-5. **Run locally**: `npm run test:e2e -- --spec ...`.
-6. **Capture artifacts** on failure and attach them to the pull request for easier review.
-7. **Request review** from @y4z1c1 or @onurkck928 as listed in the issue.
+2. **Update fixtures**: extend backend seed scripts so deterministic data exists.
+3. **Create the spec**: scaffold `src/test/selenium/<feature>.selenium.test.ts`, import the relevant utilities, and write assertions that mirror the acceptance criteria.
+4. **Run locally**: `npm test -- src/test/selenium/<feature>.selenium.test.ts`.
+5. **Capture artifacts** on failure and attach them to the pull request for easier review.
 
 ### 6.2 Best Practices
-- Prefer `data-testid` attributes over brittle CSS chains.
+- Prefer `id` attributes over brittle CSS chains.
 - Keep each spec focused on one user journey; cross-feature dependencies inflate debugging time.
-- Use helper wrappers for waits/retries (e.g., `waitForText('Daily Summary')`) instead of scattering raw `until` calls.
+- Use explicit waits (`driver.wait(until.elementLocated(...))`) instead of raw sleeps.
 - Always clean up sessions (`afterAll`) and reset backend state if the scenario mutates data.
-- Document new utilities directly in this file (wiki) so newcomers understand how to reuse them.
 
 ### 6.3 Contribution Checklist
 - [ ] Scenario linked to a tracked issue/user story.
-- [ ] Page Objects/fixtures updated with descriptive names.
 - [ ] Spec passes locally in headless mode.
 - [ ] Artifacts + logs included for reviewers when failures occur.
-- [ ] README/wiki references updated if commands or structure changed.
 
 ---
 
 ## 7. Quick Reference
-- Run Jest fast, often; it guards ~70% of frontend logic.
+- Run Vitest fast, often; it guards ~70% of frontend logic.
 - Reserve Selenium for 5–10 high-value smoke paths that must work across the stack.
-- Keep CI lean by running Jest on every push and Selenium on merge/nightly or behind a label.
-- Use this wiki entry as the single source of truth for environment requirements, commands, and contribution etiquette.
+- Keep CI lean by running Vitest on every push and Selenium on merge/nightly or behind a label.
 
-This approach delivers practical automation coverage: Selenium proves that browser journeys succeed end-to-end, while Jest keeps day-to-day development velocity high by catching logic regressions immediately.
+This approach delivers practical automation coverage: Selenium proves that browser journeys succeed end-to-end, while Vitest keeps day-to-day development velocity high by catching logic regressions immediately.
