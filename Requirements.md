@@ -55,6 +55,7 @@ Table of Contents
 |1.1.1| 07/10/2025 | `Onur Kucuk` |  | Replaced requirements 1.2.5 and 1.2.6 to cover uploading profile photo and the ability to view other profiles| [7b7121a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/7b7121aa9b39c378c655fe602abc283a754be887) |
 |1.1.2| 10/10/2025 | `Nuri Basar` | `Onur Kucuk` | Migrating the section 1.9 to under others in STS as defined in the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419) Review note: Updated the format of the requirements 1.2.13 to 1.2.16 to better match the format of existing requirements | [c937ec8](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c937ec8b7c8f3c7e0fd3ae14bf9849b3e697a347) |
 |1.2.0| 11/11/2025 | `Arda Saygan` | - | Adding 1.1.6 Comparing Food Items in Food Catalog | [1db8c](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1db8cee19d2612708005efd7ca6d727d65dfa77f)|
+| **1.2.1** | 2025-11-11 | `Nuri Basar` | - | **Replaced 1.1.5** with manual price + budget category model (no external API). **Added** 1.1.6.1 – 1.1.9 for micronutrients & serving size, **added** 1.2.17 optional nutrition profile, **added** 1.8.17 moderator price approval rule, and clarified recipe-cost reference note (1.3.5). | |
 ## Introduction
 
 ### Purpose
@@ -172,6 +173,15 @@ By offering these features, the platform contributes to making **healthy eating 
 
 **Helped count: Number of users who clicked “This helped me” on a meal-plan post.
 
+**Base Price: The canonical price stored for each food item, expressed per 100 g (default) or per unit when 100 g is not meaningful (e.g., egg). Includes price_unit metadata.
+
+**Price Category: A budget tag derived from Base Price and shown as $, $$, or $$$. See 1.1.5 for mapping rules.
+
+**Serving Size: A display unit used to show macro/micronutrients “per serving” (e.g., 1 slice, 1 cup, 1 piece) in addition to “per 100 g”.
+
+**Daily Value (DV): Reference daily intake used to compute micronutrient coverage percentages. Defaults to a general adult DV when the user does not provide personal data.
+
+**Micronutrient Help Tooltip: An inline help element that explains what a micronutrient does and typical DV ranges; tailored to user profile when available (see 1.2.17).
 --- 
 ## 1. Functional Requirements
 
@@ -211,12 +221,40 @@ By offering these features, the platform contributes to making **healthy eating 
     - f) Gluten-free
     - g) Lactose-free
 
-- 1.1.5 The system shall fetch food prices from marketfiyati.org API to provide real-time pricing information for food items in the database.
-  - The system shall integrate with the marketfiyati.org API to retrieve current market prices for available food items.
-  - Price data shall be updated automatically on a daily basis to ensure accuracy.
-  - The system shall handle API failures gracefully by using cached price data when the external service is unavailable.
-  - Retrieved prices shall be stored with timestamps to track data freshness and enable price history tracking.
-- 1.1.6 The user shall be able to compare the nutrition values of two food items selected from the food catalog, according to their macro and micronutrients. 
+- 1.1.5 Manual Price & Budget Category
+
+   - **1.1.5.1** Each food item shall store a **Base Price** (numeric) and **`price_unit`** metadata (**`per_100g`** default; **`per_unit`** allowed).
+   - **1.1.5.2** **Price Category** shall be displayed for every food as one of **`$`**, **`$$`**, **`$$$`**.
+   - **1.1.5.3 (Mapping)** The system shall **auto-assign** Price Category using **tertiles** over current catalog Base Prices **within the same `price_unit`**:  
+  **`$`** = lowest tertile; **`$$`** = middle tertile; **`$$$`** = highest tertile.  
+  Recomputed **weekly** or whenever **≥ 50** Base Prices change, whichever comes first.
+   - **1.1.5.4** Moderators shall be able to **override** the auto-assigned category (e.g., seasonal/pack-size anomalies); **overrides are logged with reason**.
+   - **1.1.5.5** All price changes (create/update) shall be **audit-logged** with timestamp, actor, and old/new values.
+
+- 1.1.6 Compare Food Items *(extended)*
+
+   - **1.1.6.1** The comparison view shall support a **spider/radar chart** with at least **5 axes** (e.g., protein density, fiber, iron, vitamin C, saturated-fat inverse) and a legend.
+   - **1.1.6.2** Users shall be able to **toggle** the comparison basis between **per 100 g** and **per serving**.
+
+- 1.1.7 Micronutrient Presentation
+
+   - **1.1.7.1** For each food, the system shall show **micronutrients per 100 g** **and** **per serving** (when serving size is defined).
+   - **1.1.7.2** Each micronutrient shall display **coverage vs Daily Value (DV)** as a percentage, **capped at 100%**.
+   - **1.1.7.3** A **Micronutrient Help Tooltip** shall be available next to each micronutrient explaining its function and typical DV ranges.
+   If the user has profile data (**1.2.17**), show **tailored DV**; otherwise show **general adult DV**.
+
+-1.1.8 Serving Definition
+
+   - **1.1.8.1** Each food item may define a **Serving Size** with a human-readable label (e.g., “**1 slice (30 g)**”, “**1 piece (55 g)**”).
+   - **1.1.8.2** When Serving Size exists, the detail page shall provide a **toggle** between **per 100 g** and **per serving** that updates all displayed macro/micro values.
+
+- 1.1.9 Data Entry & Validation
+
+   - **1.1.9.1** When proposing a new food item (**1.1.2.1**), the proposer **may** enter **Base Price** and **Serving Size**; both are **validated by moderators** during approval.
+   - **1.1.9.2** Base Price submission must include **currency** and **`price_unit`**; currency display follows **2.2.6**.
+
+> **Note:** **1.1.2.2** (optional micronutrients) remains valid but is now **displayed** per **1.1.7**.
+ 
 </details>
 
 <details>
