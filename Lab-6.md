@@ -54,8 +54,6 @@
 
 ### Yusuf Akin:
 - Resolved merge and migration conflicts in reporting feature pr [#561](https://github.com/bounswe/bounswe2025group9/pull/561)
-
-QA:
 - Fixed missing badges field in profile serializer, which causes [#569](https://github.com/bounswe/bounswe2025group9/issues/569). Fix: [#570](https://github.com/bounswe/bounswe2025group9/pull/570)
 - Investigated why foods view in frontend loads slowly. Found out that backend uses 3 hooks on load, wrote a quick fix: [#605](https://github.com/bounswe/bounswe2025group9/pull/605)
 - Reported meal-planner loading all food pages issue, reason why it loads so slowly, [#601](https://github.com/bounswe/bounswe2025group9/issues/601)
