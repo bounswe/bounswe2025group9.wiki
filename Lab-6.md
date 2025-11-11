@@ -45,3 +45,8 @@
 - Participated in discussion related to feedback given on Nov 10th.
 - Detected the bug [#569](https://github.com/bounswe/bounswe2025group9/issues/569) and reviewed [#570](https://github.com/bounswe/bounswe2025group9/pull/570)
 - Identified missing and broken unit tests due to latest PRs in backend, fixed and add new ones [#573](https://github.com/bounswe/bounswe2025group9/issues/573)
+
+### Mete Damar:
+- Took meeting notes
+- Participated in discussion related to feedback given on Nov 10th.
+- Created the issues [#578](https://github.com/bounswe/bounswe2025group9/issues/578), [#584](https://github.com/bounswe/bounswe2025group9/issues/584), [#594](https://github.com/bounswe/bounswe2025group9/issues/594), [#596](https://github.com/bounswe/bounswe2025group9/issues/596), [#599](https://github.com/bounswe/bounswe2025group9/issues/599), [#600](https://github.com/bounswe/bounswe2025group9/issues/600), [#602](https://github.com/bounswe/bounswe2025group9/issues/602), [#603](https://github.com/bounswe/bounswe2025group9/issues/603)
