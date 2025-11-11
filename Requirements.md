@@ -212,6 +212,8 @@ By offering these features, the platform contributes to making **healthy eating 
   - **NutrientBalance** = average normalized micronutrient coverage vs. daily values (capped at 100%) 
   **The score shall be rounded to 2 decimals and shown with a tooltip containing the formula reference.**
 
+  The nutrition score should be displayed in the frontend for both the serving size and per 100g.
+
 - 1.1.4 The system shall support the following dietary options:
     - a) Low-fat
     - b) High-protein
