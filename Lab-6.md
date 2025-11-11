@@ -40,3 +40,8 @@
 ### Osman Selim Yüksel:
 - Participated in discussion about feedback given on Nov 10th.
 - Created the issues [#589](https://github.com/bounswe/bounswe2025group9/issues/589), [#595](https://github.com/bounswe/bounswe2025group9/issues/595), [#598](https://github.com/bounswe/bounswe2025group9/issues/598)
+
+### Berkay Bilen:
+- Participated in discussion related to feedback given on Nov 10th.
+- Detected the bug [#569](https://github.com/bounswe/bounswe2025group9/issues/569) and reviewed [#570](https://github.com/bounswe/bounswe2025group9/pull/570)
+- Identified missing and broken unit tests due to latest PRs in backend, fixed and add new ones [#573](https://github.com/bounswe/bounswe2025group9/issues/573)
