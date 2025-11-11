@@ -23,5 +23,5 @@
 
 ### Fatih Furkan Bilsel:
 - Participated in discussion related to feedback given on Nov 10th.
-- Created the issue [#588](https://github.com/bounswe/bounswe2025group9/issues/588)
+- Created the issue [Food Catalog: Update Requirements for Nutrition Score (Serving Size & 100g) #588](https://github.com/bounswe/bounswe2025group9/issues/588)
 - Updated the requirements for nutrition scores.
