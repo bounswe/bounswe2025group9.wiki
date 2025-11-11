@@ -35,7 +35,7 @@
 ### Arda Saygan:
 - Summarized the [customer feedback](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November) to other members and lead the discussion on new feature planning (1 hour discussion). Distributed these new features among the team.
 - Updated the requirements for Comparing Food Items feature [#587](https://github.com/bounswe/bounswe2025group9/issues/587)
-- Opened the issue [#591](https://github.com/bounswe/bounswe2025group9/issues/591)
+- Opened the issues [#591](https://github.com/bounswe/bounswe2025group9/issues/591), [#604](https://github.com/bounswe/bounswe2025group9/issues/604), [#606](https://github.com/bounswe/bounswe2025group9/issues/606)
 
 ### Osman Selim Yüksel:
 - Participated in discussion about feedback given on Nov 10th.
