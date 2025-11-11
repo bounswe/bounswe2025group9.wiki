@@ -50,3 +50,11 @@
 - Took meeting notes
 - Participated in discussion related to feedback given on Nov 10th.
 - Created the issues [#578](https://github.com/bounswe/bounswe2025group9/issues/578), [#584](https://github.com/bounswe/bounswe2025group9/issues/584), [#594](https://github.com/bounswe/bounswe2025group9/issues/594), [#596](https://github.com/bounswe/bounswe2025group9/issues/596), [#599](https://github.com/bounswe/bounswe2025group9/issues/599), [#600](https://github.com/bounswe/bounswe2025group9/issues/600), [#602](https://github.com/bounswe/bounswe2025group9/issues/602), [#603](https://github.com/bounswe/bounswe2025group9/issues/603)
+
+
+### Yusuf Akin:
+- Resolved merge and migration conflicts in reporting feature pr [#561](https://github.com/bounswe/bounswe2025group9/pull/561)
+
+QA:
+- Fixed missing badges field in profile serializer, which causes [#569](https://github.com/bounswe/bounswe2025group9/issues/569). Fix: [#570](https://github.com/bounswe/bounswe2025group9/pull/570)
+- Investigated why foods view in frontend loads slowly. Found out that backend uses 3 hooks on load, wrote a quick fix: [#605](https://github.com/bounswe/bounswe2025group9/pull/605)
