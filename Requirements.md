@@ -335,7 +335,7 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.4.1 Posts shall have tags, and the post owners shall be able to edit those tags.  
 - 1.4.2 Users shall be able to write free-text forum posts.  
 - 1.4.3 Nutrition tips shall be provided to guide users on healthy eating habits.  
-- 1.4.4 Users shall be able to browse forum posts.  
+- 1.4.4 Users shall be able to browse and search forum posts by title or food-item keyword.  
 - 1.4.5 Users shall be able to filter posts by tags and sort them by rating.  
 - 1.4.6 Users shall be able to interact with forum posts by,   
 
