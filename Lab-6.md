@@ -25,3 +25,8 @@
 - Participated in discussion related to feedback given on Nov 10th.
 - Created the issue [Food Catalog: Update Requirements for Nutrition Score (Serving Size & 100g) #588](https://github.com/bounswe/bounswe2025group9/issues/588)
 - Updated the requirements for nutrition scores.
+
+### Nuri Başar:
+- Participated in discussion related to feedback given on Nov 10th.
+- Created the issues [#574](https://github.com/bounswe/bounswe2025group9/issues/574), [#577](https://github.com/bounswe/bounswe2025group9/issues/577)
+- Updated the requirements about the feature 'Add Budget and Micronutrient Details to Food Catalog Requirements and Design' as describe in the issue #577.
