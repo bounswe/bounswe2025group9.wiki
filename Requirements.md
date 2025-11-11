@@ -296,7 +296,10 @@ By offering these features, the platform contributes to making **healthy eating 
     - d) Total shares received
 - 1.2.15 The system shall display a “**helped count**" for shared meal plans, representing the number of users who clicked the “This helped me” action, updated no later than 60 seconds after each interaction.
 - 1.2.16 The system shall generate and display an Impact Summary badge for each user, summarizing their overall contributions based on their impact metrics.
-
+- 1.2.17 (Optional Nutrition Profile for DV Tailoring)**  
+  Users may **optionally** provide non-sensitive nutrition profile fields (e.g., **age range**, **sex**, **pregnancy/lactation status**) to tailor **micronutrient Daily Values (DV)** shown in tooltips and coverage percentages.  
+  - (a) All fields are optional and **private by default** (see **2.4**).  
+  - (b) If not provided, the system uses **general adult DV**.
 </details>
 
 
@@ -325,7 +328,9 @@ By offering these features, the platform contributes to making **healthy eating 
     - c) Overall nutrition score
     - d) Ranking
     - e) Newest to oldest (by their posting date)
-  
+
+> **Note:** Ingredient cost shall be computed from the **Base Price** of its referenced food (see **1.1.5.1**) using quantity and the appropriate `price_unit` (*per 100 g* or *per unit*).  
+> The recipe detail shall also display the resulting **Price Category** (from **1.1.5.3**) as a **budget hint**.
 </details>
 
 
@@ -446,6 +451,10 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.8.14 Community Moderators and General Administrators shall be able to override flags by either approving flagged content or enforcing the action.  
 - 1.8.15 The system shall apply fair and transparent processes for resolving conflicts from reports, ensuring moderation decisions respect diverse perspectives.   
 - 1.8.16 Moderators shall review appeals with a focus on inclusivity, considering user backgrounds in reported content.
+- 1.8.17 (Price During Approval)**  
+  During review of proposed food items, **Content Administrators** or **Community Moderators** shall be able to **set or correct** Base Price and Serving Size (if missing or incorrect) **before approval**.  
+  All edits are **audit-logged** (see **1.1.5.5**).
+
 </details>
 
 <details id="19-community-features">
