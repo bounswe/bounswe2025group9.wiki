@@ -14,6 +14,7 @@ Table of Contents
   * [1.6. Market](#16-market)
   * [1.7 Account Management](#17-account-management)
   * [1.8 Moderation](#18-moderation)
+  * [1.9 Nutrition Tracking](#19-nutrition-tracking)
 * [2. Non-Functional Requirements](#2-non-functional-requirements)
   * [2.1. Performance & Scalability](#21-performance--scalability)
   * [2.2. Usability & Accessibility](#22-usability--accessibility)
@@ -457,7 +458,58 @@ By offering these features, the platform contributes to making **healthy eating 
 
 </details>
 
-<details id="19-community-features">
+<details id="19-nutrition-tracking">
+<summary>
+1.9. Nutrition Tracking
+</summary>
+
+- 1.9.1 The system shall provide a **Nutrition Tracking Page** that allows users to log, monitor, and review their daily nutritional intake across multiple meals.  
+  - a) Meals shall be categorized as **Breakfast**, **Lunch**, **Dinner**, and **Snacks**.  
+  - b) Each meal entry shall list consumed food items, with quantity, serving size, and timestamp.  
+  - c) Each food item shall reference its entry from the **Food Database (1.1)** for nutritional data consistency.
+
+- 1.9.2 The system shall automatically compute **daily totals** and **meal-level breakdowns** for both macronutrients and micronutrients.  
+  - a) Macronutrients: calories, protein, carbohydrates, fats.  
+  - b) Micronutrients: vitamins (A, C, D, B12, etc.) and minerals (iron, calcium, magnesium, etc.).  
+  - c) The calculation shall adjust dynamically based on the recorded serving sizes.
+
+- 1.9.3 **Personalized Targets**  
+  - 1.9.3.1 Upon first use, the system shall calculate personalized macronutrient and micronutrient targets using the user's **height, weight, and activity level**, as stored in **User Profile (1.2)**.  
+  - 1.9.3.2 Users shall be prompted to review these auto-generated targets and may optionally **customize** their daily nutrient goals.  
+  - 1.9.3.3 Each target shall include a **maximum safe threshold** for micronutrients (e.g., Vitamin A, Iron), derived from official dietary reference intakes (DRIs).  
+  - 1.9.3.4 Exceeding a micronutrient’s threshold shall trigger a **visual warning indicator** in the interface (e.g., red highlight or tooltip).
+
+- 1.9.4 **Visualization & UI**  
+  - 1.9.4.1 The system shall present nutrient progress via **graphical visualizations**, including but not limited to:  
+      - a) Circular progress charts for macronutrients.  
+      - b) Horizontal bar indicators for micronutrients.  
+      - c) A daily nutrition summary card combining percentages for all nutrient categories.  
+  - 1.9.4.2 The graphical interface shall support **color-coded feedback**:  
+      - Green: within recommended range.  
+      - Yellow: approaching upper/lower bounds.  
+      - Red: exceeding safe threshold.  
+  - 1.9.4.3 Tooltips shall display **numeric values** (grams/mg and percentage of daily target) for each nutrient upon hover or tap.
+
+- 1.9.5 **Historical Data & Persistence**  
+  - 1.9.5.1 All nutrition tracking data shall be **persisted by date**.  
+  - 1.9.5.2 Users shall be able to **navigate to past dates** and review their meal logs and nutrient summaries.   
+  - 1.9.5.3 Synchronization between devices (web/mobile) shall ensure consistency of historical logs across all platforms.
+
+- 1.9.6 **Editing and Management**  
+  - 1.9.6.1 Users shall be able to add, edit, or delete meal entries for the current and previous days.  
+  - 1.9.6.2 When editing, nutrient totals and visual indicators shall **update in real-time**.   
+
+- 1.9.7 **Integration with Food Database (1.1)**  
+  - 1.9.7.1 When selecting a food, the system shall use the canonical data from the Food Database.  
+  - 1.9.7.2 If the user proposes a custom food item not found in the database, the submission workflow shall follow **1.1.2.1** (moderator approval).  
+  - 1.9.7.3 Serving definitions and nutritional recalculations shall respect **1.1.8** standards for serving toggles and per-100g equivalence.
+
+- 1.9.8 **Testing & Validation**  
+  - 1.9.8.1 All calculations of macronutrient and micronutrient totals shall be validated through automated unit tests (minimum coverage 80%).  
+  - 1.9.8.2 Data persistence shall be verified via integration tests to ensure no data loss between frontend and backend components.  
+
+</details>
+
 <summary>
 
 
