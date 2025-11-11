@@ -31,3 +31,8 @@
 - Participated in discussion related to feedback given on Nov 10th.
 - Created the issues [#574](https://github.com/bounswe/bounswe2025group9/issues/574), [#577](https://github.com/bounswe/bounswe2025group9/issues/577)
 - Updated the requirements about the feature 'Add Budget and Micronutrient Details to Food Catalog Requirements and Design' as describe in the issue #577.
+
+### Arda Saygan:
+- Summarized the [customer feedback](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November) and lead the discussion on new feature planning (1 hour discussion). Distributed these new features among the team.
+- Updated the requirements for Comparing Food Items feature [#587](https://github.com/bounswe/bounswe2025group9/issues/587)
+- Opened the issue [#591](https://github.com/bounswe/bounswe2025group9/issues/591)
