@@ -54,7 +54,7 @@ Table of Contents
 |1.1.0| 07/10/2025 | `Yusuf Anıl Yazıcı` | `Arda Saygan` | Removed 1.6 Market requirements & added 1.1.5 price fetching requirement | [9d4fa3e](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/9d4fa3eda49d0ec7a4926aaf710a28f2574c8e41) |
 |1.1.1| 07/10/2025 | `Onur Kucuk` |  | Replaced requirements 1.2.5 and 1.2.6 to cover uploading profile photo and the ability to view other profiles| [7b7121a](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/7b7121aa9b39c378c655fe602abc283a754be887) |
 |1.1.2| 10/10/2025 | `Nuri Basar` | `Onur Kucuk` | Migrating the section 1.9 to under others in STS as defined in the issue [#419](https://github.com/bounswe/bounswe2025group9/issues/419) Review note: Updated the format of the requirements 1.2.13 to 1.2.16 to better match the format of existing requirements | [c937ec8](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/c937ec8b7c8f3c7e0fd3ae14bf9849b3e697a347) |
-|1.2.0| 11/10/2025 | `Arda Saygan` | - | Adding 1.1.6 Comparing Food Items in Food Catalog | [1db8c](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1db8cee19d2612708005efd7ca6d727d65dfa77f)|
+|1.2.0| 11/11/2025 | `Arda Saygan` | - | Adding 1.1.6 Comparing Food Items in Food Catalog | [1db8c](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1db8cee19d2612708005efd7ca6d727d65dfa77f)|
 ## Introduction
 
 ### Purpose
