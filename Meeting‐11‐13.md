@@ -50,5 +50,5 @@
 | **Social Forum Profile – Mobile:** implement mobile interface for social profiles/feed. | Osman Selim Yüksel – [issue #593](https://github.com/bounswe/bounswe2025group9/issues/593) | 2025-11-20 |
 | **Nutrition Help Button – Frontend:** add nutrition help buttons to the food catalogue. | Berk Goktaş – [issue #596](https://github.com/bounswe/bounswe2025group9/issues/596)  | 2025-11-20 |
 | **Price & Budget Categories – Backend:** add backend support for price and budget categories. | Nuri Basar – [issue #608](https://github.com/bounswe/bounswe2025group9/issues/608)  | 2025-11-20 |
-| **Meal Plan – Frontend:** implement the meal plan page and UI. | Arda Saygan  | 2025-11-20 |
-| **Coordinate Mobile Tasks:** assign remaining mobile issues among developers. | Onur Küçük | 2025-11-20 |
+| **Meal Plan – Frontend:** implement the meal plan page and UI. | Arda Saygan  |  |
+| **Coordinate Mobile Tasks:** assign remaining mobile issues among developers. | Onur Küçük | |
