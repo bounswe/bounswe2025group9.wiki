@@ -39,7 +39,7 @@
 
 ### Yusuf Akin
 - Worked on 1.2 in the MVP planning discussions.
-- Revised up MVP planning section into its final version.
+- Revised up MVP planning section into its [final version](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report#5-acceptance-test-plan)
 
 
 
