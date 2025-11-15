@@ -11,8 +11,7 @@
 
 | PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
 |-------|--------|---------|--------------|----------------|---------------|---------------| 
-| [#576](https://github.com/bounswe/bounswe2025group9/pull/576) | Feat/selenium frontend tests | @y4z1c1 | 
-@hasancankeles | 🟡 In Review | 2025-11-11 |  |
+| [#576](https://github.com/bounswe/bounswe2025group9/pull/576) | Feat/selenium frontend tests | @y4z1c1 | @hasancankeles | 🟡 In Review | 2025-11-11 |  |
 | [#605](https://github.com/bounswe/bounswe2025group9/pull/605) | [Feat/selenium frontend tests](fix: remove redundant hooks on food load) | @orbitstabilizer | @y4z1c1 | 🟡 In Review | 2025-11-11 |  |
 
 ### Summary
@@ -39,3 +38,27 @@ Open Issues Without Project or Status Labels
 
 ---
 
+## Tracker Report — [11-15]
+
+### Issues in Review
+
+| Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
+|-----------|--------|-----------|--------------|----------------|---------------|---------------| 
+| [#571](https://github.com/bounswe/bounswe2025group9/issues/571)| Improve Test Coverage with Selenium End-to-End Tests | @onurkck928 and @y4z1c1 | @hasancankeles | 🟡 In Review | 2025-11-11 | |
+
+### Pull Requests in Review
+
+| PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
+|-------|--------|---------|--------------|----------------|---------------|---------------| 
+| [#576](https://github.com/bounswe/bounswe2025group9/pull/576) | Feat/selenium frontend tests | @y4z1c1 | @hasancankeles | 🟡 In Review | 2025-11-11 |
+| [#612](https://github.com/bounswe/bounswe2025group9/pull/612) | feat: added an image caching system | @orbitstabilizer | @berkaybilen | 🟡 In Review | 2025-11-13 | @berkaybilen has left a comment but haven't merged the PR |
+| [#568](https://github.com/bounswe/bounswe2025group9/pull/568) | Implemented a protected web page for moderation  | @nuriba | @[orbitstabilizer](https://github.com/orbitstabilizer) | 🟡 In Review | 2025-11-13 | [orbitstabilizer](https://github.com/orbitstabilizer) has left a comment, and I have reviewed and It's ready for merge |
+
+### Summary
+
+- **Total open issues:** 86
+- **Total open PRs:** 3
+- **Issues currently in review:** 2
+- **PRs currently in review:** 3
+
+---
