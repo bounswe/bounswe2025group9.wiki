@@ -93,3 +93,17 @@
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903%E2%80%90Berk-Goktas)
 * [Osman Selim Yüksel]()
 * [Berkay Bilen]()
+
+### 11-10
+
+* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9027%E2%80%90ArdaSaygan)
+* [Yusuf Anıl Yazıcı]()
+* [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-03-YusufAkin)
+* [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Onur-K%C3%BC%C3%A7%C3%BCk)
+* [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Nuri-Ba%C5%9Far)
+* [Mete Damar]()
+* [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9010FatihFurkanBilsel)
+* [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Hasancan-Keles)
+* [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903%E2%80%90Berk-Goktas)
+* [Osman Selim Yüksel]()
+* [Berkay Bilen]()
