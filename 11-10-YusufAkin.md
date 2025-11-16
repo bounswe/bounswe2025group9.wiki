@@ -8,7 +8,7 @@ PRs:
 Reviews:
 - Reviewed [#625](https://github.com/bounswe/bounswe2025group9/pull/625), pointed out the failing tests and fixed them.
 - Reviewed [#619](https://github.com/bounswe/bounswe2025group9/pull/619) and [#618](https://github.com/bounswe/bounswe2025group9/pull/618)
-- Reviewd [#568](https://github.com/bounswe/bounswe2025group9/pull/568) pointed out issues regarding with backend integration. Later opened a pr to fix those issues: [#624](
+- Reviewd [#568](https://github.com/bounswe/bounswe2025group9/pull/568) pointed out issues regarding with backend integration. Later opened a pr to fix those issues: [#624](https://github.com/bounswe/bounswe2025group9/pull/624)
 
 Issues:
 - Repored broken food image links bug: [#613](https://github.com/bounswe/bounswe2025group9/issues/613)
