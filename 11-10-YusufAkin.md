@@ -1,7 +1,7 @@
 PRs:
 - Implemented an image caching system for foods: [#612](https://github.com/bounswe/bounswe2025group9/pull/612) that closes [#556](https://github.com/bounswe/bounswe2025group9/pull/556) and [#551](https://github.com/bounswe/bounswe2025group9/issues/551)
 - Removed redundant hooks on that slowed down food load times: [#605](https://github.com/bounswe/bounswe2025group9/pull/605)
-- Fixed the missing badges field in profile serializer: [#570](https://github.com/bounswe/bounswe2025group9/pull/570) that closes [#569](https://github.com/bounswe/bounswe2025group9/issues/569)
+- Fixed the missing badges field in profile serializer [#570](https://github.com/bounswe/bounswe2025group9/pull/570) that closes [#569](https://github.com/bounswe/bounswe2025group9/issues/569)
 - Implemented missing moderation endpoints for accounts, foods and forum; refactoring the frontend to use these endpoints: [#624](https://github.com/bounswe/bounswe2025group9/pull/624)
 - Added django test CI workflow [#626](https://github.com/bounswe/bounswe2025group9/pull/626)
 
