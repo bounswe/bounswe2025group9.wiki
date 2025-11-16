@@ -82,7 +82,7 @@
 
 ### 11-3
 
-* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9027%E2%80%90ArdaSaygan)
+* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Arda-Saygan)
 * [Yusuf Anıl Yazıcı]()
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-03-YusufAkin)
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Onur-K%C3%BC%C3%A7%C3%BCk)
@@ -96,7 +96,7 @@
 
 ### 11-10
 
-* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/10%E2%80%9027%E2%80%90ArdaSaygan)
+* [Arda Saygan]()
 * [Yusuf Anıl Yazıcı]()
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-03-YusufAkin)
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Onur-K%C3%BC%C3%A7%C3%BCk)
