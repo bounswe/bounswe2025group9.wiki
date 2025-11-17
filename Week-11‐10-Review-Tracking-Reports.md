@@ -62,3 +62,27 @@ Open Issues Without Project or Status Labels
 - **PRs currently in review:** 3
 
 ---
+
+## Tracker Report — [11-17]
+
+### Issues in Review
+
+| Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
+|-----------|--------|-----------|--------------|----------------|---------------|---------------| 
+| [#606](https://github.com/bounswe/bounswe2025group9/issues/606)| Implementing Frontend For Comparing Food Items | @ArdaSaygan | @berkaybilen and @y4z1c1 | 🟡 In Review | 2025-11-16 | |
+| [#615](https://github.com/bounswe/bounswe2025group9/issues/615)| Found New Database For Nutrients, Especially Micro-nutritions | @ArdaSaygan and @berkaybilen  | @ArdaSaygan and @y4z1c1 | 🟡 In Review | 2025-11-16 | |
+
+### Pull Requests in Review
+
+| PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
+|-------|--------|---------|--------------|----------------|---------------|---------------| 
+| [#621](https://github.com/bounswe/bounswe2025group9/pull/621) | Feat/606 frontend for comparing food items  | @ArdaSaygan | @berkgoktash and @y4z1c1 | 🟡 In Review | 2025-11-16 |
+
+### Summary
+
+- **Total open issues:** 78
+- **Total open PRs:** 1
+- **Issues currently in review:** 2
+- **PRs currently in review:** 1
+
+---
