@@ -298,12 +298,21 @@ By offering these features, the platform contributes to making **healthy eating 
     - d) Total shares received
 - 1.2.15 The system shall display a “**helped count**" for shared meal plans, representing the number of users who clicked the “This helped me” action, updated no later than 60 seconds after each interaction.
 - 1.2.16 The system shall generate and display an Impact Summary badge for each user, summarizing their overall contributions based on their impact metrics.
-- 1.2.17 (Optional Nutrition Profile for DV Tailoring)**  
+- 1.2.17 (Optional Nutrition Profile for DV Tailoring) 
   Users may **optionally** provide non-sensitive nutrition profile fields (e.g., **age range**, **sex**, **pregnancy/lactation status**) to tailor **micronutrient Daily Values (DV)** shown in tooltips and coverage percentages.  
   - (a) All fields are optional and **private by default** (see **2.4**).  
   - (b) If not provided, the system uses **general adult DV**.
+
+- 1.2.18 (User Following)
+Users shall be able to follow and unfollow other users.
+  - (a) Users shall be able to view the list of users they follow and who follow them.
+  - (b) The system shall update follower and following counts after each follow/unfollow action.
 </details>
 
+- 1.2.19 (Badges for Helpful Users)
+The system shall display badges for users who consistently provide helpful tips or posts.
+  - (a) Badges shall appear on the user’s profile and next to their posts.
+  - (b) Badge assignment shall be based on post likes or community feedback.
 
 <details>
 <summary id="13-recipe-management">
@@ -379,6 +388,10 @@ By offering these features, the platform contributes to making **healthy eating 
 - 1.4.16. Add a “This helped me” button for meal plan posts; track and display the helped count.  
 - 1.4.17. Add “Top this week” module: top 5 posts by likes in the last 7 days, refreshed every 15 min.  
 - 1.4.18. Extend sorting options (Top 7d by likes/helped, Newest, All-time most liked) — all results ≤5 s for ≤100 k posts.
+- 1.4.19 Personalized Feed
+The system shall provide a personalized feed showing posts from followed users and posts liked by followed users.
+  - (a) The feed shall update when follow relationships or likes change.
+  - (b) The feed shall avoid duplicate posts when merging data.
 
 </details>
 
