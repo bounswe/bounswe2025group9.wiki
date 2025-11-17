@@ -58,6 +58,8 @@ Table of Contents
 |1.2.0| 11/11/2025 | `Arda Saygan` | - | Adding 1.1.6 Comparing Food Items in Food Catalog | [1db8c](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/1db8cee19d2612708005efd7ca6d727d65dfa77f)|
 | **1.2.1** | 2025-11-11 | `Nuri Basar` | - | **Replaced 1.1.5** with manual price + budget category model (no external API). **Added** 1.1.6.1 – 1.1.9 for micronutrients & serving size, **added** 1.2.17 optional nutrition profile, **added** 1.8.17 moderator price approval rule, and clarified recipe-cost reference note (1.3.5). | |
 | **1.3** | 2025-11-11 | `Berk Goktas` | - | **Added** the section 1.9 Nutrition Tracking. | [149553b](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/149553bcac77295465dad030977b29f80fb35dad)|
+| **1.4** | 2025-11-17 | `Osman Selim` | - | **Added** the sections 1.2.18 User Following, 1.2.19 Badges for Helpful Users, and 1.4.19 Personalized Feed to the requirements. | [021c166](https://github.com/bounswe/bounswe2025group9/wiki/Requirements/021c166db16970150593aa46dc01508ee5a79116) |
+
 ## Introduction
 
 ### Purpose
