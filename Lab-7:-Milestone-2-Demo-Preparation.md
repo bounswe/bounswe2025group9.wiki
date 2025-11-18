@@ -90,11 +90,154 @@ This is the core of our nutrition logic:
 ---
   
 
-### 4. Refresh strategy  
-        • Reset the DB before each demo run (or nightly) using the seed scripts  
-        • Maintain a “golden state” snapshot (dump + restore) so everyone demos from the same baseline  
-        • Allow ad-hoc injection: during the demo, if you want to show a bug or a recovery flow, be able to manually insert or modify data  
 
+### 4. Nutrition Tracking Tables for the Demo
+
+To support realistic nutrition tracking for the MVP and satisfy SRS 1.9, the system introduces two new backend tables:
+
+1. `NutritionLog` — detailed meal/food consumption entries  
+2. `DailyNutritionSummary` — aggregated daily totals for fast UI access
+
+This design enables daily logging, per-meal breakdowns, history, and comparison against personalized targets.
+
+#### 4.1 `NutritionLog` (Detailed Consumption Records)
+
+Stores every food or recipe the user consumes on a given day.
+
+Supports three scenarios:
+- User logs a **recipe** from the database  
+- User logs a **food** from the database  
+- User logs a **custom food** (not in database)
+
+#### Table: `NutritionLog`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `id` | Integer (PK) | Unique log entry |
+| `user` | ForeignKey(User) | Owner of the record |
+| `date` | DateField | Day of consumption |
+| `recipe` | ForeignKey(Recipe, null=True, blank=True) | If the user consumed a recipe |
+| `food` | ForeignKey(FoodEntry, null=True, blank=True) | If the user consumed a database food |
+| `custom_food_name` | CharField(null=True, blank=True) | Used when the food is not in the database |
+| `quantity` | FloatField | Portion multiplier |
+| `calories` | FloatField | Calculated or user-provided |
+| `macros` | JSONField | Example: `{ "protein": X, "fat": Y, "carbs": Z }` |
+| `micros` | JSONField | Example: `{ "vitamin_a_mcg": X, "iron_mg": Y, ... }` |
+| `meal_type` | CharField(default="unspecified") | `breakfast`, `lunch`, `dinner`, `snack` |
+
+**Logic**
+
+- If `recipe` is set → `food` and `custom_food_name` remain empty  
+- If `food` is set → `recipe` and `custom_food_name` remain empty  
+- If custom food → only `custom_food_name`, `calories`, `macros`, and `micros` are filled  
+- All macro/micro values are multiplied by `quantity` when computing totals
+
+#### 4.2 `DailyNutritionSummary` (Aggregated Daily Totals)
+
+A summary table storing **one aggregated row per user per day**.
+
+Used for:
+- Daily summary dashboard  
+- Macro/micro progress bars  
+- Warning indicators (e.g., thresholds exceeded)  
+- Historical navigation and charts  
+
+#### Table: `DailyNutritionSummary`
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `id` | Integer (PK) | Unique summary row |
+| `user` | ForeignKey(User) | Owner of the data |
+| `date` | DateField | Day the totals represent |
+| `total_calories` | FloatField | Daily total calories |
+| `total_protein` | FloatField | Daily total protein |
+| `total_fat` | FloatField | Daily total fat |
+| `total_carbohydrates` | FloatField | Daily total carbohydrates |
+| `total_vitamin_a_mcg` | FloatField | Vitamin A total |
+| `total_vitamin_c_mg` | FloatField | Vitamin C total |
+| `total_vitamin_d_iu` | FloatField | Vitamin D total |
+| `total_b12_mcg` | FloatField | Vitamin B12 total |
+| `total_iron_mg` | FloatField | Iron total |
+| `total_calcium_mg` | FloatField | Calcium total |
+| `total_magnesium_mg` | FloatField | Magnesium total |
+| `total_potassium_mg` | FloatField | Potassium total |
+| `total_sodium_mg` | FloatField | Sodium total |
+
+#### 4.3 Relationship Between the Tables
+
+`NutritionLog` → `DailyNutritionSummary`  
+(each record)   (daily aggregation)
+
+- Whenever a `NutritionLog` entry is **created, updated, or deleted**,  
+  the totals for that `(user, date)` pair are recalculated.
+- `NutritionLog` is used for **detailed meal views** and editing.
+- `DailyNutritionSummary` is used for **dashboards, graphs, and target comparisons**.
+
+---
+
+### 5. Demo Data Population Plan
+
+#### 5.1 Synthetic Users
+
+Create ~5–10 demo users with different profiles:
+
+- Students on tight budgets
+- Working adults focused on healthy eating
+- Families with mixed dietary needs
+- At least one moderator account for moderation flows
+
+Each user has:
+- Profile data (height, weight, activity level) for target calculations
+- Budget constraints (weekly/monthly) to demonstrate overspending / underspending
+
+#### 5.2 Food & Nutrient Data (from FNDDS)
+
+- Parse a **curated subset** of FNDDS into the Food + Nutrient + FoodNutrient tables.
+- Ensure coverage of:
+  - Cheap staples
+  - “Luxury” healthy foods
+  - Processed / convenience foods
+- Map FNDDS nutrients into our Nutrient table and FoodNutrient join rows.
+
+#### 5.3 Meal Logs and Daily Summaries
+
+For each demo user:
+
+- Pre-populate **3–5 days** of `NutritionLog` entries across meals.
+- Use different patterns:
+  - User who mostly eats cheap staples
+  - User with high-protein healthy meals
+  - User with high-sodium / processed foods
+- Generate corresponding `DailyNutritionSummary` rows so dashboards load instantly.
+
+#### 5.4 Budget & Price Data
+
+- Assign `base_price`, `price_unit`, and `price_category` ($, $$, $$$) to seeded foods.
+- For each user, create **budget entries** and compute “spent” values based on prices in their logs.
+- Include edge cases:
+  - User with zero budget
+  - User exactly at budget
+  - User clearly over budget
+
+#### 5.5 Feed, Forum, and Moderation (Optional but Recommended)
+
+- Seed 10–20 forum posts linked to demo users.
+- Create follow relationships and likes to populate the **User Feed**.
+- Create a few **reports** and corresponding moderation actions (warning, post removal, temporary ban) to demonstrate moderation and audit logging.
+
+---
+
+###  6. Refresh & Maintenance Strategy
+
+- **Seed scripts / fixtures**
+  - Implement Django seed scripts (or fixtures) that:
+    - Load FNDDS subset into Food/Nutrient/FoodNutrient
+    - Create users, budgets, posts, follow relationships
+    - Insert NutritionLog + DailyNutritionSummary rows
+
+- **Golden state snapshot**
+  - Maintain a clean database dump representing the **canonical demo state**.
+  - Before each demo (or nightly), reset the DB to this snapshot.
 ### Demo cases
 
 1. **Persona-based scenarios**
