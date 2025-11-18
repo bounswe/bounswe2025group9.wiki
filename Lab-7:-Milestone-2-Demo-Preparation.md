@@ -72,269 +72,121 @@ Demo plan (presentation flow, key scenarios)
         • Recap: what was built, what was demonstrated, and the core value for users  
         • Next steps: ask for feedback, define scope for next milestone, or discuss production readiness (data quality, performance, features)  
 
-# Status of software requirements compliance
+# Status of Software Requirements Compliance
 
+## Backend
 
-# Backend 
+### Overview
+This report summarizes the current backend compliance status with the software requirements. Items are grouped into **Not Implemented**, **In Progress**, and **Won’t Do** categories.
 
-## 1. Overview
+### Not Implemented
 
-This report summarizes the current backend compliance status with the software requirements. Compliance items are categorized into **Not Implemented**, **In Progress**, and **Won’t Do**, with detailed explanations under each section.
+#### Food Database & Nutrition
+- Micronutrient data is not stored.
+- There is no Daily Value (DV) reference table.
+- Per‑micronutrient DV% calculations (capped at 100%) are missing.
+- Serving definitions (e.g., slice, piece, cup) are absent.
+- Base price and serving size fields are not included.
+- Food items lack price and price categories.
+- Price categories are not recalculated based on tertiles.
+- Price change audit logs are not implemented.
 
-## 2. Not Implemented Requirements
+#### Recipes
+- Recipe price cannot be computed due to missing food price data.
+- Recipe nutrition score does not include micronutrient contributions.
 
-### 2.1 Food Database & Nutrition
+#### Food Comparison
+- No backend support for comparing foods by nutrition or price.
 
--   Backend does not store **micronutrient data** for food items.
-    
--   No **Daily Value (DV)** reference table for nutrient coverage calculations.
-    
--   Missing per-micronutrient **DV% calculation**, capped at 100%.
-    
--   No **serving definitions** (slice, piece, cup, etc.).
-    
--   No backend fields for:
-    
-    -   Base price
-        
-    -   Serving size
-        
--   Food items do not include:
-    
-    -   Price
-        
-    -   Price category
-        
--   **Price categories** are not recomputed (missing tertile-based classification logic).
-    
--   **Price change audit logs** not implemented.
-    
+### Missing Functional Modules
+- **Post frequency limiting (1.4.13)** is not implemented.
+- The **“Top This Week”** module for top posts refreshed every 15 minutes is absent.
+- **Automated harmful content detection (1.8.10)** is missing.
 
-### 2.2 Recipes
+### Nutrition Tracking System (Completely Missing)
+- No nutrition tracking page, daily logs, or meal categories.
+- No automated calculations for macro/micronutrients or serving-size adjustments.
+- No personalized targets, threshold warnings, or safe upper-limit logic.
+- No historical data persistence, navigation, or sync across devices.
+- No add/edit/delete meal entries or real-time nutrient recalculations.
+- No integration with the food database (lookup, approval workflows, serving vs. 100g views).
+- No unit or integration tests for tracking.
 
--   Recipe price cannot be computed due to missing food price data.
-    
--   Recipe nutrition score is not updated to include micronutrient contributions.
-    
+### In Progress
+- **User & moderator roles (1.8.2)** are under development.
+- **Moderation tools (1.8.8)** have partial implementations for removals, warnings, and bans.
 
-### 2.3 Food Comparison
+### Won’t Do
+- Password change
+- Email verification
 
--   No backend support for comparing two or more foods based on nutritional values or price.
-    
+## Frontend
 
-## 3. Missing Functional Modules
+### Overview
+This section covers the current state of the user interface for the web application.
 
-### 3.1 Post Frequency Limiting
+### Not Implemented
+- **Price & Budget Features**: Manual price or budget category UI is missing.
+- **Micronutrient Display**: Micronutrients are absent on food items, comparison charts, and recipe details.
+- **Serving Definitions**: No serving definitions on Foods page or the New Food form.
+- **User Profiles**:
+  - Badges aren’t displayed.
+  - Personal recipes can’t be viewed.
+  - Users can’t see warnings, bans, or suspensions.
+  - Following other users isn’t possible.
+- **Recipe Features**:
+  - Cost calculation is missing.
+  - No cost-based filter.
+  - No aggregate nutrition score.
+  - Sorting by nutrition score, ranking, or date is absent.
+- **Forum Functionality**:
+  - Posts can’t be searched by food-item keyword.
+  - No option to report posts.
+  - Anonymous posting isn’t supported.
+  - No moderation actions.
+  - No personalized feed (adding one to the home page could help).
+- **Meal Planner**:
+  - Uses hardcoded data (no backend connection).
+  - Lacks budget settings.
+  - Can’t share meal plans as posts.
+  - No nutritional summary view.
+- **Account Management**:
+  - No password change option.
+  - Users can’t save account settings.
+- **Moderation Page**:
+  - Uses mock data; not connected to the backend.
+- **Nutrition Tracking**:
+  - Uses mock data; not connected to the backend.
 
--   Requirement 1.4.13 is missing:
-    
-    > “System shall limit posting frequency to promote constructive dialogue.”
-    
+## Mobile
 
-### 3.2 “Top This Week” Content Module
+### Overview
+This section summarizes the mobile application’s compliance with requirements.
 
--   The module for **Top 5 posts** in the last 7 days, refreshed every 15 minutes, is not implemented.
-    
-
-### 3.3 Automated Harmful Content Detection
-
--   Requirement 1.8.10 missing:
-    
-    > “Automated model for harmful content detection before publishing.”
-    
-
-## 4. Nutrition Tracking System (Completely Missing)
-
-### 4.1 Meal Logging (1.9.x)
-
--   Not implemented:
-    
-    -   Nutrition Tracking Page
-        
-    -   Daily meal logs
-        
-    -   Meal categories (Breakfast, Lunch, Dinner, Snacks)
-        
-    -   Food entries linked to Food Database
-        
-    -   Serving-size-based nutrient calculations
-        
-
-### 4.2 Computation
-
--   Missing automated computation for:
-    
-    -   Macronutrients: calories, protein, carbs, fats
-        
-    -   Micronutrients: vitamins, minerals
-        
-    -   Serving-size adjustments
-        
-
-### 4.3 Personalized Targets
-
--   No support for:
-    
-    -   Automatic macro/micronutrient target generation
-        
-    -   User-defined personalized targets
-        
-    -   Safe upper-limit logic for micronutrients
-        
-    -   Backend/UI warnings for threshold breaches
-        
-
-### 4.4 Historical Data
-
--   Missing functionality:
-    
-    -   Day-by-day persistence of logs
-        
-    -   Historical navigation
-        
-    -   Sync across devices
-        
-
-### 4.5 Editing
-
--   Not implemented:
-    
-    -   Add/edit/delete meal entries
-        
-    -   Real-time recalculation of nutrient totals during edits
-        
-
-### 4.6 Integration With Food Database
-
--   Missing:
-    
-    -   Canonical lookup
-        
-    -   Moderator approval workflow for custom foods
-        
-    -   Toggle logic for serving vs. 100g views
-        
-
-### 4.7 Testing
-
--   No tests implemented for:
-    
-    -   Unit tests (target ≥ 80% coverage)
-        
-    -   Integration tests for meal/nutrient data persistence
-        
-
-## 5. In Progress
-
-### 5.1 User & Moderator Roles (1.8.2)
-
--   Work in progress for:
-    
-    -   General Administrator
-        
-    -   System Administrator
-        
-    -   Content Administrator
-        
-    -   Data Administrator
-        
-    -   Community Moderator
-        
-
-### 5.2 Moderation Tools (1.8.8)
-
--   Partial implementation of:
-    
-    -   Post removal
-        
-    -   User warnings
-        
-    -   User bans
-        
-
-## 6. Won’t Do
-
-These requirements are explicitly excluded from scope:
-
--   Password change
-    
--   Email verification
-
-### Frontend
-
-1. **Price & Budget Features**  
-   The UI currently lacks any manual price or budget category functionality.
-
-2. **Micronutrient Display**  
-   Micronutrient info needs to be added to:
-   - Food items,
-   - The food comparison chart,
-   - Recipe detail pages.
-
-3. **Serving Definitions**  
-   Serving definition UI should appear on the Foods page and the Propose New Food page.
-
-4. **User Profiles**  
-   - Badges aren’t implemented yet.  
-   - Personal recipes aren’t visible to users.  
-   - There’s no way for users to see warnings, post removals, bans, or suspensions on their account.  
-   - Following other users isn’t possible.
-
-5. **Recipe Features**  
-   - Cost calculation is missing.  
-   - No cost-based filter exists.  
-   - There’s no aggregate nutrition score.  
-   - Sorting options (by nutrition score, ranking, or date) are missing.
-
-6. **Forum Functionality**  
-   - You can’t search posts by food-item keyword.  
-   - There’s no report post option.  
-   - Anonymous posting is unavailable.  
-   - Forum lacks moderation actions.  
-   - No personalized feed (adding one to the home page would help).
-
-7. **Meal Planner**  
-   - It uses hardcoded data; no backend connection.  
-   - Budget settings are absent.  
-   - Sharing meal plans as posts isn’t supported.  
-   - A nutritional summary is missing.
-
-8. **Account Management**  
-   - There’s no change password option.  
-   - Users can’t save account settings.
-
-9. **Moderation Page**  
-   - Currently uses mock data (no backend connection).
-
-10. **Nutrition Tracking**  
-    - Also using mock data, not yet connected to the backend.
-
-
-### Mobile
-    1. Issue #432: Impl 1.2.13 - Personal contribution dashboard — Not Demonstrable: ❌
-    2. Issue #577: Add Budget and Micronutrient Details to Food Catalog Requirements and Design — Not Demonstrable: ❌
-    3. Issue #586: Implement Nutrition Tracking Page Mobile — Not Demonstrable: ❌
-    4. Issue #593: Social (Forum + Profile): User Feed Mobile Implementation — Not Demonstrable: ❌
-    5. Issue #599: Implement Nutrition Help Button (Mobile) — Not Demonstrable: ❌
-    6. Issue #603: Implement Target and Current Nutritional Values for Meal Plans (Mobile) — Not Demonstrable: ❌
-    7. Issue #393: Impl. 1.8.11 - Immediate User Notification on Flag — Not Demonstrable: ❌
-    8. Issue #395: Impl. 1.7.4 - Password Change — Not Demonstrable: ❌
-    9. Issue #432: Impl 1.2.13 - Personal contribution dashboard — Not Demonstrable: ❌
-    10. Issue #431: Impl 1.2.12 - view warnings in their profile — Not Demonstrable: ❌
-    11. Issue #430: Impl 1.2.11 - Report user panel in their profile — Not Demonstrable: ❌
-    12. Issue #422: Impl 1.2.4 - Contact information in profile — Not Demonstrable: ❌
-    13. Issue #421: Impl 1.2.3 - Personal recipes in profile — Not Demonstrable: ❌
-    14. Issue #417: Impl 1.3 Recipe Management — Not Demonstrable: ❌
-    15. Issue #416: Impl. 1.3.5 - Calculate and Display Total Recipe Cost — Not Demonstrable: ❌
-    16. Issue #413: Impl. 1.3.4 - Link recipe ingredients to food items with stored price — Not Demonstrable: ❌
-    17. Issue #376: Impl. 1.4.11 — Report Status Tracking — Not Demonstrable: ❌
-    18. Issue #380: Impl. 1.4.14 — Posting Responsibility Prompt — Not Demonstrable: ❌
-    19. Issue #379: Impl. 1.4.13 — Limiting Post Frequency — Not Demonstrable: ❌
-    20. Issue #397: Impl. 1.7.5 - Account Recovery — Not Demonstrable: ❌
-    21. Issue #629: Social (Forum + Profile): Follow Feature Mobile Implementation — Not Demonstrable: ❌
-    22. Issue #632: Social (Forum + Profile): Badges for Good Tip Givers Mobile Implementation — Not Demonstrable: ❌
-    23. Issue #610: Implement Price & Budget Category (Mobile) — Not Demonstrable: ❌
-    24. Issue #604: Implement Comparing Food Items in Mobile — Not Demonstrable: ❌ 
-    25. Issue #582: Search by Food Item- Demonstrable ✅ 
-         
-    • Estimated time to deliver: 6 days of hard work
+### Not Implemented
+- Personal contribution dashboard (1.2.13)
+- Budget and micronutrient details in the food catalog
+- Nutrition tracking page
+- User feed (social feature) implementation
+- Nutrition help button
+- Target and current nutritional values for meal plans
+- Immediate user notifications on flags (1.8.11)
+- Password change (1.7.4)
+- Viewing warnings in user profiles (1.2.12)
+- Reporting users from profile (1.2.11)
+- Contact information in profile (1.2.4)
+- Personal recipes in profile (1.2.3)
+- Recipe management (1.3)
+- Total recipe cost calculation (1.3.5)
+- Linking recipe ingredients to stored food items (1.3.4)
+- Report status tracking (1.4.11)
+- Posting responsibility prompts (1.4.14)
+- Limiting post frequency (1.4.13)
+- Account recovery (1.7.5)
+- Follow feature
+- Badges for good tip givers
+- Price & budget category
+- Food comparison functionality
+- **Search by food item** is completed.
+  
+*Estimated time to address remaining mobile features: around 6 days of focused work.*
