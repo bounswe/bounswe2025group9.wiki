@@ -72,9 +72,59 @@ Demo plan (presentation flow, key scenarios)
         • Recap: what was built, what was demonstrated, and the core value for users  
         • Next steps: ask for feedback, define scope for next milestone, or discuss production readiness (data quality, performance, features)  
 
-Status of software requirements compliance
+# Status of software requirements compliance
 
-    • List of MVP issues for Mobile
+### Frontend
+
+1. **Price & Budget Features**  
+   The UI currently lacks any manual price or budget category functionality.
+
+2. **Micronutrient Display**  
+   Micronutrient info needs to be added to:
+   - Food items,
+   - The food comparison chart,
+   - Recipe detail pages.
+
+3. **Serving Definitions**  
+   Serving definition UI should appear on the Foods page and the Propose New Food page.
+
+4. **User Profiles**  
+   - Badges aren’t implemented yet.  
+   - Personal recipes aren’t visible to users.  
+   - There’s no way for users to see warnings, post removals, bans, or suspensions on their account.  
+   - Following other users isn’t possible.
+
+5. **Recipe Features**  
+   - Cost calculation is missing.  
+   - No cost-based filter exists.  
+   - There’s no aggregate nutrition score.  
+   - Sorting options (by nutrition score, ranking, or date) are missing.
+
+6. **Forum Functionality**  
+   - You can’t search posts by food-item keyword.  
+   - There’s no report post option.  
+   - Anonymous posting is unavailable.  
+   - Forum lacks moderation actions.  
+   - No personalized feed (adding one to the home page would help).
+
+7. **Meal Planner**  
+   - It uses hardcoded data; no backend connection.  
+   - Budget settings are absent.  
+   - Sharing meal plans as posts isn’t supported.  
+   - A nutritional summary is missing.
+
+8. **Account Management**  
+   - There’s no change password option.  
+   - Users can’t save account settings.
+
+9. **Moderation Page**  
+   - Currently uses mock data (no backend connection).
+
+10. **Nutrition Tracking**  
+    - Also using mock data, not yet connected to the backend.
+
+
+### Mobile
     1. Issue #432: Impl 1.2.13 - Personal contribution dashboard — Not Demonstrable: ❌
     2. Issue #577: Add Budget and Micronutrient Details to Food Catalog Requirements and Design — Not Demonstrable: ❌
     3. Issue #586: Implement Nutrition Tracking Page Mobile — Not Demonstrable: ❌
