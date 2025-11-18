@@ -74,6 +74,192 @@ Demo plan (presentation flow, key scenarios)
 
 # Status of software requirements compliance
 
+
+# Backend 
+
+## 1. Overview
+
+This report summarizes the current backend compliance status with the software requirements. Compliance items are categorized into **Not Implemented**, **In Progress**, and **Won’t Do**, with detailed explanations under each section.
+
+## 2. Not Implemented Requirements
+
+### 2.1 Food Database & Nutrition
+
+-   Backend does not store **micronutrient data** for food items.
+    
+-   No **Daily Value (DV)** reference table for nutrient coverage calculations.
+    
+-   Missing per-micronutrient **DV% calculation**, capped at 100%.
+    
+-   No **serving definitions** (slice, piece, cup, etc.).
+    
+-   No backend fields for:
+    
+    -   Base price
+        
+    -   Serving size
+        
+-   Food items do not include:
+    
+    -   Price
+        
+    -   Price category
+        
+-   **Price categories** are not recomputed (missing tertile-based classification logic).
+    
+-   **Price change audit logs** not implemented.
+    
+
+### 2.2 Recipes
+
+-   Recipe price cannot be computed due to missing food price data.
+    
+-   Recipe nutrition score is not updated to include micronutrient contributions.
+    
+
+### 2.3 Food Comparison
+
+-   No backend support for comparing two or more foods based on nutritional values or price.
+    
+
+## 3. Missing Functional Modules
+
+### 3.1 Post Frequency Limiting
+
+-   Requirement 1.4.13 is missing:
+    
+    > “System shall limit posting frequency to promote constructive dialogue.”
+    
+
+### 3.2 “Top This Week” Content Module
+
+-   The module for **Top 5 posts** in the last 7 days, refreshed every 15 minutes, is not implemented.
+    
+
+### 3.3 Automated Harmful Content Detection
+
+-   Requirement 1.8.10 missing:
+    
+    > “Automated model for harmful content detection before publishing.”
+    
+
+## 4. Nutrition Tracking System (Completely Missing)
+
+### 4.1 Meal Logging (1.9.x)
+
+-   Not implemented:
+    
+    -   Nutrition Tracking Page
+        
+    -   Daily meal logs
+        
+    -   Meal categories (Breakfast, Lunch, Dinner, Snacks)
+        
+    -   Food entries linked to Food Database
+        
+    -   Serving-size-based nutrient calculations
+        
+
+### 4.2 Computation
+
+-   Missing automated computation for:
+    
+    -   Macronutrients: calories, protein, carbs, fats
+        
+    -   Micronutrients: vitamins, minerals
+        
+    -   Serving-size adjustments
+        
+
+### 4.3 Personalized Targets
+
+-   No support for:
+    
+    -   Automatic macro/micronutrient target generation
+        
+    -   User-defined personalized targets
+        
+    -   Safe upper-limit logic for micronutrients
+        
+    -   Backend/UI warnings for threshold breaches
+        
+
+### 4.4 Historical Data
+
+-   Missing functionality:
+    
+    -   Day-by-day persistence of logs
+        
+    -   Historical navigation
+        
+    -   Sync across devices
+        
+
+### 4.5 Editing
+
+-   Not implemented:
+    
+    -   Add/edit/delete meal entries
+        
+    -   Real-time recalculation of nutrient totals during edits
+        
+
+### 4.6 Integration With Food Database
+
+-   Missing:
+    
+    -   Canonical lookup
+        
+    -   Moderator approval workflow for custom foods
+        
+    -   Toggle logic for serving vs. 100g views
+        
+
+### 4.7 Testing
+
+-   No tests implemented for:
+    
+    -   Unit tests (target ≥ 80% coverage)
+        
+    -   Integration tests for meal/nutrient data persistence
+        
+
+## 5. In Progress
+
+### 5.1 User & Moderator Roles (1.8.2)
+
+-   Work in progress for:
+    
+    -   General Administrator
+        
+    -   System Administrator
+        
+    -   Content Administrator
+        
+    -   Data Administrator
+        
+    -   Community Moderator
+        
+
+### 5.2 Moderation Tools (1.8.8)
+
+-   Partial implementation of:
+    
+    -   Post removal
+        
+    -   User warnings
+        
+    -   User bans
+        
+
+## 6. Won’t Do
+
+These requirements are explicitly excluded from scope:
+
+-   Password change
+    
+-   Email verification
+
 ### Frontend
 
 1. **Price & Budget Features**  
