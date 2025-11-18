@@ -257,16 +257,77 @@ For each demo user:
      4. **Following creators:** Navigating to the recipe creator’s profile and tapping “Follow.”
      5. **Nutrition tracking:** Logging the meal and watching daily nutrient progress bars update (e.g., fat, sodium).
 
-   - **Scenario 2 – Dedicated User: Missing Food Proposal & Verification Loop (Mobile & Web)**  
-     A committed contributor expands the food database. This scenario covers:
-     1. **Meal planning with a missing item:** Discovering an ingredient isn’t in the database while planning a meal.
-     2. **Proposing a new food:** Submitting the item with incomplete nutritional data.
-     3. **Admin rejection:** An admin reviews and rejects the proposal due to incorrect values.
-     4. **Private food item:** Adding the item as a private entry to finish planning.
-     5. **Re‑proposing with corrections:** Updating and resubmitting the item after checking the product label.
-     6. **Admin approval:** Admin verifies and approves the corrected data.
-     7. **Gamification:** Earning a “Contributor Badge” for the successful addition.
-     8. **Meal planner → nutrition tracker:** Logging the meal from the planner directly into the tracker.
+ # Scenario 2: Missing Food Proposal & Verification Loop (Mobile & Web)
+
+**Persona:** A dedicated user who actively contributes to expanding the global food database.
+
+---
+
+## 1. Meal Planner (Web)
+Ava opens the application to create her lunch meal plan.  
+While adding ingredients, she searches for **“Organic Almond Energy Bar”**, but the item is **missing** from the database.
+
+The app offers her the option to **propose a new food**.
+
+---
+
+## 2. Food Proposal (Web)
+Ava decides to propose the food publicly.  
+Because she does not have the package at hand, she enters **estimated** and **incomplete** nutrition values.
+
+Her proposal is submitted to the **Admin Approval Queue**.
+
+---
+
+## 3. Admin Rejection (Web)
+The admin reviews the proposal via the **Admin Panel (Web)**.  
+Seeing that the nutrition values are unrealistic or incomplete, the admin **rejects** it.
+
+Ava does not receive a notification, but she can later see this status inside the app.
+
+---
+
+## 4. Private Food Item (Web)
+Ava still needs to finish planning her lunch.  
+To proceed, she adds the item as a **Private Food**, entering approximate values only for personal use.
+
+She completes her meal plan using this private entry.
+
+---
+
+## 5. Re-proposal After Seeing Product in Market (Mobile)
+
+Later that day, Ava goes to a supermarket.  
+While shopping, she notices the **Organic Almond Energy Bar** on a shelf.
+
+She opens the mobile app and sees that her previous proposal was rejected because the values were incorrect.  
+She picks up the product, checks the nutrition label, and immediately edits her previously rejected proposal with the **correct values**.  
+Ava resubmits the proposal from her mobile device.  
+
+
+---
+
+## 6. Admin Approval (Web)
+The admin reviews the updated proposal.  
+All data is now valid, so the admin **approves** it.
+
+The item becomes part of the **global food database**.
+
+---
+
+## 7. Gamification – Contributor Badge (Web)
+Because Ava successfully contributed a correct global food item, she receives a **Contributor Badge**.  
+She can view it in the Achievements section.
+
+---
+
+## 8. Meal Planner → Nutrition Tracker (Web)
+In the evening, Ava eats the energy bar she planned earlier.  
+From the Meal Planner, she logs the consumed item into the Nutrition Tracker.
+
+Her daily calorie, protein, carbohydrate, and fat totals are updated accordingly.
+
+---
 
 2. **Key use‑case scripts**
    - **Onboarding & setup:** Signing up, setting dietary preferences or budgets, and receiving initial suggestions.
