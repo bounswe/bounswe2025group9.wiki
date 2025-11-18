@@ -95,28 +95,42 @@ This is the core of our nutrition logic:
         • Maintain a “golden state” snapshot (dump + restore) so everyone demos from the same baseline  
         • Allow ad-hoc injection: during the demo, if you want to show a bug or a recovery flow, be able to manually insert or modify data  
 
-# Demo cases
+### Demo cases
 
-    1. Persona-based scenarios  
-        • **Persona A – The Budget-Conscious Student**: uses NutriHub to plan meals within a tight weekly budget, search for cheap but nutritious foods, log meals, and track how close they are to their budget.  
-        • **Persona B – The Health Seeker**: cares more about nutrition than cost; uses food search to pick high protein or low-carb foods, logs meals, gets nutritional insights.  
-        • **Persona C – The Over-Spender / Edge-Case User**: intentionally goes over budget, or logs a very expensive food, to trigger “budget exceeded” or “warning” flows.  
+1. **Persona-based scenarios**
 
-    2. Key use-case scripts  
-        • **Onboarding & Budget Setup**: show sign-up flow → set weekly/monthly budget → initial default food suggestions or user’s first search  
-        • **Food Search & Logging**: search for foods (using demo catalog), add items to a meal, log them, and update budget usage  
-        • **Nutritional Insights**: after logging, show how user's diet looks (macro breakdown, cost/nutrition tradeoffs)  
-        • **Budget Violation Handling**: demonstrate what happens if user tries to log meals that push them over budget (warning, suggestions, recovery)  
-        • **User Settings / Profile Flow**: show how a user can adjust budget, dietary preferences, or view past logs  
+   - **Scenario 1 – Elderly User (Ahmet): Healthy Meal Decision & Tracking (Mobile)**  
+     Ahmet has dietary restrictions (cholesterol, hypertension). The demo will show:
+     1. **Food comparison:** Comparing two fridge items; the app highlights lower fat/cholesterol values and prompts him to pick the healthier option.
+     2. **Search recipe by ingredient:** Searching for recipes using the selected healthy item.
+     3. **Filter by budget:** Seeing expensive recipes and applying a budget filter to find an affordable one.
+     4. **Following creators:** Navigating to the recipe creator’s profile and tapping “Follow.”
+     5. **Nutrition tracking:** Logging the meal and watching daily nutrient progress bars update (e.g., fat, sodium).
 
-    3. Data-driven value demonstration  
-        • Use pre-populated meal logs + budget usage to render charts / summaries (weekly spend, nutrition, deviation)  
-        • Show how NutriHub helps a user optimize: e.g., “if you replaced this item with a cheaper but similar nutrition item, you could save X €”  
+   - **Scenario 2 – Dedicated User: Missing Food Proposal & Verification Loop (Mobile & Web)**  
+     A committed contributor expands the food database. This scenario covers:
+     1. **Meal planning with a missing item:** Discovering an ingredient isn’t in the database while planning a meal.
+     2. **Proposing a new food:** Submitting the item with incomplete nutritional data.
+     3. **Admin rejection:** An admin reviews and rejects the proposal due to incorrect values.
+     4. **Private food item:** Adding the item as a private entry to finish planning.
+     5. **Re‑proposing with corrections:** Updating and resubmitting the item after checking the product label.
+     6. **Admin approval:** Admin verifies and approves the corrected data.
+     7. **Gamification:** Earning a “Contributor Badge” for the successful addition.
+     8. **Meal planner → nutrition tracker:** Logging the meal from the planner directly into the tracker.
 
-    4. Backup / fallback flows  
-        • “Happy path”: clean user, logs meals, under budget — everything works  
-        • “Error path”: user logs something invalid (e.g., negative quantity), or data load fails — show validation / error handling  
-        • “Recovery path”: user over-budget, then modifies budget or deletes a logged meal to recover  
+2. **Key use‑case scripts**
+   - **Onboarding & setup:** Signing up, setting dietary preferences or budgets, and receiving initial suggestions.
+   - **Item selection & logging:** Using the search and comparison features to select foods and log meals.
+   - **Budget & nutrition insights:** Viewing breakdowns of costs and nutrition after logging and adjusting selections accordingly.
+   - **Moderation & feedback loops:** Demonstrating how proposals get rejected or approved, and how users receive badges or feedback.
+
+3. **Data‑driven value demonstration**
+   - Pre‑loaded logs and budgets will generate charts or summaries showing weekly spending, nutrient intake, and suggestions (e.g., “Swap this item for a similar but cheaper option to save money”).
+
+4. **Backup / fallback flows**
+   - **Happy path:** A user logs meals, stays under budget, and everything works smoothly.
+   - **Error path:** Handling invalid inputs (e.g., negative quantities) with clear validation messages.
+   - **Recovery path:** Demonstrating what happens when going over budget or having a proposal rejected, and how the system helps users recover (e.g., adjusting budgets or correcting data). 
 
 # Demo plan (presentation flow, key scenarios)
 
