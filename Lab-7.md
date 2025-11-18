@@ -9,6 +9,9 @@
 - Discussed which features will be demonstrated in MVP milestone.
 - Discussed 2 demo scenarios and documented them. [#638](https://github.com/bounswe/bounswe2025group9/issues/638)
 
+### Berk Göktaş
+- Discussed which features will be demonstrated in MVP milestone.
+- Discussed 2 demo scenarios and revised them, the best version of the scenarios will be selected. The scenario I offered can be found in this issue in the comments: [#638](https://github.com/bounswe/bounswe2025group9/issues/638)
 
 ### Yusuf Anıl Yazıcı
 - discussed on the milestone demo plan structure
