@@ -150,8 +150,5 @@ Demo plan (presentation flow, key scenarios)
     23. Issue #610: Implement Price & Budget Category (Mobile) — Not Demonstrable: ❌
     24. Issue #604: Implement Comparing Food Items in Mobile — Not Demonstrable: ❌ 
     25. Issue #582: Search by Food Item- Demonstrable ✅ 
-        …  
-    • Risk areas:  
-        • Data inconsistency (demo data might not reflect real-world oddities)  
-        • Edge cases not fully implemented (e.g., deleting logs, adjusting budgets)  
-        • Performance concerns if data grows  
+         
+    • Estimated time to deliver: 6 days of hard work
