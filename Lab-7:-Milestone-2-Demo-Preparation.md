@@ -172,34 +172,41 @@ This section covers the current state of the user interface for the web applicat
   - Uses mock data; not connected to the backend.
 
 ## Mobile
-
 ### Overview
 This section summarizes the mobile application’s compliance with requirements.
-
 ### Not Implemented
-- Personal contribution dashboard (1.2.13)
-- Budget and micronutrient details in the food catalog
-- Nutrition tracking page
-- User feed (social feature) implementation
-- Nutrition help button
-- Target and current nutritional values for meal plans
-- Immediate user notifications on flags (1.8.11)
-- Password change (1.7.4)
-- Viewing warnings in user profiles (1.2.12)
-- Reporting users from profile (1.2.11)
-- Contact information in profile (1.2.4)
-- Personal recipes in profile (1.2.3)
-- Recipe management (1.3)
-- Total recipe cost calculation (1.3.5)
-- Linking recipe ingredients to stored food items (1.3.4)
-- Report status tracking (1.4.11)
-- Posting responsibility prompts (1.4.14)
-- Limiting post frequency (1.4.13)
-- Account recovery (1.7.5)
-- Follow feature
-- Badges for good tip givers
-- Price & budget category
-- Food comparison functionality
-- **Search by food item** is completed.
+- **Price & Budget Features**: 
+  - Budget and micronutrient details in the food catalog [#577](https://github.com/bounswe/bounswe2025group9/issues/577)
+  - Price & budget category [#610](https://github.com/bounswe/bounswe2025group9/issues/610)
+- **Nutrition Features**:
+  - Nutrition tracking page [#586](https://github.com/bounswe/bounswe2025group9/issues/586)
+  - Nutrition help button [#599](https://github.com/bounswe/bounswe2025group9/issues/599)
+  - Target and current nutritional values for meal plans [#603](https://github.com/bounswe/bounswe2025group9/issues/603)
+  - Food comparison functionality [#604](https://github.com/bounswe/bounswe2025group9/issues/604)
+- **User Profiles**:
+  - Personal contribution dashboard (1.2.13) [#432](https://github.com/bounswe/bounswe2025group9/issues/432)
+  - Viewing warnings in user profiles (1.2.12) [#431](https://github.com/bounswe/bounswe2025group9/issues/431)
+  - Reporting users from profile (1.2.11) [#430](https://github.com/bounswe/bounswe2025group9/issues/430)
+  - Contact information in profile (1.2.4) [#422](https://github.com/bounswe/bounswe2025group9/issues/422)
+  - Personal recipes in profile (1.2.3) [#421](https://github.com/bounswe/bounswe2025group9/issues/421)
+- **Social Features**:
+  - User feed (social feature) implementation [#593](https://github.com/bounswe/bounswe2025group9/issues/593)
+  - Follow feature [#629](https://github.com/bounswe/bounswe2025group9/issues/629)
+  - Badges for good tip givers [#632](https://github.com/bounswe/bounswe2025group9/issues/632)
+- **Recipe Features**:
+  - Recipe management (1.3) [#417](https://github.com/bounswe/bounswe2025group9/issues/417)
+  - Total recipe cost calculation (1.3.5) [#416](https://github.com/bounswe/bounswe2025group9/issues/416)
+  - Linking recipe ingredients to stored food items (1.3.4) [#413](https://github.com/bounswe/bounswe2025group9/issues/413)
+- **Account Management**:
+  - Password change (1.7.4) [#395](https://github.com/bounswe/bounswe2025group9/issues/395)
+  - Account recovery (1.7.5) [#397](https://github.com/bounswe/bounswe2025group9/issues/397)
+- **Moderation Features**:
+  - Immediate user notifications on flags (1.8.11) [#393](https://github.com/bounswe/bounswe2025group9/issues/393)
+  - Report status tracking (1.4.11) [#376](https://github.com/bounswe/bounswe2025group9/issues/376)
+  - Posting responsibility prompts (1.4.14) [#380](https://github.com/bounswe/bounswe2025group9/issues/380)
+  - Limiting post frequency (1.4.13) [#379](https://github.com/bounswe/bounswe2025group9/issues/379)
+- **Search Functionality**:
+  - **Search by food item** is implemented, but not merged yet [#582](https://github.com/bounswe/bounswe2025group9/issues/582).
+
   
 *Estimated time to address remaining mobile features: around 6 days of focused work.*
