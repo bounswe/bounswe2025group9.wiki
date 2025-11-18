@@ -1,7 +1,7 @@
 
 # Demo data strategy
 
-1. Goals & Principles  
+### 1. Goals & Principles  
 - **Validate core MVP features**
   - User moderation, user feed
   - Price & micronutrients (budget tags, base price)
@@ -19,18 +19,33 @@
 
 ---
 
-2. Data sources  
-        • Synthetic users: create ~5–10 demo users (different profiles: student, working adult, family)  
-        • Food data: use FatSecret API (or your existing food-database schema) to generate a realistic catalog — include common cheap staples, more expensive healthy items, and processed foods  
-        • Meal logs: pre-populate each demo user with a few days’ worth of meals, budget vs. spend, nutrition metrics  
-        • Budget data: create demo budgets (weekly / monthly), track how much they “spent” on food  
+### 2. Data Source Transition: USDA FNDDS
 
-3. Data population plan  
+To ensure realistic and scientifically grounded nutrition data, we are transitioning to a standards-based strategy using the **USDA Food and Nutrient Database for Dietary Studies (FNDDS 2021–2023)**.
+
+#### 2.1 Local Bulk Seeding Strategy
+
+We will improve our **local seeding** by parsing and importing a curated subset of FNDDS into our own database:
+
+- **Why FNDDS**
+  - FNDDS is designed for **dietary studies**, not just raw ingredients.
+  - It includes **mixed dishes and prepared foods** (e.g., “Lasagna”, “Whole Milk”), which better match real user behavior and our meal-planner / nutrition tracking flows.
+- **Offline capability**
+  - All required rows are stored **locally** in our DB.
+  - No dependence on external APIs during the demo (no latency, no rate limits).
+  - Complex nutritional profiles are available instantly for search, comparison, and logging.
+
+We will maintain a **curated subset** of FNDDS foods that:
+- Covers cheap staples (rice, lentils, potatoes, bread)
+- Includes more expensive but healthy items (salmon, nuts, yogurt, fresh vegetables)
+- Contains processed foods (snacks, sugary drinks) to support “less healthy” scenarios
+
+### 3. Data population plan  
         • Write seed scripts (or Django fixtures) to load users, food items, budget entries, and logs into your demo environment  
         • Use meaningful names / realistic timestamps (e.g., “Alice, student, Berlin”, “Bob, working, Frankfurt”)  
         • Include edge cases: a user with zero budget, a user who goes over budget, a user only eating from cheap staples, a user eating “luxury” healthy items  
 
-4. Refresh strategy  
+### 4. Refresh strategy  
         • Reset the DB before each demo run (or nightly) using the seed scripts  
         • Maintain a “golden state” snapshot (dump + restore) so everyone demos from the same baseline  
         • Allow ad-hoc injection: during the demo, if you want to show a bug or a recovery flow, be able to manually insert or modify data  
