@@ -8,3 +8,8 @@
 ### Yusuf Anıl Yazıcı
 - discussed on the milestone demo plan structure
 - created a frontend status report in [milestone 2 demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+
+### Nuri Başar:
+- Prepared Demo data strategy with @berkaybilen [#636](https://github.com/bounswe/bounswe2025group9/issues/636)
+- Meeting note taken [#637](https://github.com/bounswe/bounswe2025group9/issues/637)
+- Open issues [#637](https://github.com/bounswe/bounswe2025group9/issues/637) and [#636](https://github.com/bounswe/bounswe2025group9/issues/636)
