@@ -38,3 +38,6 @@
 - Discussed the main demo features for MVP.
 - Worked on [demo data strategy](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-data-strategy)  , created the first draft.
 - Reviewed following feature as part of data collection strategy for pricing, pointed out the missing migration: [pricing-backend](https://github.com/bounswe/bounswe2025group9/tree/feat/pricing-backend)
+
+### Berkay Bilen
+- Prepared Demo data strategy with @nuribasar [#636](https://github.com/bounswe/bounswe2025group9/issues/636)
