@@ -238,6 +238,13 @@ For each demo user:
 - **Golden state snapshot**
   - Maintain a clean database dump representing the **canonical demo state**.
   - Before each demo (or nightly), reset the DB to this snapshot.
+- **Ad-hoc injection**
+  - Keep simple admin or management commands to:
+    - Add a new log entry during the demo
+    - Adjust a budget
+    - Create a new report / moderation action
+  - This allows showing live flows (e.g., how overspending or micronutrient thresholds trigger warnings).
+
 ### Demo cases
 
 1. **Persona-based scenarios**
