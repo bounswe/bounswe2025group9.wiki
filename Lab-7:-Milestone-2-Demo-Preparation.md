@@ -1,3 +1,10 @@
+Demos:
+- moderation (1.8)
+- nutrition tracking (1.9)
+- price & micro nutrititients
+- follow, badge, user feed (social)
+
+
 """report_start"""
 Demo data strategy
 
