@@ -1,10 +1,23 @@
 
-Demo data strategy
+# Demo data strategy
 
 1. Goals & Principles  
-        • Validate the core MVP features: user moderation, user feed, price & micro nutrititients, budgeting, and nutritional tracking  
-        • Use data aligned with your target personas: users with limited budget, health-conscious users, users with dietary restrictions  
-        • Include “realistic but not production-scale” volume: enough entries to demonstrate filtering, search, and aggregation, but not so much that performance overshadows feature showcase  
+- **Validate core MVP features**
+  - User moderation, user feed
+  - Price & micronutrients (budget tags, base price)
+  - Budgeting and spending overview
+  - Nutrition tracking (macros + micros, daily targets)
+
+- **Align with target personas**
+  - Users with limited budget (students, low-income workers)
+  - Health-conscious users (e.g., high-protein / high-fiber focus)
+  - Users with dietary restrictions (vegetarian, gluten-free, lactose intolerance)
+
+- **“Realistic but not production-scale” volume**
+  - Enough entries to demonstrate filtering, search, aggregation, and visualizations
+  - Small enough to keep performance stable and debugging simple
+
+---
 
 2. Data sources  
         • Synthetic users: create ~5–10 demo users (different profiles: student, working adult, family)  
@@ -22,7 +35,7 @@ Demo data strategy
         • Maintain a “golden state” snapshot (dump + restore) so everyone demos from the same baseline  
         • Allow ad-hoc injection: during the demo, if you want to show a bug or a recovery flow, be able to manually insert or modify data  
 
-Demo cases
+# Demo cases
 
     1. Persona-based scenarios  
         • **Persona A – The Budget-Conscious Student**: uses NutriHub to plan meals within a tight weekly budget, search for cheap but nutritious foods, log meals, and track how close they are to their budget.  
@@ -45,7 +58,7 @@ Demo cases
         • “Error path”: user logs something invalid (e.g., negative quantity), or data load fails — show validation / error handling  
         • “Recovery path”: user over-budget, then modifies budget or deletes a logged meal to recover  
 
-Demo plan (presentation flow, key scenarios)
+# Demo plan (presentation flow, key scenarios)
 
     1. Opening / Context (Intro)  
         • Brief presentation: “This is NutriHub MVP — helping budget-conscious, health-aware users plan and track food under budget”  
