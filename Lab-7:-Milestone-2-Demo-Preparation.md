@@ -75,30 +75,29 @@ We will maintain a **curated subset** of FNDDS foods that:
 
 # Demo plan (presentation flow, key scenarios)
 
-    1. Opening / Context (Intro)  
-        • Brief presentation: “This is NutriHub MVP — helping budget-conscious, health-aware users plan and track food under budget”  
-        • Agenda slide: Onboarding, Core flow, Insights, Edge cases, Q&A  
+**Scenario 1: Healthy Meal Decision & Tracking Flow (Mobile)**
+**Persona:** Elderly user (Ahmet) with cholesterol/hypertension restrictions.
 
-    2. Narrative setup (why)  
-        • Present a user problem: “Students often don’t eat healthily because of cost; people on tight budgets struggle between cheap filling food vs healthy but expensive items”  
-        • Show “current pain”: manual budgeting, spreadsheets, or not knowing nutritional tradeoffs  
+**Flow:**
+1. **Food comparison:** User compares two fridge items (Item A vs. Item B). The app highlights the lower fat/cholesterol values of Item B, prompting the user to select it.
+2. **Search recipe by ingredient:** User immediately searches for recipes using the selected healthy ingredient (Item B).
+3. **Filter recipes by budget:** Upon seeing expensive options ($$$), the user applies a budget filter ($) to find an affordable recipe and opens the detail page.
+4. **Following:** Impressed by the recipe, the user navigates to the creator's profile and taps the "Follow" button.
+5. **Nutrition tracker:** User consumes the meal and logs it in the tracker, instantly updating their daily progress bars for specific nutrients (fat/sodium).
 
-    3. Walkthrough (show)  
-        • **Persona A**: onboard → set budget → search for staple foods → log a week of meals → view budget-used vs remaining  
-        • **Persona B**: search for high-nutrition items → log a day → show nutrition dashboard  
-        • **Persona C / edge**: try to over-log → show error/warning → adjust or fix  
 
-    4. Highlight value & differentiators  
-        • Emphasize insight: “With NutriHub you can clearly see cost vs nutrition tradeoffs”  
-        • Show how the budgeting feature prevents overspending, or nudges the user to cheaper alternatives  
+**Scenario 2: Missing Food Proposal & Verification Loop (Mobile & Web)**
+**Persona:** Dedicated user expanding the database.
 
-    5. Q&A or interactive moment  
-        • Invite stakeholders to propose a meal or scenario (e.g., “what if I log a restaurant meal?”) → show how the system handles it live  
-        • Or hand off to a teammate to try a quick flow  
-
-    6. Summary & CTA (next steps)  
-        • Recap: what was built, what was demonstrated, and the core value for users  
-        • Next steps: ask for feedback, define scope for next milestone, or discuss production readiness (data quality, performance, features)  
+**Flow:**
+1. **Meal planner:** User attempts to plan a meal but finds a specific ingredient missing from the database.
+2. **Food proposal:** User proposes the new food item publicly but inputs incomplete/estimated nutritional values.
+3. **Admin rejection (Web):** Admin reviews the proposal, notices the incorrect data, and rejects the public addition.
+4. **Private food item:** To continue planning immediately, the user adds the item as a "Private Food" (visible only to them) and completes their meal plan.
+5. **Re-proposal:** (Mobile) Later at the supermarket, the user checks the physical product label, corrects the data on the rejected proposal, and resubmits it.
+6. **Admin approval (Web):** Admin verifies the corrected data and approves the global food item.
+7. **Gamification:** The user receives a "Contributor Badge" on their profile for successfully adding a valid item to the database.
+8. **Meal planner to nutrition tracker:** In the evening, the user consumes the planned meal and logs it directly from the planner to the tracker.
 
 # Status of Software Requirements Compliance
 
