@@ -3,7 +3,7 @@
 
 
 ### Hasancan Keleş:
-- Discussed web and frontend scenario and created them with team members. Related issue [#638](https://github.com/bounswe/bounswe2025group9/issues/638)
+- Discussed web and frontend scenario and created them with team members. Related issue: [#638](https://github.com/bounswe/bounswe2025group9/issues/638)
 
 ### Arda Saygan:
 - Discussed which features will be demonstrated in MVP milestone.
