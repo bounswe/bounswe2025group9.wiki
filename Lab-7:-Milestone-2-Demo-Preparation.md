@@ -74,13 +74,31 @@ Demo plan (presentation flow, key scenarios)
 
 Status of software requirements compliance
 
-    • List of MVP issues / user stories (from GitHub)  
-        1. Issue #X: User signup / onboarding — Demonstrable: ✅  
-        2. Issue #Y: Budget creation — Demonstrable: ✅  
-        3. Issue #Z: Food search endpoint — Demonstrable: ✅  
-        4. Issue #W: Meal logging — Demonstrable: ✅  
-        5. Issue #V: Nutrition summary / dashboard — Demonstrable: ✅  
-        6. Issue #U: Budget warning / overspend — Demonstrable: partially (if you have UI for warning)  
+    • List of MVP issues for Mobile
+    1. Issue #432: Impl 1.2.13 - Personal contribution dashboard — Not Demonstrable: ❌
+    2. Issue #577: Add Budget and Micronutrient Details to Food Catalog Requirements and Design — Not Demonstrable: ❌
+    3. Issue #586: Implement Nutrition Tracking Page Mobile — Not Demonstrable: ❌
+    4. Issue #593: Social (Forum + Profile): User Feed Mobile Implementation — Not Demonstrable: ❌
+    5. Issue #599: Implement Nutrition Help Button (Mobile) — Not Demonstrable: ❌
+    6. Issue #603: Implement Target and Current Nutritional Values for Meal Plans (Mobile) — Not Demonstrable: ❌
+    7. Issue #393: Impl. 1.8.11 - Immediate User Notification on Flag — Not Demonstrable: ❌
+    8. Issue #395: Impl. 1.7.4 - Password Change — Not Demonstrable: ❌
+    9. Issue #432: Impl 1.2.13 - Personal contribution dashboard — Not Demonstrable: ❌
+    10. Issue #431: Impl 1.2.12 - view warnings in their profile — Not Demonstrable: ❌
+    11. Issue #430: Impl 1.2.11 - Report user panel in their profile — Not Demonstrable: ❌
+    12. Issue #422: Impl 1.2.4 - Contact information in profile — Not Demonstrable: ❌
+    13. Issue #421: Impl 1.2.3 - Personal recipes in profile — Not Demonstrable: ❌
+    14. Issue #417: Impl 1.3 Recipe Management — Not Demonstrable: ❌
+    15. Issue #416: Impl. 1.3.5 - Calculate and Display Total Recipe Cost — Not Demonstrable: ❌
+    16. Issue #413: Impl. 1.3.4 - Link recipe ingredients to food items with stored price — Not Demonstrable: ❌
+    17. Issue #376: Impl. 1.4.11 — Report Status Tracking — Not Demonstrable: ❌
+    18. Issue #380: Impl. 1.4.14 — Posting Responsibility Prompt — Not Demonstrable: ❌
+    19. Issue #379: Impl. 1.4.13 — Limiting Post Frequency — Not Demonstrable: ❌
+    20. Issue #397: Impl. 1.7.5 - Account Recovery — Not Demonstrable: ❌
+    21. Issue #629: Social (Forum + Profile): Follow Feature Mobile Implementation — Not Demonstrable: ❌
+    22. Issue #632: Social (Forum + Profile): Badges for Good Tip Givers Mobile Implementation — Not Demonstrable: ❌
+    23. Issue #610: Implement Price & Budget Category (Mobile) — Not Demonstrable: ❌
+    24. Issue #604: Implement Comparing Food Items in Mobile — Not Demonstrable: ❌ 
         …  
     • Risk areas:  
         • Data inconsistency (demo data might not reflect real-world oddities)  
