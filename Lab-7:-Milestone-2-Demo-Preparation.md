@@ -41,9 +41,54 @@ We will maintain a **curated subset** of FNDDS foods that:
 - Contains processed foods (snacks, sugary drinks) to support “less healthy” scenarios
 
 ### 3. Data population plan  
-        • Write seed scripts (or Django fixtures) to load users, food items, budget entries, and logs into your demo environment  
-        • Use meaningful names / realistic timestamps (e.g., “Alice, student, Berlin”, “Bob, working, Frankfurt”)  
-        • Include edge cases: a user with zero budget, a user who goes over budget, a user only eating from cheap staples, a user eating “luxury” healthy items  
+
+#### 3.1 Food Entity Table
+
+A primary catalog for foods, storing high-level metadata:
+
+- `id` (PK)
+- `fdc_id` (USDA FNDDS identifier)
+- `name` / description
+- `category`
+- Base price, price unit, and price category (`$`, `$$`, `$$$`) where applicable
+
+This table remains **lightweight** to keep search and filtering fast.
+
+#### 3.2 Nutrient Entity Table
+
+A separate, normalized table for nutrients:
+
+- `id` (PK)
+- `code` / short name (e.g., `CA`, `FE`, `VITC`)
+- `name` (e.g., “Calcium”, “Iron”, “Vitamin C”)
+- `unit` (mg, mcg, IU, g, etc.)
+
+Benefits:
+
+- Avoids adding a new column each time we track a new nutrient
+- Makes it easier to map FNDDS nutrient codes
+- Supports dynamic micronutrient expansion
+
+#### 3.3 Food–Nutrient Associative Table (Many-to-Many)
+
+A join table capturing **quantities** and **portion basis**:
+
+- `food_id` → FK to Food
+- `nutrient_id` → FK to Nutrient
+- `amount` → numeric value of nutrient for the reference portion (e.g., `125`)
+- `portion_basis` → e.g., `"per_100g"`, `"per_serving"`
+
+This is the core of our nutrition logic:
+
+- Normalizes macro- and micro-nutrient data from FNDDS
+- Allows us to standardize to 100 g or a specific serving
+- Enables calculations for user-defined quantities in logs
+
+> **Micronutrient expansion:**  
+> This structure allows us to go beyond MVP macros (protein, fat, carbs) and include micronutrients such as **Calcium (mg), Iron (mg), Vitamin C (mg), Sodium (mg)** and others required by the SRS, without schema changes.
+
+---
+  
 
 ### 4. Refresh strategy  
         • Reset the DB before each demo run (or nightly) using the seed scripts  
