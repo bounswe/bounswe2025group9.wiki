@@ -46,6 +46,7 @@
 - [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies)
 - [Milestone 1 Demo Plan](https://github.com/bounswe/bounswe2025group9/wiki/Milestone-1-Demo-Plan)
 - [Lab 5: MVP Implementation & Planning Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
+- [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 
 ## Tracking Reports
