@@ -16,6 +16,8 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 - [Osman Selim YUKSEL](https://github.com/bounswe/bounswe2025group9/wiki/Personal-Wiki-Osman-Selim-YUKSEL)
 
 ## Planning
+[Lab-7:-Milestone-2-Demo-Preparation](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+
 
 ### Milestones
 - **[CMPE451 Implementation Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/CMPE451-Implementation-Roadmap)** - Comprehensive roadmap for Fall 2025 semester
