@@ -1,28 +1,23 @@
-Demos:
-- moderation (1.8)
-- nutrition tracking (1.9)
-- price & micro nutrititients
-- follow, badge, user feed (social)
 
 Demo data strategy
 
-    1. Goals & Principles  
-        • Validate the core MVP features: user sign-up, food search, food logging, budgeting, and nutritional tracking  
+1. Goals & Principles  
+        • Validate the core MVP features: user moderation, user feed, price & micro nutrititients, budgeting, and nutritional tracking  
         • Use data aligned with your target personas: users with limited budget, health-conscious users, users with dietary restrictions  
         • Include “realistic but not production-scale” volume: enough entries to demonstrate filtering, search, and aggregation, but not so much that performance overshadows feature showcase  
 
-    2. Data sources  
+2. Data sources  
         • Synthetic users: create ~5–10 demo users (different profiles: student, working adult, family)  
         • Food data: use FatSecret API (or your existing food-database schema) to generate a realistic catalog — include common cheap staples, more expensive healthy items, and processed foods  
         • Meal logs: pre-populate each demo user with a few days’ worth of meals, budget vs. spend, nutrition metrics  
         • Budget data: create demo budgets (weekly / monthly), track how much they “spent” on food  
 
-    3. Data population plan  
+3. Data population plan  
         • Write seed scripts (or Django fixtures) to load users, food items, budget entries, and logs into your demo environment  
         • Use meaningful names / realistic timestamps (e.g., “Alice, student, Berlin”, “Bob, working, Frankfurt”)  
         • Include edge cases: a user with zero budget, a user who goes over budget, a user only eating from cheap staples, a user eating “luxury” healthy items  
 
-    4. Refresh strategy  
+4. Refresh strategy  
         • Reset the DB before each demo run (or nightly) using the seed scripts  
         • Maintain a “golden state” snapshot (dump + restore) so everyone demos from the same baseline  
         • Allow ad-hoc injection: during the demo, if you want to show a bug or a recovery flow, be able to manually insert or modify data  
