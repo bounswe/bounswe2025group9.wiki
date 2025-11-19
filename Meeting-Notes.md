@@ -16,9 +16,6 @@
 
 - [Meeting Oct 16](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Oct-16)
 
-- [Meeting Nov 18](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9018-Meeting-Note)
-
-
 - [Mobile Meeting Oct 17](https://github.com/bounswe/bounswe2025group9/wiki/Mobile-Meeting-%231)
 
 - [Meeting Nov 4](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-4)
@@ -28,3 +25,5 @@
 - [Customer Meeting Nov 10](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November)
 
 - [Meeting Nov 13](https://github.com/bounswe/bounswe2025group9/wiki/Meeting%E2%80%9011%E2%80%9013)
+
+- [Meeting Nov 18](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9018-Meeting-Note)
