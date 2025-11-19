@@ -592,3 +592,313 @@ PersonalizedFeed "1" -- "1" FeedAlgorithm
 PersonalizedFeed "1" --> "*" Post
 User "1" -- "0..1" PersonalizedFeed
 ```
+```mermaid
+
+classDiagram
+
+%% ========================================
+%% FOOD DATABASE CLASSES (UPDATED)
+%% ========================================
+
+class FoodEntry {
+    - foodId: String
+    - name: String
+    - category: FoodCategory
+    - servingSize: float
+    - servingSizeLabel: String
+    - servingSizeUnit: String
+    - macronutrients: MacronutrientData
+    - micronutrients: Map~String, Micronutrient~
+    - allergens: Set~Allergen~
+    - dietaryOptions: Set~DietaryOption~
+    - nutritionScore: float
+    - imageUrl: String
+    - status: FoodStatus
+    - submittedBy: String
+    - submittedAt: Date
+    - approvedBy: String
+    - approvedAt: Date
+    - basePrice: float
+    - priceUnit: PriceUnit
+    - priceCategory: PriceCategory
+    - priceCategoryOverride: Boolean
+    - priceCategoryOverrideReason: String
+    - priceLastUpdated: Date
+    - priceUpdatedBy: String
+    - auditLog: List~PriceAuditEntry~
+    
+    + FoodEntry(name, category)
+    + calculateNutritionScore(): float
+    + updateNutritionalInfo(macros, micronutrients): void
+    + updateServingSize(servingSize, unit, label): void
+    + getMacrosPerServing(): MacronutrientData
+    + getMicrosPerServing(): Map~String, Micronutrient~
+    + getMacrosPer100g(): MacronutrientData
+    + getMicrosPer100g(): Map~String, Micronutrient~
+    + addAllergen(allergen): void
+    + removeAllergen(allergen): void
+    + addDietaryOption(option): void
+    + removeDietaryOption(option): void
+    + isDietCompatible(dietType): boolean
+    + getAllCompatibleDiets(): Set~DietaryOption~
+    + isAllergenFree(allergen): boolean
+    + updatePrice(price, priceUnit, moderatorId): void
+    + setPriceCategory(category): void
+    + overridePriceCategory(category, reason, moderatorId): void
+    + getCurrentPrice(): float
+    + approve(moderatorId): void
+    + reject(moderatorId, reason): void
+    + getFullDetails(): Map~String, Object~
+    + getScoreReference(): NutritionScoreReference
+    + compareWith(otherFoodIds): ComparisonChart
+}
+
+class PriceUnit {
+    <<enumeration>>
+    PER_100G
+    PER_UNIT
+}
+
+class PriceCategory {
+    <<enumeration>>
+    LOW
+    MEDIUM
+    HIGH
+}
+
+class PriceAuditEntry {
+    - entryId: String
+    - foodId: String
+    - timestamp: Date
+    - actor: String
+    - actionType: PriceActionType
+    - oldValue: float
+    - newValue: float
+    - oldCategory: PriceCategory
+    - newCategory: PriceCategory
+    - reason: String
+    
+    + PriceAuditEntry(foodId, actor, actionType)
+    + getDetails(): Map~String, Object~
+}
+
+class PriceActionType {
+    <<enumeration>>
+    PRICE_CREATED
+    PRICE_UPDATED
+    CATEGORY_AUTO_ASSIGNED
+    CATEGORY_OVERRIDDEN
+    CATEGORY_RECALCULATED
+}
+
+class Micronutrient {
+    - name: String
+    - amountPer100g: float
+    - amountPerServing: float
+    - unit: String
+    - dailyValue: float
+    - coverage: float
+    - helpTooltip: String
+    - isTailored: Boolean
+    
+    + Micronutrient(name, amount, unit)
+    + calculateCoverage(userDV): float
+    + getTailoredDV(nutritionProfile): float
+    + getGeneralAdultDV(): float
+    + formatDisplay(): String
+}
+
+class ComparisonChart {
+    - foodItems: List~FoodEntry~
+    - axes: List~String~
+    - dataPoints: Map~String, List~float~~
+    - legend: Map~String, String~
+    - basis: ComparisonBasis
+    
+    + ComparisonChart(foodItems)
+    + generateSpiderChart(): ChartData
+    + toggleBasis(basis): void
+    + getMinAxes(): List~String~
+}
+
+class ComparisonBasis {
+    <<enumeration>>
+    PER_100G
+    PER_SERVING
+}
+
+class FoodCategory {
+    <<enumeration>>
+    FRUIT
+    VEGETABLE
+    DAIRY
+    MEAT
+    GRAIN
+    LEGUME
+    NUT
+    SEAFOOD
+    BEVERAGE
+    CONDIMENT
+    OIL
+    SWEETENER
+    OTHER
+}
+
+class FoodStatus {
+    <<enumeration>>
+    PENDING
+    APPROVED
+    REJECTED
+    ACTIVE
+    INACTIVE
+}
+
+class DietaryOption {
+    <<enumeration>>
+    LOW_FAT
+    HIGH_PROTEIN
+    VEGETARIAN
+    VEGAN
+    CELIAC_FRIENDLY
+    GLUTEN_FREE
+    LACTOSE_FREE
+}
+
+class Allergen {
+    <<enumeration>>
+    GLUTEN
+    LACTOSE
+    PEANUTS
+    SOY
+    SHELLFISH
+    EGGS
+    TREE_NUTS
+    SESAME
+    FISH
+    SULFITES
+    ARTIFICIAL_COLORANTS
+    PRESERVATIVES
+}
+
+class MacronutrientData {
+    - calories: float
+    - protein: float
+    - fat: float
+    - carbohydrates: float
+    - sugars: float
+    
+    + MacronutrientData(calories, protein, fat, carbs)
+    + setSugars(sugars): void
+    + scaleToPortion(factor): MacronutrientData
+    + toMap(): Map~String, float~
+}
+
+class NutritionScoreReference {
+    - formula: String
+    - proteinZ: float
+    - carbQuality: float
+    - nutrientBalance: float
+    - dataSource: String
+    - lastUpdated: Date
+    
+    + NutritionScoreReference(score, dataSource)
+    + getFormula(): String
+    + getFormulaExplanation(): String
+    + getCalculationDetails(): Map~String, Object~
+}
+
+class FoodSubmission {
+    - submissionId: String
+    - submittedBy: String
+    - foodData: FoodEntry
+    - submittedAt: Date
+    - status: SubmissionStatus
+    - reviewedBy: String
+    - reviewedAt: Date
+    - rejectionReason: String
+    
+    + submit(): Boolean
+    + approve(moderatorId): void
+    + reject(moderatorId, reason): void
+    + convertToFoodEntry(): FoodEntry
+}
+
+class SubmissionStatus {
+    <<enumeration>>
+    PENDING
+    APPROVED
+    REJECTED
+}
+
+class FoodCatalog {
+    - foodItems: List~FoodEntry~
+    - categorizedItems: Map~FoodCategory, List~FoodEntry~~
+    - submissionQueue: List~FoodSubmission~
+    - priceTertiles: Map~PriceUnit, PriceTertiles~
+    
+    + addFoodItem(item): void
+    + removeFoodItem(foodId): void
+    + submitNewFood(item, userId): FoodSubmission
+    + approveSubmission(submissionId, moderatorId): void
+    + rejectSubmission(submissionId, moderatorId, reason): void
+    + getPendingSubmissions(): List~FoodSubmission~
+    + searchByName(nameQuery): List~FoodEntry~
+    + filterByNutritionScore(minScore, maxScore): List~FoodEntry~
+    + filterByDietaryOption(option): List~FoodEntry~
+    + filterByDietaryOptions(options): List~FoodEntry~
+    + filterByAllergenFree(allergens): List~FoodEntry~
+    + filterByCategory(category): List~FoodEntry~
+    + filterByPriceCategory(category): List~FoodEntry~
+    + getFoodItemById(foodId): FoodEntry
+    + getAllFoodItems(): List~FoodEntry~
+    + recalculatePriceCategories(): void
+    + getPriceTertiles(priceUnit): PriceTertiles
+}
+
+class PriceTertiles {
+    - priceUnit: PriceUnit
+    - lowThreshold: float
+    - mediumThreshold: float
+    - highThreshold: float
+    - lastCalculated: Date
+    - sampleSize: int
+    
+    + PriceTertiles(priceUnit)
+    + calculate(prices): void
+    + getCategoryForPrice(price): PriceCategory
+}
+
+class PriceService {
+    - cacheTimeout: int
+    
+    + updatePriceManually(foodId, price, priceUnit, moderatorId): void
+    + getBudgetCategory(foodId): PriceCategory
+    + logPriceChange(foodId, oldPrice, newPrice, actor): void
+    + triggerTertileRecalculation(): void
+}
+
+%% ========================================
+%% RELATIONSHIPS - FOOD DATABASE
+%% ========================================
+
+FoodCatalog "1" o-- "*" FoodEntry
+FoodCatalog "1" o-- "*" FoodSubmission
+FoodCatalog "1" -- "1" PriceService
+FoodCatalog "1" *-- "*" PriceTertiles
+FoodEntry "1" *-- "1" MacronutrientData
+FoodEntry "1" *-- "1" NutritionScoreReference
+FoodEntry "1" *-- "*" Micronutrient
+FoodEntry "1" *-- "*" PriceAuditEntry
+FoodEntry "1" o-- "*" Allergen
+FoodEntry "1" o-- "*" DietaryOption
+FoodEntry "1" -- "1" FoodCategory
+FoodEntry "1" -- "1" FoodStatus
+FoodEntry "1" -- "1" PriceUnit
+FoodEntry "1" -- "1" PriceCategory
+FoodSubmission "1" *-- "1" FoodEntry
+FoodSubmission "1" -- "1" SubmissionStatus
+ComparisonChart "*" -- "*" FoodEntry
+ComparisonChart "1" -- "1" ComparisonBasis
+PriceTertiles "1" -- "1" PriceUnit
+PriceAuditEntry "1" -- "1" PriceActionType
+```
