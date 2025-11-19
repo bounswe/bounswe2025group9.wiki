@@ -21,6 +21,7 @@
 - [Meeting Nov 6](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-06)
 - [Customer Meeting Nov 10](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November)
 - [Meeting Nov 13](https://github.com/bounswe/bounswe2025group9/wiki/Meeting%E2%80%9011%E2%80%9013)
+- [Meeting Nov 18](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9018-Meeting-Note)
 
 ## ⚙️ Lab Reports
 - [Lab 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab1)
