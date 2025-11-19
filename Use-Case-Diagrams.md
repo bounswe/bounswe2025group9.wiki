@@ -39,3 +39,7 @@
 [1.8 Moderation - HackMD link](https://hackmd.io/@XRdQ2eHlRl2eMOIWGt7zNQ/HJc7VoUall)
 
 --- 
+
+### [1.9 Nutrition Tracking](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)
+
+[1.9 Nutrition Tracking - HackMD link](https://hackmd.io/@XRdQ2eHlRl2eMOIWGt7zNQ/ry6_PUsx-l/edit)
