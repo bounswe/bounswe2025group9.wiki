@@ -902,3 +902,351 @@ ComparisonChart "1" -- "1" ComparisonBasis
 PriceTertiles "1" -- "1" PriceUnit
 PriceAuditEntry "1" -- "1" PriceActionType
 ```
+
+```mermaid
+
+classDiagram
+
+%% ========================================
+%% RECIPE & MEAL PLAN CLASSES
+%% ========================================
+
+class RecipeList {
+    - recipes: List~Recipe~
+    
+    + RecipeList()
+    + addRecipe(recipe): void
+    + removeRecipe(recipeId): void
+    + findRecipeById(recipeId): Recipe
+    + findRecipeByName(name): Recipe
+    + sortRecipesByPostDate(order): List~Recipe~
+    + sortRecipesByLowestCost(): List~Recipe~
+    + sortRecipesByHighestCost(): List~Recipe~
+    + sortRecipesByNutritionScore(order): List~Recipe~
+    + sortRecipesByCostToNutritionRatio(): List~Recipe~
+    + sortRecipesByRanking(): List~Recipe~
+    + filterRecipesByAllergens(allergens): List~Recipe~
+    + filterRecipesByDietaryOptions(options): List~Recipe~
+    + filterRecipesByMinNutritionScore(threshold): List~Recipe~
+    + getAllRecipes(): List~Recipe~
+}
+
+class SortOrder {
+    <<enumeration>>
+    ASCENDING
+    DESCENDING
+}
+
+class Recipe {
+    - recipeId: String
+    - authorId: String
+    - postDate: Date
+    - lastModifiedAt: Date
+    - name: String
+    - description: String
+    - ingredients: List~RecipeIngredient~
+    - instructions: List~String~
+    - servingSize: int
+    - prepTime: int
+    - cookTime: int
+    - totalTime: int
+    - nutritionScore: float
+    - totalFatContent: float
+    - totalProteinContent: float
+    - totalCarbohydrateContent: float
+    - totalCalories: int
+    - allergens: Set~Allergen~
+    - dietaryOptions: Set~DietaryOption~
+    - totalCost: float
+    - budgetCategory: PriceCategory
+    - perIngredientCosts: Map~String, float~
+    - imageUrl: String
+    - videoUrl: String
+    - likes: int
+    - rating: float
+    
+    + Recipe(name, authorId, ingredients, instructions)
+    + calculateTotalTime(): int
+    + calculateCost(): float
+    + recalculateCost(): void
+    + calculateCostToNutritionRatio(): float
+    + calculateNutritionScore(): float
+    + calculateTotalFatContent(): float
+    + calculateTotalProteinContent(): float
+    + calculateTotalCarbohydrateContent(): float
+    + calculateTotalCalories(): int
+    + changeServingSize(newServingSize): void
+    + getAllergens(): Set~Allergen~
+    + getDietaryOptions(): Set~DietaryOption~
+    + getBudgetHint(): PriceCategory
+    + addIngredient(ingredient): void
+    + removeIngredient(ingredientId): void
+    + updateIngredient(ingredientId, quantity): void
+    + getNutritionAnalysis(): NutritionAnalysis
+    + getCostBreakdown(): CostBreakdown
+    + getFullDetails(): Map~String, Object~
+}
+
+class RecipeIngredient {
+    - ingredientId: String
+    - foodEntry: FoodEntry
+    - quantity: float
+    - unit: String
+    - notes: String
+    
+    + RecipeIngredient(foodEntry, quantity, unit)
+    + calculateCost(): float
+    + calculateCalories(): float
+    + calculateNutrients(): Map~String, float~
+    + getFoodItemName(): String
+    + getFoodItemId(): String
+    + getCurrentPrice(): float
+    + updateQuantity(quantity): void
+}
+
+class NutritionAnalysis {
+    - totalMacros: MacronutrientData
+    - totalMicros: Map~String, Micronutrient~
+    - perServingMacros: MacronutrientData
+    - perServingMicros: Map~String, Micronutrient~
+    - nutritionScore: float
+    - ingredientBreakdown: List~IngredientNutrition~
+    
+    + NutritionAnalysis(recipe)
+    + getTotalMacros(): MacronutrientData
+    + getPerServingMacros(): MacronutrientData
+    + getTotalMicros(): Map~String, Micronutrient~
+    + getPerServingMicros(): Map~String, Micronutrient~
+    + getFullAnalysis(): Map~String, Object~
+}
+
+class IngredientNutrition {
+    - ingredientName: String
+    - foodItemId: String
+    - quantity: float
+    - unit: String
+    - macros: MacronutrientData
+    - micros: Map~String, Micronutrient~
+    - nutritionScore: float
+    
+    + getNutritionalLink(): String
+}
+
+class CostBreakdown {
+    - totalCost: float
+    - budgetCategory: PriceCategory
+    - perServingCost: float
+    - ingredientCosts: List~IngredientCost~
+    - lastUpdated: Date
+    
+    + CostBreakdown(recipe)
+    + getTotalCost(): float
+    + getBudgetCategory(): PriceCategory
+    + getPerServingCost(): float
+    + getIngredientCosts(): List~IngredientCost~
+    + isStale(): boolean
+}
+
+class IngredientCost {
+    - ingredientName: String
+    - foodItemId: String
+    - quantity: float
+    - unit: String
+    - pricePerUnit: float
+    - totalCost: float
+    - priceSource: String
+    - priceTimestamp: Date
+    
+    + isPriceStale(): boolean
+}
+
+class MacronutrientData {
+    - calories: float
+    - protein: float
+    - fat: float
+    - carbohydrates: float
+    - sugars: float
+    
+    + MacronutrientData(calories, protein, fat, carbs)
+    + setSugars(sugars): void
+    + scaleToPortion(factor): MacronutrientData
+    + toMap(): Map~String, float~
+}
+
+class Allergen {
+    <<enumeration>>
+    GLUTEN
+    LACTOSE
+    PEANUTS
+    SOY
+    SHELLFISH
+    EGGS
+    TREE_NUTS
+    SESAME
+    FISH
+    SULFITES
+    ARTIFICIAL_COLORANTS
+    PRESERVATIVES
+}
+
+class DietaryOption {
+    <<enumeration>>
+    LOW_FAT
+    HIGH_PROTEIN
+    VEGETARIAN
+    VEGAN
+    CELIAC_FRIENDLY
+    GLUTEN_FREE
+    LACTOSE_FREE
+}
+
+class PriceCategory {
+    <<enumeration>>
+    LOW
+    MEDIUM
+    HIGH
+}
+
+%% ========================================
+%% MEAL PLAN CLASSES
+%% ========================================
+
+class MealPlan {
+    - mealPlanId: String
+    - name: String
+    - userId: String
+    - weekStartDate: Date
+    - generationSeed: String
+    - budgetAmount: float
+    - budgetDuration: Frequency
+    - dietaryOptions: Set~DietaryOption~
+    - allergens: Set~Allergen~
+    - mealSchedule: List~MealSchedule~
+    - nutritionalSummary: NutritionalSummary
+    - totalCost: float
+    - isPublic: boolean
+    - isSaved: boolean
+    - savedAt: Date
+    - sharedAsPostId: String
+    - createdAt: Date
+    
+    + MealPlan(name, userId, weekStartDate)
+    + setBudget(amount, duration): void
+    + addAllergen(allergen): void
+    + removeAllergen(allergen): void
+    + addDietaryOption(option): void
+    + removeDietaryOption(option): void
+    + generatePlan(): void
+    + calculateGenerationSeed(): String
+    + selectRecipesDeterministically(compatibleRecipes, seed): List~Recipe~
+    + meetsNutritionalTargets(): boolean
+    + save(): void
+    + shareAsPost(): String
+    + calculateNutritionalSummary(): NutritionalSummary
+    + calculateTotalCost(): float
+    + recalculateCosts(): void
+    + clone(newWeekStartDate): MealPlan
+}
+
+class Frequency {
+    <<enumeration>>
+    WEEKLY
+    MONTHLY
+}
+
+class WeekDay {
+    <<enumeration>>
+    MONDAY
+    TUESDAY
+    WEDNESDAY
+    THURSDAY
+    FRIDAY
+    SATURDAY
+    SUNDAY
+}
+
+class Meal {
+    - mealId: String
+    - name: String
+    - recipe: Recipe
+    - servings: int
+    - cost: float
+    - nutritionScore: float
+    
+    + Meal(name, recipe, servings)
+    + calculateCost(): float
+    + calculateNutritionScore(): float
+    + getMacros(): MacronutrientData
+}
+
+class MealSchedule {
+    - scheduleId: String
+    - day: WeekDay
+    - meals: List~Meal~
+    - dailyMacros: MacronutrientData
+    - dailyCost: float
+    
+    + MealSchedule(day)
+    + addMeal(meal): void
+    + removeMeal(mealId): void
+    + calculateDailyMacros(): MacronutrientData
+    + calculateDailyCost(): float
+}
+
+class NutritionalSummary {
+    - totalWeeklyMacros: MacronutrientData
+    - averageDailyMacros: MacronutrientData
+    - dailyBreakdown: Map~WeekDay, MacronutrientData~
+    - targetMacros: MacronutrientData
+    - deviationPercentage: float
+    - isWithinTargets: boolean
+    
+    + NutritionalSummary(mealPlan)
+    + meetsNutritionalTargets(): boolean
+    + calculateDeviation(): float
+    + getFullSummary(): Map~String, Object~
+}
+
+class NutritionalTargets {
+    - dailyCalories: float
+    - dailyProtein: float
+    - dailyFat: float
+    - dailyCarbs: float
+    - tolerancePercentage: float
+    
+    + NutritionalTargets()
+    + isWithinTarget(actual, target): boolean
+    + calculateDeviation(actual, target): float
+}
+
+%% ========================================
+%% RELATIONSHIPS - RECIPES & MEAL PLANS
+%% ========================================
+
+RecipeList "1" *-- "*" Recipe
+Recipe "1" *-- "*" RecipeIngredient
+RecipeIngredient "*" o-- "1" FoodEntry
+Recipe "1" -- "1" NutritionAnalysis
+Recipe "1" -- "1" CostBreakdown
+NutritionAnalysis "1" *-- "*" IngredientNutrition
+CostBreakdown "1" *-- "*" IngredientCost
+Recipe "*" o-- "*" Allergen
+Recipe "*" o-- "*" DietaryOption
+Recipe "1" -- "1" PriceCategory
+NutritionAnalysis "*" -- "1" MacronutrientData
+IngredientNutrition "*" -- "1" MacronutrientData
+CostBreakdown "1" -- "1" PriceCategory
+
+MealPlan "1" *-- "*" MealSchedule
+MealPlan "1" o-- "*" DietaryOption
+MealPlan "1" o-- "*" Allergen
+MealPlan "1" o-- "1" Frequency
+MealPlan "1" -- "1" NutritionalSummary
+NutritionalSummary "1" -- "1" NutritionalTargets
+MealSchedule "*" o-- "1" WeekDay
+MealSchedule "1" *-- "*" Meal
+Meal "*" o-- "1" Recipe
+MealSchedule "*" -- "1" MacronutrientData
+
+Recipe <-- Meal
+```
