@@ -1,8 +1,7 @@
 📅 **Date**: 2025-11-20  
 📍 **Location**: Online  
 ⏰ **Time**: 22:30  
-⏳ **Duration**: _Not specified_
-
+⏳ **Duration**: 40min
 ---
 
 ## 👥 **Participants**
