@@ -33,3 +33,35 @@
 The team is actively reviewing backend & frontend improvements including mobile comparison, pricing logic, nutrition scoring, forum search, and nutrition tracking UI.X`   
 
 ---
+
+# Tracker Report — [11-21]
+
+## Issues in Review
+
+| Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
+|-----------|--------|-----------|--------------|----------------|---------------|---------------|
+| **#574** | *Update Requirements and Designs Based on Customer Meeting Feedback (10 Nov)* | @nuriba | @nuriba, @ArdaSaygan | 🟡 In Review | **2025-11-19** | |
+| **#608** | *Implement Price & Budget Category (Backend)* | @nuriba | @ffbilsel, @orbitstabilizer | 🟡 In Review | **2025-11-19** | |
+| **#638** | *Prepare Demo Cases and Plan for Lab 7 Report* | @ArdaSaygan | @nuriba, @y4z1c1 | 🟡 In Review | **2025-11-19** | |
+| **#642** | *Visual Issues with Food Comparison Chart* | @ArdaSaygan | @osmannselim, @berkgoktash | 🟡 In Review | **2025-11-19** | |
+| **#647** | *Meeting Notes for 20 November Milestone Planning Meeting* | @nuriba | @y4z1c1 | 🟡 In Review | **2025-11-21** | |
+
+## Pull Requests in Review
+
+| PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
+|-------|--------|---------|--------------|----------------|---------------|---------------|
+| **#645** | *Feat/629 follow mobile* | @osmannselim | @nuriba, @MeteDamar ,@onurkck928, @hasancankeles | 🟡 In Review | **2025-11-20** | Mobile interface for food comparison. |
+| **#643** | *Fix/642 Fix radar chart axis & visuals* | @ArdaSaygan | @y4z1c1, @berkgoktash | 🟡 In Review | **2025-11-20** | Radar chart axis & visual fixes. |
+| **#641** | *Pricing logic backed and price moderation implemented* | @nuriba | @orbitstabilizer, @berkaybilien, @ffbilsel | 🟡 In Review | **2025-11-21** | Adds price moderation backend logic. |
+| **#634** | *Feat/581* | @hasancankeles | @y4z1c1, @berkgoktash | 🟡 In Review | **2025-11-18** | Frontend forum search with ingredient matching. |
+| **#633** | *Update forum search with ingredient fuzzy matching* | @hasancankeles | @berkgoktash, @orbitstabilizer | 🟡 In Review | **2025-11-18** | Backend fuzzy matching update. |
+| **#627** | *Feat/nutrition tracking UI* | @y4z1c1 | @ArdaSaygan, @berkaybilien | 🟡 In Review | **2025-11-20** | Full nutrition-tracking UI with tests. |
+
+## Summary
+
+- **Total open issues:** 79 
+- **Total open pull requests:** 6 
+- **Issues currently in review:** 5 
+- **PRs currently in review:** 6 
+
+---
