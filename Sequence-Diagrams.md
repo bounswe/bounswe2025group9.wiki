@@ -32,7 +32,6 @@ sequenceDiagram
     participant Frontend
     participant FoodController
     participant FoodService
-    participant PriceService
     participant FoodRepository
     participant Database
     
@@ -52,11 +51,9 @@ sequenceDiagram
     FoodRepository-->>FoodService: foodEntities
     deactivate FoodRepository
     
-    %% NEW: Enrich with price data
-    FoodService->>PriceService: enrichWithPrices(foodEntities)
-    activate PriceService
-    PriceService-->>FoodService: foodItemsWithPrices
-    deactivate PriceService
+    %% Include stored base prices (1.1.5.1)
+    FoodService->>FoodService: enrichWithBasePrices(foodEntities)
+    Note over FoodService: Each food includes:<br/>- Base Price<br/>- Price Category ($, $$, $$$)<br/>- price_unit metadata
     
     FoodService-->>FoodController: foodItemDTOs
     deactivate FoodService
@@ -78,7 +75,7 @@ sequenceDiagram
     %% Propose New Food Item
     User->>Frontend: Submit New Food Item Form
     activate Frontend
-    Note over User,Frontend: Mandatory: Name, Category, Macros<br/>Optional: Micronutrients
+    Note over User,Frontend: Mandatory: Name, Category, Macros<br/>Optional: Micronutrients, Base Price, Serving Size
     Frontend->>FoodController: proposeNewFoodItem(foodItemData)
     activate FoodController
     FoodController->>FoodService: proposeFoodItem(foodItemData)
@@ -93,6 +90,12 @@ sequenceDiagram
         %% Calculate nutrition score per 1.1.3
         FoodService->>FoodService: calculateNutritionScore(foodItemData)
         Note over FoodService: Score = 0.30*ProteinZ + 0.30*CarbQuality<br/>+ 0.40*NutrientBalance (0.00-10.00)
+        
+        %% Validate price if provided (1.1.9.1, 1.1.9.2)
+        alt Base Price provided
+            FoodService->>FoodService: validatePriceSubmission(basePrice, currency, priceUnit)
+            Note over FoodService: Price pending moderator validation
+        end
         
         FoodService->>FoodRepository: save(newFoodItem, status="PENDING")
         activate FoodRepository
@@ -117,16 +120,16 @@ sequenceDiagram
     participant Frontend
     participant FoodController
     participant FoodService
-    participant PriceService
+    participant UserService
     participant FoodRepository
     participant Database
     
-    %% View Food Item Details
+    %% View Food Item Details with Micronutrients (1.1.7, 1.1.8)
     User->>Frontend: Select Food Item
     activate Frontend
-    Frontend->>FoodController: getFoodItemDetails(itemId)
+    Frontend->>FoodController: getFoodItemDetails(itemId, userId)
     activate FoodController
-    FoodController->>FoodService: retrieveFoodItemDetails(itemId)
+    FoodController->>FoodService: retrieveFoodItemDetails(itemId, userId)
     activate FoodService
     FoodService->>FoodRepository: findById(itemId)
     activate FoodRepository
@@ -142,21 +145,49 @@ sequenceDiagram
         FoodController-->>Frontend: errorResponse
         Frontend-->>User: Display Error Message
     else item found
-        %% NEW: Get current price from cache/API
-        FoodService->>PriceService: getCurrentPrice(itemId)
-        activate PriceService
-        PriceService-->>FoodService: priceData
-        deactivate PriceService
+        %% Get user's nutrition profile for tailored DV (1.1.7.3, 1.2.17)
+        alt userId provided
+            FoodService->>UserService: getNutritionProfile(userId)
+            activate UserService
+            UserService->>Database: query(userId, nutritionProfile)
+            activate Database
+            Database-->>UserService: profileData
+            deactivate Database
+            
+            alt user has nutrition profile
+                UserService-->>FoodService: userProfileDTO
+                Note over UserService,FoodService: Includes: age range, sex,<br/>pregnancy/lactation status
+                FoodService->>FoodService: calculateTailoredDV(profileData)
+            else no nutrition profile
+                UserService-->>FoodService: noProfile
+                FoodService->>FoodService: useGeneralAdultDV()
+            end
+            deactivate UserService
+        else no userId
+            FoodService->>FoodService: useGeneralAdultDV()
+        end
         
-        %% NEW: Include nutrition score formula reference per 1.1.3
+        %% Prepare micronutrient display (1.1.7)
+        FoodService->>FoodService: prepareMicronutrientData(foodEntity, dailyValues)
+        Note over FoodService: For each micronutrient:<br/>- Calculate coverage % vs DV (capped at 100%)<br/>- Prepare help tooltip (1.1.7.3)
+        
+        %% Prepare per 100g and per serving views (1.1.7.1, 1.1.8)
+        alt foodEntity has serving size
+            FoodService->>FoodService: calculatePerServingNutrition(foodEntity)
+            Note over FoodService: Scale all macro/micro values<br/>to serving size (1.1.8.2)
+        end
+        
+        %% Include nutrition score formula reference per 1.1.3
         FoodService->>FoodService: attachScoreReference(foodEntity)
         Note over FoodService: Include formula, data source,<br/>last update date
         
         FoodService-->>FoodController: foodItemDetailDTO
+        Note over FoodService,FoodController: Includes:<br/>- Macros (per 100g & per serving)<br/>- Micros with DV % (per 100g & per serving)<br/>- Help tooltips (tailored if profile exists)<br/>- Toggle capability<br/>- Base Price & Price Category<br/>- Score with formula reference
         deactivate FoodService
         FoodController-->>Frontend: foodItemDetailsResponse
         deactivate FoodController
-        Frontend-->>User: Display Food Item Details<br/>(with Price & Score Reference)
+        Frontend-->>User: Display Food Item Details
+        Note over Frontend,User: Shows:<br/>- Toggle: per 100g ⟷ per serving<br/>- Micronutrients with DV % and tooltips<br/>- Price & Score with references
         deactivate Frontend
     end
 ```
@@ -193,120 +224,203 @@ sequenceDiagram
     Frontend-->>User: Display Filtered Food Items
     deactivate Frontend
 ```
-### Fetch and Update Food Prices
-```mermaid
-sequenceDiagram
-    participant Scheduler
-    participant PriceService
-    participant MarketFiyatiAPI
-    participant FoodRepository
-    participant PriceCache
-    participant Database
-    
-    %% Automated Daily Price Update (1.1.5)
-    Scheduler->>PriceService: triggerDailyPriceUpdate()
-    activate PriceService
-    
-    PriceService->>FoodRepository: getAllActiveFoodItems()
-    activate FoodRepository
-    FoodRepository->>Database: query(status="APPROVED")
-    activate Database
-    Database-->>FoodRepository: foodItemsList
-    deactivate Database
-    FoodRepository-->>PriceService: activeFoodItems
-    deactivate FoodRepository
-    
-    loop For each food item
-        PriceService->>MarketFiyatiAPI: fetchPrice(foodItemName)
-        
-        alt API success
-            MarketFiyatiAPI-->>PriceService: priceData
-            PriceService->>PriceCache: updatePrice(itemId, priceData, timestamp)
-            activate PriceCache
-            PriceCache->>Database: upsert(priceRecord)
-            activate Database
-            Database-->>PriceCache: success
-            deactivate Database
-            PriceCache-->>PriceService: priceUpdated
-            deactivate PriceCache
-            
-        else API failure
-            MarketFiyatiAPI-->>PriceService: errorResponse
-            Note over PriceService: Use cached price data<br/>(graceful degradation)
-            PriceService->>PriceCache: getCachedPrice(itemId)
-            activate PriceCache
-            PriceCache-->>PriceService: cachedPriceData
-            deactivate PriceCache
-        end
-    end
-    
-    PriceService->>PriceService: logUpdateSummary()
-    Note over PriceService: Record: items updated,<br/>failures, timestamp
-    
-    PriceService-->>Scheduler: updateComplete
-    deactivate PriceService
-```
 
-### Get Food Price for User Request
+### Compare Food Items
 ```mermaid
 sequenceDiagram
     actor User
     participant Frontend
     participant FoodController
-    participant PriceService
-    participant PriceCache
-    participant MarketFiyatiAPI
+    participant FoodService
+    participant FoodRepository
     participant Database
     
-    User->>Frontend: Request Current Price
+    %% Compare Food Items (1.1.6)
+    User->>Frontend: Select Foods to Compare
     activate Frontend
-    Frontend->>FoodController: getFoodPrice(itemId)
+    Note over User,Frontend: User selects 2-5 food items
+    Frontend->>FoodController: compareFoodItems(foodItemIds, comparisonBasis)
     activate FoodController
-    FoodController->>PriceService: retrieveCurrentPrice(itemId)
-    activate PriceService
+    Note over Frontend,FoodController: comparisonBasis: "per_100g" or "per_serving"
     
-    %% Check cache first
-    PriceService->>PriceCache: getPrice(itemId)
-    activate PriceCache
-    PriceCache->>Database: query(itemId, orderBy=timestamp DESC)
-    activate Database
-    Database-->>PriceCache: priceRecord
-    deactivate Database
-    PriceCache-->>PriceService: cachedPrice
-    deactivate PriceCache
+    FoodController->>FoodService: retrieveComparisonData(foodItemIds, comparisonBasis)
+    activate FoodService
     
-    alt cache valid (less than 24 hours old)
-        PriceService-->>FoodController: priceDTO
-        Note over PriceService: Include: price, timestamp,<br/>data freshness indicator
+    %% Get food item details
+    loop For each food item
+        FoodService->>FoodRepository: findById(foodItemId)
+        activate FoodRepository
+        FoodRepository->>Database: query(foodItemId)
+        activate Database
+        Database-->>FoodRepository: foodItemData
+        deactivate Database
+        FoodRepository-->>FoodService: foodEntity
+        deactivate FoodRepository
+    end
+    
+    %% Normalize data based on comparison basis (1.1.6.2)
+    FoodService->>FoodService: normalizeNutritionData(foodEntities, comparisonBasis)
+    Note over FoodService: If "per_serving": scale all values<br/>to serving size for each food
+    
+    %% Prepare spider/radar chart data (1.1.6.1)
+    FoodService->>FoodService: prepareRadarChartData(normalizedData)
+    Note over FoodService: At least 5 axes:<br/>- Protein density<br/>- Fiber<br/>- Iron<br/>- Vitamin C<br/>- Saturated fat (inverse)
+    
+    FoodService-->>FoodController: comparisonDataDTO
+    Note over FoodService,FoodController: Includes: radar chart data,<br/>side-by-side nutrition tables,<br/>price comparison, legend
+    deactivate FoodService
+    
+    FoodController-->>Frontend: comparisonResponse
+    deactivate FoodController
+    Frontend-->>User: Display Interactive Comparison
+    Note over Frontend,User: Shows: spider/radar chart,<br/>toggle for per 100g/per serving,<br/>detailed nutrition tables
+    deactivate Frontend
+```
+
+### Set/Update Base Price (Moderator)
+```mermaid
+sequenceDiagram
+    actor Moderator
+    participant Frontend
+    participant ModeratorController
+    participant FoodService
+    participant PriceService
+    participant FoodRepository
+    participant Database
+    
+    %% Set/Update Base Price (1.1.5, 1.8.17, 1.1.9)
+    Moderator->>Frontend: Set/Update Price for Food Item
+    activate Frontend
+    Note over Moderator,Frontend: During approval or price update
+    Frontend->>ModeratorController: setFoodPrice(itemId, basePrice, priceUnit, servingSize)
+    activate ModeratorController
+    Note over Frontend,ModeratorController: priceUnit: "per_100g" (default) or "per_unit"<br/>servingSize: optional
+    
+    ModeratorController->>FoodService: updateFoodPriceAndServing(itemId, basePrice, priceUnit, servingSize)
+    activate FoodService
+    
+    %% Validate price data (1.1.9.2)
+    FoodService->>FoodService: validatePriceData(basePrice, priceUnit, currency)
+    Note over FoodService: Validate: basePrice > 0,<br/>priceUnit valid, currency specified
+    
+    alt invalid price data
+        FoodService-->>ModeratorController: validationError
+        ModeratorController-->>Frontend: errorResponse
+        Frontend-->>Moderator: Display Validation Error
+    else valid price data
+        %% Update food item with price (1.1.5.1)
+        FoodService->>FoodRepository: updatePrice(itemId, basePrice, priceUnit, currency)
+        activate FoodRepository
+        FoodRepository->>Database: update(itemId, basePrice, priceUnit, currency)
+        activate Database
+        Database-->>FoodRepository: success
+        deactivate Database
+        FoodRepository-->>FoodService: priceUpdated
+        deactivate FoodRepository
         
-    else cache stale or missing
-        PriceService->>MarketFiyatiAPI: fetchPrice(itemId)
-        
-        alt API success
-            MarketFiyatiAPI-->>PriceService: freshPriceData
-            PriceService->>PriceCache: updatePrice(itemId, freshPriceData)
-            activate PriceCache
-            PriceCache->>Database: upsert(priceRecord)
+        %% Update serving size if provided (1.1.8.1)
+        alt servingSize provided
+            FoodService->>FoodRepository: updateServingSize(itemId, servingSize)
+            activate FoodRepository
+            FoodRepository->>Database: update(itemId, servingSize, servingLabel)
             activate Database
-            Database-->>PriceCache: success
+            Note over FoodRepository,Database: Store: serving amount (g),<br/>label (e.g., "1 slice (30g)")
+            Database-->>FoodRepository: success
             deactivate Database
-            PriceCache-->>PriceService: updated
-            deactivate PriceCache
-            PriceService-->>FoodController: priceDTO
-            
-        else API failure
-            MarketFiyatiAPI-->>PriceService: errorResponse
-            Note over PriceService: Return stale cached data<br/>with warning
-            PriceService-->>FoodController: priceDTO(stale=true)
+            FoodRepository-->>FoodService: servingSizeUpdated
+            deactivate FoodRepository
+        end
+        
+        %% Auto-assign price category (1.1.5.3)
+        FoodService->>PriceService: calculatePriceCategory(itemId, basePrice, priceUnit)
+        activate PriceService
+        PriceService->>Database: getTertiles(priceUnit)
+        activate Database
+        Note over PriceService,Database: Get tertiles for foods with<br/>same price_unit
+        Database-->>PriceService: tertileData
+        deactivate Database
+        PriceService->>PriceService: assignCategory(basePrice, tertileData)
+        Note over PriceService: Assign: $ (lowest), $$ (middle),<br/>$$$ (highest) based on tertiles
+        PriceService->>Database: update(itemId, priceCategory)
+        activate Database
+        Database-->>PriceService: success
+        deactivate Database
+        PriceService-->>FoodService: categoryAssigned
+        deactivate PriceService
+        
+        %% Audit log (1.1.5.5)
+        FoodService->>Database: logPriceChange(itemId, moderatorId, oldPrice, newPrice, timestamp)
+        activate Database
+        Note over Database: Log: actor, old/new values,<br/>timestamp, reason
+        Database-->>FoodService: logged
+        deactivate Database
+        
+        FoodService-->>ModeratorController: priceSetDTO
+        deactivate FoodService
+        ModeratorController-->>Frontend: successResponse
+        deactivate ModeratorController
+        Frontend-->>Moderator: Display Price Set Confirmation
+        Note over Frontend,Moderator: Shows: Base Price, Price Category,<br/>Serving Size (if set)
+        deactivate Frontend
+    end
+```
+
+### Recalculate Price Categories
+```mermaid
+sequenceDiagram
+    participant Scheduler
+    participant PriceService
+    participant FoodRepository
+    participant Database
+    
+    %% Automated Price Category Recalculation (1.1.5.3)
+    Scheduler->>PriceService: triggerPriceCategoryRecalculation()
+    activate PriceService
+    Note over Scheduler,PriceService: Runs weekly or when ≥50 prices change
+    
+    %% Process each price_unit group separately
+    PriceService->>Database: getPriceUnitGroups()
+    activate Database
+    Database-->>PriceService: priceUnitList
+    deactivate Database
+    
+    loop For each price_unit
+        PriceService->>FoodRepository: getAllFoodsByPriceUnit(priceUnit)
+        activate FoodRepository
+        FoodRepository->>Database: query(priceUnit, orderBy=basePrice ASC)
+        activate Database
+        Database-->>FoodRepository: foodItemsWithPrices
+        deactivate Database
+        FoodRepository-->>PriceService: foodList
+        deactivate FoodRepository
+        
+        %% Calculate tertiles within this price_unit group (1.1.5.3)
+        PriceService->>PriceService: calculateTertiles(foodList)
+        Note over PriceService: Divide into 3 equal groups:<br/>Lowest 33% = $<br/>Middle 34% = $$<br/>Highest 33% = $$$
+        
+        %% Update categories for each food
+        loop For each food in group
+            alt category changed AND not manually overridden
+                PriceService->>Database: update(foodId, priceCategory)
+                activate Database
+                Note over PriceService,Database: Only update if no manual override<br/>exists (1.1.5.4)
+                Database-->>PriceService: updated
+                deactivate Database
+            end
         end
     end
     
+    PriceService->>Database: logRecalculation(timestamp, itemsUpdated)
+    activate Database
+    Database-->>PriceService: logged
+    deactivate Database
+    
+    PriceService-->>Scheduler: recalculationComplete
     deactivate PriceService
-    FoodController-->>Frontend: priceResponse
-    deactivate FoodController
-    Frontend-->>User: Display Price with Freshness Info
-    deactivate Frontend
 ```
+
+
+
 ## Use Case 2: User Profile Management
 ### View Profile
 ```mermaid
@@ -336,7 +450,7 @@ sequenceDiagram
     UserRepository-->>UserService: userEntity
     deactivate UserRepository
     
-    %% NEW: Get impact metrics (1.2.14)
+    %% Get impact metrics (1.2.14)
     UserService->>ImpactService: getImpactMetrics(userId)
     activate ImpactService
     ImpactService->>Database: queryMetrics(userId)
@@ -345,11 +459,11 @@ sequenceDiagram
     Database-->>ImpactService: metricsData
     deactivate Database
     ImpactService->>ImpactService: calculateImpactSummaryBadge(metricsData)
-    Note over ImpactService: Badge based on contribution level (1.2.17)
+    Note over ImpactService: Badge based on contribution level (1.2.16)
     ImpactService-->>UserService: impactMetricsDTO
     deactivate ImpactService
     
-    %% NEW: Get moderation history (1.2.12)
+    %% Get moderation history (1.2.12)
     UserService->>ModerationService: getUserModerationHistory(userId)
     activate ModerationService
     ModerationService->>Database: queryModerationActions(userId)
@@ -412,7 +526,7 @@ sequenceDiagram
     PostService-->>UserService: publicPostsDTO
     deactivate PostService
     
-    %% Get impact metrics (1.2.14) if visible
+    %% Get impact metrics (1.2.14) if visible (2.4.14)
     UserService->>ImpactService: getVisibleImpactMetrics(targetUserId)
     activate ImpactService
     ImpactService->>Database: queryMetrics(targetUserId)
@@ -420,7 +534,7 @@ sequenceDiagram
     Database-->>ImpactService: metricsData
     deactivate Database
     ImpactService->>ImpactService: applyVisibilitySettings(metricsData)
-    Note over ImpactService: Respect user's Show/Hide settings (1.2.15)
+    Note over ImpactService: Respect user's Show/Hide settings (2.4.14)
     ImpactService-->>UserService: visibleMetricsDTO
     deactivate ImpactService
     
@@ -527,8 +641,8 @@ sequenceDiagram
     actor User
     participant Frontend
     participant UserController
-    participant UserService
     participant FileService
+    participant UserService
     participant UserRepository
     participant FileStorage
     participant Database
@@ -603,7 +717,6 @@ sequenceDiagram
     participant Frontend
     participant UserController
     participant UserService
-    participant FileService
     participant UserRepository
     participant FileStorage
     participant Database
@@ -720,9 +833,8 @@ sequenceDiagram
     actor User
     participant Frontend
     participant UserController
-    participant UserService
     participant ReportService
-    participant UserRepository
+    participant UserService
     participant Database
     
     User->>Frontend: Report User
@@ -823,7 +935,7 @@ sequenceDiagram
     deactivate UserRepository
     
     ImpactService->>ImpactService: updateVisibilitySettings(userEntity, metricType, isVisible)
-    Note over ImpactService: Update user preferences for metric visibility
+    Note over ImpactService: Update user preferences for metric visibility (2.4.14)
     
     ImpactService->>UserRepository: save(updatedUser)
     activate UserRepository
@@ -865,7 +977,7 @@ sequenceDiagram
     Database-->>ImpactService: metricsData
     deactivate Database
     
-    %% Calculate badges (1.2.17)
+    %% Calculate badges (1.2.19)
     ImpactService->>BadgeService: calculateBadges(metricsData)
     activate BadgeService
     BadgeService->>BadgeService: evaluateBadgeCriteria(metricsData)
@@ -873,7 +985,7 @@ sequenceDiagram
     BadgeService-->>ImpactService: earnedBadges
     deactivate BadgeService
     
-    %% Get Impact Summary Badge (1.2.17)
+    %% Get Impact Summary Badge (1.2.16)
     ImpactService->>ImpactService: generateImpactSummaryBadge(metricsData)
     Note over ImpactService: Summary badge showing<br/>overall contribution level
     
@@ -882,7 +994,201 @@ sequenceDiagram
     UserController-->>Frontend: dashboardResponse
     deactivate UserController
     Frontend-->>User: Display Contributions with Badges
-    Note over Frontend,User: Shows metrics, badges,<br/>and recognition for positive actions
+    Note over Frontend,User: Shows metrics, badges,<br/>and recognition for positive actions (1.2.13)
+    deactivate Frontend
+```
+### Set Optional Nutrition Profile
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant UserController
+    participant UserService
+    participant UserRepository
+    participant Database
+    
+    User->>Frontend: Update Nutrition Profile (Optional)
+    activate Frontend
+    Note over User,Frontend: Optional fields (1.2.17):<br/>- Age range<br/>- Sex<br/>- Pregnancy/lactation status
+    Frontend->>UserController: updateNutritionProfile(userId, profileData)
+    activate UserController
+    
+    UserController->>UserService: setNutritionProfile(userId, profileData)
+    activate UserService
+    
+    UserService->>UserService: validateProfileData(profileData)
+    Note over UserService: Validate: age range valid,<br/>sex in allowed values,<br/>pregnancy/lactation boolean
+    
+    UserService->>UserRepository: findById(userId)
+    activate UserRepository
+    UserRepository->>Database: query(userId)
+    activate Database
+    Database-->>UserRepository: userData
+    deactivate Database
+    UserRepository-->>UserService: userEntity
+    deactivate UserRepository
+    
+    UserService->>UserService: updateNutritionProfileFields(userEntity, profileData)
+    Note over UserService: All fields remain private by default (2.4, 1.2.17.a)
+    
+    UserService->>UserRepository: save(updatedUser)
+    activate UserRepository
+    UserRepository->>Database: update(userId, nutritionProfile, privacySettings)
+    activate Database
+    Note over UserRepository,Database: Store with privacy flag:<br/>private=true (default per 1.2.17.a)
+    Database-->>UserRepository: success
+    deactivate Database
+    UserRepository-->>UserService: updated
+    deactivate UserRepository
+    
+    UserService-->>UserController: profileUpdatedDTO
+    deactivate UserService
+    UserController-->>Frontend: successResponse
+    deactivate UserController
+    Frontend-->>User: Display Update Confirmation
+    Note over Frontend,User: "Profile updated. This will tailor<br/>micronutrient Daily Values for you."
+    deactivate Frontend
+```
+
+### Follow/Unfollow
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant UserController
+    participant UserService
+    participant ImpactService
+    participant UserRepository
+    participant Database
+    
+    User->>Frontend: Follow/Unfollow Another User
+    activate Frontend
+    Frontend->>UserController: toggleFollow(userId, targetUserId)
+    activate UserController
+    UserController->>UserService: toggleUserFollow(userId, targetUserId)
+    activate UserService
+    
+    UserService->>UserRepository: checkFollowStatus(userId, targetUserId)
+    activate UserRepository
+    UserRepository->>Database: query(userId, targetUserId, followRelationship)
+    activate Database
+    Database-->>UserRepository: followStatus
+    deactivate Database
+    UserRepository-->>UserService: isFollowing
+    deactivate UserRepository
+    
+    alt isFollowing = true
+        %% Unfollow
+        UserService->>UserRepository: removeFollow(userId, targetUserId)
+        activate UserRepository
+        UserRepository->>Database: delete(followRelationship)
+        activate Database
+        Database-->>UserRepository: success
+        deactivate Database
+        UserRepository-->>UserService: unfollowed
+        deactivate UserRepository
+        
+        %% Update counts (1.2.18.b)
+        UserService->>ImpactService: updateFollowCounts(userId, targetUserId)
+        activate ImpactService
+        ImpactService->>Database: decrementFollowingCount(userId)
+        activate Database
+        Database-->>ImpactService: updated
+        deactivate Database
+        ImpactService->>Database: decrementFollowerCount(targetUserId)
+        activate Database
+        Database-->>ImpactService: updated
+        deactivate Database
+        ImpactService-->>UserService: countsUpdated
+        deactivate ImpactService
+        
+        UserService-->>UserController: unfollowedDTO
+    else isFollowing = false
+        %% Follow
+        UserService->>UserRepository: addFollow(userId, targetUserId)
+        activate UserRepository
+        UserRepository->>Database: insert(followRelationship, timestamp)
+        activate Database
+        Database-->>UserRepository: success
+        deactivate Database
+        UserRepository-->>UserService: followed
+        deactivate UserRepository
+        
+        %% Update counts (1.2.18.b)
+        UserService->>ImpactService: updateFollowCounts(userId, targetUserId)
+        activate ImpactService
+        ImpactService->>Database: incrementFollowingCount(userId)
+        activate Database
+        Database-->>ImpactService: updated
+        deactivate Database
+        ImpactService->>Database: incrementFollowerCount(targetUserId)
+        activate Database
+        Database-->>ImpactService: updated
+        deactivate Database
+        ImpactService-->>UserService: countsUpdated
+        deactivate ImpactService
+        
+        UserService-->>UserController: followedDTO
+    end
+    
+    deactivate UserService
+    UserController-->>Frontend: successResponse
+    deactivate UserController
+    Frontend->>Frontend: updateFollowButton()
+    Frontend-->>User: Display Updated Follow Status
+    Note over Frontend,User: Button text changes:<br/>Follow ⟷ Unfollow
+    deactivate Frontend
+```
+### View Following/Followers List
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant UserController
+    participant UserService
+    participant UserRepository
+    participant Database
+    
+    User->>Frontend: View Following/Followers
+    activate Frontend
+    Note over User,Frontend: From profile page (1.2.18.a)
+    Frontend->>UserController: getFollowLists(userId, listType)
+    activate UserController
+    Note over Frontend,UserController: listType: "following" or "followers"
+    
+    UserController->>UserService: retrieveFollowList(userId, listType)
+    activate UserService
+    
+    alt listType = "following"
+        UserService->>UserRepository: getUsersFollowedBy(userId)
+        activate UserRepository
+        UserRepository->>Database: query(followRelationships WHERE followerId=userId)
+        activate Database
+        Database-->>UserRepository: followedUsersData
+        deactivate Database
+        UserRepository-->>UserService: followedUsers
+        deactivate UserRepository
+        
+    else listType = "followers"
+        UserService->>UserRepository: getUsersFollowing(userId)
+        activate UserRepository
+        UserRepository->>Database: query(followRelationships WHERE followedId=userId)
+        activate Database
+        Database-->>UserRepository: followersData
+        deactivate Database
+        UserRepository-->>UserService: followerUsers
+        deactivate UserRepository
+    end
+    
+    UserService->>UserService: formatUserList(users)
+    Note over UserService: Include: username, profile photo,<br/>profession tags, badges
+    
+    UserService-->>UserController: followListDTO
+    deactivate UserService
+    UserController-->>Frontend: followListResponse
+    deactivate UserController
+    Frontend-->>User: Display Following/Followers List
+    Note over Frontend,User: Shows list with:<br/>- User profiles<br/>- Follow/Unfollow buttons<br/>- Follower/Following counts
     deactivate Frontend
 ```
 
@@ -895,7 +1201,6 @@ sequenceDiagram
     participant RecipeController
     participant RecipeService
     participant FoodService
-    participant PriceService
     participant RecipeRepository
     participant Database
     
@@ -918,28 +1223,23 @@ sequenceDiagram
         RecipeService->>FoodService: getIngredientsDetails(ingredientIds)
         activate FoodService
         FoodService-->>RecipeService: ingredientsDetails
-        Note over FoodService,RecipeService: Each ingredient references<br/>its food item (1.3.4)
+        Note over FoodService,RecipeService: Each ingredient references<br/>its food item with Base Price (1.3.4)
         deactivate FoodService
         
         %% Calculate nutrition score (1.3.7)
         RecipeService->>RecipeService: calculateNutritionScore(ingredientsDetails)
         Note over RecipeService: Aggregate score based on:<br/>ingredient quality, macronutrient balance,<br/>micronutrient density
         
-        %% Calculate recipe cost (1.3.5)
-        RecipeService->>PriceService: getIngredientsPrices(ingredientIds)
-        activate PriceService
-        PriceService-->>RecipeService: ingredientPrices
-        deactivate PriceService
-        
-        RecipeService->>RecipeService: estimateRecipeCost(ingredientPrices, quantities)
-        Note over RecipeService: Sum of ingredient costs<br/>from stored price attributes (1.3.5)
+        %% Calculate recipe cost using Base Prices (1.3.5, note after 1.3.6)
+        RecipeService->>RecipeService: estimateRecipeCost(ingredientsDetails, quantities)
+        Note over RecipeService: Sum ingredient costs from Base Price<br/>using quantity and price_unit<br/>Derive budget hint from Price Categories
         
         %% Save recipe
         RecipeService->>RecipeRepository: save(newRecipe)
         activate RecipeRepository
         RecipeRepository->>Database: insert(newRecipe)
         activate Database
-        Note over RecipeRepository,Database: Store: ingredients list, steps,<br/>nutrition score, total cost,<br/>per-ingredient costs
+        Note over RecipeRepository,Database: Store: ingredients list, steps,<br/>nutrition score, total cost,<br/>per-ingredient costs, budget hint
         Database-->>RecipeRepository: success
         deactivate Database
         RecipeRepository-->>RecipeService: savedRecipe
@@ -950,7 +1250,7 @@ sequenceDiagram
         RecipeController-->>Frontend: successResponse
         deactivate RecipeController
         Frontend-->>User: Display Success & New Recipe
-        Note over Frontend,User: Shows: recipe details, nutrition score,<br/>cost breakdown, ingredient links
+        Note over Frontend,User: Shows: recipe details, nutrition score,<br/>cost breakdown, ingredient links, budget hint
         deactivate Frontend
     end
 ```
@@ -962,7 +1262,6 @@ sequenceDiagram
     participant RecipeController
     participant RecipeService
     participant FoodService
-    participant PriceService
     participant RecipeRepository
     participant Database
     
@@ -991,24 +1290,19 @@ sequenceDiagram
         RecipeService->>FoodService: getIngredientsDetails(recipeEntity.ingredientIds)
         activate FoodService
         FoodService-->>RecipeService: ingredientsDetails
-        Note over FoodService,RecipeService: Each ingredient includes:<br/>- Link to food item<br/>- Nutritional values<br/>- Current price
+        Note over FoodService,RecipeService: Each ingredient includes:<br/>- Link to food item<br/>- Nutritional values<br/>- Current Base Price
         deactivate FoodService
         
-        %% Recalculate cost with current prices (1.3.5)
-        RecipeService->>PriceService: getCurrentPrices(ingredientIds)
-        activate PriceService
-        PriceService-->>RecipeService: currentPrices
-        deactivate PriceService
-        
-        RecipeService->>RecipeService: recalculateRecipeCost(currentPrices, quantities)
-        Note over RecipeService: Display both per-ingredient<br/>and total recipe costs (1.3.5)
+        %% Recalculate cost with current Base Prices (1.3.5)
+        RecipeService->>RecipeService: recalculateRecipeCost(ingredientsDetails, quantities)
+        Note over RecipeService: Use stored Base Price from each<br/>food item (1.1.5.1)<br/>Display per-ingredient & total costs (1.3.5)
         
         RecipeService-->>RecipeController: recipeDetailsDTO
         deactivate RecipeService
         RecipeController-->>Frontend: recipeDetailsResponse
         deactivate RecipeController
         Frontend-->>User: Display Recipe Details
-        Note over Frontend,User: Shows: ingredients with nutritional links,<br/>steps, nutrition score, cost breakdown
+        Note over Frontend,User: Shows: ingredients with nutritional links,<br/>steps, nutrition score, cost breakdown, budget hint
         deactivate Frontend
     end
     
@@ -1020,7 +1314,6 @@ sequenceDiagram
     participant Frontend
     participant RecipeController
     participant RecipeService
-    participant PriceService
     participant RecipeRepository
     participant Database
     
@@ -1042,15 +1335,9 @@ sequenceDiagram
     deactivate RecipeRepository
     
     alt cost-based sorting requested (1.3.6.a, 1.3.6.b, 1.3.6.c)
-        %% Get current prices for all ingredients
-        RecipeService->>PriceService: getRecipesCosts(recipeIds)
-        activate PriceService
-        Note over PriceService: Get stored prices for all<br/>ingredients in recipes (1.3.4)
-        PriceService-->>RecipeService: costData
-        deactivate PriceService
-        
-        RecipeService->>RecipeService: calculateRecipeCosts(recipeEntities, costData)
-        Note over RecipeService: Sum ingredient costs for each recipe (1.3.5)
+        %% Calculate costs using stored Base Prices
+        RecipeService->>RecipeService: calculateRecipeCosts(recipeEntities)
+        Note over RecipeService: Sum ingredient Base Prices<br/>for each recipe (1.3.5)
         
         alt best cost-to-nutrition ratio (1.3.6.c)
             RecipeService->>RecipeService: calculateCostToNutritionRatio(costs, nutritionScores)
@@ -1093,14 +1380,13 @@ sequenceDiagram
 sequenceDiagram
     participant Scheduler
     participant RecipeService
-    participant PriceService
     participant RecipeRepository
     participant Database
     
-    %% Automated Recipe Cost Update (triggered after price updates)
+    %% Automated Recipe Cost Update (triggered after Base Price updates)
     Scheduler->>RecipeService: triggerRecipeCostUpdate()
     activate RecipeService
-    Note over Scheduler,RecipeService: Runs daily after price fetch (1.1.5)
+    Note over Scheduler,RecipeService: Runs after moderator updates Base Prices
     
     RecipeService->>RecipeRepository: getAllActiveRecipes()
     activate RecipeRepository
@@ -1114,15 +1400,15 @@ sequenceDiagram
     loop For each recipe
         RecipeService->>RecipeService: extractIngredientIds(recipe)
         
-        %% Get updated prices (1.3.4, 1.3.5)
-        RecipeService->>PriceService: getIngredientsPrices(ingredientIds)
-        activate PriceService
-        PriceService-->>RecipeService: currentPrices
-        Note over PriceService,RecipeService: Get stored price attribute<br/>for each ingredient (1.3.4)
-        deactivate PriceService
+        %% Get current Base Prices (1.3.4, 1.3.5)
+        RecipeService->>Database: getIngredientBasePrices(ingredientIds)
+        activate Database
+        Note over RecipeService,Database: Get stored Base Price<br/>for each ingredient (1.1.5.1)
+        Database-->>RecipeService: currentBasePrices
+        deactivate Database
         
-        RecipeService->>RecipeService: recalculateTotalCost(currentPrices, quantities)
-        Note over RecipeService: Sum of ingredient costs (1.3.5)
+        RecipeService->>RecipeService: recalculateTotalCost(currentBasePrices, quantities)
+        Note over RecipeService: Sum of ingredient costs using<br/>Base Price × quantity (1.3.5)
         
         alt cost changed
             RecipeService->>RecipeRepository: updateRecipeCost(recipeId, newCost)
@@ -3136,16 +3422,21 @@ sequenceDiagram
     participant Frontend
     participant ModeratorController
     participant FoodService
+    participant PriceService
     participant ModeratorService
     participant Database
     
-    %% Approve Food Submission
-    Moderator->>Frontend: Approve Submission
+    %% Approve Food Submission with Price (1.8.17)
+    Moderator->>Frontend: Approve Submission & Set/Correct Price
     activate Frontend
-    Frontend->>ModeratorController: approveSubmission(moderatorId, submissionId)
+    Note over Moderator,Frontend: Moderator reviews Base Price<br/>and Serving Size (1.8.17)
+    Frontend->>ModeratorController: approveSubmission(moderatorId, submissionId, basePrice, priceUnit, servingSize)
     activate ModeratorController
-    ModeratorController->>FoodService: approveSubmission(moderatorId, submissionId)
+    ModeratorController->>FoodService: approveSubmission(moderatorId, submissionId, basePrice, priceUnit, servingSize)
     activate FoodService
+    
+    %% Validate price data (1.1.9.2)
+    FoodService->>FoodService: validatePriceData(basePrice, priceUnit)
     
     %% Update submission status
     FoodService->>Database: update(submissionId, status="APPROVED")
@@ -3154,10 +3445,23 @@ sequenceDiagram
     deactivate Database
     
     %% Convert to active food item (1.1.2.1)
-    FoodService->>FoodService: convertToFoodItem(submissionData)
-    FoodService->>Database: insert(newFoodItem, status="ACTIVE")
+    FoodService->>FoodService: convertToFoodItem(submissionData, basePrice, priceUnit, servingSize)
+    FoodService->>Database: insert(newFoodItem, status="ACTIVE", basePrice, priceUnit, servingSize)
     activate Database
-    Database-->>FoodService: success
+    Database-->>FoodService: foodItemId
+    deactivate Database
+    
+    %% Auto-assign price category (1.1.5.3)
+    FoodService->>PriceService: calculatePriceCategory(foodItemId, basePrice, priceUnit)
+    activate PriceService
+    PriceService-->>FoodService: categoryAssigned
+    deactivate PriceService
+    
+    %% Audit log (1.1.5.5, 1.8.17)
+    FoodService->>Database: logPriceSetDuringApproval(foodItemId, moderatorId, basePrice, timestamp)
+    activate Database
+    Note over Database: Log: moderator set price during<br/>approval, edits are audit-logged
+    Database-->>FoodService: logged
     deactivate Database
     
     %% Log moderation action (1.8.9, 2.4.12)
@@ -3176,6 +3480,7 @@ sequenceDiagram
     ModeratorController-->>Frontend: successResponse
     deactivate ModeratorController
     Frontend-->>Moderator: Display Approval Confirmation
+    Note over Frontend,Moderator: Shows: food item activated,<br/>price & category set
     deactivate Frontend
 ```
 ### Reject Food Submission
