@@ -53,7 +53,7 @@ sequenceDiagram
     
     %% Include stored base prices (1.1.5.1)
     FoodService->>FoodService: enrichWithBasePrices(foodEntities)
-    Note over FoodService: Each food includes:<br/>- Base Price<br/>- Price Category ($, $$, $$$)<br/>- price_unit metadata
+    Note over FoodService: Each food includes Base Price and Price Category
     
     FoodService-->>FoodController: foodItemDTOs
     deactivate FoodService
@@ -294,14 +294,14 @@ sequenceDiagram
     Note over Moderator,Frontend: During approval or price update
     Frontend->>ModeratorController: setFoodPrice(itemId, basePrice, priceUnit, servingSize)
     activate ModeratorController
-    Note over Frontend,ModeratorController: priceUnit: "per_100g" (default) or "per_unit"<br/>servingSize: optional
+    Note over Frontend,ModeratorController: priceUnit: per_100g (default) or per_unit
     
     ModeratorController->>FoodService: updateFoodPriceAndServing(itemId, basePrice, priceUnit, servingSize)
     activate FoodService
     
     %% Validate price data (1.1.9.2)
     FoodService->>FoodService: validatePriceData(basePrice, priceUnit, currency)
-    Note over FoodService: Validate: basePrice > 0,<br/>priceUnit valid, currency specified
+    Note over FoodService: Validate basePrice greater than 0 and priceUnit valid and currency specified
     
     alt invalid price data
         FoodService-->>ModeratorController: validationError
@@ -324,7 +324,7 @@ sequenceDiagram
             activate FoodRepository
             FoodRepository->>Database: update(itemId, servingSize, servingLabel)
             activate Database
-            Note over FoodRepository,Database: Store: serving amount (g),<br/>label (e.g., "1 slice (30g)")
+            Note over FoodRepository,Database: Store serving amount in grams and label
             Database-->>FoodRepository: success
             deactivate Database
             FoodRepository-->>FoodService: servingSizeUpdated
@@ -336,11 +336,11 @@ sequenceDiagram
         activate PriceService
         PriceService->>Database: getTertiles(priceUnit)
         activate Database
-        Note over PriceService,Database: Get tertiles for foods with<br/>same price_unit
+        Note over PriceService,Database: Get tertiles for foods with same price_unit
         Database-->>PriceService: tertileData
         deactivate Database
         PriceService->>PriceService: assignCategory(basePrice, tertileData)
-        Note over PriceService: Assign: $ (lowest), $$ (middle),<br/>$$$ (highest) based on tertiles
+        Note over PriceService: Assign low, middle, or high based on tertiles
         PriceService->>Database: update(itemId, priceCategory)
         activate Database
         Database-->>PriceService: success
@@ -351,7 +351,7 @@ sequenceDiagram
         %% Audit log (1.1.5.5)
         FoodService->>Database: logPriceChange(itemId, moderatorId, oldPrice, newPrice, timestamp)
         activate Database
-        Note over Database: Log: actor, old/new values,<br/>timestamp, reason
+        Note over Database: Log actor, old and new values, timestamp, reason
         Database-->>FoodService: logged
         deactivate Database
         
@@ -360,7 +360,7 @@ sequenceDiagram
         ModeratorController-->>Frontend: successResponse
         deactivate ModeratorController
         Frontend-->>Moderator: Display Price Set Confirmation
-        Note over Frontend,Moderator: Shows: Base Price, Price Category,<br/>Serving Size (if set)
+        Note over Frontend,Moderator: Shows Base Price, Price Category, and Serving Size if set
         deactivate Frontend
     end
 ```
