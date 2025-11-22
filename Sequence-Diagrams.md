@@ -2234,6 +2234,76 @@ sequenceDiagram
     deactivate ForumController
     deactivate Frontend
 ```
+### View Personalized Feed
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant ForumController
+    participant FeedService
+    participant UserService
+    participant PostService
+    participant Database
+    
+    User->>Frontend: View Personalized Feed
+    activate Frontend
+    Frontend->>ForumController: getPersonalizedFeed(userId, pagination)
+    activate ForumController
+    ForumController->>FeedService: generatePersonalizedFeed(userId, pagination)
+    activate FeedService
+    
+    %% Get users followed by current user (1.4.19)
+    FeedService->>UserService: getFollowedUsers(userId)
+    activate UserService
+    UserService->>Database: query(followRelationships WHERE followerId=userId)
+    activate Database
+    Database-->>UserService: followedUserIds
+    deactivate Database
+    UserService-->>FeedService: followedUsersDTO
+    deactivate UserService
+    
+    %% Get posts from followed users (1.4.19.a)
+    FeedService->>PostService: getPostsByAuthors(followedUserIds, pagination)
+    activate PostService
+    PostService->>Database: query(posts WHERE authorId IN followedUserIds, orderBy=created DESC)
+    activate Database
+    Database-->>PostService: postsFromFollowedUsers
+    deactivate Database
+    PostService-->>FeedService: followedUsersPosts
+    deactivate PostService
+    
+    %% Get posts liked by followed users (1.4.19.a)
+    FeedService->>PostService: getPostsLikedBy(followedUserIds, pagination)
+    activate PostService
+    PostService->>Database: query(likes WHERE userId IN followedUserIds, orderBy=timestamp DESC)
+    activate Database
+    Database-->>PostService: likedPostIds
+    deactivate Database
+    PostService->>Database: query(posts WHERE id IN likedPostIds)
+    activate Database
+    Database-->>PostService: likedPosts
+    deactivate Database
+    PostService-->>FeedService: postsLikedByFollowed
+    deactivate PostService
+    
+    %% Merge and deduplicate (1.4.19.b)
+    FeedService->>FeedService: mergeAndDeduplicatePosts(followedUsersPosts, postsLikedByFollowed)
+    Note over FeedService: Remove duplicates by post ID<br/>Sort by timestamp DESC<br/>Apply pagination
+    
+    %% Add context for each post
+    FeedService->>FeedService: addFeedContext(mergedPosts, followedUserIds)
+    Note over FeedService: For each post, indicate:<br/>"Posted by [username] (following)"<br/>"Liked by [username] (following)"
+    
+    FeedService-->>ForumController: personalizedFeedDTO
+    Note over FeedService,ForumController: Includes: posts with context,<br/>pagination info, total count
+    deactivate FeedService
+    
+    ForumController-->>Frontend: feedResponse
+    deactivate ForumController
+    Frontend-->>User: Display Personalized Feed
+    Note over Frontend,User: Shows posts with context:<br/>- From followed users<br/>- Liked by followed users<br/>- No duplicates (1.4.19.b)<br/>- Chronological order (1.4.19.a)
+    deactivate Frontend
+```
 ## Use Case 5: Meal Planner
 ### Open Meal Planner
 ```mermaid
@@ -4253,4 +4323,409 @@ sequenceDiagram
     
     ModerationService-->>Scheduler: checkComplete
     deactivate ModerationService
+```
+
+## Use Case 9: Nutrition Tracking
+
+### Access Nutrition Tracking Page
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant UserService
+    participant Database
+    
+    User->>Frontend: Access Nutrition Tracking Page
+    activate Frontend
+    Frontend->>NutritionController: getNutritionTrackingData(userId, date)
+    activate NutritionController
+    NutritionController->>NutritionService: retrieveDailyTracking(userId, date)
+    activate NutritionService
+    
+    %% Get user's personalized targets (1.9.3)
+    NutritionService->>UserService: getNutritionTargets(userId)
+    activate UserService
+    UserService->>Database: query(userId, nutritionTargets)
+    activate Database
+    Database-->>UserService: targetsData
+    deactivate Database
+    
+    alt targetsData exists
+        UserService-->>NutritionService: existingTargets
+    else no targets (first use per 1.9.3.1)
+        UserService->>UserService: calculatePersonalizedTargets(userProfile)
+        Note over UserService: Calculate from:<br/>- Height<br/>- Weight<br/>- Activity level<br/>Include max safe thresholds (1.9.3.3)
+        UserService->>Database: saveTargets(userId, calculatedTargets)
+        activate Database
+        Database-->>UserService: saved
+        deactivate Database
+        UserService-->>NutritionService: newTargets
+    end
+    deactivate UserService
+    
+    %% Get daily meal logs (1.9.1)
+    NutritionService->>Database: queryMealLogs(userId, date)
+    activate Database
+    Note over NutritionService,Database: Get logs for:<br/>- Breakfast<br/>- Lunch<br/>- Dinner<br/>- Snacks
+    Database-->>NutritionService: mealLogsData
+    deactivate Database
+    
+    %% Calculate daily totals (1.9.2)
+    NutritionService->>NutritionService: calculateDailyTotals(mealLogsData)
+    Note over NutritionService: Sum macros and micros<br/>across all meals
+    
+    %% Calculate meal-level breakdowns (1.9.2)
+    NutritionService->>NutritionService: calculateMealBreakdowns(mealLogsData)
+    
+    %% Prepare visualization data (1.9.4)
+    NutritionService->>NutritionService: prepareVisualizationData(dailyTotals, targets)
+    Note over NutritionService: Create:<br/>- Circular progress for macros<br/>- Bar indicators for micros<br/>- Color codes (green/yellow/red)<br/>- Daily summary card
+    
+    NutritionService-->>NutritionController: trackingDataDTO
+    Note over NutritionService,NutritionController: Includes: targets, logs,<br/>totals, visualizations
+    deactivate NutritionService
+    
+    NutritionController-->>Frontend: trackingResponse
+    deactivate NutritionController
+    Frontend-->>User: Display Nutrition Tracking Page
+    Note over Frontend,User: Shows:<br/>- Meal categories with food items<br/>- Daily totals vs targets<br/>- Visual progress indicators<br/>- Warnings for exceeded thresholds
+    deactivate Frontend
+```
+
+### Log Food Item to Meal
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant FoodService
+    participant Database
+    
+    User->>Frontend: Add Food Item to Meal
+    activate Frontend
+    Note over User,Frontend: User selects:<br/>- Food item<br/>- Meal category (Breakfast/Lunch/Dinner/Snacks)<br/>- Quantity & serving size
+    Frontend->>NutritionController: logMealItem(userId, date, mealCategory, foodItemId, quantity, servingSize)
+    activate NutritionController
+    
+    NutritionController->>NutritionService: addMealEntry(userId, date, mealCategory, foodItemId, quantity, servingSize)
+    activate NutritionService
+    
+    %% Get food item nutrition data from Food Database (1.9.7.1)
+    NutritionService->>FoodService: getFoodNutritionData(foodItemId)
+    activate FoodService
+    FoodService->>Database: query(foodItemId)
+    activate Database
+    Database-->>FoodService: foodItemData
+    deactivate Database
+    FoodService-->>NutritionService: nutritionDataDTO
+    Note over FoodService,NutritionService: Canonical data from Food Database<br/>following 1.1.8 standards
+    deactivate FoodService
+    
+    %% Calculate nutrition for logged quantity (1.9.2.c)
+    NutritionService->>NutritionService: scaleNutritionToQuantity(nutritionDataDTO, quantity, servingSize)
+    Note over NutritionService: Scale macros and micros<br/>based on actual quantity consumed
+    
+    %% Save meal entry (1.9.1.b)
+    NutritionService->>Database: insertMealEntry(userId, date, mealCategory, foodItemId, quantity, timestamp)
+    activate Database
+    Note over Database: Store: food reference,<br/>quantity, serving, timestamp (1.9.1.c)
+    Database-->>NutritionService: entrySaved
+    deactivate Database
+    
+    %% Recalculate daily totals (1.9.2)
+    NutritionService->>NutritionService: recalculateDailyTotals(userId, date)
+    Note over NutritionService: Sum all meal entries<br/>for the day
+    
+    %% Check for threshold warnings (1.9.3.4)
+    NutritionService->>NutritionService: checkMicronutrientThresholds(newTotals, targets)
+    Note over NutritionService: Identify any micronutrients<br/>exceeding safe thresholds
+    
+    %% Update visualization data (1.9.4.2, 1.9.6.2)
+    NutritionService->>NutritionService: updateVisualizationData(newTotals, targets)
+    Note over NutritionService: Real-time update of:<br/>- Progress bars<br/>- Color indicators (1.9.4.2)<br/>- Warning flags
+    
+    NutritionService-->>NutritionController: mealEntryAddedDTO
+    Note over NutritionService,NutritionController: Includes: updated totals,<br/>warnings, visual indicators
+    deactivate NutritionService
+    
+    NutritionController-->>Frontend: successResponse
+    deactivate NutritionController
+    Frontend->>Frontend: updateVisualsRealTime()
+    Note over Frontend: Update charts and indicators<br/>immediately (1.9.6.2)
+    Frontend-->>User: Display Updated Tracking
+    Note over Frontend,User: Shows:<br/>- New meal entry<br/>- Updated daily totals<br/>- Threshold warnings (if any)
+    deactivate Frontend
+```
+
+### Edit/Delete Meal Entry
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant Database
+    
+    User->>Frontend: Edit/Delete Meal Entry
+    activate Frontend
+    Note over User,Frontend: For current or previous days (1.9.6.1)
+    Frontend->>NutritionController: updateMealEntry(userId, entryId, action, newData)
+    activate NutritionController
+    Note over Frontend,NutritionController: action: "edit" or "delete"
+    
+    NutritionController->>NutritionService: processMealEntryUpdate(userId, entryId, action, newData)
+    activate NutritionService
+    
+    alt action = "edit"
+        NutritionService->>Database: updateMealEntry(entryId, quantity, servingSize)
+        activate Database
+        Database-->>NutritionService: updated
+        deactivate Database
+        
+    else action = "delete"
+        NutritionService->>Database: deleteMealEntry(entryId)
+        activate Database
+        Database-->>NutritionService: deleted
+        deactivate Database
+    end
+    
+    %% Recalculate daily totals (1.9.6.2)
+    NutritionService->>NutritionService: recalculateDailyTotals(userId, date)
+    
+    %% Update visualization in real-time (1.9.6.2)
+    NutritionService->>NutritionService: updateVisualizationData(newTotals, targets)
+    
+    NutritionService-->>NutritionController: entryUpdatedDTO
+    deactivate NutritionService
+    NutritionController-->>Frontend: successResponse
+    deactivate NutritionController
+    Frontend->>Frontend: updateVisualsRealTime()
+    Frontend-->>User: Display Updated Tracking
+    deactivate Frontend
+```
+
+### Set/Customize Nutrition Targets
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant Database
+    
+    User->>Frontend: Customize Nutrition Targets
+    activate Frontend
+    Note over User,Frontend: Review auto-generated targets<br/>and optionally modify (1.9.3.2)
+    Frontend->>NutritionController: updateNutritionTargets(userId, customTargets)
+    activate NutritionController
+    
+    NutritionController->>NutritionService: setCustomTargets(userId, customTargets)
+    activate NutritionService
+    
+    %% Validate custom targets
+    NutritionService->>NutritionService: validateTargets(customTargets)
+    Note over NutritionService: Validate:<br/>- Values within reasonable ranges<br/>- Max safe thresholds respected (1.9.3.3)
+    
+    alt invalid targets
+        NutritionService-->>NutritionController: validationError
+        NutritionController-->>Frontend: errorResponse
+        Frontend-->>User: Display Validation Error
+    else valid targets
+        NutritionService->>Database: updateNutritionTargets(userId, customTargets)
+        activate Database
+        Database-->>NutritionService: updated
+        deactivate Database
+        
+        NutritionService-->>NutritionController: targetsUpdatedDTO
+        deactivate NutritionService
+        NutritionController-->>Frontend: successResponse
+        deactivate NutritionController
+        Frontend-->>User: Display Updated Targets
+        Note over Frontend,User: All tracking visualizations<br/>now use custom targets
+        deactivate Frontend
+    end
+```
+
+### View Historical Nutrition Data
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant Database
+    
+    User->>Frontend: Navigate to Past Date
+    activate Frontend
+    Note over User,Frontend: User selects a previous date (1.9.5.2)
+    Frontend->>NutritionController: getNutritionTrackingData(userId, pastDate)
+    activate NutritionController
+    NutritionController->>NutritionService: retrieveDailyTracking(userId, pastDate)
+    activate NutritionService
+    
+    %% Get historical meal logs (1.9.5.1)
+    NutritionService->>Database: queryMealLogs(userId, pastDate)
+    activate Database
+    Note over NutritionService,Database: Data persisted by date (1.9.5.1)
+    Database-->>NutritionService: historicalMealLogsData
+    deactivate Database
+    
+    %% Get targets used on that date
+    NutritionService->>Database: getNutritionTargets(userId, effectiveDate=pastDate)
+    activate Database
+    Database-->>NutritionService: targetsData
+    deactivate Database
+    
+    %% Calculate daily totals for that date
+    NutritionService->>NutritionService: calculateDailyTotals(historicalMealLogsData)
+    
+    %% Prepare visualization
+    NutritionService->>NutritionService: prepareVisualizationData(dailyTotals, targets)
+    
+    NutritionService-->>NutritionController: historicalTrackingDataDTO
+    deactivate NutritionService
+    NutritionController-->>Frontend: historicalTrackingResponse
+    deactivate NutritionController
+    Frontend-->>User: Display Historical Nutrition Data
+    Note over Frontend,User: Shows past meal logs<br/>and nutrient summaries (1.9.5.2)<br/>Synced across devices (1.9.5.3)
+    deactivate Frontend
+```
+
+### Propose Custom Food for Tracking
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant FoodController
+    participant FoodService
+    participant Database
+    
+    User->>Frontend: Search for Food Item
+    activate Frontend
+    Note over User,Frontend: User searches for food not in database
+    Frontend->>NutritionController: searchFoodForTracking(searchTerm)
+    activate NutritionController
+    NutritionController->>FoodService: searchFoodDatabase(searchTerm)
+    activate FoodService
+    FoodService->>Database: query(searchTerm)
+    activate Database
+    Database-->>FoodService: noResults
+    deactivate Database
+    FoodService-->>NutritionController: foodNotFound
+    deactivate FoodService
+    NutritionController-->>Frontend: notFoundResponse
+    deactivate NutritionController
+    
+    Frontend-->>User: Display "Food not found. Add custom food?"
+    deactivate Frontend
+    
+    User->>Frontend: Propose Custom Food Item
+    activate Frontend
+    Note over User,Frontend: Follow submission workflow (1.9.7.2)
+    Frontend->>FoodController: proposeNewFoodItem(foodItemData)
+    activate FoodController
+    Note over FoodController: Same workflow as 1.1.2.1<br/>requires moderator approval
+    FoodController-->>Frontend: proposalSubmittedResponse
+    deactivate FoodController
+    Frontend-->>User: Display "Submitted for approval"
+    Note over Frontend,User: User can track this food once<br/>moderator approves it
+    deactivate Frontend
+```
+
+### Sync Nutrition Data Across Devices
+```mermaid
+sequenceDiagram
+    participant MobileApp
+    participant WebApp
+    participant NutritionController
+    participant NutritionService
+    participant Database
+    
+    %% User adds entry on mobile
+    MobileApp->>NutritionController: addMealEntry(userId, date, entryData)
+    activate NutritionController
+    NutritionController->>NutritionService: addMealEntry(userId, date, entryData)
+    activate NutritionService
+    NutritionService->>Database: insertMealEntry(entryData)
+    activate Database
+    Database-->>NutritionService: entrySaved
+    deactivate Database
+    NutritionService-->>NutritionController: entryAddedDTO
+    deactivate NutritionService
+    NutritionController-->>MobileApp: successResponse
+    deactivate NutritionController
+    
+    %% User opens web app
+    WebApp->>NutritionController: getNutritionTrackingData(userId, date)
+    activate NutritionController
+    NutritionController->>NutritionService: retrieveDailyTracking(userId, date)
+    activate NutritionService
+    NutritionService->>Database: queryMealLogs(userId, date)
+    activate Database
+    Note over NutritionService,Database: Synchronized data (1.9.5.3)
+    Database-->>NutritionService: mealLogsData
+    deactivate Database
+    NutritionService-->>NutritionController: trackingDataDTO
+    deactivate NutritionService
+    NutritionController-->>WebApp: trackingResponse
+    deactivate NutritionController
+    
+    Note over MobileApp,WebApp: Data consistency ensured<br/>across platforms (1.9.5.3)
+```
+
+### View Nutrition with Visual Indicators
+```mermaid
+sequenceDiagram
+    actor User
+    participant Frontend
+    participant NutritionController
+    participant NutritionService
+    participant Database
+    
+    User->>Frontend: View Daily Nutrition Summary
+    activate Frontend
+    Frontend->>NutritionController: getNutritionSummary(userId, date)
+    activate NutritionController
+    NutritionController->>NutritionService: generateNutritionSummary(userId, date)
+    activate NutritionService
+    
+    %% Get totals and targets
+    NutritionService->>Database: getDailyTotalsAndTargets(userId, date)
+    activate Database
+    Database-->>NutritionService: totalsAndTargets
+    deactivate Database
+    
+    %% Prepare visualizations (1.9.4)
+    NutritionService->>NutritionService: prepareVisualizations(totalsAndTargets)
+    
+    %% Circular progress charts for macros (1.9.4.1.a)
+    NutritionService->>NutritionService: createMacroProgressCharts(macros, targets)
+    Note over NutritionService: Create circular progress for:<br/>- Calories<br/>- Protein<br/>- Carbohydrates<br/>- Fats
+    
+    %% Horizontal bar indicators for micros (1.9.4.1.b)
+    NutritionService->>NutritionService: createMicroBarIndicators(micros, targets)
+    Note over NutritionService: Create bar charts for:<br/>- Vitamins (A, C, D, B12, etc.)<br/>- Minerals (Iron, Calcium, etc.)
+    
+    %% Daily nutrition summary card (1.9.4.1.c)
+    NutritionService->>NutritionService: createSummaryCard(totalsAndTargets)
+    
+    %% Apply color-coded feedback (1.9.4.2)
+    NutritionService->>NutritionService: applyColorCoding(visualizations, targets)
+    Note over NutritionService: Color codes:<br/>Green: within recommended range<br/>Yellow: approaching bounds<br/>Red: exceeding safe threshold (1.9.3.4)
+    
+    %% Add tooltips with numeric values (1.9.4.3)
+    NutritionService->>NutritionService: addTooltips(visualizations)
+    Note over NutritionService: Tooltips show:<br/>- Numeric values (g/mg)<br/>- Percentage of daily target
+    
+    NutritionService-->>NutritionController: visualizationDTO
+    deactivate NutritionService
+    NutritionController-->>Frontend: visualizationResponse
+    deactivate NutritionController
+    Frontend-->>User: Display Interactive Visualizations
+    Note over Frontend,User: Shows:<br/>- Circular progress (macros)<br/>- Horizontal bars (micros)<br/>- Color-coded indicators<br/>- Summary card<br/>- Hover tooltips with values
+    deactivate Frontend
 ```
