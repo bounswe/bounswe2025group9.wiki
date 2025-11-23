@@ -65,3 +65,31 @@ The team is actively reviewing backend & frontend improvements including mobile 
 - **PRs currently in review:** 6 
 
 ---
+
+
+# Tracker Report — [11-23]
+
+## Issues in Review
+
+| Issue ID | Title | Assignee | Reviewer(s) | Review Status | Last Updated | Note |
+|-----------|--------|-----------|--------------|----------------|---------------|---------------|
+| **#648** | *Profile Photo Upload Bug in Mobile* | @onurkck928 | @osmannselim | 🟡 In Review | **2025-11-21** | Waiting for PR [#649](https://github.com/bounswe/bounswe2025group9/pull/649) |
+
+## Pull Requests in Review
+
+| PR ID | Title | Author | Reviewer(s) | Review Status | Last Updated | Note |
+|-------|--------|---------|--------------|----------------|---------------|---------------|
+| **#649** | *Fix profile photo cache issue in mobile app* | @onurkck928 | @osmannselim, @hasancankeles | 🟡 In Review | **2025-11-22** | |
+| **#652** | *Feat/622 integrate data in fndds database* | @ArdaSaygan | @orbitstabilizer, @berkaybilien | 🟡 In Review | **2025-11-22** | |
+| **#655** | *Feat/add micronutrients in food catalog* | @ArdaSaygan | @y4z1c1, @berkgoktash | 🟡 In Review | **2025-11-22** | |
+| **#657** | *Feat/connect nutrition tracking backenmd* | @y4z1c1 | @ArdaSaygan, @berkaybilien | 🟡 In Review | **2025-11-22** | |
+| **#660** | *doc: updated README with built instructions* | @orbitstabilizer | @berkaybilien | 🟡 In Review | **2025-11-22** | |
+
+## Summary
+
+- **Total open issues:** 69 
+- **Total open pull requests:** 5
+- **Issues currently in review:** 1
+- **PRs currently in review:** 5
+
+---
