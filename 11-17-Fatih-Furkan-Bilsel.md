@@ -1,0 +1,2 @@
+### during lab:
+- Prepared backend requirements compliance part of the milestone preparation report [milestone preparation report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
