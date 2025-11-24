@@ -117,7 +117,7 @@
 * [Nuri Başar]()
 * [Mete Damar]()
 * [Fatih Furkan Bilsel]()
-* [Hasancan Keleş]()
+* [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Hasancan-Keles)
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017%E2%80%90Berk-Goktas)
 * [Osman Selim Yüksel]()
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017%E2%80%90Berkay%E2%80%90Bilen)
