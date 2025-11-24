@@ -83,7 +83,7 @@
 ### 11-3
 
 * [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Arda-Saygan)
-* [Yusuf Anıl Yazıcı]()
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903%E2%80%90Yusuf%E2%80%90Anil%E2%80%90Yazici)
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-03-YusufAkin)
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Onur-K%C3%BC%C3%A7%C3%BCk)
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Nuri-Ba%C5%9Far)
@@ -97,7 +97,7 @@
 ### 11-10
 
 * [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9010-Arda-Saygan)
-* [Yusuf Anıl Yazıcı]()
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9010-Yusuf-Anil-Yazici)
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-10-YusufAkin)
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Onur-K%C3%BC%C3%A7%C3%BCk)
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9010-Nuri-Ba%C5%9Far)
@@ -111,7 +111,7 @@
 ### 11-17
 
 * [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Arda-Saygan)
-* [Yusuf Anıl Yazıcı]()
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Yusuf-Anil-Yazici)
 * [Yusuf Akın]()
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Onur-K%C3%BC%C3%A7%C3%BCk)
 * [Nuri Başar]()
