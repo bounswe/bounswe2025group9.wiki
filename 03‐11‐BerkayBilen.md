@@ -5,4 +5,4 @@
 ### During Lab
 
 * Worked on planning the Moderation features for the MVP.
-* Wrote the "Acceptance Test Plan" (Section 5) for the Moderation features in the MVP report (#559).
+* Wrote the "Acceptance Test Plan" (Section 5) for the Moderation features in the MVP report (#559)[https://github.com/bounswe/bounswe2025group9/issues/559].
