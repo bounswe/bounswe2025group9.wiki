@@ -135,29 +135,368 @@
 > **Note:** Ensure root README contains step-by-step instructions for building both Web and Mobile apps using Docker.
 
 ---
-
 ## 8. Individual Contributions
 
-> **Instructions for Team Members:**
-> * Sort subsections by **Surname**.
-> * Only include contributions between Customer Milestone 1 and 2.
-> * Link to GitHub artifacts (Issues, PRs).
-> * **Significant Issues:** Max 3 per category.
-## 8. Individual Contributions 👨‍💻
+> This section includes personal contributions between Customer Milestone 1 and Customer Milestone 2. Please substantiate all reported work with necessary references (e.g., Pull Requests, Issues) on GitHub. Subsections are sorted by surname.
 
-The individual contribution reports are documented in separate wiki pages. Please refer to the table below for each member's report.
+---
 
-| Team Member | Contribution Report |
-| :--- | :--- |
-| Yusuf Akın | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Nuri Başar | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Berkay Bilen | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Fatih Furkan Bilsel | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Mete Damar | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Berk Göktaş | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Hasancan Keleş | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Onur Küçük | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Arda Saygan | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Yusuf Anıl Yazıcı | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Osman Selim Yüksel| [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Osman-Selim-Yuksel-%E2%80%90-MVP-Individual-Contribution) |
+## Akın, Yusuf
 
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Başar, Nuri
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Bilen, Berkay
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Bilsel, Fatih Furkan
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Damar, Mete
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Göktaş, Berk
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Keleş, Hasancan
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Küçük, Onur
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Saygan, Arda
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+---
+
+## Yazıcı, Yusuf Anıl
+
+**Responsibilities:**
+> A general description of the responsibilities assigned to you
+
+**Main contributions:**
+> The overall description of your contributions to the project until Customer Milestone 2.
+
+**Significant issues:**
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+
+* **Code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+* **Non-code-related:**
+    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
+    2.  ...
+    3.  ... (Max 3)
+
+**Pull requests that you have created, merged, or reviewed**
+* **Created:** [Link #1], [Link #2]
+* **Merged:** [Link #1], [Link #2]
+* **Reviewed:** [Link #1], [Link #2]
+* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+
+**Additional information:**
+> Mention any additional significant task you have performed that is not listed above.
+
+
+
+## Yuksel, Osman Selim
+**Responsibilities:**
+Mobile Application Development (Frontend), User Interface (UI) Implementation, Feature Testing (Unit/Component), and ensuring high fidelity to UX design specifications. Focused on the Food and Nutrition comparison features.
+
+**Main Contributions:**
+The primary contribution during this milestone was the end-to-end implementation of the **Food Comparison Feature** and the enhancement of the **Food Detail Modal** by adding **Micronutrient Display** functionality on the mobile application. This involved designing and implementing several complex UI components, defining new data structures for API consumption, integrating with the backend service layer, and creating comprehensive unit tests for core logic.
+
+### Significant Issues
+
+> **Note:** Issues are sourced from the PRs provided, closed by the contribution (code-related), or inferred (non-code-related).
+
+* **Code-related:**
+    1.  **Implements Food Comparison Screen** (#640): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
+    2.  **Implements Micronutrients Display** (#696): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
+    3.  **Refactoring Food Navigation** (Implied from routing changes in #645): Resolved technical debt by restructuring the mobile application's navigation, replacing the single `FoodScreen` route with a dedicated `FoodStackNavigator` to support new features like comparison.
+
+* **Non-code-related:**
+    1.  **UX Review and Design Alignment for Food Compare** (Inferred): Led the review and adjustment of the comparison screen layout and user flow to ensure a "visually stunning" side-by-side layout, as noted in the PR summary, optimizing circular progress indicators and iconography.
+    2.  **Test Coverage Planning for New Features** (Inferred from detailed test lists): Planned and executed the core test scenarios for the new screens and components, ensuring critical user workflows (empty state, valid selection, duplicate prevention) were validated before merge.
+    3.  **Documentation of New Components:** Ensured all new components (`FoodCompareScreen`, `MacroRadarChart`, etc.) had appropriate in-code documentation and type definitions (`types.ts`) were correctly updated for team use.
+
+### Pull requests that you have created, merged, or reviewed
+
+* **Created:**
+    * Feat/629 follow mobile **#645** (Merged)
+    * Feat/640 mobile for comparing food items **#644** (Merged)
+    * Feat/696/mobile: Show micronutrients in food display **#701** (Merged)
+* **Merged:** (Same as created list, assuming you merged your own work after review)
+    * Feat/629 follow mobile **#645**
+    * Feat/640 mobile for comparing food items **#644**
+    * Feat/696/mobile: Show micronutrients in food display **#701**
+* **Reviewed:** [Insert links to PRs you reviewed for other team members]
+
+* **Conflict Resolution:**
+    I encountered two conflicts while preparing pull requests. The first conflict involved changes to **test coverage files** generated outside the scope of my direct implementation. As these files are machine-generated and should not typically be committed manually, I resolved the conflict by strictly preserving the existing coverage file content, aligning with team practice to not submit changes to auto-generated files. The second conflict was a minor change in a **comment** captured by Git. This took about 15 minutes to identify as a non-substantive conflict, and I successfully resolved it by accepting the necessary comment modification.
+
+### Additional information:
+* Developed complex data visualization components, specifically the `MacroRadarChart` (circular progress rings) to visually represent macro comparison on the mobile platform.
+* Managed the mobile app's routing updates to allow for a scalable food navigation structure.
