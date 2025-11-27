@@ -92,7 +92,7 @@
 * [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903-Hasancan-Keles)
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%903%E2%80%90Berk-Goktas)
 * [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9003-Osman-Selim-Yuksel)
-* [Berkay Bilen]()
+* [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/03%E2%80%9011%E2%80%90BerkayBilen)
 
 ### 11-10
 
