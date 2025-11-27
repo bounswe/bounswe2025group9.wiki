@@ -121,3 +121,8 @@
 * [Berk Göktaş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017%E2%80%90Berk-Goktas)
 * [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/17%E2%80%9011-Osman-Selim-Yuksel)
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017%E2%80%90Berkay%E2%80%90Bilen)
+
+
+### 11-24
+* [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-24-YusufAkin)
+
