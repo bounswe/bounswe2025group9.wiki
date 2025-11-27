@@ -323,35 +323,54 @@ These improvements collectively enhanced code quality, coordination, and develop
 
 ---
 
-## Bilsel, Fatih Furkan
+## **Bilsel, Fatih Furkan**
 
-**Responsibilities:**
-> A general description of the responsibilities assigned to you
+**Responsibilities:**  
+Backend feature development, requirements update, report preparation.
 
-**Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+**Main Contributions:**  
+Contributed to backend reporting, badge system, social features (follow & feed), and refinement of Nutrition Score requirements.
 
-**Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+**Significant issues:**  
 
-* **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+-   **Code-related:**
+    
+    1.  **Backend Report Functionality** — [#561](https://github.com/bounswe/bounswe2025group9/pull/561)  
+        Implemented the full report generation and return logic on the backend.
+        
+    2.  **Badge System Backend Support** — [#563](https://github.com/bounswe/bounswe2025group9/pull/563)  
+        Added backend-level badge handling capabilities.
+        
+    3.  **Follow/Unfollow + Forum Feed Implementation** — [#618](https://github.com/bounswe/bounswe2025group9/pull/618), [#619](https://github.com/bounswe/bounswe2025group9/pull/619)  
+        Developed social features and feed aggregation logic.
+        
+-   **Non-code-related:**
+    
+    1.  **Nutrition Score Requirement Refinement** — [#588](https://github.com/bounswe/bounswe2025group9/issues/588)  
+        Created and updated issues defining serving-size vs. 100g score rules.
+        
+    2.  **Created Subtask for Nutrition Score Display**  
+        Added follow-up issue for UI/logic clarification on displaying both score types.
+        
+    3.  **Contributed to MVP Report (Backend Testing Strategy)**  
+        Assisted preparation of the testing section during lab.
+        
 
-* **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
 
-**Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+-   **Created / Merged:**
+    
+    -   Report functionality — [#561](https://github.com/bounswe/bounswe2025group9/pull/561)
+        
+    -   Badge backend support — [#563](https://github.com/bounswe/bounswe2025group9/pull/563)
+        
+    -   Follow/unfollow functionality — [#618](https://github.com/bounswe/bounswe2025group9/pull/618)
+        
+    -   Forum feed implementation — [#619](https://github.com/bounswe/bounswe2025group9/pull/619)
+        
+-   **Reviewed:**
+    
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+**Additional information:**  
 
 ---
 
