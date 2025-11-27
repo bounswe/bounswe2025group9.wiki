@@ -32,5 +32,6 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 
 ## [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
 
+### [Customer Milestone 2 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 
 
