@@ -309,12 +309,14 @@ By offering these features, the platform contributes to making **healthy eating 
 Users shall be able to follow and unfollow other users.
   - (a) Users shall be able to view the list of users they follow and who follow them.
   - (b) The system shall update follower and following counts after each follow/unfollow action.
-</details>
 
 - 1.2.19 (Badges for Helpful Users)
 The system shall display badges for users who consistently provide helpful tips or posts.
   - (a) Badges shall appear on the user’s profile and next to their posts.
   - (b) Badge assignment shall be based on post likes or community feedback.
+</details>
+
+
 
 <details>
 <summary id="13-recipe-management">
