@@ -159,5 +159,5 @@ The individual contribution reports are documented in separate wiki pages. Pleas
 | Onur Küçük | [Individual Contribution](URL_TO_WIKI_PAGE) |
 | Arda Saygan | [Individual Contribution](URL_TO_WIKI_PAGE) |
 | Yusuf Anıl Yazıcı | [Individual Contribution](URL_TO_WIKI_PAGE) |
-| Osman Selim Yüksel| [Individual Contribution](URL_TO_WIKI_PAGE) |
+| Osman Selim Yüksel| [Individual Contribution](https://github.com/bounswe/bounswe2025group9/wiki/Osman-Selim-Yuksel-%E2%80%90-MVP-Individual-Contribution) |
 
