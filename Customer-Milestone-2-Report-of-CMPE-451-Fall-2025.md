@@ -410,7 +410,7 @@ Only the **most significant top 3** per category are included.
 ---
 
 **Additional information:**  
-- Contributed to refining database schemas and initiating the integration of the FNDSS dataset by parsing multiple CSVs and preparing a unified food database structure (Issue [#615](https://github.com/bounswe/bounswe2025group9/issues/615)). Although, the full schema migration could not be completed before the MVP deadline due to its broad effect on the system, the effort will help us for schema refinement in. final relase.
+- Contributed to refining database schemas and initiating the integration of the FNDSS dataset by parsing multiple CSVs and preparing a unified food database structure (Issue [#615](https://github.com/bounswe/bounswe2025group9/issues/615)). Although, the full schema migration could not be completed before the MVP deadline due to its broad effect on the system, the effort will help us for schema refinement in final relase.
 ---
 
 ## **Bilsel, Fatih Furkan**
