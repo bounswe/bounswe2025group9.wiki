@@ -536,32 +536,42 @@ Contributed to backend reporting, badge system, social features (follow & feed),
 ## Saygan, Arda
 
 **Responsibilities:**
-> A general description of the responsibilities assigned to you
+Project Lead, communication with customers, food comparison in frontend, enhancing database with micronutrients 
 
 **Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+I found a new database that enhanced our current food catalog in terms of quantity and detail of food items. This helped us include micronutrients data to our foods. I integrated this new database and updated some of the features, such as food catalog to show micronutrients as well. I also added screens for food comparison, improved admin panel page, and fixed the logic for food proposal.
 
 **Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
 
 * **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+
+    1.  [Found New Database For Nutrients, Especially Micro-nutritions](https://github.com/bounswe/bounswe2025group9/issues/615) (#615) - Analyzed and integrated new food database source
+    2.  [Implementing Frontend For Comparing Food Items](https://github.com/bounswe/bounswe2025group9/issues/606) (#606 ) - Implemented a food comparison screen, utilizing Radar charts.
+    3.  [Connect Food Proposal Backend In Mobile ](https://github.com/bounswe/bounswe2025group9/issues/681) (#681 ) - Integrated food proposal logic into mobile frontend
 
 * **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1.   [Prepare Demo Cases and Plan for Lab 7 Report](https://github.com/bounswe/bounswe2025group9/issues/638) (#638 ) - Contributed to the two demo scenarios that was demonstrated during the milestone presentation
+    2.  [Meeting Notes for Customer Meeting 10-11-2025](https://github.com/bounswe/bounswe2025group9/issues/567) (#567 ) - Organized a customer meeting with Suzan hoca, which shaped the milestone goals
+    3.  [Writing Section 5 : Acceptence Test Plan for Lab Report](https://github.com/bounswe/bounswe2025group9/issues/559) (#559) - Contributed to creating use cases for the next milestone
+        
 
 **Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+* **Created:**  
+        - [#620 Fix/601 meal planner fetches all of the food db](https://github.com/bounswe/bounswe2025group9/pull/620)
+	- [#621 Feat/606 frontend for comparing food items](https://github.com/bounswe/bounswe2025group9/pull/621)
+	- [#643 Fix/642 Fix radar chart axis & visuals](https://github.com/bounswe/bounswe2025group9/pull/643)
+	- [#652 Feat/622 integrate data in fndds database](https://github.com/bounswe/bounswe2025group9/pull/652)
+	- [#655 Feat/add micronutrients in food catalog ](https://github.com/bounswe/bounswe2025group9/pull/655)
+	- [#693 Feat/681 connect food proposal backend in mobile](https://github.com/bounswe/bounswe2025group9/pull/693)
 
+* **Merged or Reviewed:** 
+	- [#627 Feat/nutrition tracking UI ](https://github.com/bounswe/bounswe2025group9/pull/627)
+	- [#657 Feat/connect nutrition tracking backenmd](https://github.com/bounswe/bounswe2025group9/pull/657)
+	- [#704 feat: Integrate liked posts API and update filters](https://github.com/bounswe/bounswe2025group9/pull/704)
+	- [#711 feat: add migration file to populate database with price tags ](https://github.com/bounswe/bounswe2025group9/pull/711)
+    
 **Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+I practiced on demo presentation and populated the data that will be shown in the presentation.
 
 ---
 
