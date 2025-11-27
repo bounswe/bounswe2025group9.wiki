@@ -60,7 +60,7 @@
 | **Customer Feedback & Reflections** | Summary of [feedback](https://moodle.bogazici.edu.tr/mod/page/view.php?id=1022541) and team reflections. | **Berk** | |
 | **Project Deliverables List** | List status of all deliverables. | **Nuri** | |
 | **Status Evaluation & Impact** | Reflection on the project plan. <br> *Note: Standards were postponed; significant progress made; Mobile currently focused on bug fixes + UI polish.* | **Yusuf + Berkay** | |
-| **Tools & Process Evaluation** | Cover Issue/PR tracking (Nuri), CI integration (Yusuf), and mandatory tests for PRs. | **F. Furkan Bilsel** | |
+| **Tools & Process Evaluation** | Cover Issue/PR tracking (Nuri), CI integration (Yusuf), and mandatory tests for PRs. | **F. Furkan Bilsel** | [#732](https://github.com/bounswe/bounswe2025group9/issues/732) |
 | **Requirements Progress** | Status breakdown: Not started / In Progress / Completed.<br>*(Completed = Implemented, Tested, Documented, Deployed).* | **Nuri** | |
 | **Planning & Team Process** | Write-up of the planning phase and team dynamics. | **Arda** | [#721](https://github.com/bounswe/bounswe2025group9/issues/731)|
 | **Utilized Standards** | Documentation of standards used in the project. | **Hasancan** | |
