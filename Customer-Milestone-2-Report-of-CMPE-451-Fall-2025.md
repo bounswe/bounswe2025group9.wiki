@@ -17,9 +17,11 @@
 
 ### 2.1. Summary of Customer Feedback and Reflections
 > Summarize the feedback received during Milestone 1 and previous meetings. Reflect on how this feedback influenced your current direction.
+> You can check [the feedback in meeting notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
 
 ### 2.2. List and Status of Deliverables
 > List all project deliverables and their current status.
+> You can check previous lab reports 
 
 | Deliverable Name | Status | Notes |
 | :--- | :--- | :--- |
@@ -33,6 +35,7 @@
 
 ### 2.4. Evaluation of Tools and Processes
 > Evaluate the tools (e.g., Jira, GitHub, Slack) and processes (e.g., Agile, Scrum) used to manage the team project.
+> You can talk about CI and Bodily PR tracking (done by Nuri, for example [review tracking reports](https://github.com/bounswe/bounswe2025group9/wiki/Week-11%E2%80%9003-Review-Tracking-Reports) )
 
 ### 2.5. Requirements Addressed
 > Provide progress according to requirements. 
@@ -79,7 +82,7 @@
 
 ## 5. UX Design
 > Analysis of design philosophy regarding accessibility and inclusivity for smart environments.
-
+> You can talk about the use cases in demo, you can check the [meetings notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
 ### 5.1. Key Use Case Description
 > Briefly describe a primary use case (e.g., specific scenario of a user interacting with the system in a smart environment).
 
