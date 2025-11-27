@@ -366,34 +366,51 @@ These improvements collectively enhanced code quality, coordination, and develop
 
 ## Bilen, Berkay
 
-**Responsibilities:**
-> A general description of the responsibilities assigned to you
+**Responsibilities:**  
+Responsible for backend feature development including nutrition tracking and private food endpoints, database schema refinement, backend test maintenance, API design, and participation in moderation planning and demo preparation. Also contributed to pricing-related research and integration of external datasets with system reliability improvements.
 
-**Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+**Main contributions:**  
+Between Customer Milestone 1 and 2, I implemented the full nutrition tracking module, private food endpoints, and contributed to test coverage improvements by fixing broken tests and adding new ones. I reviewed critical backend PRs, resolved migration and schema inconsistencies, and contributed to the initial integration work for the FNDSS dataset. Additionally, I supported moderation feature planning, researched micronutrients, and helped prepare a consistent demo data strategy.
 
-**Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+---
+
+**Significant issues:**  
+Only the **most significant top 3** per category are included.
 
 * **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1. **Nutrition Tracking Backend Implementation** ([#583](https://github.com/bounswe/bounswe2025group9/issues/583)) — Implemented all nutrition-tracking endpoints and designed related models.  
+    2. **Private Food Endpoints** ([#675](https://github.com/bounswe/bounswe2025group9/issues/664?issue=bounswe%7Cbounswe2025group9%7C675)) — Added private food functionality and updated associated backend structures.  
+    3. **Fixing Broken and Missing Unit Tests** ([#573](https://github.com/bounswe/bounswe2025group9/issues/573)) — Identified failing tests after recent merges, fixed them, and added missing cases.
 
 * **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1. **Demo Data Strategy Preparation** ([#636](https://github.com/bounswe/bounswe2025group9/issues/636)) — Co-designed a demonstrable and consistent demo data strategy.  
+    2. **Moderation Feature Planning & Acceptance Test Plan** ([#559](https://github.com/bounswe/bounswe2025group9/issues/559)) — Contributed to planning discussions and authored the acceptance test section.  
+    3. **Micronutrient Research** ([#615](https://github.com/bounswe/bounswe2025group9/issues/615)) — Conducted research and provided input on micronutrient taxonomy and dataset alignment.
+
+---
 
 **Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+* **Created:**  
+  - Nutrition tracking implementation — [#646](https://github.com/bounswe/bounswe2025group9/pull/646)  
+  - Private food endpoints — [#665](https://github.com/bounswe/bounswe2025group9/pull/665)  
+  - Additional backend test cases — [#625](https://github.com/bounswe/bounswe2025group9/pull/625)  
 
+* **Reviewed:**  
+  - Pricing migration fix — [#641](https://github.com/bounswe/bounswe2025group9/pull/641)  
+  - General backend PRs — [#667](https://github.com/bounswe/bounswe2025group9/pull/667),  
+    [#652 diff](https://github.com/bounswe/bounswe2025group9/pull/652)  
+  - Test updates — [#624](https://github.com/bounswe/bounswe2025group9/pull/624)  
+  - Cache invalidation — [#564](https://github.com/bounswe/bounswe2025group9/pull/564)  
+  - Bug fix — [#570](https://github.com/bounswe/bounswe2025group9/pull/570)
+
+* **Conflict Summary (if applicable):**  
+  Encountered schema and migration conflicts during the pricing feature integration (PR [#641](https://github.com/bounswe/bounswe2025group9/pull/641)). These were resolved by regenerating inconsistent migrations, fixing model dependencies, and ensuring schema compatibility across updated models.
+
+---
+
+**Additional information:**  
+- Contributed to refining database schemas and initiating the integration of the FNDSS dataset by parsing multiple CSVs and preparing a unified food database structure (Issue [#615](https://github.com/bounswe/bounswe2025group9/issues/615)). Although, the full schema migration could not be completed before the MVP deadline due to its broad effect on the system, the effort will help us for schema refinement in. final relase.
 ---
 
 ## **Bilsel, Fatih Furkan**
