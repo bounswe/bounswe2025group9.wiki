@@ -261,32 +261,74 @@ These improvements collectively enhanced code quality, coordination, and develop
 ## Akın, Yusuf
 
 **Responsibilities:**
-> A general description of the responsibilities assigned to you
 
-**Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+1. DevOps and deployment:
+   * Managed the deployment of both web and mobile applications.
+   * Implemented CI/CD workflows to improve development safety and reliability, including Django unit tests and APK build automation.
+   * Handled database migrations carefully to keep production data intact while applying updates.
+   * Dockerized mobile builds and maintained docker-compose configuration with environment variables for reproducible deployments.
 
-**Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+2. Backend-Frontend Coordination:
+
+   * Coordinated backend and frontend interaction, reporting frontend bugs, pointing missing endpoints, and addressing optimization problems.
+   * Implemented new management endpoints and fixed access restrictions issues using token-based authentication for certificates and other sensitive media.
+
+**Main Contributions:**
+
+1. Implemented a moderation backend and integrated it with the web frontend to allow content management for accounts, foods, and forum posts.
+2. Redesigned the backend for media file access (profile images, foods, certificates), enabling:
+
+   * Food image caching to improve frontend performance.
+   * Access control for sensitive media like certificates.
+   * Better scalability and maintainability for media storage.
+
+**Significant Issues:**
 
 * **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+
+  1. [Cache images to backend #551](https://github.com/bounswe/bounswe2025group9/issues/551) – Food images were served directly from external URLs, hurting performance. Implemented a caching layer with a fallback to the original link.
+  2. [Backend stores certificates without name mangling and gives access without authentication #550](https://github.com/bounswe/bounswe2025group9/issues/550) – Fixed certificate storage to enforce authentication and proper filename handling.
+  3. [Meal-planner fetches all of the food DB before rendering #601](https://github.com/bounswe/bounswe2025group9/issues/601) – Optimized meal-planner API to return only relevant data, avoiding unnecessary full-database fetches on the frontend.
 
 * **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
 
-**Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+  1. Reported broken food image links bug: [#613](https://github.com/bounswe/bounswe2025group9/issues/613)
+  2. Reported meal-planner fetching all food DB before rendering: [#601](https://github.com/bounswe/bounswe2025group9/issues/601)
+  3. Reported sensitive data appearing in profile view: [#611](https://github.com/bounswe/bounswe2025group9/issues/611)
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+**Pull Requests Created, Merged, or Reviewed:**
+
+* **Created:**
+
+- [#548](https://github.com/bounswe/bounswe2025group9/pull/548) – Fixed certificate verification logic with new user-tag relationship.
+- [#564](https://github.com/bounswe/bounswe2025group9/pull/564) – Added token-based access control for media files (profile pictures and certificates), closing [#550](https://github.com/bounswe/bounswe2025group9/issues/550).
+- [#612](https://github.com/bounswe/bounswe2025group9/pull/612) – Implemented food image caching system, closing [#551](https://github.com/bounswe/bounswe2025group9/issues/551) and [#556](https://github.com/bounswe/bounswe2025group9/issues/556).
+- [#605](https://github.com/bounswe/bounswe2025group9/pull/605) – Removed redundant hooks slowing down food load times.
+- [#570](https://github.com/bounswe/bounswe2025group9/pull/570) – Fixed missing badges field in profile serializer, closing [#569](https://github.com/bounswe/bounswe2025group9/issues/569).
+- [#624](https://github.com/bounswe/bounswe2025group9/pull/624) – Implemented moderation endpoints for accounts, foods, and forum; refactored frontend to use these endpoints.
+- [#626](https://github.com/bounswe/bounswe2025group9/pull/626) – Added Django test CI workflow.
+- [#672](https://github.com/bounswe/bounswe2025group9/pull/672) – Dockerized mobile app build.
+- [#660](https://github.com/bounswe/bounswe2025group9/pull/660) – Refactored docker-compose.yaml to use environment variables with `.env.example` file and updated README instructions.
+
+* **Reviewed:**
+
+- [#625](https://github.com/bounswe/bounswe2025group9/pull/625) – Reviewed and pointed out failing tests, later fixed.
+- [#619](https://github.com/bounswe/bounswe2025group9/pull/619) & [#618](https://github.com/bounswe/bounswe2025group9/pull/618) – Code reviews.
+- [#568](https://github.com/bounswe/bounswe2025group9/pull/568) – Reviewed backend integration issues; later addressed in [#624](https://github.com/bounswe/bounswe2025group9/pull/624).
+- [#652](https://github.com/bounswe/bounswe2025group9/pull/652) – Reviewed new FNDDS DB integration, fixing migration issues.
+
+**Conflict Summary:**
+
+* Mainly migration issues occurred, as two PRs made changes to the same model. These were resolved easily because the features were generally exclusive. Maintaining a linear history and separating parallel, workable tasks also reduced the number of conflicts.
+* No significant merge conflicts were encountered except for [#570](https://github.com/bounswe/bounswe2025group9/pull/570) (closing [#569](https://github.com/bounswe/bounswe2025group9/issues/569)), which involved a minor issue with the badge serializer, likely introduced after a previous merge.
+
+
+**Additional Information:**
+
+* Conducted performance profiling for web frontend and optimized image and API requests.
+* Provided mentorship and guidance to frontend team on integrating backend endpoints efficiently.
+* Ensured all deployments and CI/CD processes adhered to best practices for production stability.
+
 
 ---
 
