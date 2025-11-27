@@ -29,3 +29,5 @@
 - [Meeting Nov 18](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9018-Meeting-Note)
 
 - [Meeting Nov 20](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-20)
+
+- [Meeting Nov 27](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
