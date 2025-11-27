@@ -33,9 +33,95 @@
 ### 2.3. Evaluation of Status and Impact (Reflection)
 > Evaluate the status of the deliverables listed above. Discuss the impact of any delays or changes on your overall project plan.
 
-### 2.4. Evaluation of Tools and Processes
-> Evaluate the tools (e.g., Jira, GitHub, Slack) and processes (e.g., Agile, Scrum) used to manage the team project.
-> You can talk about CI and Bodily PR tracking (done by Nuri, for example [review tracking reports](https://github.com/bounswe/bounswe2025group9/wiki/Week-11%E2%80%9003-Review-Tracking-Reports) )
+### **2.4. Evaluation of Tools and Processes**
+
+During this milestone, the team strengthened its development workflow by introducing structured coordination roles and expanding automation through CI pipelines. These changes improved integration quality, reduced manual workload, and increased overall development efficiency.
+
+----------
+
+#### **Version Control & Project Coordination**
+
+A new **Issue and PR Coordinator** role was introduced to streamline workflow management.  
+**Nuri Baş** assumed responsibility for:
+
+-   Tracking open issues and pending PRs
+    
+-   Ensuring timely reviews and merges
+    
+-   Following progress toward milestone deadlines
+    
+
+This role improved visibility across the team and prevented bottlenecks caused by unreviewed or stalled work.
+
+----------
+
+#### **Continuous Integration (CI) Enhancements**
+
+Two GitHub Actions pipelines were implemented this milestone, significantly improving reliability and consistency across backend and mobile development.
+
+##### **Django Backend CI Pipeline**
+
+Implemented by **Yusuf Akın**, this workflow runs automatically on each push or pull request affecting the `backend/` directory. It:
+
+-   Sets up the Python environment
+    
+-   Installs dependencies
+    
+-   Executes all Django unit tests
+    
+
+**All PRs must now include relevant tests and pass CI before merging**, ensuring code quality and preventing regressions.
+
+##### **Mobile APK Build Pipeline**
+
+A manual-trigger workflow was added to streamline mobile development. It:
+
+-   Builds the Android application using Expo/Gradle
+    
+-   Generates a downloadable APK artifact
+    
+
+This enables quick distribution of mobile builds without requiring local build environments.
+
+----------
+
+#### **Testing Requirements**
+
+A new project-wide policy was introduced:  
+**PRs cannot be merged unless they include appropriate unit tests.**
+
+This requirement reinforces test-driven development practices and ensures long-term maintainability.
+
+----------
+
+#### **Reflection**
+
+**What Worked Well**
+
+-   CI pipelines reduced manual testing and improved integration stability
+    
+-   Introducing the PR/Issue Coordinator increased organization and reduced delays
+    
+-   Automated APK builds simplified mobile testing and improved demo readiness
+    
+
+----------
+
+#### **Summary**
+
+This milestone introduced:
+
+-   Structured oversight for issues and PRs
+    
+-   Automated backend CI testing
+    
+-   Automated mobile APK builds
+    
+-   Mandatory test coverage for all PRs
+    
+
+These improvements collectively enhanced code quality, coordination, and development efficiency, establishing a more reliable workflow for the upcoming milestones.
+
 
 ### 2.5. Requirements Addressed
 > Provide progress according to requirements. 
