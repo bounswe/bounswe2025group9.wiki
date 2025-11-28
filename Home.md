@@ -23,6 +23,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 -  [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan)
 - [Lab 5: MVP Implementation & Planning Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 - [Lab-7:-Milestone-2-Demo-Preparation](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+- [Final Milestone Planning: Spring 1 & 2](https://github.com/bounswe/bounswe2025group9/wiki/Final-Milestone-Planning:-Sprint-1-&-2-(Immediate-Feedback-Integration))
 
 ## [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
 
