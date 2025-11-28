@@ -840,9 +840,9 @@ The primary contribution during this milestone was the end-to-end implementation
     * Feat/640 mobile for comparing food items **#644** (Merged)
     * Feat/696/mobile: Show micronutrients in food display **#701** (Merged)
 * **Merged:** (Same as created list, assuming you merged your own work after review)
-    * Feat/629 follow mobile **#645**
-    * Feat/640 mobile for comparing food items **#644**
-    * Feat/696/mobile: Show micronutrients in food display **#701**
+    * [#708](https://github.com/bounswe/bounswe2025group9/pull/708): Mobile Feed Bug Solution
+    * [#710](https://github.com/bounswe/bounswe2025group9/pull/710): Adding price category badges
+
 * **Reviewed:** [Insert links to PRs you reviewed for other team members]
 
 * **Conflict Resolution:**
