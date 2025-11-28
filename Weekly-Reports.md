@@ -114,7 +114,7 @@
 * [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Yusuf-Anil-Yazici)
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-17-YusufAkin)
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Onur-K%C3%BC%C3%A7%C3%BCk)
-* [Nuri Başar]()
+* [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Nuri-Ba%C5%9Far)
 * [Mete Damar]()
 * [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/11-17-Fatih-Furkan-Bilsel)
 * [Hasancan Keleş](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9017-Hasancan-Keles)
