@@ -1431,35 +1431,44 @@ I performed a comprehensive review of the features we have, and reflected on the
 ## Küçük, Onur
 
 **Responsibilities:**
-> A general description of the responsibilities assigned to you
+> I was mainly responsible for developing the mobile application using React Native (Expo SDK), integrating backend APIs to support mobile features, and delivering the end-to-end implementation of the Nutrition Tracking feature. I also worked on the development of the Price Categorization system, enhanced User Profile metrics, improved the testing infrastructure (including Selenium E2E tests for the frontend and Jest/unit/UI tests for mobile), and contributed to overall UI/UX improvements and feature refinements.
 
 **Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+> I implemented the complete Nutrition Tracking feature on mobile, including daily and weekly views, food entry management, micronutrient tracking, and editable user metrics, supported by full test coverage. I developed the Price Category system ($, $$, $$$) for mobile, covering category assignment, filtering logic, and critical bug fixes. I enhanced the User Profile section by adding editable metrics, my posts section and improving overall navigation flow. I integrated multiple backend endpoints into the mobile app, including food catalog filtering, liked posts, and all Nutrition Tracking–related APIs. I strengthened the testing infrastructure by creating comprehensive test suites—E2E tests for the frontend (Selenium) and Jest-based unit tests for nutrition tracking, price categories, and key mobile screens. Additionally, I delivered several UI/UX improvements, such as clearer visual hierarchy, improved card layouts, informational modals for nutrition indicators, refined formatting for edge cases, and fixes for header spacing inconsistencies.
 
 **Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
 
 * **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1.  [Implement Nutrition Tracking Page Mobile](https://github.com/bounswe/bounswe2025group9/issues/586) (#586) - Designed the UI of the **Nutrition Tracking* screen and implemented the frontend logic and the navigation structure of the feature.
+    2.  [Integrate backend endpoints to nutrition tracker for mobile](https://github.com/bounswe/bounswe2025group9/issues/656) (#656) - Integrated the nutrition tracking service layer with the mobile frontend, enabling real-time fetching and updating of daily food consumption logs and user nutrition goals.
+    3.  [Improve Test Coverage with Selenium End-to-End Tests](https://github.com/bounswe/bounswe2025group9/issues/571) (#571) - Implemented end-to-end tests for the web application using Selenium which focused on validating core user flows
 
 * **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
-
+    1.  [Writing Milestone 2 Report for Testing part](https://github.com/bounswe/bounswe2025group9/issues/735) (#735) - Analyzed our current testing workflow and documented them for the MVP milestone report.
+    2.  [Prepare Demo Cases and Plan for Lab 7 Report](https://github.com/bounswe/bounswe2025group9/issues/638) (#638) - Worked on to the two demo scenarios demonstrated for MVP presentation and documented them on the lab report.
+    3.  [Writing Section 2 for LAB 5 report](https://github.com/bounswe/bounswe2025group9/issues/557) (#557) - Worked on writing the assessment of our  Implementation Plan for MVP milestone.
 **Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+* **Created:**  
+        - [#710](https://github.com/bounswe/bounswe2025group9/pull/710)
+	- [#704](https://github.com/bounswe/bounswe2025group9/pull/704)
+	- [#694](https://github.com/bounswe/bounswe2025group9/pull/694)
+	- [#687](https://github.com/bounswe/bounswe2025group9/pull/687)
+	- [#650](https://github.com/bounswe/bounswe2025group9/pull/650)
+	- [#649](https://github.com/bounswe/bounswe2025group9/pull/649)
+        - [#576](https://github.com/bounswe/bounswe2025group9/pull/576)
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+* **Merged or Reviewed:** 
+        - [#712](https://github.com/bounswe/bounswe2025group9/pull/712)
+	- [#707](https://github.com/bounswe/bounswe2025group9/pull/707)
+	- [#701](https://github.com/bounswe/bounswe2025group9/pull/701)
+	- [#700](https://github.com/bounswe/bounswe2025group9/pull/700)
+	- [#693](https://github.com/bounswe/bounswe2025group9/pull/693)
+	- [#678](https://github.com/bounswe/bounswe2025group9/pull/678)
+        - [#645](https://github.com/bounswe/bounswe2025group9/pull/645)
+        - [#644](https://github.com/bounswe/bounswe2025group9/pull/644)
+        - [#635](https://github.com/bounswe/bounswe2025group9/pull/635)
 
 ---
-
 ## Saygan, Arda
 
 **Responsibilities:**
@@ -1530,8 +1539,6 @@ Throughout this milestone, I gave the profile and feed pages a glow-up by fixing
 
 ---
 
-
-
 ## Yuksel, Osman Selim
 **Responsibilities:**
 Mobile Application Development (Frontend), User Interface (UI) Implementation, Feature Testing (Unit/Component), and ensuring high fidelity to UX design specifications. Focused on the Food and Nutrition comparison features.
@@ -1553,7 +1560,7 @@ The primary contribution during this milestone was the end-to-end implementation
     2.  **Test Coverage Planning for New Features** (Inferred from detailed test lists): Planned and executed the core test scenarios for the new screens and components, ensuring critical user workflows (empty state, valid selection, duplicate prevention) were validated before merge.
     3.  **Documentation of New Components:** Ensured all new components (`FoodCompareScreen`, `MacroRadarChart`, etc.) had appropriate in-code documentation and type definitions (`types.ts`) were correctly updated for team use.
 
-### Pull requests that I have created, merged, or reviewed
+### Pull requests that you have created, merged, or reviewed
 
 * **Created:**
     * Feat/629 follow mobile **#645** (Merged)
