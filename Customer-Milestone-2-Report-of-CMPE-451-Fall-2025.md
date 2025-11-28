@@ -316,10 +316,9 @@ For the details of our planning for the final milestone, you can visit the detai
 
 
 ### 3.3. GitHub Projects Board
-> Insert screenshots of your GitHub Projects board below.
+[GitHub Projects](https://github.com/orgs/bounswe/projects/126/views/3)
 
-![GitHub Project Board Screenshot 1](url_to_image)
-*[Add caption or context if necessary]*
+<img width="1440" height="778" alt="Screenshot 2025-11-28 at 13 46 36" src="https://github.com/user-attachments/assets/6d76e6e6-b406-4521-87ea-38de705a2b5f" />
 
 ---
 
