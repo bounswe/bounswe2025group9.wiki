@@ -1530,6 +1530,8 @@ Throughout this milestone, I gave the profile and feed pages a glow-up by fixing
 
 ---
 
+
+
 ## Yuksel, Osman Selim
 **Responsibilities:**
 Mobile Application Development (Frontend), User Interface (UI) Implementation, Feature Testing (Unit/Component), and ensuring high fidelity to UX design specifications. Focused on the Food and Nutrition comparison features.
@@ -1551,7 +1553,7 @@ The primary contribution during this milestone was the end-to-end implementation
     2.  **Test Coverage Planning for New Features** (Inferred from detailed test lists): Planned and executed the core test scenarios for the new screens and components, ensuring critical user workflows (empty state, valid selection, duplicate prevention) were validated before merge.
     3.  **Documentation of New Components:** Ensured all new components (`FoodCompareScreen`, `MacroRadarChart`, etc.) had appropriate in-code documentation and type definitions (`types.ts`) were correctly updated for team use.
 
-### Pull requests that you have created, merged, or reviewed
+### Pull requests that I have created, merged, or reviewed
 
 * **Created:**
     * Feat/629 follow mobile **#645** (Merged)
