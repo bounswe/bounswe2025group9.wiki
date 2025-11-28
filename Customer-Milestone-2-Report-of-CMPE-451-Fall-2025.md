@@ -1395,36 +1395,75 @@ I experienced minor conflicts regarding duplicate imports in the utility files, 
 I performed a comprehensive review of the features we have, and reflected on the feedback given from the CM2 through commenting on our action steps and generating new feature ideas that are approved by Suzan Hoca.
 
 ---
-
 ## Keleş, Hasancan
 
-**Responsibilities:**
-> A general description of the responsibilities assigned to you
+**Responsibilities:**  
+I focused on designing and implementing the **multi-ingredient search** experience across backend, web, and mobile platforms, enabling users to find relevant forum posts based on one or more food items. I also worked on fuzzy-matching improvements, contributed to requirement updates for accessibility and search precision, documented milestone goals, and participated in the demo preparation as one of the presenters. Additionally, I supported the team by reviewing and merging several PRs related to mobile functionality and backend–mobile integration.
 
-**Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+---
 
-**Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+## Main contributions
 
-* **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+Between CM1 and CM2, my primary contributions centered on transforming the forum search system from a simple exact-match workflow into a **multi-ingredient, cross-platform search pipeline**:
 
-* **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+- Implemented the **backend logic** for ingredient-based and multi-ingredient forum search (#579).
+- Integrated the feature into the **web frontend**, designing UI flows and updating API usage (#661).
+- Completed the **mobile implementation** of the multi-ingredient search for parity with the web version (#677).
+- Developed **fuzzy matching** to improve search relevance by accepting approximate ingredient names (#633).
+- Updated milestone documentation (MVP goals) through issue #555 and prepared the meeting notes (#554).
+- Participated in the **demo presentation** as one of the presenters.
 
-**Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+---
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+## Significant issues
+
+### Code-related (Top 3)
+1. **Searching Forum Posts by Multiple Food Items (Web)** — [#661](https://github.com/bounswe/bounswe2025group9/issues/661)  
+   Implemented the complete multi-ingredient search flow on the web application.
+
+2. **Searching Forum Posts by Multiple Food Items (Mobile)** — [#677](https://github.com/bounswe/bounswe2025group9/issues/677)  
+   Added mobile-side multi-ingredient search UI and filtering logic.
+
+3. **Searching by Food Item – Backend Implementation** — [#579](https://github.com/bounswe/bounswe2025group9/issues/579)  
+   Implemented backend filtering, query parsing, and ingredient-matching logic.
+
+### Non-code-related (Top 3)
+1. **Documenting MVP goals** — [#555](https://github.com/bounswe/bounswe2025group9/issues/555)  
+   Authored and organized milestone goals for CM2.
+
+2. **Meeting Notes** — [#554](https://github.com/bounswe/bounswe2025group9/issues/554)  
+   Prepared detailed meeting notes that aligned CM2 development priorities.
+
+3. **Searching by Food Item – Feature Definition** — [#575](https://github.com/bounswe/bounswe2025group9/issues/575)  
+   Helped define the cross-platform scope for ingredient-based search.
+
+---
+
+## Pull requests that I have created, merged, or reviewed
+
+### Created
+- **[#678](https://github.com/bounswe/bounswe2025group9/pull/678)** — Multi-ingredient search for mobile.  
+- **[#662](https://github.com/bounswe/bounswe2025group9/pull/662)** — Multi-ingredient search for web frontend.  
+- **[#635](https://github.com/bounswe/bounswe2025group9/pull/635)** — Mobile implementation of single-ingredient search (#582).  
+- **[#634](https://github.com/bounswe/bounswe2025group9/pull/634)** — Web implementation of ingredient search (#581).  
+- **[#633](https://github.com/bounswe/bounswe2025group9/pull/633)** — Fuzzy matching improvements for ingredient search.
+
+### Reviewed / Merged
+- **[#690](https://github.com/bounswe/bounswe2025group9/pull/690)** — Reviewed & merged UI alignment and mobile fixes.  
+- **[#649](https://github.com/bounswe/bounswe2025group9/pull/649)** — Reviewed backend–mobile integration consistency.  
+- **[#576](https://github.com/bounswe/bounswe2025group9/pull/576)** — Reviewed & merged mobile enhancement PR.
+
+---
+
+## Conflict Summary
+Minor merge conflicts occurred during multi-ingredient search integration due to overlapping backend–frontend updates. These were resolved by unifying API parameters and consolidating shared search utilities so both web and mobile used consistent logic. No major blocking conflicts were encountered.
+
+---
+
+## Additional information
+- Participated in **demo presentation preparation** and served as one of the presenters.  
+- Ensured backend, web, and mobile search flows behaved consistently across platforms.  
+- Supported teammates by reviewing related PRs and giving feedback on search-related features.
 
 ---
 
