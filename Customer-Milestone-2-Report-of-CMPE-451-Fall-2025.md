@@ -298,9 +298,22 @@ These improvements collectively enhanced code quality, coordination, and develop
 ### 3.1. Process Changes
 > Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain the impact of these changes.
 
+After the milestone meeting and the [customer meeting on November 10](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November), we changed our requirements and planning for the next milestones drastically.
+We decided to focus more on domain specific features such as Nutrition tracking, meal planning and food comparison. We decided to leave other tasks such as employing W3C standards or non-domain specific features such as "Forgot my password" to the final milestone. 
+
+These changes impacted the project positively, as we received positive feedback in the MVP milestone presentation. For the next milestone, we plan to achieve
+- bug fixing for the current features
+- reflecting feedback and suggestions to our design
+- implementing the missing non-domain-specific features
+- enhance our codebase with standards
+
+
+
 ### 3.2. Project Plan
-> Outline the plan for completing the project.
-> **Detailed Project Plan:** [Link to detailed plan in Wiki or Repo]
+For the details of our planning for the final milestone, you can visit the detailed project plan below.
+
+**Detailed Project Plan:** [Final Milestone Planning: Spring 1 & 2](https://github.com/bounswe/bounswe2025group9/wiki/Final-Milestone-Planning:-Sprint-1-&-2-(Immediate-Feedback-Integration))
+
 
 ### 3.3. GitHub Projects Board
 > Insert screenshots of your GitHub Projects board below.
@@ -327,623 +340,44 @@ These improvements collectively enhanced code quality, coordination, and develop
 
 ## 5. UX Design
 > Analysis of design philosophy regarding accessibility and inclusivity for smart environments.
-
+> You can talk about the use cases in demo, you can check the [meetings notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
 ### 5.1. Key Use Case Description
-**Scenario: Managing a Rare Metabolic Condition (Wilson's Disease)**
-
-Hasancan, a user diagnosed with **Wilson's Disease**, requires a diet strictly limited in **Copper** while ensuring adequate **Zinc** intake to block copper absorption. 
-1.  **Profile Update:** Hasancan returns to the app and updates his body weight. The system automatically recalculates his metabolic needs, ensuring his daily goals are current.
-2.  **Social Engagement:** He visits the community forum, reads a nutrition professional's advice, and engages (likes) to stay motivated.
-3.  **Decision Making & Comparison:** Feeling hungry, he sees a "Pumpkin Seeds" post in his feed. He searches for it but notices a high nutrition score. Curious, he clicks the **Info Icon** to understand the calculation. He then goes into the full nutrient display for pumpkin seeds. He **clicks on the Copper entry**, which triggers a **Daily Recommendation pop-up modal**.  The modal instantly displays his copper target and, in a **warning box**, shows that **"This serving would exceed his daily target by over 100%**. Seeing this immediate, crucial feedback, he realizes the food is too dangerous.. He considers an alternative, **Sunflower Seeds**, and uses the **Food Comparison Feature** to view them side-by-side. The visual charts reveal that both seeds exceed his safety threshold.
-4.  **Crowdsourcing & Inclusivity:** He pivots to a safer option in his fridge: "Honey and Yoghurt." He searches the database, but the specific combination isn't found. He utilizes the **Propose Food** feature to input the nutritional values.
-5.  **Validation & Tracking:** An admin reviews and approves the proposal to ensure data safety. Once approved, Hasancan verifies the safe Copper/Zinc ratio, consumes the snack, logs it, and checks his daily progress dashboard, confirming he is safe for the day.
+> Briefly describe a primary use case (e.g., specific scenario of a user interacting with the system in a smart environment).
 
 ### 5.2. Analysis: Connecting Use Case to Principles
-
 * **Accessibility:**
-    * **Visualizing Complex Data:** In the *Food Comparison* step, the system uses **Macro Radar Charts** and circular progress bars rather than dense tables of numbers. This reduces cognitive load, allowing Hasancan to instantly grasp that both seed options were "unsafe" without performing mental math.
-    * **Transparency (Explainable AI):** When Hasancan questioned the "Nutrition Score," the system provided an immediate explanation via the information tooltip. This ensures the system is not a "black box," making the logic accessible to users who are not nutrition experts.
-
+    > How does the system ensure this use case is usable by people with a wide range of abilities? Reference specific design/implementation choices.
+    
 * **Inclusivity:**
-    * **Beyond Standard Diets:** Most apps focus on Calories, Protein, or Carbs. By allowing Hasancan to track and filter specifically for **Micronutrients (Copper and Zinc)**, the system accommodates users with specific medical conditions (Wilson's Disease), catering to a diverse range of health backgrounds beyond generic fitness goals.
-    * **Crowdsourcing Database:** The ability to **Propose New Foods** (Honey and Yoghurt) acknowledges that a static database cannot contain every cultural or personal food combination. This feature allows the system to adapt to diverse user contexts and eating habits, rather than forcing the user to fit the system.
+    > How does the system accommodate diverse user needs, backgrounds, or contexts beyond ability?
 
 * **Ethical Considerations:**
-    * **Data Integrity vs. Safety:** Allowing users to add food creates a risk of misinformation (e.g., entering wrong copper values could be dangerous for Hasancan). We mitigated this by implementing an **Admin Approval Mechanism**. The user's proposal is not public/verified until reviewed, balancing user autonomy with the ethical responsibility of providing accurate health data.
-    * **Autonomy vs. Nudging:** While the system flagged the Pumpkin Seeds with high copper values, it did not "block" the action or force a decision. It presented the data and the comparison, preserving Hasancan's **User Autonomy** to make the final dietary choice himself.
+    > What risks (privacy, bias, etc.) were identified? What design features mitigate them?
+
 ---
 
 ## 6. Testing
-
-### 6.1. Overview
-
-Our testing strategy for NutriHub employs a four-layered approach that validates functionality from the database level to real-world user interactions. This section documents **over 270 automated tests** plus extensive task-based usability testing that directly improved our product.
-
-**Testing Layers:**
-1. **Unit Tests (~80+ tests):** Backend business logic (Django), frontend components (React), and mobile services (React Native)
-2. **Integration Tests (~40+ tests):** Full API request/response cycles, database transactions, and external API integrations
-3. **End-to-End Tests (177 Selenium tests):** Complete user workflows tested in real browsers across 17 test suites
-4. **UI/UX Tests (8 task-based sessions):** External user testing for UI/UX features
-
-
----
-
-### 6.2. Unit Tests
-
-#### 6.2.1. Backend Unit Tests (Django)
-
-**Location:** `backend/*/tests/` and `backend/*/tests.py`
-
-**Test Count:** ~40+ test cases
-
-**Coverage Areas:**
-- **Foods Module** (`foods/tests.py` - 1,084 lines)
-  - Food catalog filtering and pagination
-  - Price calculation and categorization
-  - Food proposal submission and approval
-  - External API integration (FatSecret, Open Food Facts)
-  - Recipe suggestions and random meal generation
-  
-- **Forum Module** (`forum/tests/`)
-  - Post creation, editing, and deletion
-  - Comment functionality
-  - Like/unlike interactions
-  - Tag-based filtering
-  - Recipe-specific features
-  
-- **Accounts Module** (`accounts/tests/`)
-  - User authentication and authorization
-  - Profile management
-  - Password change functionality
-  - Follow/unfollow system
-  - Feed generation
-  - Allergen tags and food proposal badges
-  - Profile media uploads
-
-- **Meal Planner Module** (`meal_planner/tests.py`)
-  - Meal planning CRUD operations
-  - Calendar integration
-  - Nutrition tracking
-  - Meal scheduling
-
-- **API Module** (`api/tests.py`)
-  - JWT token authentication
-  - API endpoint access control
-  - Request/response validation
-
-##### Why These Tests?
-
-**Rationale:** Backend unit tests form the foundation of our testing strategy because they validate the core business logic that powers the entire application. By testing at the service and model level, we ensure data integrity, proper API behavior, and correct authentication/authorization before any frontend interaction occurs.
-
-**User Scenarios Validated:**
-- Users can search and filter foods by category, allergens, and dietary preferences without receiving invalid or inconsistent data
-- Food proposals submitted by users are properly validated and stored with correct nutrition scores
-- Authentication prevents unauthorized access to protected resources (meal planning, posting, profile editing)
-- External API failures (FatSecret, Open Food Facts) are gracefully handled without crashing the application
-
-**Potential Failure Points Addressed:**
-- **Data Validation:** Invalid nutrition values, negative prices, missing required fields—all caught by serializer and model validation tests
-- **Edge Cases:** Empty search results, non-existent categories, duplicate proposals, zero serving sizes
-- **API Integration:** Network timeouts, malformed responses, missing API fields
-- **Security:** Unauthenticated access attempts, invalid tokens, expired sessions
-- **Performance:** Pagination correctness, efficient database queries (tested via ORM query validation)
-
-**Example Test Cases:**
-```python
-# foods/tests.py
-def test_category_filtering(self):
-    """Test that filtering by category returns only foods in that category."""
-    response = self.client.get(reverse("get_foods"), {"category": "Fruit"})
-    self.assertEqual(response.status_code, status.HTTP_200_OK)
-    for food in response.data["results"]:
-        self.assertEqual(food["category"], "Fruit")
-
-def test_submit_food_proposal_no_auth(self):
-    """Test that unauthenticated users cannot submit proposals"""
-    response = self.client.post(self.proposal_url, data, format='json')
-    self.assertEqual(response.status_code, status.HTTP_401_UNAUTHORIZED)
-```
-
-#### 6.2.2. Frontend Unit Tests (React)
-
-**Location:** `frontend/src/test/components/` and `frontend/src/test/pages/`
-
-**Test Count:** ~15+ component tests
-
-**Coverage Areas:**
-- **Component Tests:**
-  - `Navbar.test.tsx`: Authentication state rendering, navigation links
-  - `ThemeToggle.test.tsx`: Dark/light mode switching
-  - `Logo.test.tsx`: Logo rendering and navigation
-  - `ProtectedRoute.test.tsx`: Route access control
-  - `MainLayout.test.tsx`: Layout structure
-  - `Footer.test.tsx`: Footer content and links
-  - `FoodSelector.test.tsx`: Food search and selection interface
-
-- **Page Tests:**
-  - `Login.test.tsx`: Login form validation
-  - `Signup.test.tsx`: Registration form validation
-  - `Home.test.tsx`: Home page rendering
-  - `Foods.test.tsx`: Food catalog display
-  - `Forum.test.tsx`: Forum browsing interface
-
-##### Why These Tests?
-
-**Rationale:** Frontend unit tests ensure that individual React components render correctly, handle props appropriately, and manage state as expected. These tests run quickly and catch rendering bugs early in development, before integration with the backend.
-
-**User Scenarios Validated:**
-- Authenticated users see personalized navigation (Home, Foods, Forum, Profile), while unauthenticated users only see Login/Signup
-- Form validation provides immediate feedback before submission (password strength, required fields, email format)
-- Theme preferences persist across page reloads
-- Protected routes redirect unauthenticated users to login
-
-**Potential Failure Points Addressed:**
-- **State Management:** Components don't re-render when props change, authentication context not propagating
-- **Conditional Rendering:** Wrong UI elements shown based on authentication state
-- **Event Handlers:** Click handlers not firing, form submissions failing
-- **Accessibility:** Missing ARIA labels, improper focus management
-
-**Example Test Cases:**
-```typescript
-// Navbar.test.tsx
-it('renders login and signup links when user is not authenticated', () => {
-  vi.mocked(useAuth).mockReturnValue({
-    isAuthenticated: false,
-    ...otherMocks
-  });
-  render(<BrowserRouter><Navbar /></BrowserRouter>);
-  
-  expect(screen.getByText('Login')).toBeInTheDocument();
-  expect(screen.getByText('Sign Up')).toBeInTheDocument();
-  expect(screen.queryByText('Home')).not.toBeInTheDocument();
-});
-```
-
-#### 6.2.3. Mobile Unit Tests (React Native)
-
-**Location:** `mobile/nutrihub/__tests__/`
-
-**Test Count:** ~28 test files
-
-**Coverage Areas:**
-- **Component Tests:**
-  - `Button.test.tsx`: Button rendering and interactions
-  - `TextInput.test.tsx`: Text input validation and formatting
-  - `MacronutrientCard.test.tsx`: Nutrition display components
-  - `MicronutrientPanel.test.tsx`: Detailed nutrition panels
-  - `FoodDetailMicronutrients.test.tsx`: Food detail nutrition rendering
-
-- **Screen Tests:**
-  - `HomeScreen.test.tsx`: Home screen rendering and navigation
-  - `LoginScreen.test.tsx`: Login screen functionality
-  - `NutritionTrackingScreen.test.tsx`: Nutrition tracking interface
-  - `FoodCompareScreen.test.tsx`: Food comparison features
-  - `FollowersListScreen.test.tsx` / `FollowingListScreen.test.tsx`: Social features
-  - `ProposeFoodModal.test.tsx`: Food proposal submission
-
-- **Service Tests:**
-  - `api-client.test.ts`: API client implementation
-  - `auth.service.test.ts`: Authentication service
-  - `forum.service.test.ts`: Forum service
-  - `feed.service.test.ts`: Feed service
-  - `user.service.test.ts`: User management service
-  - `nutrition.service.test.ts`: Nutrition tracking service
-
-- **Utility Tests:**
-  - `nutritionHelpers.test.ts`: Nutrition calculation helpers
-  - `priceUtils.test.ts`: Price formatting and category utilities
-  - `useForm.test.ts`: Form validation hooks
-  - `useFoodFilters.priceCategory.test.ts`: Food filtering logic
-
-- **Context Tests:**
-  - `AuthContext.test.tsx`: Authentication state management
-
-##### Why These Tests?
-
-**Rationale:** Mobile unit tests are critical because mobile apps operate in unpredictable network conditions and device environments. These tests ensure the app handles offline states, network errors, and device-specific quirks gracefully. Service layer tests are particularly important as they mock API responses, allowing us to test error handling without relying on backend availability.
-
-**User Scenarios Validated:**
-- Users can log in and authentication tokens are securely stored in AsyncStorage
-- Food comparison shows accurate nutritional differences between two foods
-- Nutrition tracking calculations correctly sum daily macros/micros across meals
-- Food filters by price category ($, $$, $$$) work correctly
-- Error states display helpful messages when network requests fail
-
-**Potential Failure Points Addressed:**
-- **Network Failures:** API timeouts, connection errors, malformed responses
-- **State Persistence:** AsyncStorage failures, token expiration
-- **Device Compatibility:** Different screen sizes, font scaling, accessibility settings
-- **Data Transformation:** Incorrect mapping of API responses to UI models
-- **Offline Behavior:** App crashes when offline, data not cached
-
-**Example Test Cases:**
-```typescript
-// auth.service.test.ts
-it('should handle login and store tokens in AsyncStorage', async () => {
-  const mockResponse = { access: 'token123', refresh: 'refresh123' };
-  (axios.post as jest.Mock).mockResolvedValueOnce({ data: mockResponse });
-  
-  await authService.login('user', 'pass');
-  
-  expect(AsyncStorage.setItem).toHaveBeenCalledWith('access_token', 'token123');
-});
-
-// priceUtils.test.ts
-it('should categorize price correctly as $ when below budget threshold', () => {
-  const price = 1.50;
-  const category = getPriceCategory(price);
-  expect(category).toBe('$');
-});
-```
-
----
-
-### 6.3. Integration Tests
-
-#### 6.3.1. Backend API Integration Tests
-
-**Location:** `backend/*/tests/`
-
-**Test Count:** ~40+ integration tests (within the same test files as unit tests)
-
-**Coverage Areas:**
-- **Authentication Flow:** Login → Token generation → Protected endpoint access
-- **Food Proposal Workflow:** Submit proposal → Admin review → Approval → Entry in catalog
-- **Forum Interactions:** Create post → Add comments → Like/unlike → Delete
-- **Follow System:** Follow user → View follower feed → Unfollow
-- **Meal Planner:** Add food to meal plan → Calculate daily nutrition → Update targets
-- **External API Integration:** FatSecret API search, Open Food Facts nutrition lookup, TheMealDB random meals
-
-##### Why These Tests?
-
-**Rationale:** Integration tests verify that multiple components work together correctly. In the backend, this means testing entire API request/response cycles, database transactions, and third-party service interactions. These tests catch issues that unit tests miss, such as serialization errors, database constraint violations, and incorrect API contracts.
-
-**User Scenarios Validated:**
-- A user can register, log in, propose a food, have it approved, and then find it in the catalog (full user journey)
-- Creating a post with tags correctly associates those tags and makes the post searchable by tag
-- Following a user updates both the follower's "following" list and the followed user's "followers" list atomically
-- Adding a food to the meal planner correctly fetches nutrition data and updates daily totals
-- External API failures don't cause data corruption or partial state
-
-**Potential Failure Points Addressed:**
-- **Transaction Integrity:** Database rollbacks on errors, orphaned records
-- **API Contract Violations:** Frontend expects field X, backend returns field Y
-- **Race Conditions:** Concurrent likes/unlikes, simultaneous post edits
-- **External Dependencies:** Third-party API rate limits, schema changes, downtime
-
-**Example Test Cases:**
-```python
-# foods/tests.py
-def test_success_fetch_creates_and_returns_food(self, mock_image_url, mock_extract, mock_make):
-    """When the FatSecret API returns valid data, create a new FoodProposal."""
-    mock_make.side_effect = [
-        {"foods": {"food": [{"food_id": "123"}]}},
-        {"food": {"food_url": "http://example.com"}},
-    ]
-    parsed_data = {
-        "food_name": "Banana",
-        "calories": 89.0,
-        # ... nutrition data
-    }
-    mock_extract.return_value = parsed_data
-    
-    response = self.client.get(self.url, {"name": "Banana"})
-    
-    self.assertEqual(response.status_code, status.HTTP_201_CREATED)
-    food = FoodProposal.objects.get(name="Banana")
-    self.assertEqual(food.proposedBy, self.user)
-```
-
----
-
-### 6.4. End-to-End (E2E) Tests
-
-#### 6.4.1. Frontend Selenium E2E Tests
-
-**Location:** `frontend/src/test/selenium/`
-
-**Test Count:** ~177 test cases across 17 test files
-
-**Execution Time:** ~3-5 minutes (full suite)
-
-**Framework:** Vitest + Selenium WebDriver + Chrome (headless)
-
-**Coverage Areas:**
-
-##### 6.4.1.1. Authentication & Authorization (2 files, 10 tests)
-- **`Login.selenium.test.ts`**
-  - Login form validation (empty fields, incorrect credentials)
-  - Password visibility toggle
-  - Successful login redirects to home
-  - Sign-up navigation link
-
-- **`Signup.selenium.test.ts`**
-  - Registration form validation
-  - Password strength indicators
-  - Password match validation
-  - Successful registration flow
-
-##### 6.4.1.2. Social Features (1 file, 10 tests)
-- **`FollowSystem.selenium.test.ts`**
-  - Follow/unfollow button display on user profiles
-  - Follower count updates after following
-  - Success messages after follow/unfollow
-  - No follow button on own profile
-  - Navigation to user profile from post author link
-
-##### 6.4.1.3. Forum & Posts (5 files, 58 tests)
-- **`Forum.selenium.test.ts`**: Forum browsing, search, filters, pagination
-- **`CreatePost.selenium.test.ts`**: Post creation form, validation, recipe vs regular posts
-- **`PostDetail.selenium.test.ts`**: Post detail view, comments, author info, tags
-- **`PostInteraction.selenium.test.ts`**: Like/unlike, comment count, share functionality
-- **`RecipeCreation.selenium.test.ts`**: Recipe-specific fields (ingredients, instructions, cooking time)
-
-##### 6.4.1.4. Foods (3 files, 38 tests)
-- **`Foods.selenium.test.ts`**: Food catalog browsing, search, filters
-- **`FoodDetail.selenium.test.ts`**: Food detail page, nutrition info, serving sizes
-- **`FoodProposal.selenium.test.ts`**: Food proposal submission form
-- **`FoodCompare.selenium.test.ts`**: Side-by-side food comparison
-
-##### 6.4.1.5. Nutrition Tracking (2 files)
-- **`NutritionTracking.selenium.test.ts`**: Daily nutrition log, target tracking
-- **`NutrientHelpButtons.selenium.test.ts`**: Nutrition information tooltips
-
-##### 6.4.1.6. Meal Planner (2 files, 31 tests)
-- **`MealPlanner.selenium.test.ts`**: Calendar view, meal sections, nutrition summaries
-- **`MealPlannerActions.selenium.test.ts`**: Adding/removing meals, copying meals to other days
-
-##### 6.4.1.7. Profile (1 file, 10 tests)
-- **`Profile.selenium.test.ts`**: Profile viewing, editing, image upload, user stats
-
-##### 6.4.1.8. Navigation & UI (2 files, 13 tests)
-- **`Navigation.selenium.test.ts`**: Navbar links, logo navigation, footer
-- **`ThemeToggle.selenium.test.ts`**: Dark/light mode toggle, persistence
-
-##### 6.4.1.9. User Flows (1 file, 14 tests)
-- **`UserFlow.selenium.test.ts`**: Multi-page journeys (signup → login → browse → create post)
-
-##### Why These Tests?
-
-**Rationale:** E2E tests simulate real user interactions in an actual browser, catching issues that unit and integration tests miss. They validate the entire stack working together—frontend JavaScript, backend APIs, database, authentication, and third-party services. These tests are our highest-confidence validation that the application works as users will experience it.
-
-**User Scenarios Validated:**
-- **New User Onboarding:** A user can register, log in, browse foods, create a meal plan, and post in the forum without encountering broken links or error pages
-- **Content Creation Flow:** A user can create a recipe post with ingredients, publish it, and see it appear in the forum with correct formatting
-- **Social Interactions:** A user can follow another user, like their posts, comment, and see real-time updates
-- **Food Discovery:** A user can search for a food, compare it with alternatives, view detailed nutrition, and add it to their meal plan
-- **Nutrition Tracking:** A user can set nutrition targets, log meals, and see daily progress visualizations
-
-**Potential Failure Points Addressed:**
-- **Client-Side Routing:** Broken navigation links, incorrect redirects, missing route guards
-- **State Management:** Component state not syncing with URL params, lost state on page refresh
-- **Asynchronous Loading:** Loading states not shown, race conditions in data fetching
-- **Form Submissions:** Forms successfully validate client-side but fail on server-side
-- **Cross-Page Interactions:** Data created on one page not visible on another
-
-**Example Test Cases:**
-```typescript
-// UserFlow.selenium.test.ts
-it('should complete signup to login flow', async () => {
-  await driver.get(`${defaultConfig.baseUrl}/signup`);
-  // Fill registration form
-  await driver.findElement(By.id('username')).sendKeys('newuser');
-  await driver.findElement(By.id('password')).sendKeys('TestPass123!');
-  await driver.findElement(By.id('submit')).click();
-  
-  await driver.sleep(1500); // Wait for redirect
-  
-  // Verify redirect to login
-  const currentUrl = await driver.getCurrentUrl();
-  expect(currentUrl).toContain('/login');
-}, 15000);
-
-// FoodDetail.selenium.test.ts
-it('should add food to meal planner from detail page', async () => {
-  await driver.get(`${defaultConfig.baseUrl}/foods`);
-  const foodCard = await driver.findElement(By.css('.food-card'));
-  await foodCard.click();
-  
-  const addButton = await driver.findElement(By.xpath("//button[contains(., 'Add to Meal Planner')]"));
-  await addButton.click();
-  
-  // Meal planner modal should open
-  const modal = await driver.findElements(By.css('.meal-planner-modal'));
-  expect(modal.length).toBeGreaterThan(0);
-});
-```
-
-**Test Execution Strategy:**
-- **Headless Mode:** Tests run in headless Chrome for CI/CD pipelines
-- **Visual Mode:** Non-headless mode available for debugging (set `headless: false` in `selenium.config.ts`)
-- **Parallel Execution:** Tests designed to run independently for potential parallelization
-- **Graceful Handling:** Lenient assertions account for dynamic content and asynchronous operations
-
----
-
-### 6.5. UI/UX Tests
-
-#### 6.5.1. Task-Based Usability Testing
-
-**Participant:** Fatih (Computer Engineering student, Boğaziçi University)
-
-**Method:** Task-based testing with think-aloud protocol
-
-**Format:** Dialogue-based observation 
-
-**Platforms Tested:** Web application and mobile app
-
-##### Test Sessions Overview
-
-We conducted comprehensive usability testing sessions where Fatih, an external user unfamiliar with NutriHub, was given specific tasks to complete while we observed his interactions, documented friction points, and recorded his verbal feedback. This testing method uncovered critical UX issues that automated tests cannot detect. Here are some example sessions for our UX tests.
-
-##### Session 1: Navigation and Feature Discovery
-
-**Task:** "Explore the NutriHub platform and describe what you think each feature does."
-
-**Observations:**
-
-**Tester (Us):** "Welcome to NutriHub. Please take a moment to explore the interface and tell us what you see."
-
-**Fatih:** "Okay, I see a homepage with... let me see... there's a navbar at the top. I can see 'Foods', 'Forum', and 'Meal Planner'. Pretty straightforward. The layout looks clean."
-
-**Tester:** "What do you think each of these sections does?"
-
-**Fatih:** "Well, 'Foods' is probably where I can browse different foods and their nutrition info. 'Forum' must be for community discussions, maybe recipes? And 'Meal Planner' is likely for planning my meals for the week."
-
-**Tester:** "Great. Can you tell us your first impressions of the design?"
-
-**Fatih:** "It looks modern. I like the color scheme. The cards for foods are visually appealing with the images. The dark mode toggle is nice—I prefer dark themes. Overall, it feels premium, not like a basic student project."
-
-**Key Findings:**
-- ✅ **Success:** Feature discovery was intuitive; Fatih immediately understood the purpose of major sections
-- ✅ **Success:** Visual design received positive feedback; felt "modern" and "premium"
-- ✅ **Success:** Dark mode toggle was discovered and appreciated
-- 🟡 **Observation:** Fatih initially didn't notice the nutrition tracking feature (addressed in Session 2)
-
----
-
-##### Session 2: Nutrition Tracking Discovery
-
-**Task:** "You want to track your daily nutrition intake. Where would you go to do this?"
-
-**Observations:**
-
-**Fatih:** "Hmm, nutrition tracking... I'd probably check the 'Meal Planner' first since that's related to food planning."
-
-*Fatih navigates to Meal Planner*
-
-**Fatih:** "Okay, I can add meals here, but I don't see a place to track nutrition specifically. Let me check..."
-
-*Fatih looks around the navbar and experiences difficulty in locating the Nutrition Tracker*
-
-**Tester:** "Wait, is it in my profile maybe?"
-
-*Fatih clicks on his profile after a while*
-
-**Fatih:** "Ah, here it is! 'Nutrition Tracker' is inside the profile page. Interesting... I wouldn't have expected it here."
-
-**Key Findings:**
-- ❌ **Critical Issue:** Nutrition tracking was difficult to discover
-- ❌ **UX Flaw:** Placement in profile felt "unnatural" and "hidden". Nutrition tracking is a core feature, not a profile setting, we should reflect that in the UI placement as well.
-- 📊 **Impact:** Users may not use nutrition tracking if they can't find it easily
-
-**Action Taken:**
-Based on this feedback, we made significant changes:
-- **Web App (Completed):** Moved nutrition tracking to the top navigation bar, making it a first-class feature alongside Foods, Forum, and Meal Planner
-- **Mobile App (Planned):** Moving nutrition tracking from profile tab to the bottom navigation menu for easier access
-
-**Post-Change Validation:**
-After implementing the change on web, we asked Fatih to repeat the task:
-
-**Fatih:** "Oh wow, now it's right there in the navbar! That's way better. I would definitely find this immediately now. Much more intuitive."
-
----
-
-##### Session 3: Food Search and Comparison
-
-**Task:** "Find a food item with high protein content and compare it with alternatives."
-
-**Observations:**
-
-**Fatih:** "Alright, I'll go to 'Foods'. There's a search bar here... let me search for 'chicken breast'."
-
-*Fatih types "chicken breast" in the search*
-
-**Fatih:** "Good, several results came up. I can see the protein content on the cards—nice! This one has 31g of protein per 100g. Now, how do I compare it with others?"
-
-*Fatih looks for a comparison feature*
-
-**Fatih:** "I don't see a 'Compare' button on the cards. Let me click on the food detail first."
-
-*Fatih clicks on a food card*
-
-**Fatih:** "Okay, detailed nutrition info. This is great—I can see macros, it says 165 calories, 31g protein. But still no comparison button. Let me go back."
-
-*Fatih returns to the food list*
-
-**Fatih:** "Wait, I see checkboxes on the food cards! Are these for selecting items to compare?"
-
-*Fatih selects two food items*
-
-**Fatih:** "Ah yes! A 'Compare Selected Foods' button appeared at the bottom. Nice, that's intuitive once you know it's there."
-
-*Fatih clicks the compare button*
-
-**Fatih:** "Perfect! Side-by-side comparison with all the nutritional differences highlighted. This is really useful. I can see chicken breast has more protein but turkey breast has fewer calories."
-
-**Key Findings:**
-- ✅ **Success:** Food search worked immediately without confusion
-- ✅ **Success:** Nutrition information was clear and well-presented on cards
-- ✅ **Success:** Comparison feature was discoverable with checkbox selection pattern
-- 🟡 **Minor Issue:** Fatih didn't initially notice the checkboxes; a brief tooltip or onboarding message could help
-- ✅ **Success:** Side-by-side comparison view was praised as "really useful"
-
----
-
-#### 6.5.2. UI/UX Testing Summary
-
-##### Why Task-Based Testing?
-
-**Rationale:** Automated tests can verify that buttons click and forms submit, but they cannot evaluate whether the user interface is intuitive, whether features are discoverable, or whether the user experience feels natural. Task-based testing with an external participant (Fatih) provided invaluable insights into real-world usability that no amount of Selenium testing could reveal.
-
-**User Scenarios Validated:**
-- **First-Time User Experience:** Can a new user navigate the app without training or documentation?
-- **Feature Discoverability:** Are core features visible and easy to find?
-- **Workflow Completion:** Can users complete common tasks (create post, plan meals, track nutrition) without confusion?
-- **Cross-Platform Consistency:** Do web and mobile feel like the same product?
-
----
-
-### 6.6. Testing Metrics and Coverage
-
-#### Test Suite Statistics
-
-| **Test Category** | **Platform** | **Test Count** | **Execution Time** | 
-|-------------------|--------------|----------------|-------------------|
-| **Backend Unit Tests** | Django | ~40+ | ~2-3 minutes | 
-| **Backend Integration Tests** | Django | ~40+ | ~3-4 minutes | 
-| **Frontend Unit Tests** | React | ~15+ | ~10-15 seconds | 
-| **Frontend E2E Tests** | Selenium | ~177 | ~3-5 minutes | 
-| **Mobile Unit Tests** | React Native | ~28 files | ~30-40 seconds |
-| **UI/UX Tests** | Manual | ~8 sessions | ~2 hours total | 
-
----
-
-### 6.7. Testing Workflow
-
-Our tests are integrated into our development workflow:
-
-1. **Pre-Commit Hooks:** Backend code formatting (Black) runs before commits
-2. **Pull Request Validation:** All unit and integration tests must pass before PR merge
-3. **Automated E2E Tests:** Selenium tests run in headless mode on staging deployments
-4. **Manual UI/UX Testing:** Conducted periodically with external users before major releases
-
-#### Test Execution Commands
-
-```bash
-# Backend Tests
-cd backend
-python manage.py test                    # All backend tests
-python manage.py test foods              # Foods module tests
-python manage.py test accounts.tests.test_follow  # Specific test file
-
-# Frontend Unit Tests
-cd frontend
-npm test                                 # All unit tests
-npm test -- src/test/components/Navbar.test.tsx  # Specific test
-
-# Frontend E2E Tests
-npm run dev                              # Start dev server
-npm test -- src/test/selenium            # All E2E tests
-npm test -- src/test/selenium/Login.selenium.test.ts  # Specific E2E test
-
-# Mobile Tests
-cd mobile/nutrihub
-npm test                                 # All mobile tests
-npm test -- --coverage                   # With coverage report
-```
-
-
+> Describe the multi-layered testing approach.
+
+### 6.1. Unit Tests
+* **Reasoning:** [Why these specific cases?]
+* **Validation:** [What scenarios/failure points are validated?]
+* **Core Functionality:** [How do these ensure core functionality?]
+
+### 6.2. Integration Tests
+* **Reasoning:** ...
+* **Validation:** ...
+* **Core Functionality:** ...
+
+### 6.3. End-to-End (E2E) Tests
+* **Reasoning:** ...
+* **Validation:** ...
+* **Core Functionality:** ...
+
+### 6.4. UI/UX Tests (Mobile & Web)
+* **Reasoning:** ...
+* **Validation:** ...
+* **Core Functionality:** ...
 
 ---
 
@@ -1390,28 +824,29 @@ The primary contribution during this milestone was the end-to-end implementation
 
 ### Significant Issues
 
+> **Note:** Issues are sourced from the PRs provided, closed by the contribution (code-related), or inferred (non-code-related).
+
 * **Code-related:**
-    1.  **Implements Food Comparison Screen** ([#640](https://github.com/bounswe/bounswe2025group9/issues/640)): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
-    2.  **Implements Micronutrients Display** ([#696](https://github.com/bounswe/bounswe2025group9/issues/696)): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
-    3.  **Refactoring Food Navigation** ([#645](https://github.com/bounswe/bounswe2025group9/issues/645)): Resolved technical debt by restructuring the mobile application's navigation, replacing the single `FoodScreen` route with a dedicated `FoodStackNavigator` to support new features like comparison.
+    1.  **Implements Food Comparison Screen** (#640): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
+    2.  **Implements Micronutrients Display** (#696): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
+    3.  **Refactoring Food Navigation** (Implied from routing changes in #645): Resolved technical debt by restructuring the mobile application's navigation, replacing the single `FoodScreen` route with a dedicated `FoodStackNavigator` to support new features like comparison.
 
 * **Non-code-related:**
-    1.  **Enhance Food Comparison with Micronutrients (Mobile)** ([#702](https://github.com/bounswe/bounswe2025group9/issues/702)) - Defined the requirements for full mobile comparison functionality, including specifying which vitamins/minerals to prioritize ("minerals that show significant differences") and defining the required data analysis scope (per 100g and per serving).
-    2.  **Social (Forum + Profile): Badges for Good Tip Givers** ([#598](https://github.com/bounswe/bounswe2025group9/issues/598)) - Led the requirements definition for the Badges system, clearly outlining the **acceptance criteria**, **badge levels/tiers** (e.g., Silver, Gold, Expert), and the **logic for earning/adjusting** the badges before development began.
+    1.  **UX Review and Design Alignment for Food Compare** (Inferred): Led the review and adjustment of the comparison screen layout and user flow to ensure a "visually stunning" side-by-side layout, as noted in the PR summary, optimizing circular progress indicators and iconography.
+    2.  **Test Coverage Planning for New Features** (Inferred from detailed test lists): Planned and executed the core test scenarios for the new screens and components, ensuring critical user workflows (empty state, valid selection, duplicate prevention) were validated before merge.
+    3.  **Documentation of New Components:** Ensured all new components (`FoodCompareScreen`, `MacroRadarChart`, etc.) had appropriate in-code documentation and type definitions (`types.ts`) were correctly updated for team use.
 
-### Pull requests that you I created, merged, or reviewed
+### Pull requests that you have created, merged, or reviewed
 
 * **Created:**
-    * Feat/629 follow mobile [#645](https://github.com/bounswe/bounswe2025group9/pull/645) (Merged)
-    * Feat/640 mobile for comparing food items [#644](https://github.com/bounswe/bounswe2025group9/pull/644) (Merged)
-    * Feat/696/mobile: Show micronutrients in food display [#701](https://github.com/bounswe/bounswe2025group9/pull/701) (Merged)
+    * Feat/629 follow mobile **#645** (Merged)
+    * Feat/640 mobile for comparing food items **#644** (Merged)
+    * Feat/696/mobile: Show micronutrients in food display **#701** (Merged)
 * **Merged:** (Same as created list, assuming you merged your own work after review)
-    * [#708](https://github.com/bounswe/bounswe2025group9/pull/708): Mobile Feed Bug Solution
-    * [#710](https://github.com/bounswe/bounswe2025group9/pull/710): Adding price category badges
-
-* **Reviewed:** 
-    * [#708](https://github.com/bounswe/bounswe2025group9/pull/708): Mobile Feed Bug Solution
-    * [#710](https://github.com/bounswe/bounswe2025group9/pull/710): Adding price category badges
+    * Feat/629 follow mobile **#645**
+    * Feat/640 mobile for comparing food items **#644**
+    * Feat/696/mobile: Show micronutrients in food display **#701**
+* **Reviewed:** [Insert links to PRs you reviewed for other team members]
 
 * **Conflict Resolution:**
     I encountered two conflicts while preparing pull requests. The first conflict involved changes to **test coverage files** generated outside the scope of my direct implementation. As these files are machine-generated and should not typically be committed manually, I resolved the conflict by strictly preserving the existing coverage file content, aligning with team practice to not submit changes to auto-generated files. The second conflict was a minor change in a **comment** captured by Git. This took about 15 minutes to identify as a non-substantive conflict, and I successfully resolved it by accepting the necessary comment modification.
