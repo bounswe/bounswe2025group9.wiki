@@ -162,10 +162,122 @@ These improvements collectively enhanced code quality, coordination, and develop
 > Provide progress according to requirements. 
 > **Note:** "Completed" means implemented, tested, documented, and deployed.
 
-| Requirement ID | Description | Status (Not Started / In Progress / Completed) |
-| :--- | :--- | :--- |
-| *[e.g., 1.1]* | *[Requirement description]* | *[e.g., Completed]* |
-| ... | ... | ... |
+#### 2.5.1 Functional Requirements (1.x)
+
+##### 1.1 Food Database
+- 1.1.1 Common food items (≥500): Completed (100%)
+- 1.1.2.1 Propose new food (mandatory fields): Completed (100%)
+- 1.1.2.2 Optional micronutrients submission: Completed (100%)
+- 1.1.3 Nutrition score (tooltip, per 100 g & per serving): Completed (100%)
+- 1.1.4 Dietary options (a–g): Completed (100%)
+- 1.1.5 Manual Price & Budget Category (Base Price, tertiles, overrides): In Progress (100%)
+- 1.1.6 Compare Food Items (radar chart, per 100 g/serving toggle): Completed (100%)
+- 1.1.7 Micronutrient Presentation (per 100 g & per serving, DV% & tooltips): Completed (100%)
+- 1.1.8 Serving Definition (labels, toggle): Completed (100%)
+- 1.1.9 Data Entry & Validation (Base Price + Serving Size validation): In Progress (60%) – validation on proposal approve done; currency/price_unit UI hint & moderator correction history view pending.
+
+##### 1.2 User Profile Management
+- 1.2.1 Predefined allergens: Completed (100%)
+- 1.2.2 Custom allergens: Completed (100%)
+- 1.2.3 Personal recipes list: Completed (100%)
+- 1.2.4 Contact info update: Completed (100%)
+- 1.2.5 Profile photo upload/update/remove (≤5 MB): Completed (100%)
+- 1.2.6 View other users’ profiles: Completed (100%)
+- 1.2.7 View liked posts: Completed (100%)
+- 1.2.8 View liked recipes: In Progress (70%) – backend endpoint + web UI implemented; mobile view pending.
+- 1.2.9 Profession tags with Unverified → Verified: Completed (100%)
+- 1.2.10 Certificate upload: Completed (100%)
+- 1.2.11 Report other users (options + description): In Progress (55%) – form & reasons implemented; moderation queue detail panel refinement & notification feedback pending.
+- 1.2.12 See warnings/removals/bans: Completed (100%)
+- 1.2.13 Contributions dashboard: In Progress (40%) – metrics backend aggregation partially; UI badges panel incomplete.
+- 1.2.14 Impact metrics (≤60 s update): In Progress (35%) – events captured; real-time push & SLA timer enforcement pending.
+- 1.2.15 Helped count for meal plans (≤60 s): In Progress (30%) – action stored; counter display on meal-plan post list pending.
+- 1.2.16 Impact Summary badge: In Progress (25%) – rule draft + placeholder icon; issuance job & profile render pending.
+- 1.2.17 Optional nutrition profile for DV tailoring: In Progress (30%) – profile fields stored; DV recalculation in tooltips pending.
+- 1.2.18 User Following: Completed (100%)
+- 1.2.19 Badges for helpful users: In Progress (65%) – backend badge assignment & display on posts done; profile consolidation & mobile rendering pending.
+
+##### 1.3 Recipe Management
+- 1.3.1 Ingredient list: Completed (100%)
+- 1.3.2 Link ingredient nutrition to food item: Completed (100%)
+- 1.3.3 Preparation steps: Completed (100%)
+- 1.3.4 Ingredient references food with stored price: In Progress (50%) – price fields available; quantity × unit cost calc wired; missing per-serving price normalization.
+- 1.3.5 Recipe cost estimation (sum of ingredient costs): In Progress (40%) – basic sum implemented; geographic scope & fallback logic not started.
+- 1.3.6 Filter by cost (a–c): In Progress (20%) – placeholder sorting hook; cost-to-nutrition ratio formula pending.
+- 1.3.7 Aggregated nutrition score: Completed (100%)
+- 1.3.8 Sort/filter by nutrition score & ranking: Completed (100%)
+
+##### 1.4 Forum & Nutrition Tips
+- 1.4.1 Tags editable by owner: Completed (100%)
+- 1.4.2 Free-text posts: Completed (100%)
+- 1.4.3 Nutrition tips: Completed (100%)
+- 1.4.4 Browse/search by title/food keyword: Completed (100%)
+- 1.4.5 Filter by tags, sort by rating: Completed (100%)
+- 1.4.6 Interactions (like/unlike/comment/share): Completed (100%)
+- 1.4.7 Categorization tags: Completed (100%)
+- 1.4.8 Report posts (reasons): Completed (100%)
+- 1.4.9 Acknowledged & triaged ≤48 h: In Progress (45%) – queue + timestamp logged; SLA checker & dashboard aging visualization pending.
+- 1.4.10 Moderation actions (warn/remove/ban): In Progress (35%) – warning & removal via admin; API endpoints for ban + structured action codes pending.
+- 1.4.11 Reporter can track status: In Progress (40%) – status list basic; history & filtering pending.
+- 1.4.12 Moderator actions on reported posts/users: In Progress (50%) – approve/remove flows; ban escalation & rationale recording pending.
+- 1.4.13 Limit post frequency: In Progress (20%) – backend rate data captured; enforcement & UI messaging pending.
+- 1.4.14 Responsibility prompt before sharing: In Progress (10%) – text drafted; modal integration pending.
+- 1.4.15 Anonymous posting: In Progress (25%) – flag stored; anonymized display & privacy audit pending.
+- 1.4.16 “This helped me” for meal plans: In Progress (30%) – counter stored; aggregation & sorting integration pending.
+- 1.4.17 Top this week (top 5, refresh 15 min): In Progress (15%) – query draft; scheduler & caching pending.
+- 1.4.18 Extended sorting (≤5 s for ≤100k posts): In Progress (25%) – indexes added; performance test & ratio sort pending.
+- 1.4.19 Personalized feed (followed users and liked-by-followed): Completed (100%)
+
+##### 1.5 Meal Planner
+- 1.5.1 Optional budget: In Progress (30%) – field present; UI input + over-budget warning not implemented.
+- 1.5.2 Share meal plans as post: Completed (100%)
+- 1.5.3 Deterministic generation (seeded, filters, ±10% targets): Completed (100%)
+- 1.5.4 Save & reuse plans: Completed (100%)
+- 1.5.5 Nutritional summaries: Completed (100%)
+
+##### 1.7 Account Management
+- 1.7.1 Sign up (email, username, password): Completed (100%)
+- 1.7.2 Log in (username/password): Completed (100%)
+- 1.7.3 Log out: Completed (100%)
+- 1.7.4 Change password: Completed (100%)
+- 1.7.5 Account recovery via email: In Progress (10%) – endpoint skeleton; email service integration & token flow pending.
+- 1.7.6 Email authentication on signup: In Progress (15%) – verification model drafted; dispatch + activation workflow pending.
+
+##### 1.8 Moderation
+- 1.8.1 Assign admin/mod privileges: Completed (100%)
+- 1.8.2 Role definitions (GA/SA/CA/DA/CM): In Progress (40%) – conceptual mapping; Django groups & granular perms partially applied.
+- 1.8.3 GA inherits all privileges: In Progress (35%) – superuser covers; explicit inheritance doc & role tests pending.
+- 1.8.4 Review/approve/reject food submissions: Completed (100%)
+- 1.8.5 Verify profession tags & certificates: Completed (100%)
+- 1.8.6 Moderation dashboard: Completed (100%)
+- 1.8.7 Report detail display: In Progress (45%) – core fields shown; multi-filter & pagination pending.
+- 1.8.8 Actions (remove/warn/ban): In Progress (30%) – remove/warn; ban endpoint & escalation audit pending.
+- 1.8.9 Moderation history: In Progress (25%) – action logs stored; chronological viewer & export pending.
+- 1.8.10 Automated detection (pre-publish): In Progress (20%) – model stub; integration & confidence threshold tuning pending.
+- 1.8.11 Immediate user notification on flag: In Progress (15%) – backend event hook stub; UI toast/email pending.
+- 1.8.12 Appeal submission: In Progress (10%) – data model; form & workflow processing pending.
+- 1.8.13 Appeal status tracking: In Progress (10%) – status enum; user dashboard view pending.
+- 1.8.14 Override flags (approve/enforce): In Progress (15%) – admin flag override stub; audit record expansion pending.
+- 1.8.15 Fair & transparent resolution: In Progress (5%) – policy draft only.
+- 1.8.16 Inclusive appeal review: In Progress (5%) – guidelines draft only.
+- 1.8.17 Price/serving set during approval + audit: Completed (100%)
+
+##### 1.9 Nutrition Tracking
+- 1.9.1 Nutrition Tracking Page (meal categories, logs): Completed (100%)
+- 1.9.2 Daily totals & meal-level breakdowns (macro/micro): Completed (100%)
+- 1.9.3 Personalized targets & thresholds + warnings: Completed (100%)
+- 1.9.4 Visualizations (charts, bars, color-coded, tooltips): Completed (100%)
+- 1.9.5 Historical data & persistence (web/mobile sync): Completed (100%)
+- 1.9.6 Editing/updating with real-time totals: Completed (100%)
+- 1.9.7 Integration with Food Database (canonical data, serving): Completed (100%)
+- 1.9.8 Testing & validation (≥80% unit test coverage, integration tests): In Progress (65%) – unit tests substantial; integration + edge cases & coverage threshold pending.
+
+#### 2.5.2 Non-Functional Requirements (2.x)
+- 2.1 Performance & Scalability: In Progress (30%) – baseline tests + indexing; load test & stress scenarios pending.
+- 2.2 Usability & Accessibility: In Progress (25%) – semantic landmarks & alt text; keyboard trap audit & contrast matrix pending.
+- 2.3 Reliability & Availability: In Progress (40%) – docker restart + health checks; backup automation & uptime monitoring pending.
+- 2.4 Security, Data Protection & Ethics: In Progress (45%) – bcrypt & HTTPS; multi-source nutrition validation, anonymization review pending.
+- 2.5 Compliance & Regulations: In Progress (35%) – ToS acceptance & manual cert upload; allergen manual info & audit display pending.
 
 ---
 
