@@ -462,36 +462,44 @@ These improvements collectively enhanced code quality, coordination, and develop
 
 ## Başar, Nuri
 
-**Responsibilities:**
-> A general description of the responsibilities assigned to you
+* **Responsibilities:**
+As a member of the team, I took charge of tracking issues and PRs, coordinated requirements updates, oversaw the moderation interface development and price‑and‑budget logic, and ensured issues and pull requests were properly created, documented and tracked. I also wrote the “Project Deliverables List and Requirements Progress” section of the Customer Milestone 2 report. In addition, I monitored teammates’ progress and maintained the tracking report process.
 
-**Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+* **Main contributions:**
 
-**Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
+- Requirements and design updates: Updated requirements to include budget and micronutrient details [#577](https://github.com/bounswe/bounswe2025group9/issues/577) and refined the food comparison feature [#587](https://github.com/bounswe/bounswe2025group9/issues/587) based on customer feedback; subsequently closed these issues after revisions.
 
-* **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+- Moderation interface: Implemented a protected web‑based moderation panel and corresponding backend endpoints [#568](https://github.com/bounswe/bounswe2025group9/issues/568) via PR [#568](https://github.com/bounswe/bounswe2025group9/pull/568), ensuring staff‑only access and consistent UI/UX.
 
-* **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+- Price & budget logic: Led the backend implementation for price and budget categories [#608](https://github.com/bounswe/bounswe2025group9/issues/608) via PR [#641](https://github.com/bounswe/bounswe2025group9/pull/641), extending models with price fields, computing tertile‑based categories and exposing moderator‑only API endpoints.
 
-**Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+- Reporting & coordination: Maintained weekly tracking reports, monitored repository activity, and ensured tasks and issues were recorded and reviewed
 
-**Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+Significant issues:
+
+Code‑related:
+
+- Implement Price & Budget Category (Backend) [#608](https://github.com/bounswe/bounswe2025group9/issues/608) via PR [#641](https://github.com/bounswe/bounswe2025group9/pull/641) – Added price fields and automatic price‑category calculation, extended models and implemented moderator‑only API endpoints
+- Implemented Protected Moderation Webpage [#568](https://github.com/bounswe/bounswe2025group9/issues/568) via PR [#568](https://github.com/bounswe/bounswe2025group9/pull/568) – Developed a staff‑only moderation panel and APIs, porting Django admin features to the React frontend.
+- Add Budget & Micronutrient Details [#577](https://github.com/bounswe/bounswe2025group9/issues/577) – Updated food catalog requirements and design to include budget and micronutrient information
+- Mobile improvements: Fixed the mobile feed bug through PR [#708](https://github.com/bounswe/bounswe2025group9/pull/708)by introducing pagination to the getFeed() API and implementing infinite scroll, aligning the mobile experience with the web version.
+
+Non‑code‑related:
+
+- Demo Data Strategy #636 – Designed a detailed demo data strategy for the MVP, identifying data sources and schema changes.
+- Update Food Comparison Requirements #587 – Refined requirements and design for comparing food items based on client feedback.
+- Reporting & coordination: Maintained weekly tracking reports, monitored repository activity, and ensured tasks and issues were recorded and reviewed.
+
+Pull requests that you have created, merged or reviewed:
+
+Created: [#641 – Pricing logic and price moderation](https://github.com/bounswe/bounswe2025group9/pull/641)
+ - [#708 – Mobile Feed Bug Solution](https://github.com/bounswe/bounswe2025group9/pull/708)
+ - [#568 – Protected moderation webpage](https://github.com/bounswe/bounswe2025group9/pull/568)
+ - [#641 - Price & Budget Category](https://github.com/bounswe/bounswe2025group9/pull/641)
+
+Merged: #641.
 
 ---
-
 ## Bilen, Berkay
 
 **Responsibilities:**  
