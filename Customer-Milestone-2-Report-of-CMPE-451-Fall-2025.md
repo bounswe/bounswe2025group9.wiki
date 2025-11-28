@@ -1,15 +1,10 @@
 # Customer Milestone 2 Report of CMPE 451 Fall 2025
 
-**Group Name:** [Insert Group Name]
-**Project Repository:** [Link to Main Repo]
-**Wiki Home:** [Link to Wiki Home]
-
 ---
 
 ## 1. Deliverables
-* **Project Plan:** [Link to Project Plan]
-* **Weekly Reports & Meeting Notes:** [Link to folder or page containing reports]
-* **Software Pre-release:** [Link to Release 0.2.0-beta]
+* **Weekly Reports & Meeting Notes:** [Weekly Reports](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports) & [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
+* **Software Pre-release:** [Release 0.2.0-beta](https://github.com/bounswe/bounswe2025group9/tree/customer-milestone-2_cmpe451-fall2025)
 ---
 
 ## 2. Milestone Review
