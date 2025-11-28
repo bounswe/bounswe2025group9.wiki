@@ -1505,34 +1505,30 @@ I practiced on demo presentation and populated the data that will be shown in th
 ## Yazıcı, Yusuf Anıl
 
 **Responsibilities:**
-> A general description of the responsibilities assigned to you
+As the resident front-end nerd, I focused on polishing the web app's look and feel across pages, making sure our UI stayed slick on both mobile and desktop. I also jumped in on a few backend data tasks and mobile bugs when they came up.
 
 **Main contributions:**
-> The overall description of your contributions to the project until Customer Milestone 2.
+Throughout this milestone, I gave the profile and feed pages a glow-up by fixing misaligned cards and tidying up unused elements. I swapped the Meal Planner link with Nutrition Tracking in the navbar so users can find tracking without digging through their profile. I squashed several mobile bugs including fixed follower counts on mobile profiles, sorted out image loading by proxying image URLs and linking images correctly, and cleaned up progress bars in the food-comparison UI. I added price-tag data to our food database so foods could be filtered by cost, writing a migration script and syncing this to the UI. I helped connect the nutrition tracking UI with the backend and built a dedicated UI for it, while also tweaking search algorithms, sorting issues, local timing bugs, log errors and rounding problems found during testing. I wrote up a front-end test coverage report and added several Selenium tests to protect the UI from regression. Finally, I supported the team during demo prep by providing UI mockups, helping testers, and polishing minor mobile layouts.
 
 **Significant issues:**
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
-
 * **Code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1. [Fix comparison bugs](https://github.com/bounswe/bounswe2025group9/issues/728) - Adjusted the mobile food-comparison interface so radar charts and bars lined up correctly and added responsive styling.
+    2. [Beautify user page](https://github.com/bounswe/bounswe2025group9/issues/716) - Realigned the user profile layout and removed clutter; added proper spacing and card styling.
+    3. [Populate database with price tags](https://github.com/bounswe/bounswe2025group9/issues/709) - Added a backend migration and UI changes to assign price categories to foods, enabling cost-based sorting and filtering.
 
 * **Non-code-related:**
-    1.  [Issue Title] (#IssueNumber) - [Brief explanation]
-    2.  ...
-    3.  ... (Max 3)
+    1. Drafted a comprehensive test coverage report for the front-end.
+    2. Participated in design feedback sessions and demo rehearsals; gathered and incorporated teammates' UX suggestions.
+    3. Added notes to our planning doc on where the UI needed more polish for the final release.
 
 **Pull requests that you have created, merged, or reviewed**
-* **Created:** [Link #1], [Link #2]
-* **Merged:** [Link #1], [Link #2]
-* **Reviewed:** [Link #1], [Link #2]
-* *Conflict Summary (if applicable):* Briefly summarize conflicts along with how they were resolved.
+ [#729](https://github.com/bounswe/bounswe2025group9/pull/729), [#727](https://github.com/bounswe/bounswe2025group9/pull/727), [#725](https://github.com/bounswe/bounswe2025group9/pull/725), [#717](https://github.com/bounswe/bounswe2025group9/pull/717), [#715](https://github.com/bounswe/bounswe2025group9/pull/715), [#713](https://github.com/bounswe/bounswe2025group9/pull/713), [#711](https://github.com/bounswe/bounswe2025group9/pull/711), [#707](https://github.com/bounswe/bounswe2025group9/pull/707), [#700](https://github.com/bounswe/bounswe2025group9/pull/700), [#683](https://github.com/bounswe/bounswe2025group9/pull/683), [#674](https://github.com/bounswe/bounswe2025group9/pull/674), [#671](https://github.com/bounswe/bounswe2025group9/pull/671), [#669](https://github.com/bounswe/bounswe2025group9/pull/669), [#667](https://github.com/bounswe/bounswe2025group9/pull/667), [#666](https://github.com/bounswe/bounswe2025group9/pull/666), [#657](https://github.com/bounswe/bounswe2025group9/pull/657), [#627](https://github.com/bounswe/bounswe2025group9/pull/627), [#576](https://github.com/bounswe/bounswe2025group9/pull/576)
+
 
 **Additional information:**
-> Mention any additional significant task you have performed that is not listed above.
+> Alongside my main front-end duties, I dabbled in backend migrations (price tags) and mobile bug-fixing. I also helped craft our demo narrative and ensured the interface matched our design guidelines.
 
-
+---
 
 ## Yuksel, Osman Selim
 **Responsibilities:**
