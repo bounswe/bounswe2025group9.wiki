@@ -62,7 +62,7 @@
 | **Status Evaluation & Impact** | Reflection on the project plan. <br> *Note: Standards were postponed; significant progress made; Mobile currently focused on bug fixes + UI polish.* | **Yusuf + Berkay** | |
 | **Tools & Process Evaluation** | Cover Issue/PR tracking (Nuri), CI integration (Yusuf), and mandatory tests for PRs. | **F. Furkan Bilsel** | [#732](https://github.com/bounswe/bounswe2025group9/issues/732) |
 | **Requirements Progress** | Status breakdown: Not started / In Progress / Completed.<br>*(Completed = Implemented, Tested, Documented, Deployed).* | **Nuri** | |
-| **Planning & Team Process** | Write-up of the planning phase and team dynamics. | **Arda** | [#721](https://github.com/bounswe/bounswe2025group9/issues/731)|
+| **Planning & Team Process** | Write-up of the planning phase and team dynamics. | **Arda** | [#731](https://github.com/bounswe/bounswe2025group9/issues/731)|
 | **Utilized Standards** | Documentation of standards used in the project. | **Hasancan** | |
 | **UX Design Section** | Write-up on accessibility, inclusivity, and ethical design decisions. | **Osman** | |
-| **Testing Section** | Documentation of UI/UX tests and scenarios. | **Onur + Arda** |[735](https://github.com/bounswe/bounswe2025group9/issues/735) |
+| **Testing Section** | Documentation of UI/UX tests and scenarios. | **Onur + Arda** |[#735](https://github.com/bounswe/bounswe2025group9/issues/735) |
