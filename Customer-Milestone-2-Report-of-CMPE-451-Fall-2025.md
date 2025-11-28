@@ -318,15 +318,86 @@ For the details of our planning for the final milestone, you can visit the detai
 ## 4. Utilized Standards
 > Document key W3C standards applied (e.g., WCAG 2.1, Activity Streams 2.0, i18n).
 
-### Standard 1: [Name of Standard]
-* **Specific Standard Followed:** [e.g., WCAG 2.1 Level AA]
-* **Link to Artifacts:** [Link to Issue, PR, or Merge Request]
-* **Reasoning:** > Explain how your implementation fulfills the requirements or intent of the standard.
+### **4.1 WCAG 2.1 — Accessibility Compliance**
 
-### Standard 2: [Name of Standard]
-* **Specific Standard Followed:** ...
-* **Link to Artifacts:** ...
-* **Reasoning:** ...
+**Standard Followed:** WCAG 2.1 Level AA
+
+**Relevant MVP Issues:**
+- https://github.com/bounswe/bounswe2025group9/issues/716  
+- https://github.com/bounswe/bounswe2025group9/issues/726  
+- https://github.com/bounswe/bounswe2025group9/issues/688  
+- https://github.com/bounswe/bounswe2025group9/issues/689  
+- https://github.com/bounswe/bounswe2025group9/issues/714  
+
+**Summary:**  
+These features improved UI visibility, clarity, and perceived responsiveness (e.g., skeleton loading, content discoverability, enhanced layout). All improvements help fulfill WCAG principles of *Perceivable*, *Operable*, and *Understandable*, essential for MVP usability.
+
+---
+
+### **4.2 W3C Mobile Web Best Practices (MWBP 1.0)**
+
+**Standard Followed:** Mobile-first design, responsive layout, efficient media delivery
+
+**Relevant MVP Issues:**
+- https://github.com/bounswe/bounswe2025group9/issues/706  
+- https://github.com/bounswe/bounswe2025group9/issues/681  
+- https://github.com/bounswe/bounswe2025group9/issues/677  
+- https://github.com/bounswe/bounswe2025group9/issues/593  
+- https://github.com/bounswe/bounswe2025group9/issues/586  
+- https://github.com/bounswe/bounswe2025group9/issues/580  
+
+**Summary:**  
+The MVP required robust mobile support. These tasks ensured proper scaling, image handling, gesture compatibility, and smooth mobile feed/nutrition tracking experiences in line with MWBP recommendations.
+
+---
+
+### **4.3 W3C Activity Streams 2.0 — Social Feed Modeling**
+
+**Standard Followed:** Activity Streams (Actor–Object–Activity data model)
+
+**Relevant MVP Issues:**
+- https://github.com/bounswe/bounswe2025group9/issues/699  
+- https://github.com/bounswe/bounswe2025group9/issues/593  
+- https://github.com/bounswe/bounswe2025group9/issues/592  
+- https://github.com/bounswe/bounswe2025group9/issues/590  
+- https://github.com/bounswe/bounswe2025group9/issues/575  
+- https://github.com/bounswe/bounswe2025group9/issues/661  
+
+**Summary:**  
+The MVP feed (likes, posts, mobile feed, personalized content) uses the Activity Streams model to maintain consistent representation of user actions across backend and frontend.
+
+---
+
+### **4.4 W3C Internationalization (i18n)**
+
+**Standard Followed:** Locale-aware formatting, timezone-safe dates, UTF-8 encoding
+
+**Relevant MVP Issues:**
+- https://github.com/bounswe/bounswe2025group9/issues/673  
+- https://github.com/bounswe/bounswe2025group9/issues/706  
+- https://github.com/bounswe/bounswe2025group9/issues/659  
+
+**Summary:**  
+Correct local date rendering, consistent asset encoding, and timezone handling were essential for accurate nutrition logs and mobile UI consistency.
+
+---
+
+### **4.5 RESTful API Best Practices (Industry Standard)**
+
+**Standard Followed:** Consistent HTTP status codes, resource modeling, idempotent operations
+
+**Relevant MVP Issues:**
+- https://github.com/bounswe/bounswe2025group9/issues/668  
+- https://github.com/bounswe/bounswe2025group9/issues/670  
+- https://github.com/bounswe/bounswe2025group9/issues/675  
+- https://github.com/bounswe/bounswe2025group9/issues/682  
+- https://github.com/bounswe/bounswe2025group9/issues/684  
+- https://github.com/bounswe/bounswe2025group9/issues/709  
+
+**Summary:**  
+These issues strengthened the consistency and reliability of the API endpoints powering the MVP (nutrition entries, food search, proposal system, etc.), aligning with modern REST practices.
+
+---
 
 ---
 
