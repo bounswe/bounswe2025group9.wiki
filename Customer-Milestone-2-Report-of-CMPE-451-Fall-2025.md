@@ -1539,44 +1539,45 @@ Throughout this milestone, I gave the profile and feed pages a glow-up by fixing
 
 ---
 
+## Yüksel, Osman Selim
 
-
-## Yuksel, Osman Selim
 **Responsibilities:**
 Mobile Application Development (Frontend), User Interface (UI) Implementation, Feature Testing (Unit/Component), and ensuring high fidelity to UX design specifications. Focused on the Food and Nutrition comparison features.
 
-**Main Contributions:**
+**Main contributions:**
 The primary contribution during this milestone was the end-to-end implementation of the **Food Comparison Feature** and the enhancement of the **Food Detail Modal** by adding **Micronutrient Display** functionality on the mobile application. This involved designing and implementing several complex UI components, defining new data structures for API consumption, integrating with the backend service layer, and creating comprehensive unit tests for core logic.
 
-### Significant Issues
+### Significant issues
 
-> **Note:** Issues are sourced from the PRs provided, closed by the contribution (code-related), or inferred (non-code-related).
+> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
 
 * **Code-related:**
-    1.  **Implements Food Comparison Screen** (#640): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
-    2.  **Implements Micronutrients Display** (#696): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
-    3.  **Refactoring Food Navigation** (Implied from routing changes in #645): Resolved technical debt by restructuring the mobile application's navigation, replacing the single `FoodScreen` route with a dedicated `FoodStackNavigator` to support new features like comparison.
+    1.  **Implements Food Comparison Screen** ([#640](https://github.com/bounswe/bounswe2025group9/issues/640)): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
+    2.  **Implements Micronutrients Display** ([#696](https://github.com/bounswe/bounswe2025group9/issues/696)): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
+    3.  **Refactoring Food Navigation** ([#645](https://github.com/bounswe/bounswe2025group9/issues/645)): Resolved technical debt by restructuring the mobile application's navigation, replacing the single `FoodScreen` route with a dedicated `FoodStackNavigator` to support new features like comparison.
 
 * **Non-code-related:**
-    1.  **UX Review and Design Alignment for Food Compare** (Inferred): Led the review and adjustment of the comparison screen layout and user flow to ensure a "visually stunning" side-by-side layout, as noted in the PR summary, optimizing circular progress indicators and iconography.
-    2.  **Test Coverage Planning for New Features** (Inferred from detailed test lists): Planned and executed the core test scenarios for the new screens and components, ensuring critical user workflows (empty state, valid selection, duplicate prevention) were validated before merge.
-    3.  **Documentation of New Components:** Ensured all new components (`FoodCompareScreen`, `MacroRadarChart`, etc.) had appropriate in-code documentation and type definitions (`types.ts`) were correctly updated for team use.
+    1.  **Enhance Food Comparison with Micronutrients (Mobile)** ([#702](https://github.com/bounswe/bounswe2025group9/issues/702)) - Defined the requirements for full mobile comparison functionality, including specifying which vitamins/minerals to prioritize ("minerals that show significant differences") and defining the required data analysis scope (per 100g and per serving).
+    2.  **Social (Forum + Profile): Badges for Good Tip Givers** ([#598](https://github.com/bounswe/bounswe2025group9/issues/598)) - Led the requirements definition for the Badges system, clearly outlining the **acceptance criteria**, **badge levels/tiers** (e.g., Silver, Gold, Expert), and the **logic for earning/adjusting** the badges before development began.
 
-### Pull requests that you have created, merged, or reviewed
-
+**Pull requests that you have created, merged, or reviewed**
 * **Created:**
-    * Feat/629 follow mobile **#645** (Merged)
-    * Feat/640 mobile for comparing food items **#644** (Merged)
-    * Feat/696/mobile: Show micronutrients in food display **#701** (Merged)
-* **Merged:** (Same as created list, assuming you merged your own work after review)
-    * Feat/629 follow mobile **#645**
-    * Feat/640 mobile for comparing food items **#644**
-    * Feat/696/mobile: Show micronutrients in food display **#701**
-* **Reviewed:** [Insert links to PRs you reviewed for other team members]
+    * Feat/629 follow mobile ([#645](https://github.com/bounswe/bounswe2025group9/pull/645)) (Merged)
+    * Feat/640 mobile for comparing food items ([#644](https://github.com/bounswe/bounswe2025group9/pull/644)) (Merged)
+    * Feat/696/mobile: Show micronutrients in food display ([#701](https://github.com/bounswe/bounswe2025group9/pull/701)) (Merged)
+* **Merged:**
+    * Feat/629 follow mobile ([#645](https://github.com/bounswe/bounswe2025group9/pull/645))
+    * Feat/640 mobile for comparing food items ([#644](https://github.com/bounswe/bounswe2025group9/pull/644))
+    * Feat/696/mobile: Show micronutrients in food display ([#701](https://github.com/bounswe/bounswe2025group9/pull/701))
+    * Mobile Feed Bug Solution ([#708](https://github.com/bounswe/bounswe2025group9/pull/708))
+    * Adding price category badges ([#710](https://github.com/bounswe/bounswe2025group9/pull/710))
+* **Reviewed:**
+    * Mobile Feed Bug Solution ([#708](https://github.com/bounswe/bounswe2025group9/pull/708))
+    * Adding price category badges ([#710](https://github.com/bounswe/bounswe2025group9/pull/710))
 
 * **Conflict Resolution:**
-    I encountered two conflicts while preparing pull requests. The first conflict involved changes to **test coverage files** generated outside the scope of my direct implementation. As these files are machine-generated and should not typically be committed manually, I resolved the conflict by strictly preserving the existing coverage file content, aligning with team practice to not submit changes to auto-generated files. The second conflict was a minor change in a **comment** captured by Git. This took about 15 minutes to identify as a non-substantive conflict, and I successfully resolved it by accepting the necessary comment modification.
+    I encountered two conflicts while preparing pull requests. The first conflict involved changes to **test coverage files** generated outside the scope of my direct implementation. As these files are machine-generated and should not typically be committed manually, I resolved the conflict by strictly preserving the existing coverage file content, aligning with team practice to not submit changes on auto-generated files. The second conflict was a minor change in a **comment** captured by Git. This took about 15 minutes to identify as a non-substantive conflict, and I successfully resolved it by accepting the necessary comment modification.
 
-### Additional information:
-* Developed complex data visualization components, specifically the `MacroRadarChart` (circular progress rings) to visually represent macro comparison on the mobile platform.
+**Additional information:**
+* Developed complex data visualization components, specifically the **MacroRadarChart** (circular progress rings) to visually represent macro comparison on the mobile platform.
 * Managed the mobile app's routing updates to allow for a scalable food navigation structure.
