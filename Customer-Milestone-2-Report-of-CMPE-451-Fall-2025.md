@@ -1539,6 +1539,8 @@ Throughout this milestone, I gave the profile and feed pages a glow-up by fixing
 
 ---
 
+
+
 ## Yuksel, Osman Selim
 **Responsibilities:**
 Mobile Application Development (Frontend), User Interface (UI) Implementation, Feature Testing (Unit/Component), and ensuring high fidelity to UX design specifications. Focused on the Food and Nutrition comparison features.
