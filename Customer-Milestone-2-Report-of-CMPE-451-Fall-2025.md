@@ -11,6 +11,20 @@
 * **Weekly Reports & Meeting Notes:** [Link to folder or page containing reports]
 * **Software Pre-release:** [Link to Release 0.2.0-beta]
 
+## Deliverables Overview
+
+| Deliverable | Link | Notes |
+|--------------|------|-------|
+| Revised Software Requirements Specification (SRS) | [Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements) | Updated requirements |
+| Revised Software Design (UML Diagrams) | [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams), [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams), [UML Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Diagrams) | Class, Use Case, Sequence |
+| Team Development Policies | [Team Policies](https://github.com/bounswe/bounswe2025group9/wiki/Team-Policies) | |
+| Communication Plan | [Communication Plan](https://github.com/bounswe/bounswe2025group9/wiki/Communication-Plan) | |
+| Project Plan | [CMPE451 Implementation Roadmap](https://github.com/bounswe/bounswe2025group9/wiki/CMPE451-Implementation-Roadmap) | Timeline, scope, owners, and dependencies for Milestones 1–3; kept in the team wiki. |
+| Weekly Reports & Meeting Notes | [Weekly Reports](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports) & [Meeting Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes) | |
+| Milestone Review | (see below) | Summary and reflections |
+| Individual Contributions | (see below) | Each member's contribution wiki link placed below |
+| Pre-release Software | |  |
+
 ---
 
 ## 2. Milestone Review
