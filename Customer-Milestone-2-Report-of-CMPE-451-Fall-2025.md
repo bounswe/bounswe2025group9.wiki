@@ -13,6 +13,64 @@
 > Summarize the feedback received during Milestone 1 and previous meetings. Reflect on how this feedback influenced your current direction.
 > You can check [the feedback in meeting notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
 
+#### 1. User Experience & Visualization (UI/UX)
+* **Food Quantity Safety Warnings (Source: Başak)**
+    * **Requirement:** The Food Catalog must actively warn the user if a selected portion size (grams/quantity) exceeds established healthy limits.
+    * **Alternative:** Consider implementing this as a "Safe View" mode or a toggleable option.
+* **Data Visualization (Source: Suzan Hoca)**
+    * **Requirement:** Increase the use of **Spider Web (Radar) charts** specifically for nutrition comparisons to better display multi-variable data.
+
+#### 2. Core Features & Logic
+* **Future-Oriented Meal Planner (Source: Suzan Hoca)**
+    * **Requirement:** The Advanced Meal Planner needs to support *planning ahead*—allowing users to schedule their micronutrition values for future dates, and a system supporting "what if"s (What if I have not eaten a specific amount of food today, what would be my other options).
+* **Nutrition Score Algorithm (Source: Berk)**
+    * **Requirement:** The "Nutrition Score" calculation must now include **Water Intake** as a weighted variable.
+* **Search & Filtering (Source: Berk)**
+    * **Requirement:** Add filtering capabilities by **Micronutrient Range** (e.g., "Show foods with > 20mg Vitamin C").
+* **Personalization Validation (Source: Suzan Hoca)**
+    * **Status:** **POSITIVE.** The implementation of personalizing advice based on user fitness metrics and the domain-specific implementations was explicitly praised.
+
+#### 3. Technical Architecture & Refactoring
+* **RecipeModel Refactor (Source: Furkan)**
+    * **Issue:** Current recipe handling is hardcoded/local.
+    * **Action Item:** Refactor `RecipeModel`. Recipes must be fetched from a larger, central database to support dynamic updates.
+* **Admin Panel Capabilities (Source: Arda)**
+    * **Requirement:** Admins must have the ability to **edit food proposals** submitted by users or scrapers before they are published.
+
+#### 4. Documentation
+* **Diagram Clarity (Source: Furkan)**
+    * **Action Item:** Use Case diagrams need to be revised for clarity regarding actors and system boundaries.
+---
+
+The feedback from the Customer 2 meeting has catalyzed a shift from a **passive tracking tool** to a **proactive health guidance system**. Our direction has evolved in four critical dimensions:
+
+#### 1. From Reactive Logging to Proactive Planning
+* **Previous:** Focus on retrospective data entry.
+* **New Direction:** Triggered by the **Advanced Meal Planner** feedback, we are pivoting to allow users to architect their nutrition days or weeks in advance.
+
+#### 2. From "Data Display" to "Data Intelligence"
+* **Previous:** Presenting raw numbers.
+* **New Direction:** We are moving toward visual synthesis and active interpretation.
+    * **Visuals:** Adopting **Spider Web charts** for complex nutrient profiles.
+    * **Safety:** Moving from a neutral observer to a safety-first stance with **Warning Systems** for portion sizes.
+
+#### 3. From Prototype to Scalable Systems
+* **Previous:** Local data handling for recipes.
+* **New Direction:** Furkan’s review forces architectural maturity. We are shifting to a **centralized database architecture** for `RecipeModel`, ensuring the client remains lightweight.
+
+#### 4. Holistic Scoring Definition
+* **Previous:** Nutrition defined strictly by solid food.
+* **New Direction:** Incorporating **Water Intake** acknowledges hydration as a pillar of nutrition, making "The Score" medically accurate.
+
+---
+
+#### Action Plan (Final Milestone)
+
+1.  **High Priority:** Begin refactoring `RecipeModel` (Central Database Integration).
+2.  **High Priority:** Implement "Future Date" logic in the Meal Planner.
+3.  **Medium Priority:** Integrate Warning Modal for food quantities and servings (user should be able to select servings).
+4.  **Medium Priority:** Update Nutrition Score algorithm to include Water Intake.
+
 ### 2.2. List and Status of Deliverables
 > List all project deliverables and their current status.
 > You can check previous lab reports 
