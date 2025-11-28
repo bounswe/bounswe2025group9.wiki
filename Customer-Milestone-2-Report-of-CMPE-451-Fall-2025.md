@@ -296,7 +296,6 @@ These improvements collectively enhanced code quality, coordination, and develop
 ## 3. Planning and Team Process
 
 ### 3.1. Process Changes
-> Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain the impact of these changes.
 
 After the milestone meeting and the [customer meeting on November 10](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Meeting-%E2%80%90-10-November), we changed our requirements and planning for the next milestones drastically.
 We decided to focus more on domain specific features such as Nutrition tracking, meal planning and food comparison. We decided to leave other tasks such as employing W3C standards or non-domain specific features such as "Forgot my password" to the final milestone. 
