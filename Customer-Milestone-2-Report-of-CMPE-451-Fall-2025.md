@@ -1549,8 +1549,6 @@ The primary contribution during this milestone was the end-to-end implementation
 
 ### Significant issues
 
-> Only share most significant **top 3** issues per category (sharing more will result in a grade penalty).
-
 * **Code-related:**
     1.  **Implements Food Comparison Screen** ([#640](https://github.com/bounswe/bounswe2025group9/issues/640)): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
     2.  **Implements Micronutrients Display** ([#696](https://github.com/bounswe/bounswe2025group9/issues/696)): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
@@ -1566,9 +1564,6 @@ The primary contribution during this milestone was the end-to-end implementation
     * Feat/640 mobile for comparing food items ([#644](https://github.com/bounswe/bounswe2025group9/pull/644)) (Merged)
     * Feat/696/mobile: Show micronutrients in food display ([#701](https://github.com/bounswe/bounswe2025group9/pull/701)) (Merged)
 * **Merged:**
-    * Feat/629 follow mobile ([#645](https://github.com/bounswe/bounswe2025group9/pull/645))
-    * Feat/640 mobile for comparing food items ([#644](https://github.com/bounswe/bounswe2025group9/pull/644))
-    * Feat/696/mobile: Show micronutrients in food display ([#701](https://github.com/bounswe/bounswe2025group9/pull/701))
     * Mobile Feed Bug Solution ([#708](https://github.com/bounswe/bounswe2025group9/pull/708))
     * Adding price category badges ([#710](https://github.com/bounswe/bounswe2025group9/pull/710))
 * **Reviewed:**
