@@ -65,4 +65,4 @@
 | **Planning & Team Process** | Write-up of the planning phase and team dynamics. | **Arda** | [#721](https://github.com/bounswe/bounswe2025group9/issues/731)|
 | **Utilized Standards** | Documentation of standards used in the project. | **Hasancan** | |
 | **UX Design Section** | Write-up on accessibility, inclusivity, and ethical design decisions. | **Osman** | |
-| **Testing Section** | Documentation of UI/UX tests and scenarios. | **Onur + Arda** | |
+| **Testing Section** | Documentation of UI/UX tests and scenarios. | **Onur + Arda** |[735](https://github.com/bounswe/bounswe2025group9/issues/735) |
