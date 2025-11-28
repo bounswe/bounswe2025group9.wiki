@@ -337,20 +337,31 @@ For the details of our planning for the final milestone, you can visit the detai
 ---
 
 ## 5. UX Design
-> Analysis of design philosophy regarding accessibility and inclusivity for smart environments.
-> You can talk about the use cases in demo, you can check the [meetings notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
+
+
 ### 5.1. Key Use Case Description
-> Briefly describe a primary use case (e.g., specific scenario of a user interacting with the system in a smart environment).
+**Scenario: Managing a Rare Metabolic Condition (Wilson's Disease)**
+
+Hasancan, a user diagnosed with **Wilson's Disease**, requires a diet strictly limited in **Copper** while ensuring adequate **Zinc** intake to block copper absorption. 
+1.  **Profile Update:** Hasancan returns to the app and updates his body weight. The system automatically recalculates his metabolic needs, ensuring his daily goals are current.
+2.  **Social Engagement:** He visits the community forum, reads a nutrition professional's advice, and engages (likes) to stay motivated.
+3.  **Decision Making & Comparison:** Feeling hungry, he sees a "Pumpkin Seeds" post in his feed. He searches for it but notices a high nutrition score. Curious, he clicks the **Info Icon** to understand the calculation. He then goes into the full nutrient display for pumpkin seeds. He **clicks on the Copper entry**, which triggers a **Daily Recommendation pop-up modal**.  The modal instantly displays his copper target and, in a **warning box**, shows that **"This serving would exceed his daily target by over 100%**. Seeing this immediate, crucial feedback, he realizes the food is too dangerous.. He considers an alternative, **Sunflower Seeds**, and uses the **Food Comparison Feature** to view them side-by-side. The visual charts reveal that both seeds exceed his safety threshold.
+4.  **Crowdsourcing & Inclusivity:** He pivots to a safer option in his fridge: "Honey and Yoghurt." He searches the database, but the specific combination isn't found. He utilizes the **Propose Food** feature to input the nutritional values.
+5.  **Validation & Tracking:** An admin reviews and approves the proposal to ensure data safety. Once approved, Hasancan verifies the safe Copper/Zinc ratio, consumes the snack, logs it, and checks his daily progress dashboard, confirming he is safe for the day.
 
 ### 5.2. Analysis: Connecting Use Case to Principles
+
 * **Accessibility:**
-    > How does the system ensure this use case is usable by people with a wide range of abilities? Reference specific design/implementation choices.
-    
+    * **Visualizing Complex Data:** In the *Food Comparison* step, the system uses **Macro Radar Charts** and circular progress bars rather than dense tables of numbers. This reduces cognitive load, allowing Hasancan to instantly grasp that both seed options were "unsafe" without performing mental math.
+    * **Transparency (Explainable AI):** When Hasancan questioned the "Nutrition Score," the system provided an immediate explanation via the information tooltip. This ensures the system is not a "black box," making the logic accessible to users who are not nutrition experts.
+
 * **Inclusivity:**
-    > How does the system accommodate diverse user needs, backgrounds, or contexts beyond ability?
+    * **Beyond Standard Diets:** Most apps focus on Calories, Protein, or Carbs. By allowing Hasancan to track and filter specifically for **Micronutrients (Copper and Zinc)**, the system accommodates users with specific medical conditions (Wilson's Disease), catering to a diverse range of health backgrounds beyond generic fitness goals.
+    * **Crowdsourcing Database:** The ability to **Propose New Foods** (Honey and Yoghurt) acknowledges that a static database cannot contain every cultural or personal food combination. This feature allows the system to adapt to diverse user contexts and eating habits, rather than forcing the user to fit the system.
 
 * **Ethical Considerations:**
-    > What risks (privacy, bias, etc.) were identified? What design features mitigate them?
+    * **Data Integrity vs. Safety:** Allowing users to add food creates a risk of misinformation (e.g., entering wrong copper values could be dangerous for Hasancan). We mitigated this by implementing an **Admin Approval Mechanism**. The user's proposal is not public/verified until reviewed, balancing user autonomy with the ethical responsibility of providing accurate health data.
+    * **Autonomy vs. Nudging:** While the system flagged the Pumpkin Seeds with high copper values, it did not "block" the action or force a decision. It presented the data and the comparison, preserving Hasancan's **User Autonomy** to make the final dietary choice himself.
 
 ---
 
