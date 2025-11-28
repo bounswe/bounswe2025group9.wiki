@@ -25,10 +25,14 @@
 
 | Deliverable Name | Status | Notes |
 | :--- | :--- | :--- |
-| Mobile Application (Dockerized) | *[e.g., In Progress]* | ... |
-| Web Application | *[e.g., Completed]* | ... |
-| Backend API | ... | ... |
-| Documentation | ... | ... |
+| Web Application | Completed | Deployed via Docker; forum, recipes, profiles, food catalog; personalized feed (1.4.19). |
+| Mobile Application (Dockerized) | Completed | Dockerfile present; Expo/Gradle APK CI pipeline ready and released. |
+| Backend API | Completed | Django REST; CI for tests; follow/feed/report endpoints; nutrition tracking implemented. |
+| Documentation | Completed | Wiki updated (Requirements, Design, Plans, Policies); SRS reflects new sections (1.9, 1.1.6). |
+| CI/CD (Backend Tests) | Completed | GitHub Actions running Django unit tests on PRs/push. |
+| Frontend - Selenium Tests | Completed | |
+| CI (Mobile APK Build) | Completed | Manual-trigger workflow builds APK and publishes artifact. |
+| Data Integration (FNDDS) | Completed | Food DB enriched; enables micronutrient display, serving toggles, comparison. |
 
 ### 2.3. Evaluation of Status and Impact (Reflection)
 #### Current Status Overview
