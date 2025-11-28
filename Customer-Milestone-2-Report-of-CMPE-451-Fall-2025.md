@@ -821,8 +821,6 @@ The primary contribution during this milestone was the end-to-end implementation
 
 ### Significant Issues
 
-> **Note:** Issues are sourced from the PRs provided, closed by the contribution (code-related), or inferred (non-code-related).
-
 * **Code-related:**
     1.  **Implements Food Comparison Screen** ([#640](https://github.com/bounswe/bounswe2025group9/issues/640)): Resolved the feature request by developing the `FoodCompareScreen` and its complex sub-components (`MacroRadarChart`, `NutritionCompare`, `FoodSelectorModal`), including routing and state management for comparison logic (duplicate prevention, max-2 selection).
     2.  **Implements Micronutrients Display** ([#696](https://github.com/bounswe/bounswe2025group9/issues/696)): Resolved the requirement to show detailed micronutrient information in the `FoodDetailModal.tsx`. This required updating type definitions, service layer mapping, and implementing sorting/formatting logic for 26 priority micronutrients.
@@ -832,7 +830,7 @@ The primary contribution during this milestone was the end-to-end implementation
     1.  **Enhance Food Comparison with Micronutrients (Mobile)** ([#702](https://github.com/bounswe/bounswe2025group9/issues/702)) - Defined the requirements for full mobile comparison functionality, including specifying which vitamins/minerals to prioritize ("minerals that show significant differences") and defining the required data analysis scope (per 100g and per serving).
     2.  **Social (Forum + Profile): Badges for Good Tip Givers** ([#598](https://github.com/bounswe/bounswe2025group9/issues/598)) - Led the requirements definition for the Badges system, clearly outlining the **acceptance criteria**, **badge levels/tiers** (e.g., Silver, Gold, Expert), and the **logic for earning/adjusting** the badges before development began.
 
-### Pull requests that you have created, merged, or reviewed
+### Pull requests that you I created, merged, or reviewed
 
 * **Created:**
     * Feat/629 follow mobile [#645](https://github.com/bounswe/bounswe2025group9/pull/645) (Merged)
@@ -842,7 +840,9 @@ The primary contribution during this milestone was the end-to-end implementation
     * [#708](https://github.com/bounswe/bounswe2025group9/pull/708): Mobile Feed Bug Solution
     * [#710](https://github.com/bounswe/bounswe2025group9/pull/710): Adding price category badges
 
-* **Reviewed:** [Insert links to PRs you reviewed for other team members]
+* **Reviewed:** 
+    * [#708](https://github.com/bounswe/bounswe2025group9/pull/708): Mobile Feed Bug Solution
+    * [#710](https://github.com/bounswe/bounswe2025group9/pull/710): Adding price category badges
 
 * **Conflict Resolution:**
     I encountered two conflicts while preparing pull requests. The first conflict involved changes to **test coverage files** generated outside the scope of my direct implementation. As these files are machine-generated and should not typically be committed manually, I resolved the conflict by strictly preserving the existing coverage file content, aligning with team practice to not submit changes to auto-generated files. The second conflict was a minor change in a **comment** captured by Git. This took about 15 minutes to identify as a non-substantive conflict, and I successfully resolved it by accepting the necessary comment modification.
