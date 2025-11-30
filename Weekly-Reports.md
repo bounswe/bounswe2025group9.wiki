@@ -125,4 +125,4 @@
 
 ### 11-24
 * [Yusuf Akın](https://github.com/bounswe/bounswe2025group9/wiki/11-24-YusufAkin)
-
+* [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/11-24-FatihFurkanBilsel)
