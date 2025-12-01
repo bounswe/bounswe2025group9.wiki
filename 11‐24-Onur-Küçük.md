@@ -1,0 +1,6 @@
+- Attended team meeting on [Thursday, Nov 27](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27) for planing the milestone report preparation.
+- Worked on writing the Testing part for the milestone report after opening the related issue [#735](https://github.com/bounswe/bounswe2025group9/issues/735)
+- Fixed a bug for price category filtering [#721](https://github.com/bounswe/bounswe2025group9/issues/721), [PR #723](https://github.com/bounswe/bounswe2025group9/pull/723)
+- Integrated backend endpoints to the liked posts section in mobile [PR #699](https://github.com/bounswe/bounswe2025group9/pull/699)
+- Added editable user metrics to the profile [PR #692](https://github.com/bounswe/bounswe2025group9/pull/692)
+- Reviewed PR's [PR #712](https://github.com/bounswe/bounswe2025group9/pull/712), [PR #707](https://github.com/bounswe/bounswe2025group9/pull/707), [PR #701](https://github.com/bounswe/bounswe2025group9/pull/701), [PR #700](https://github.com/bounswe/bounswe2025group9/pull/700), [PR #693](https://github.com/bounswe/bounswe2025group9/pull/693)
