@@ -44,3 +44,9 @@
 - Contributed to general lab discussion of the team
 - Searched for the APIs for currencies and translation [#755](https://github.com/bounswe/bounswe2025group9/issues/755)
 - Closed the issue about identifying missing W3C standards requirements [#749](https://github.com/bounswe/bounswe2025group9/issues/749)
+
+### Onur Küçük
+- Identified the status of the standards [#749](https://github.com/bounswe/bounswe2025group9/issues/749) and determined the standards to be implemented in the next milestone [#750](https://github.com/bounswe/bounswe2025group9/issues/750) with Arda and Hasancan.
+- Worked on finding standards for our food labels Vegan, Vegetarian and Halal with Arda and documented them on a [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/Food-Labeling-Decision-Process). Related issue: [#754](https://github.com/bounswe/bounswe2025group9/issues/754)
+- Proposed an account and user data deletion to comply with legal standards and opened following related issues for the implementation of this task : [#761](https://github.com/bounswe/bounswe2025group9/issues/761), [#762](https://github.com/bounswe/bounswe2025group9/issues/762), [#763](https://github.com/bounswe/bounswe2025group9/issues/763), [#764](https://github.com/bounswe/bounswe2025group9/issues/764)
+
