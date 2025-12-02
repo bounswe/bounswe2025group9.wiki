@@ -27,3 +27,9 @@
 - Contributed to general lab discussion of the team
 - Worked on 1.1 & 1.2 parts of the [Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) together with Osman Selim Yüksel [759](https://github.com/bounswe/bounswe2025group9/issues/757), [760](https://github.com/bounswe/bounswe2025group9/issues/760) and reviewed the issues related to Lab8 reports [757](https://github.com/bounswe/bounswe2025group9/issues/757), [760](https://github.com/bounswe/bounswe2025group9/issues/759), [758](https://github.com/bounswe/bounswe2025group9/issues/758)
 - Review and organize the issue list, closing all outdated or out-of-scope items.
+
+
+### Arda Saygan
+- Partitioned lab 8's tasks among team members with Onur
+- Identified the status of the standards [#749](https://github.com/bounswe/bounswe2025group9/issues/749) and determined the standards to be implemented in the next milestone [#750](https://github.com/bounswe/bounswe2025group9/issues/750) with Onur and Hasancan.
+- Documented these in [Lab 8 report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) [#751](https://github.com/bounswe/bounswe2025group9/issues/751).
