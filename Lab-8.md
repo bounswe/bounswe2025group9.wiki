@@ -20,8 +20,8 @@
 
 ### Mete Damar
 - Contributed to the disscussion for the general lab assignment.
-- Worked on acceptance test planning of the [Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning). 
-- Opened the issue: [#753](https://github.com/bounswe/bounswe2025group9/issues/753).
+- Worked on acceptance test planning of the [Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Berk Goktas. 
+- Opened and reviewed the issue: [#753](https://github.com/bounswe/bounswe2025group9/issues/753).
 
 ### Nuri Başar
 - Contributed to general lab discussion of the team
