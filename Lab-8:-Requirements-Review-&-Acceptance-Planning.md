@@ -182,25 +182,55 @@ Describe the approach:
 ---
 
 ## 3. Current Standards Compliance Status
-
 ### 3.1 Compliance Summary Table
 
-| Standard / Guideline | Current Status | Evidence | Gaps | Plan |
-|----------------------|----------------|----------|-------|------|
-| WCAG 2.1 AA | Partial | Contrast checks passed | Keyboard navigation missing | Implement by Week 11 |
-| W3C HTML/CSS | Compliant | Validator results | — | — |
-| Data Protection | Partial | Basic encryption | No privacy policy finalized | Add in Week 10 |
-| Ethics | Partial | Bias mitigation in progress | Needs review | Week 11 |
+| **Standard / Guideline**                                      | **Current Status** | **Gaps**                                     | **Plan**                                                                                     |
+| ------------------------------------------------------------- | ------------------ | -------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **WCAG 2.1 AA (2.2.1)**<br><br>  Text Alternatives            | Deferred           | Missing `alt` attributes on food images      | **Low Priority:** Will rely on adjacent text headings for context; implementation postponed. |
+| **WCAG 2.1 AA (2.2.2)**<br><br>  <br>Color Contrast           | Partial            | Inconsistent ratios on secondary UI elements | Audit and adjust hex codes to meet 4.5:1 ratio.                                              |
+| **WAI-ARIA 1.2 (2.2.3)**<br><br>Keyboard Navigation           | Descoped           | Focus indicators and tab order undefined     | **Excluded:** Feature deemed non-vital due to primary mobile-touch use case.                 |
+| **BCP 47 (2.2.4)**<br><br>  <br><br>Language Tags             | Pending            | No `lang` attributes defined                 | Implement dynamic `lang` tagging (e.g., `tr-TR`) for all pages.                              |
+| **W3C i18n (2.2.5)**<br><br>  <br><br>Bidirectional Script    | Pending            | UI currently LTR only                        | Implement `dir="rtl"` logic, specifically for Arabic support.                                |
+| **W3C i18n (2.2.6)**<br><br>  <br><br>Locale Formatting       | Pending            | Prices static; no multi-currency logic       | Implement dual-currency storage and locale-aware display formatting.                         |
+| **ISO 23662:2021**<br><br>  <br><br>Vegan/Vegetarian Criteria | Pending            | Data model lacks specific dietary flags      | Add fields for dietary compliance verification.                                              |
+| **OIC/SMIIC 1:2019**<br><br>  <br><br>General Halal Food      | Pending            | Data model lacks Halal certification flags   | Add fields for Halal compliance verification.                                                |
 
 ---
 
-### 3.2 Plan to Ensure Full Compliance
+### 3.2 Plan to Ensure Compliance
 
-- Add alt-text and aria-labels  
-- Implement keyboard navigation  
-- Validate code using W3C validators  
-- Finalize Privacy Policy & Data Minimization approach  
-- Conduct final compliance audit before delivery  
+To address the gaps identified above, the following technical roadmap will be executed:
+
+- **Implement Internationalization (i18n) Core:**
+    
+    - Apply **BCP 47 Language Tags** to the HTML root based on the user's selected preference.
+        
+    - Enable Bidirectional support, ensuring the layout mirrors correctly (RTL) when **Arabic** is selected.
+        
+- **Develop Locale-Aware Currency System:**
+    
+    - Modify the `FoodItem` data schema to include two distinct price fields: `price_local` (input by user) and `price_usd` (normalized).
+        
+    - Implement a **nightly background job** to fetch current exchange rates and update the `price_usd` field based on the `price_local` value.
+        
+    - Ensure the frontend renders prices using W3C locale formatting (e.g., comma vs. decimal points).
+        
+- **Finalize Visual Accessibility:**
+    
+    - Conduct a review of the color palette to ensure the **4.5:1 contrast ratio** is met for all text elements (Standard 2.2.2).
+        
+- **Integrate Dietary Information Models:**
+    
+    - Update the database schema to support specific dietary standards, citing:
+        
+        - **ISO 23662:2021:** _Definitions and technical criteria for foods and food ingredients suitable for vegetarians or vegans._
+            
+        - **OIC/SMIIC 1:2019:** _General Requirements for Halal Food._
+            
+- **Document Deviations:**
+    
+    - Formalize the decision to deprioritize **Keyboard Navigation (2.2.3)** and **Text Alternatives (2.2.1)**based on the mobile-first scope and existing UI redundancy.
+        
 
 ---
 
