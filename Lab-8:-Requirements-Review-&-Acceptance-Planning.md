@@ -142,42 +142,102 @@ These items will **not** be completed during this milestone due to size, complex
 
 ## 2. Acceptance Test Planning
 
-### 2.1 Acceptance Testing Strategy
-Describe the approach:
+### 2.1 Acceptance Testing Planning
 
-- Scenario-based testing  
-- End-to-end workflow tests  
-- Stakeholder-driven acceptance sessions  
-- Mapping acceptance tests to SRS  
-- Usability validation through user feedback  
+Acceptance testing is not a single event but a continuous cycle that runs parallel to our development roadmap. Our future planning ensures that stakeholders transition from passive observers (during demos) to active participants (during testing). Our testing strategy moves beyond simple code verification to ensure the final product aligns with user needs and business goals. We employ a multi-layered approach involving the following methodologies:
 
----
+#### 1. Scenario-Based Testing
+* **Focus:** We validate specific user situations, such as "A user attempting to log an unsafe amount of sugar" or "A user filtering foods by Vitamin C content." This ensures that the system handles both "Happy Paths" (ideal usage) and "Edge Cases" (errors/limits) correctly.
 
-### 2.2 Acceptance Criteria
+#### 2. End-to-End (E2E) Workflow Tests
+We validate complete user journeys that span across multiple modules (Frontend, Backend, and Database) to ensure system cohesion.
+* **Approach:** We simulate critical user flows from start to finish. We use Selenium tests as well as user acceptance tests to verify this.
+* **Example Workflow:** *User Registration → Profile Customization → Searching for a Food Item → Adding Item to Meal Plan → Verifying Update in Daily Nutrition Values.*
+* **Goal:** This confirms that the integration between the Social module (User ID), Food Catalog (Data), and Calculation functions seamlessly as a single unit.
 
-| User Story / Requirement | Acceptance Criteria | Tested By | Status |
-|--------------------------|----------------------|-----------|--------|
-| US-03 | - Given… When… Then… <br> - UI elements visible <br> - Data saved correctly | Stakeholder / Team | Pending |
-| ... | ... | ... | ... |
+#### 3. Stakeholder-Driven Acceptance Sessions
+* **Approach:** Regular milestone meetings (Customer Milestone 1 & 2) where live demos are performed. Moving forward, we have scheduled specific windows for **User Acceptance Testing (UAT)** where stakeholders will interact with the system directly in the Staging Environment, rather than watching a screen share.
+* **Execution:**
+    We conduct dedicated review sessions with our stakeholders to validate the product's value proposition. In these sessions before the final release, we will provide stakeholders with credentials to a `staging` build. This allows them to explore the application at their own pace without the pressure of a live presentation. During these sessions, we will observe if the Acceptance Criteria hold true in practice. For example, if Suzan Hoca feels the warning modal is too intrusive during a standard workflow, we will adjust the criterion to be less aggressive.
+ 
 
----
+#### 4. Review Meeting
+Following the UAT, after we have reflected on the feedbacks we got from the UAT, we will hold a structured review meeting with **Suzan Hoca** to validate the safety, content, value and logic components of the project. The goal is to confirm that the future planning for the features aligns with the educational and analytical goals of the project. The ultimate goal of this planning strategy is to reach a **Consensus of Readiness**. In this meeting, we will also review the **Traceability Matrix** with stakeholders to demonstrate that every critical feedback point raised during Customer Milestone 2 has been addressed, tested, and verified.
 
-### 2.3 Acceptance Test Scenarios (Gherkin Examples)
+### 2.2 Acceptance Testing Strategies
+Our testing strategy focuses on validating complete **User Workflows** rather than isolated code functions. We define specific paths a user takes through the application, establish acceptance criteria for key steps within those paths, and systematically test every point to ensure compliance.
 
-**Scenario:** User filters items by price  
-**Given** the user is logged in  
-**When** they apply a price filter  
-**Then** items within that range are displayed  
-**And** response time is <2 seconds  
+We employ the following core methodologies:
 
----
+#### 1. Workflow-Driven Testing
+Instead of testing atomic features in isolation, we map out full "End-to-End Workflows" (e.g., *The lifecycle of a Food Proposal*).
+* **Approach:** We define the sequence of steps a user performs to achieve a goal.
+* **Validation:** We attach specific **Acceptance Criteria** to critical decision points within that workflow.
+* **Execution:** We test every single criterion within the flow. If one point fails (e.g., a warning fails to trigger), the entire workflow is marked as "Failed."
+#### 2. Schema for the Workflow
+During the scheduled Stakeholder UAT sessions, we will use the following schema to rigorously validate the **High Priority** requirements defined in our new direction. These tables will be filled out live during the sessions with Suzan Hoca.
 
-### 2.4 Traceability to SRS Requirements
+##### T-101: Future-Oriented Meal Planner
+**Stakeholder:** Suzan Hoca | **Priority:** High | **Goal:** Verify proactive planning logic.
 
-| Acceptance Test ID | Related Requirement(s) | Coverage Level |
-|---------------------|------------------------|----------------|
-| AT-02 | FR-04 Search | Full |
-| ... | ... | ... |
+| T-101 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- |
+| | 1 | Open Calendar and select a date +3 days from today. | The UI switches focus to the future date; "Today's" data is hidden. | | | |
+| | 2 | Search for "Grilled Salmon" and click "Add to Lunch." | The item appears in the specific meal slot for that future date. | | | |
+| | 3 | Navigate back to "Today" (Home Dashboard). | The "Grilled Salmon" macros **must not** appear in today's consumed total. | | | |
+| | 4 | Return to Future Date and view "Projected Score." | The score must calculate a hypothetical total based on the Salmon. | | | |
+
+##### T-103: Admin Moderation (Central DB)
+**Stakeholder:** Arda/Furkan | **Priority:** High | **Goal:** Verify Central Database & Admin capabilities.
+
+| T-103 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- |
+| | 1 | Log in to Admin Panel and open "Pending Proposals." | List loads dynamically from the Central Database (not local JSON). | | | |
+| | 2 | Click "Edit" on a proposal with a typo (e.g., "Apble"). | A form opens allowing modification of the Name field. | | | |
+| | 3 | Correct name to "Apple" and click "Publish." | Status updates to `APPROVED` and item vanishes from Pending list. | | | |
+| | 4 | Log in as standard User and search "Apple." | The newly approved item appears in search results immediately. | | | |
+
+#### 3. Stakeholder Feedback
+We have established a formal mechanism to convert stakeholder feedback into actionable development tasks for the final milestone:
+1.  **Capture:** Feedback provided during UAT sessions is recorded immediately as "Raw Observations."
+2.  **Triage:** The team reviews observations to categorize them:
+    * *Critical Bug:* Must be fixed immediately (e.g., Nutrition Score calculating incorrectly).
+    * *Critical Feature:* Must be implemented immediately (e.g. Portion sizes should be added to the warning system).
+    * *UX Refinement:* To be polished if time permits (e.g., Color contrast on the Spider Chart).
+    * *Future Scope:* Valuable ideas that are too large for the current semester (added to "Future Work" documentation).
+3.  **Execution:** Accepted feedback is converted into GitHub Issues/User Stories and assigned to the relevant developer (Frontend/Backend).
+
+#### 4. No Requirements Left Behind
+ To ensure no requirement is left behind, we maintain a **Traceability Matrix** that links every Acceptance Test back to a specific entry in the Software Requirements Specification (SRS).
+* **Approach:** Every User Story or Test Case includes a reference tag (e.g., `Test-05` validates `SRS-Req-12`).
+* **Goal:** This guarantees **Functional Completeness**. If a Requirement in the SRS does not have a corresponding passed Acceptance Test, the feature is marked as "Incomplete." This prevents scope creep and ensures all promised deliverables are verified.
+
+#### 5. Quality of Experience
+We validate the "Quality of Experience" by gathering qualitative feedback during the review and UAT sessions.
+* **Approach:** We observe how stakeholders interact with new UI elements without direct guidance.
+* **Metric:** We look for friction points—areas where the user hesitates or misunderstands the interface (e.g., "Is the '100g' toggle clear?" or "Did the user notice the help button?").
+* **Outcome:** Feedback is immediately converted into UI/UX refinement tasks (e.g., the decision to create a "Safe View" mode based on feedback regarding alert fatigue).
+
+### 2.3 Defining Acceptance Criteria 
+
+To validate we are building "the right thing," we use **Workflow-Based Acceptance Criteria**. We outline the user's path and list the specific conditions that must be met for the workflow to be considered successful.
+
+#### Workflow A: Food Proposal & Safety Validation
+*Rationale: Addresses feedback from Suzan Hoca regarding portion control and safety.*
+
+**Example Workflow:**
+1.  User navigates to "Add Food" page.
+2.  User inputs food name and macro details.
+3.  User inputs a specific portion size (grams).
+4.  User attempts to submit the proposal.
+
+**Acceptance Criteria:**
+* [ ] **Criterion 1:** If the entered portion size exceeds the healthy limit (e.g., >200g sugar), the system **must** display a warning modal immediately.
+* [ ] **Criterion 2:** The warning modal must clearly state *why* the amount is flagged (e.g., "Exceeds daily recommended limit").
+* [ ] **Criterion 3:** The "Submit" button must remain **disabled** or blocked until the user explicitly acknowledges the warning or corrects the value.
+* [ ] **Criterion 4:** If the value is within range, the submission proceeds without interruption.
+
+A workflow is only marked "Complete" when the stakeholder agrees that every point in the criteria list has been satisfied to their standard.
 
 ---
 
