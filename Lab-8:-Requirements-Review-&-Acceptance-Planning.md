@@ -186,14 +186,14 @@ Describe the approach:
 
 | **Standard / Guideline**                                      | **Current Status** | **Gaps**                                     | **Plan**                                                                                     |
 | ------------------------------------------------------------- | ------------------ | -------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| **WCAG 2.1 AA (2.2.1)**<br><br>  Text Alternatives            | Deferred           | Missing `alt` attributes on food images      | **Low Priority:** Will rely on adjacent text headings for context; implementation postponed. |
-| **WCAG 2.1 AA (2.2.2)**<br><br>  <br>Color Contrast           | Partial            | Inconsistent ratios on secondary UI elements | Audit and adjust hex codes to meet 4.5:1 ratio.                                              |
-| **WAI-ARIA 1.2 (2.2.3)**<br><br>Keyboard Navigation           | Descoped           | Focus indicators and tab order undefined     | **Excluded:** Feature deemed non-vital due to primary mobile-touch use case.                 |
-| **BCP 47 (2.2.4)**<br><br>  <br><br>Language Tags             | Pending            | No `lang` attributes defined                 | Implement dynamic `lang` tagging (e.g., `tr-TR`) for all pages.                              |
-| **W3C i18n (2.2.5)**<br><br>  <br><br>Bidirectional Script    | Pending            | UI currently LTR only                        | Implement `dir="rtl"` logic, specifically for Arabic support.                                |
-| **W3C i18n (2.2.6)**<br><br>  <br><br>Locale Formatting       | Pending            | Prices static; no multi-currency logic       | Implement dual-currency storage and locale-aware display formatting.                         |
-| **ISO 23662:2021**<br><br>  <br><br>Vegan/Vegetarian Criteria | Pending            | Data model lacks specific dietary flags      | Add fields for dietary compliance verification.                                              |
-| **OIC/SMIIC 1:2019**<br><br>  <br><br>General Halal Food      | Pending            | Data model lacks Halal certification flags   | Add fields for Halal compliance verification.                                                |
+| **WCAG 2.1 AA (2.2.1)**  Text Alternatives            | Deferred           | Missing `alt` attributes on food images      | **Low Priority:** Will rely on adjacent text headings for context; implementation postponed. |
+| **WCAG 2.1 AA (2.2.2)** Color Contrast           | Partial            | Inconsistent ratios on secondary UI elements | Audit and adjust hex codes to meet 4.5:1 ratio.                                              |
+| **WAI-ARIA 1.2 (2.2.3)**Keyboard Navigation           | Descoped           | Focus indicators and tab order undefined     | **Excluded:** Feature deemed non-vital due to primary mobile-touch use case.                 |
+| **BCP 47 (2.2.4)** Language Tags             | Pending            | No `lang` attributes defined                 | Implement dynamic `lang` tagging (e.g., `tr-TR`) for all pages.                              |
+| **W3C i18n (2.2.5)** Bidirectional Script    | Pending            | UI currently LTR only                        | Implement `dir="rtl"` logic, specifically for Arabic support.                                |
+| **W3C i18n (2.2.6)** Locale Formatting       | Pending            | Prices static; no multi-currency logic       | Implement dual-currency storage and locale-aware display formatting.                         |
+| **ISO 23662:2021** Vegan/Vegetarian Criteria | Pending            | Data model lacks specific dietary flags      | Add fields for dietary compliance verification.                                              |
+| **OIC/SMIIC 1:2019** General Halal Food      | Pending            | Data model lacks Halal certification flags   | Add fields for Halal compliance verification.                                                |
 
 ---
 
