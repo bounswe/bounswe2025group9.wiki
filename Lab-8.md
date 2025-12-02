@@ -5,3 +5,7 @@
 ### Fatih Furkan Bilsel
 - assessed the [feedbacks given in milestone](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
 - documented the ux assessment section in [the lab 8 report file](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Yusuf Anil Yazici
+
+### Berkay Bilen
+- Evaluated the feedback documented in the [milestone review](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
+- Analyzed the requirements and planned the final delivarables, and write the assesments [here](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#13-addressing-plan). Related [issue](https://github.com/bounswe/bounswe2025group9/issues/757) here.
