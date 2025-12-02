@@ -16,7 +16,7 @@ They align with Suzan Hoca’s feedback (visualizations, healthy ranges, data co
 | **1.4.x** | **Admin Panel: Edit User Proposals Before Approval** | Not Started | Medium | Needed by moderation team; improves workflow |
 | **NFR – Standards** | **W3C / WCAG-Compliant UI Improvements** | In Progress | Medium | Required for usability & grading |
 
-## 1.2. Requirements Excluded From Final Delivery
+### 1.2. Requirements Excluded From Final Delivery
 
 These items will **not** be completed during this milestone due to size, complexity, or low immediate priority.
 
@@ -30,7 +30,7 @@ These items will **not** be completed during this milestone due to size, complex
 | **Full NFR Suite** | Load testing, full performance audits | Too large; partial improvements only |
 ---
 
-## 1.2. Addressing Plan
+### 1.3. Addressing Plan
 
 ---
 
