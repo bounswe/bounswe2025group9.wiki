@@ -45,8 +45,59 @@ These items will **not** be completed during this milestone due to size, complex
 ### 1.3. Addressing Plan
 
  #### Implementation Roadmap (2-Week Timeline)
-TODO
-  #### Resource Allocation
+#### Week 1 Priorities: Critical Foundation
+
+  **RecipeModel Refactor (1.3.x)** - Critical
+  - Migrate recipe storage to centralized database with Recipe-Food relationships
+  - Create API endpoints and update all clients to remove mock/static data
+  - **Team:** Backend (2 devs) + Frontend (1 dev)
+  - **Impact:** Unblocks nutrition aggregation and future costing features
+
+  **Nutrition Score Update (1.9.x)** - Critical
+  - Add water intake tracking to nutrition model and score calculation
+  - Implement UI for water logging (ml/glasses) with daily progress visualization
+  - **Team:** Backend (1 dev) + Web/Mobile UI (2 devs)
+  - **Rationale:** Direct customer feedback from Suzan Hoca on accuracy
+
+  **Radar Charts (UI/UX)** - High Priority
+  - Complete radar chart integration for food comparison and recipe breakdown
+  - Implement mobile equivalent (circular/adapted format) in at least 2 contexts
+  - **Team:** Frontend (2 devs) + Mobile (1 dev)
+  - **Status:** Already 50% complete; strong customer emphasis on visual clarity
+
+  #### Week 2 Priorities: Safety, Filtering & Compliance
+
+  **Healthy Range Validation (1.1.9)** - High Priority
+  - Complete backend validation for unsafe portions with visual warnings
+  - Integrate tooltips and color indicators into food detail and meal logging
+  - **Team:** Backend (1 dev) + Web/Mobile (2 devs)
+  - **Status:** Already 60% complete; safety feature explicitly requested
+
+  **Micronutrient Range Filtering (1.1.x)** - High Priority
+  - Design API endpoint with min/max filters for top 10-15 micronutrients
+  - Create UI components with sliders and preset options
+  - **Team:** Backend (1 dev) + Frontend (1 dev) + Mobile (1 dev)
+  - **Use Case:** Enable advanced search like "Iron > 5mg" or "Sodium < 200mg"
+
+  **Admin Panel Edits (1.4.x)** - Medium Priority
+  - Add edit functionality to food proposal review with audit logging
+  - Update approval workflow to notify users of moderator corrections
+  - **Team:** Backend (1 dev) + Frontend (1 dev)
+  - **Benefit:** Reduces rejection rate and improves data quality
+
+  **Future Meal Planner (1.5.x)** - Medium Priority (Contingent)
+  - Extend planner to support multi-week date selection with save/load
+  - Implement comparison view for nutritional differences between plans
+  - **Team:** Backend (1 dev) + Web/Mobile (2 devs)
+  - **Note:** Contingent scope; may be reduced to basic date picker if delays occur
+
+  **WCAG Compliance (NFR)** - Medium Priority
+  - Run accessibility audits and fix critical issues (contrast, keyboard nav, ARIA)
+  - Add alt text and skip navigation; validate with screen readers
+  - **Team:** Frontend (2 devs)
+
+  ---
+ #### Resource Allocation
 
   | Team | Week 1 Focus | Week 2 Focus |
   |------|--------------|--------------|
