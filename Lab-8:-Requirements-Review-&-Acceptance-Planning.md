@@ -5,29 +5,30 @@
 These are the requirements **we commit to completing** in the final delivery.  
 They align with Suzan Hoca’s feedback (visualizations, healthy ranges, data correctness), backend consistency needs, and team feasibility.
 
-| Req. ID | Requirement Description | Current Status | Priority | Reason for Inclusion |
-|--------|--------------------------|----------------|----------|----------------------|
-| **1.3.x** | **RecipeModel Refactor** (Central DB, remove mock/static data) | In Progress | **High** | Blocker for multiple features; required before costing |
-| **1.9.x Update** | **Nutrition Score Update (include water intake)** | Not Started | **High** | Direct instructor feedback; essential for accuracy |
-| **1.1.9 Extension** | **Healthy Range / Portion Safety Validation** | In Progress | **High** | Improves safety and user guidance |
-| **1.1.x** | **Micronutrient Range Filtering API** | Not Started | **High** | Required for advanced food search and filtering |
-| **UI/UX Update** | **Radar (Spider-Web) Charts Everywhere** | In Progress | **High** | Strong feedback from Suzan Hoca; improves clarity |
-| **1.5.x Extension** | **Future-Oriented Meal Planner (What-If Planning)** | Not Started | Medium | Adds meaningful functionality for planning weekly meals |
-| **1.4.x** | **Admin Panel: Edit User Proposals Before Approval** | Not Started | Medium | Needed by moderation team; improves workflow |
-| **NFR – Standards** | **W3C / WCAG-Compliant UI Improvements** | In Progress | Medium | Required for usability & grading |
+
+| Req. ID | Requirement Description | Current Status (%) | Priority | Reason for Inclusion |
+|--------|--------------------------|--------------------|----------|-----------------------|
+| **1.3.x** | **RecipeModel Refactor** (Central DB, remove mock/static data) | **0%** | **High** | Blocker for costing & recipe accuracy; required for architecture maturity |
+| **1.9.x Update** | **Nutrition Score Update (include water intake)** | **0%** | **High** | Direct instructor feedback; improves medical accuracy of score |
+| **1.1.9 Extension** | **Healthy Range / Portion Safety Validation** | **60%** | **High** | Critical safety element (portion warnings) requested in feedback |
+| **1.1.x** | **Micronutrient Range Filtering API** | **0%** | **High** | Enables advanced filtering (“Vitamin C > X mg”) |
+| **UI/UX Update** | **Radar (Spider-Web) Charts Everywhere** | **~50%** | **High** | Strong requirement from Suzan Hoca; improves clarity |
+| **1.5.x Extension** | **Future-Oriented Meal Planner (What-If Planning)** | **0%** | Medium | Enables next-week and scenario-based nutrition planning |
+| **1.4.x** | **Admin Panel: Edit User Food Proposals Before Approval** | **0%** | Medium | Improves moderation workflow; requested explicitly |
+| **NFR – Standards** | **W3C / WCAG-Compliant UI Improvements** | **25–30%** | Medium | Required for accessibility & course grading |
 
 ### 1.2. Requirements Excluded From Final Delivery
 
 These items will **not** be completed during this milestone due to size, complexity, or low immediate priority.
 
-| Req. ID | Requirement Description | Exclusion Reason |
-|--------|--------------------------|------------------|
-| **1.3.5–1.3.6** | Recipe costing (price-based filters, cost estimation) | Depends on RecipeModel refactor; insufficient time |
-| **1.2.13–1.2.19** | Badges, impact metrics, helped count | Large effort; not requested in feedback |
-| **1.8.2–1.8.16** | Moderation roles, appeals, automated detection | Complex workflows; out of scope |
-| **1.4.14–1.4.17** | Extra engagement features (responsibility prompt, top posts) | Enhancements, not core |
-| **1.7.5–1.7.6** | Password recovery & email verification | Not essential for milestone |
-| **Full NFR Suite** | Load testing, full performance audits | Too large; partial improvements only |
+| Req. ID | Requirement Description | Current Status (%) | Exclusion Reason |
+|--------|--------------------------|--------------------|------------------|
+| **1.3.5–1.3.6** | Recipe costing (price filters, cost estimation) | **20–40%** | Depends on RecipeModel refactor; cannot be completed in 2 weeks |
+| **1.2.13–1.2.19** | Badges, impact metrics, helped count | **25–70%** | Large UI+backend effort; not requested in CM2 feedback |
+| **1.8.2–1.8.16** | Moderation roles, appeals, automated detection | **5–45%** | Complex workflows; out of scope for final milestone |
+| **1.4.14–1.4.17** | Extra engagement features (responsibility prompt, top posts) | **10–25%** | Enhancements, not core functionality |
+| **1.7.5–1.7.6** | Password recovery & email verification | **10–15%** | Low priority; not required for demo |
+| **Full NFR Suite** | Performance testing, load testing, availability | **25–45%** | Too large to complete; focus only on WCAG fixes |
 ---
 
 ### 1.3. Addressing Plan
