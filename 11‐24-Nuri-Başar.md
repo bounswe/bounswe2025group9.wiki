@@ -1,0 +1,2 @@
+- Attended team meeting on [Thursday, Nov 27](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27) for planing the milestone report preparation.
+- Worked on writing the Project Deliverables List and Requirements Progress parts for the milestone report after opening the related issue [#734](https://github.com/bounswe/bounswe2025group9/issues/734)
