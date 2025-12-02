@@ -106,12 +106,172 @@ Describe the approach:
 
 ---
 
-### 4.3 UX Improvement Plan
+## 4. User Experience Assessment
 
-| UX Goal | Planned Solution | Deadline | Owner |
-|---------|-------------------|-----------|--------|
-| Faster perceived performance | Add skeleton loaders | Week 10 | NAME |
-| Clearer filter UI | Add icons + consistent layout | Week 11 | NAME |
-| Better mobile usability | Responsive fix for 375px width | Week 12 | NAME |
+### 4.1 Feedback Received and UX Improvements
+
+#### **1. Food Catalog Safety Warnings and Serving Size Selection**
+**Feedback:** The system should warn users if selected quantity/grams exceed healthy ranges, or make this a selectable option/view. Additionally, users should be able to select servings rather than only entering grams.
+
+**UX Impact:** Currently, users can input unsafe portion sizes without any guidance, potentially leading to unhealthy consumption patterns. The lack of serving size options also makes the input process less intuitive, as users typically think in terms of servings (e.g., "1 cup", "2 slices") rather than grams.
+
+**Improvement Plan:**
+- Add serving size selection option alongside gram-based input (e.g., "1 serving", "1 cup", "2 slices")
+- Implement warning modal system that alerts users when portions exceed recommended daily values
+- Add configurable "Safe View" toggle for users who want continuous proactive guidance
+- Integrate with RDA (Recommended Dietary Allowance) standards for threshold determination
+- **Priority:** High
+- **Timeline:** Until final milestone
+
+<img width="472" height="615" alt="image" src="https://github.com/user-attachments/assets/a14ad980-e2b2-4868-80e2-8055c1aad5c0" />
+
+
+---
+
+#### **2. Future-Oriented Meal Planning**
+**Feedback:** The Advanced Meal Planner needs to support future-oriented nutrition planning, allowing users to schedule micronutrition values for future dates and explore "what-if" scenarios.
+
+**UX Impact:** Current retrospective-only logging limits the app's utility for proactive health management. Users cannot plan ahead or model different dietary scenarios, reducing the app's value as a preventive health tool.
+
+**Improvement Plan:**
+- Extend meal planner to support future date selection (at least 30 days ahead)
+- Implement "what-if" scenario modeling for comparing different meal plans
+- Add visual comparison tools showing projected nutritional impact of different choices
+- Enable saving and comparing multiple planning scenarios
+- **Priority:** High
+- **Timeline:** Until final milestone
+
+<img width="1301" height="844" alt="image" src="https://github.com/user-attachments/assets/da67f0d4-c237-4d01-a317-60fa46010c77" />
+
+---
+
+#### **3. Enhanced Data Visualization with Spider Web Charts**
+**Feedback:** Use Spider Web (Radar) charts more frequently for nutrition comparisons to better display multi-variable data.
+
+**UX Impact:** Current basic charts and tables struggle to convey complex nutritional profiles across multiple micronutrients simultaneously, making it difficult for users to grasp overall nutritional balance at a glance.
+
+**Improvement Plan:**
+- Integrate Spider Web charts as the primary visualization for nutrition comparisons
+- Deploy in Daily Summary, Meal Comparison, and Food Profile views
+- Add interactive tooltips for nutrient interpretation
+- Ensure charts render efficiently (< 500ms) for good user experience
+- **Priority:** Medium
+- **Timeline:** Until final milestone
+<img width="1241" height="766" alt="image" src="https://github.com/user-attachments/assets/e1cc3342-28f4-4f10-aa3f-67568f783e7b" />
+
+---
+
+#### **4. Incomplete Nutrition Score Algorithm**
+**Feedback:** Water intake should be included in the nutrition score calculation.
+
+**UX Impact:** Current scoring system is medically inaccurate by omitting hydration as a fundamental pillar of nutrition, potentially misleading users about their overall health status.
+
+**Improvement Plan:**
+- Research and define water intake weighting methodology in overall nutrition score
+- Refactor scoring algorithm to incorporate hydration metrics
+- Update UI to clearly show water's contribution to overall score
+- Document the weighting formula for transparency
+- **Priority:** High
+- **Timeline:** Until final milestone
+<img width="342" height="381" alt="image" src="https://github.com/user-attachments/assets/67b00bf1-63f4-47b0-a23d-19b14c211240" />
+
+---
+
+#### **5. Limited Search and Filtering Capabilities**
+**Feedback:** Add filtering capabilities by micronutrient range (e.g., "Show foods with > 20mg Vitamin C").
+
+**UX Impact:** Users cannot efficiently search for foods that meet specific nutritional needs, reducing the app's utility for targeted nutrition management, especially for users addressing specific deficiencies.
+
+**Improvement Plan:**
+- Design filter UI with range sliders for common micronutrients
+- Implement backend filtering logic with efficient database queries
+- Add filter presets for common nutritional goals (e.g., "High Iron", "High Protein")
+- Enable combining multiple micronutrient filters simultaneously
+- **Priority:** Medium
+- **Timeline:** Until final milestone
+<img width="1013" height="382" alt="image" src="https://github.com/user-attachments/assets/bc43af4a-4043-411f-a081-5ab87c701f1a" />
+
+
+---
+
+#### **6. Recipe Data Architecture Scalability**
+**Feedback:** Recipes are currently hardcoded/local and need to be fetched from a larger, central database.
+
+**UX Impact:** Limited recipe variety, potentially outdated information, and poor scalability affect user experience by restricting meal planning options and preventing dynamic content updates.
+
+**Improvement Plan:**
+- Design centralized database schema and API endpoints for recipe management
+- Refactor RecipeModel to consume API instead of local data
+- Migrate existing recipes to centralized database
+- Ensure lightweight client performance while accessing larger recipe library
+- **Priority:** Medium
+- **Timeline:** Until final milestone
+<img width="739" height="501" alt="image" src="https://github.com/user-attachments/assets/f587e860-0efb-43d9-b54b-a0f0f5dabec7" />
+
+---
+
+#### **7. Admin Panel Food Proposal Management**
+**Feedback:** Admin panel must include the ability to edit food proposals submitted by users or scrapers before publication.
+
+**UX Impact:** Quality control gap in user-submitted and scraped food data could lead to inaccurate nutritional information reaching users, undermining trust in the app.
+
+**Improvement Plan:**
+- Implement food proposal editing interface in admin panel
+- Add change tracking and version control for edited proposals
+- Create approval workflow with edit history
+- **Priority:** Low
+- **Timeline:** Until final milestone or post-delivery
+
+---
+
+### 4.2 UX Goals for Final Delivery
+
+**1. Improve Proactive Health Guidance**
+- Implement safety warnings for potentially unhealthy portion sizes
+- Add intuitive serving size selection to simplify food logging
+- Begin supporting future-oriented planning with basic "what-if" scenario modeling
+- Move toward enabling users to plan meals in advance, not just record past consumption
+
+**2. Improve Health Assessment Accuracy**
+- Incorporate hydration into nutrition scoring alongside macros and micros
+- Work toward a more complete representation of overall health status
+- Provide users with more comprehensive health metrics
+
+**3. Improve Data Visualization and Comprehension**
+- Introduce Spider Web charts for multi-nutrient visualization where appropriate
+- Add information tooltips to help non-professionals interpret nutritional data
+- Attempt to balance simplicity for beginners with useful detail for more experienced users
+- Make complex nutritional profiles easier to understand at a glance
+
+**4. Support More Targeted Nutrition Management**
+- Enable micronutrient range filtering for more efficient food discovery
+- Continue personalizing recommendations based on user fitness metrics and goals
+- Help users more efficiently address specific nutritional needs or deficiencies
+
+**5. Improve System Scalability and Data Quality**
+- Migrate to centralized database for recipe management to support future growth
+- Work toward maintaining lightweight client performance while accessing larger content
+- Establish quality control processes for user-contributed content through admin editing
+
+**6. Adhere to Core Design Principles**
+- **Accessibility:** Provide tooltip-based information for non-professionals; offer expandable detailed micronutrient lists for experts; aim for multi-level information architecture
+- **Inclusivity:** Ensure health advice considers user background and context; respect individual fitness goals and dietary restrictions; avoid one-size-fits-all recommendations
+- **Ethical Data Privacy:** Maintain strict privacy on user body metrics and preferences; prevent public sharing or cross-user visibility of sensitive health data; provide clear data usage policies
+
+**7. Target Delivery Metrics**
+- Address all high-priority UX issues identified in feedback
+- Implement the critical milestone feedback items
+- Complete serving size selection for food items
+- Support future-date meal planning for at least 30 days ahead
+- Include water intake in nutrition score calculation with documented methodology
+- Optimize Spider Web chart rendering for reasonable performance
+- Implement micronutrient filtering for key nutrients
+- Seek validation that the app provides more proactive guidance than simple retrospective tracking
+- Test that safety warnings are helpful without being intrusive
+- Verify that serving size input feels more natural than gram-only input
+- Work toward visualizations that effectively communicate nutritional complexity
+- Aim for users to feel more informed when making nutritional decisions
+
+The feedback has helped us refine our product direction: moving from primarily retrospective logging toward enabling some future planning, from purely displaying data toward providing more contextual guidance, from basic visualizations toward more interpretive charts, from food-only tracking toward including hydration, and from technical gram-based input toward more natural serving sizes. We aim to deliver a tool that helps users make more informed nutritional decisions while remaining realistic about the scope achievable within our timeline.
 
 ---
