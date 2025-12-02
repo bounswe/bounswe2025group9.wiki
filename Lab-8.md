@@ -11,7 +11,7 @@
 - Analyzed the requirements and planned the final delivarables, and write the assesments [here](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#13-addressing-plan). Related [issue](https://github.com/bounswe/bounswe2025group9/issues/757) here.
 
 ### Yusuf Akin
-Collaborated with Berkay to complete [1.3 Adressing plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#13-addressing-plan); adding roadmap with prioritized requirements, team assignments, and risk mitigation strategies:[#757](https://github.com/bounswe/bounswe2025group9/issues/757)
+- Collaborated with Berkay to complete [1.3 Adressing plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#13-addressing-plan); adding roadmap with prioritized requirements, team assignments, and risk mitigation strategies:[#757](https://github.com/bounswe/bounswe2025group9/issues/757)
 
 ### Osman Selim Yuksel
 - Contributed to general lab discussion of the team
