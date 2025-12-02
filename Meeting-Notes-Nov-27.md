@@ -23,6 +23,7 @@
 | Onur KÜÇÜK | ✅ |
 | Osman Selim YÜKSEL | ✅ |
 | Yusuf Anıl YAZICI | ❌ |
+| Yusuf AKIN | ✅ |
 | Mete DAMAR | ❌ |
 
 ---
