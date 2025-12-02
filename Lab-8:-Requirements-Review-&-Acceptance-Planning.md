@@ -31,7 +31,7 @@ These items will **not** be completed during this milestone due to size, complex
 | **Full NFR Suite** | Performance testing, load testing, availability | **25–45%** | Too large to complete; focus only on WCAG fixes |
 ---
 
-### 1.3. Addressing Plan
+### 1.3. Addressing Plan
 
 ---
 
