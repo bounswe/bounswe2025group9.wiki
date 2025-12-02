@@ -18,7 +18,16 @@ They align with Suzan Hoca’s feedback (visualizations, healthy ranges, data co
 | **NFR – Standards** | **W3C / WCAG-Compliant UI Improvements** | **25–30%** | Medium | Required for accessibility & course grading |
 
 #### Additional Notes from Instructor Feedback
+ 
+During the review of the previous milestone, several cross-cutting issues were identified that are not tied to specific functional requirements but significantly impact the overall quality of the software engineering project. These should be resolved before the final demo.
 
+1. **Formatting**
+   - **Use Case Diagrams:** Inconsistent formatting across diagrams, with multiple diagrams containing layout and styling issues.
+     **Plan:** Re-export all use case diagrams using consistent formatting rules and a standardized layout template.
+
+2. **Planning**
+   - **Milestone plan issues:** Many GitHub issues lack start or end dates, making it difficult to track the project timeline accurately.
+     **Plan:** Update every issue in GitHub Projects to include explicit start and end dates, assignees (owners), and dependencies where applicable.
 
 ### 1.2. Requirements Excluded From Final Delivery
 
