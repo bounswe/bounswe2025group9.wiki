@@ -34,7 +34,10 @@
 - Identified the status of the standards [#749](https://github.com/bounswe/bounswe2025group9/issues/749) and determined the standards to be implemented in the next milestone [#750](https://github.com/bounswe/bounswe2025group9/issues/750) with Onur and Hasancan.
 - Documented these in [Lab 8 report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) [#751](https://github.com/bounswe/bounswe2025group9/issues/751).
 
-
+### Berk Göktaş
+- Reviewed the [feedbacks given in milestone](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-27)
+- Contributed to the discussions and task distributions within the team.
+- Documented the Acceptance Test Planning section in [the lab 8 report file](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Mete Damar. [#753](https://github.com/bounswe/bounswe2025group9/issues/753)
 
 ### Hasancan Keleş
 - Identified the status of the standards [#749](https://github.com/bounswe/bounswe2025group9/issues/749) and determined the standards to be implemented in the next milestone [#750](https://github.com/bounswe/bounswe2025group9/issues/750) with Onur and Arda.
