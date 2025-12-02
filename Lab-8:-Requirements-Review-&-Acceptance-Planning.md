@@ -19,14 +19,6 @@ They align with Suzan Hoca’s feedback (visualizations, healthy ranges, data co
 
 #### Additional Notes from Instructor Feedback
 
-During the review of the previous milestone, several cross-cutting issues were identified that do not correspond to individual functional requirements but still affect the overall quality of the project. These items must also be addressed during the final delivery phase.
-1. **Formatting**
-- **Use Case Diagrams:** Formatting is inconsistent and several diagrams have problems.  
-  **Plan:** Re-export diagrams with corrected formatting and standardized layout rules.
-
-2. **Planning**
-- **Milestone plan issues:** A number of issues in the plan do not have start or end dates, making timeline tracking unclear.  
-  **Plan:** Update all issues in GitHub Projects with clear start–end dates, owners, and dependencies.
 
 ### 1.2. Requirements Excluded From Final Delivery
 
@@ -38,8 +30,8 @@ These items will **not** be completed during this milestone due to size, complex
 | **1.2.13–1.2.19** | Badges, impact metrics, helped count | **25–70%** | Large UI+backend effort; not requested in CM2 feedback |
 | **1.8.2–1.8.16** | Moderation roles, appeals, automated detection | **5–45%** | Complex workflows; out of scope for final milestone |
 | **1.4.14–1.4.17** | Extra engagement features (responsibility prompt, top posts) | **10–25%** | Enhancements, not core functionality |
-| **1.7.5–1.7.6** | Password recovery & email verification | **10–15%** | Low priority; not required for demo |
-| **Full NFR Suite** | Performance testing, load testing, availability | **25–45%** | Too large to complete; focus only on WCAG fixes |
+| **1.7.5–1.7.6** | Password recovery & email verification | **10–15%** | Low priority; not essential for demo |
+| **Full NFR Suite** | Performance testing, load testing, availability | **25–45%** | Too sophisticated to complete; focus only on WCAG fixes |
 ---
 
 ### 1.3. Addressing Plan
