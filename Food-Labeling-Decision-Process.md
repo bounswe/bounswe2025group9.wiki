@@ -2,7 +2,7 @@ This document outlines the specific criteria and decision processes used to assi
 
 ## 1. Halal Labeling
 
-**Standard:** [OIC/SMIIC 1:2019 - General Requirements for Halal Food](https://www.smiic.org/en/standard/1)
+**Standard:** [OIC/SMIIC 1:2019 - General Requirements for Halal Food](https://smiic.org/en/project/24)
 
 ### Decision Process
 To determine if a product is Halal, we apply the criteria defined by the Organisation of Islamic Cooperation (OIC) and the Standards and Metrology Institute for Islamic Countries (SMIIC).
