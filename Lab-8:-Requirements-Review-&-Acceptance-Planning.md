@@ -17,6 +17,17 @@ They align with Suzan Hoca’s feedback (visualizations, healthy ranges, data co
 | **1.4.x** | **Admin Panel: Edit User Food Proposals Before Approval** | **0%** | Medium | Improves moderation workflow; requested explicitly |
 | **NFR – Standards** | **W3C / WCAG-Compliant UI Improvements** | **25–30%** | Medium | Required for accessibility & course grading |
 
+#### Additional Notes from Instructor Feedback
+
+During the review of the previous milestone, several cross-cutting issues were identified that do not correspond to individual functional requirements but still affect the overall quality of the project. These items must also be addressed during the final delivery phase.
+1. **Formatting**
+- **Use Case Diagrams:** Formatting is inconsistent and several diagrams have problems.  
+  **Plan:** Re-export diagrams with corrected formatting and standardized layout rules.
+
+2. **Planning**
+- **Milestone plan issues:** A number of issues in the plan do not have start or end dates, making timeline tracking unclear.  
+  **Plan:** Update all issues in GitHub Projects with clear start–end dates, owners, and dependencies.
+
 ### 1.2. Requirements Excluded From Final Delivery
 
 These items will **not** be completed during this milestone due to size, complexity, or low immediate priority.
