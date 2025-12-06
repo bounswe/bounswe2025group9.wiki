@@ -130,3 +130,5 @@
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024-Nuri-Ba%C5%9Far)
 * [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024-Osman-Selim-Yuksel)
 
+### 12-1
+* [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/12-1-FatihFurkanBilsel)
