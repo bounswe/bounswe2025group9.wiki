@@ -132,3 +132,4 @@
 
 ### 12-1
 * [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/12-1-FatihFurkanBilsel)
+* [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/Arda-Saygan-12%E2%80%901)
