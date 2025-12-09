@@ -1,60 +1,129 @@
 ## Demo-data strategy (Content & Use-case Alignment)
+## User Roles
 
-### User Roles
-#### **Primary User – “Sarah Kim”**
-- Tracks meals, logs water intake
-- Uses filtering to find healthy foods
-- Plans next week’s meals with the updated meal planner
-- Interacts with recipe and food detail pages containing radar charts
-
-#### **Admin User – “Dr. Levin”**
-- Reviews pending food proposals
-- Edits micronutrient inaccuracies
-- Approves/rejects entries
+### **Primary Mobile User – “Kaito” (Professional Sumo Wrestler)**
+- Requires extremely high caloric intake (7000+ kcal/day)
+- Uses mobile for live meal logging during long training sessions
+- Relies on private foods for confidential recipes
+- Needs predictive simulation (“What if I don’t eat this?”)
+- Uses micronutrient filtering to optimize high-performance meals
+- Uses future meal planning to structure caloric and protein cycles
 
 ---
 
-### Pre-populated System State
-To ensure the demo is smooth and consistent, we will prepare:
+## Pre-Populated System State (Mobile-Focused)
 
-#### 1. RecipeModel Refactor Dataset (Requirement 1.3.x)
-We will pre-populate **10–12 recipes** with:
-- Correct macro values
-- Full micronutrient profiles
-- Radar-chart compatible nutrient sets
-- Valid nutritionScore values
+### **1. Private High-Calorie Athlete Food (Core to Scenario)**
+We create one private food item for Kaito:
 
-#### 2. Micronutrient Filtering Data (Requirement 1.1.x)
-We will seed **15+ foods** with complete micronutrient data to demonstrate advanced filtering.
+**“Chef’s Special Chanko Nabe (Stable Secret)”**
+- 1200 kcal  
+- 85g protein  
+- 110g carbs  
+- 60g fat  
+- Available **only** in Kaito’s private food list  
+- Required for:
+  - Private food demonstration  
+  - Meal logging  
+  - Calorie progression  
+  - “What-if I don’t eat this?” simulation  
+  - Future meal planner  
 
-#### 3. Water Intake Data for Nutrition Score (Requirement 1.9.x)
-Sarah’s daily state:
-- Logged: **1500 ml**
-- Target: **2000 ml**
-- Score impact is visible immediately
-
-#### 4. Healthy Range Validation (Requirement 1.1.9)
-Edge recipes:
-- High sodium
-- Low vitamin
-- High sugar breakfast
-
-#### 5. Future Meal Planner Data (1.5.x)
-- A partially filled **current week** meal plan
-- A blank **next week** plan for planning demo
-
-#### 6. Admin Panel Items (1.4.x)
-- 3 pending proposals
-- 1 proposal with incorrect micronutrients
-- 1 missing-field proposal
+This item enables essential flows unique to Kaito’s case.
 
 ---
 
-### Edge-Case Data
-We include:
-- Recipe exceeding sodium range → warning
-- Food missing micronutrient value → validation error
-- Future plan causing vitamin deficiency → comparison imbalance
+### **2. Athlete Meal Log (Starting Point of the Demo)**
+Kaito begins with a pre-logged high-performance breakfast:
+
+**Morning Training Meal (Pre-loaded):**
+- Rice  
+- Grilled Mackerel  
+- Miso Soup  
+- **Total: 2500 kcal**
+
+This establishes a baseline for:
+- Nutrition tracking dashboard  
+- Radar chart imbalance  
+- Simulation impact  
+- Meal plan progress  
+
+---
+
+### **3. Water Intake State (Nutrition Score Update Requirement)**
+We pre-set Kaito’s hydration to show the updated water-dependent scoring:
+
+- Logged: **1500 ml**  
+- Daily target: **5000 ml**  
+- Nutrition Score partially reduced due to under-hydration  
+
+This enables:
+- Hydration progress bar demo  
+- Nutrition Score recalculation  
+
+---
+
+### **4. Micronutrient-Rich Foods for Filtering (Requirement 1.1.x)**
+To demonstrate advanced mobile filtering, we seed:
+
+- 15+ high-calorie, high-protein athlete foods  
+- Full micronutrient profiles  
+- Foods suitable for sumo bulking (e.g., beef bowls, tuna cuts, high-protein rice variants)  
+- Low-sodium alternatives for balanced performance  
+
+Filtering allows:
+- “Protein > 30g”  
+- “Calories > 500”  
+- “Sodium < 800 mg”  
+
+---
+
+### **5. Healthy Range Validation Cases (Requirement 1.1.9)**
+Kaito’s dataset includes:
+- A **high-sodium recipe** → triggers red warning  
+- A **high-fat meal** → shows tooltip explanation  
+- A **vitamin-deficient option** → shows imbalance in radar chart  
+
+These support:
+- Unsafe portion alerts  
+- Nutrition coaching dialogs  
+- Real-time nutrient recalculation  
+
+---
+
+### **6. Future Meal Planner State (Requirement 1.5.x)**
+To demonstrate weekly performance planning:
+
+**Current Week**
+- Some meals pre-filled to show baseline load
+
+**Next Week**
+- Blank, allowing the demo to add:
+  - 2× “Chanko Nabe”  
+  - High-protein combinations  
+
+This supports:
+- Weekly comparison radar  
+- Cycle manipulation (bulk vs. maintain)  
+- High-performance diet structure  
+
+---
+
+## Edge-Case Data (Mobile Core)
+
+We include mobile-specific edge cases:
+
+- **Chanko Nabe removed via “What if I don't eat this?”**  
+  → huge calorie drop to show powerful simulation effect
+
+- **Meal with excessive sodium**  
+  → demonstrates safety warnings
+
+- **Food missing certain micronutrient values**  
+  → validation tooltip for informational gaps
+
+- **Future meal causing macro imbalance**  
+  → weekly comparison flags unhealthy planning  
 
 ---
 
