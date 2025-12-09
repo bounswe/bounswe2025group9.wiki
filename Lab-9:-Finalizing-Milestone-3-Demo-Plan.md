@@ -1,3 +1,4 @@
+# 1. Mobile
 ## Demo-data strategy (Content & Use-case Alignment)
 
 ### User Roles
@@ -273,3 +274,5 @@ Simulate how removing a meal impacts performance nutrition.
   - Visual athlete-centric analytics
 
 ---
+
+2. Web
