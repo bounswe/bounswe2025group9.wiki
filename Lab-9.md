@@ -14,3 +14,8 @@
 - Discussed on the features that will be in final milestone - [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
 - Created template for [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
 - Discussed on mobile scenarios that will be in final milestone - [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
+
+### Yusuf Akin
+- Demo discussions on micronutrient filtering required the merge of for discussing the exact interface [#778](https://github.com/bounswe/bounswe2025group9/pull/778)
+- After deploying the merged code @berkay noticed [#779](https://github.com/bounswe/bounswe2025group9/issues/779), fixed the issue quickly with [#780](https://github.com/bounswe/bounswe2025group9/pull/780)
+- Joined in the discussions on [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan), contributed on how to implement what if feature on frontend 
