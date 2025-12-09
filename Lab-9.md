@@ -38,3 +38,7 @@
 ### Mete Damar
 - discussed on the features that will be in final milestone - [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
 - discussed on mobile scenarios that will be in final milestone - [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
+
+### Arda Saygan
+- discussed the features that will be in final milestone, going over the previous lab report- [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
+- explicitly written web scenario with Anıl and Berk - [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
