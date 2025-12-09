@@ -1,5 +1,3 @@
-# Lab 9: Finalizing Milestone 3 Demo Plan
-
 ## Demo-data strategy (Content & Use-case Alignment)
 
 ### User Roles
