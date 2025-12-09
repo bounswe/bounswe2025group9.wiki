@@ -276,3 +276,147 @@ Simulate how removing a meal impacts performance nutrition.
 ---
 
 # 2. Web
+## Demo-data strategy (Content & Use-case Alignment)
+
+### User Roles
+
+#### **Primary Web User – “Berk” (Analytical Nutritionist/Skeptic)**
+- Highly analytical user focus on data visualization
+- Uses desktop for deep-dive comparisons and weekly planning
+- **Goal:** Disprove the theory that "hitting macros ensures hitting micros"
+- Needs specific "counter-example" foods (High Macro / Low Micro)
+- Relies on side-by-side graphical comparisons
+
+---
+
+### Pre-Populated System State (Web-Focused)
+
+#### **1. The "Counter-Example" Foods (Core to Argument)**
+To prove Anil wrong, we need two specific food items that have **identical macronutrients** but **drastically different micronutrients**.
+
+**Food A: "Wholesome Buckwheat Bowl" (The Good)**
+- 400 kcal
+- 70g Carbs
+- **High Magnesium (150mg)**
+- High Zinc, Vitamin B complex
+
+**Food B: "Instant Noodle Block" (The Bad)**
+- 400 kcal
+- 70g Carbs
+- **Low Magnesium (<10mg)**
+- High Sodium, low vitamins
+
+*These items are essential for the Side-by-Side Spider Graph comparison.*
+
+---
+
+#### **2. Advanced Filtering Dataset (Requirement: Filtering)**
+We populate the catalog with a mix of 30+ items to ensure the filters return meaningful results.
+- **Category:** Grains & Pasta
+- **Attributes:** Varying levels of Magnesium and Potassium
+- **Purpose:** To demonstrate the query: *"Carbohydrates > 50g AND Magnesium < 20mg"* (Finding empty calories).
+
+---
+
+#### **3. Meal Planner "Blank Canvas" (Requirement: What-if Simulation)**
+**Next Week View:**
+- Completely empty.
+- Set up to receive a bulk distribution of "Food B" (Instant Noodles).
+- **Targets:**
+    - Carbs: 300g/day (Easily reachable)
+    - Magnesium: 400mg/day (Hard to reach with empty foods)
+
+This setup allows Berk to fill the week with "Bad" food, hit the Macro goal, but fail the Micro goal.
+
+---
+
+### Edge-Case Data (Web Core)
+
+- **Portion Scale Interaction:**
+  - A specific food entry where changing the portion from **100g to 300g** visually scales the micronutrient bars in real-time within the catalog detail view.
+
+- **The "Anil Hypothesis" Failure State:**
+  - A weekly plan state where **Carb Progress = 100%** but **Magnesium Progress = 5%**. This is the visual proof required to end the scenario.
+
+---
+
+## 2. Demo Plan (Presentation Flow & Key Scenarios)
+
+### Web Scenario: The Macro vs. Micro Debate
+**Note:** The Web Demo precedes the Mobile Demo.
+This scenario focuses on **Berk** using analytical tools to refute **Anil’s** claim.
+
+---
+
+#### The Narrative: Berk vs. Anil
+- **Anil's Claim:** "If I just hit my macro goals (Carbs/Protein/Fat), the micronutrients (Vitamins/Minerals) will take care of themselves."
+- **Berk's Counter:** "False. You can hit macros with 'empty' foods and suffer malnutrition."
+- **Goal:** Find foods to prove this and simulate a week of eating them.
+
+---
+
+##### **WEB DEMO BEGINS**
+
+---
+
+###### **0:00 – 0:45 — The Argument & Advanced Filtering**
+**Speaker:** A
+1. Navigate to **Food Catalog**.
+2. Context: "Anil claims macros are enough. Let's find a food that is high in carbs but empty in minerals."
+3. Open **Advanced Filters**.
+4. Set parameters:
+   - **Carbohydrates:** > 60g
+   - **Magnesium:** < 15mg
+5. Result: The list filters down to processed foods.
+6. Select **"Instant Noodle Block"**.
+
+**Requirement:** Advanced Filtering
+
+---
+
+###### **0:45 – 1:30 — Real-time Portion Adjustment**
+1. Open the details for **"Instant Noodle Block"**.
+2. Show the nutrient breakdown (High Carbs, Empty Micros).
+3. **Action:** Change Portion Size:
+   - 1 Serving → 3 Servings.
+4. **Visual:**
+   - Macro bars shoot up (Carbs skyrocket).
+   - Micro bars (Mg, Vit A) stay flat/invisible.
+5. "See? Even if I eat triple the amount, I get no magnesium."
+
+**Requirement:** Food catalog portion change affecting micro values
+
+---
+
+###### **1:30 – 2:30 — Side-by-Side Comparison (Spider Graph)**
+1. Click **"Compare"** on "Instant Noodle Block".
+2. Search and select **"Wholesome Buckwheat Bowl"** (The healthy alternative).
+3. **The Reveal:**
+   - **Macro Bar Chart:** They look identical (Both ~400kcal, ~70g Carbs). "Anil would think these are the same."
+   - **Micro Spider Graph:**
+     - Buckwheat: Large, full web covering Mg, Zn, Vit B.
+     - Noodles: Tiny, shriveled web (mostly Sodium).
+4. Rotate/Interact with the 3D/2D spider graph to emphasize the difference.
+
+**Requirement:** Food comparison with spider graph for micronutrients
+
+---
+
+###### **2:30 – 3:45 — The "What-If" Meal Planner Simulation**
+1. Navigate to **Meal Planner**.
+2. "Let's test Anil's theory in a weekly simulation."
+3. Drag **"Instant Noodle Block"** into Monday.
+4. Use the **"Distribute to Week"** (or Copy/Paste) feature to fill Monday–Sunday with only this food.
+5. **Analyze the Header Stats:**
+   - **Carb Goal:** 100% (Green/Checkmark).
+   - **Magnesium Goal:** 10% (Red/Alert).
+6. "We hit the macros perfectly, but failed the micros completely."
+
+**Requirement:** "What-if" meal planner
+
+---
+
+###### **3:45 – 4:00 — Final Closing (Web)**
+**Speaker:** A
+- Summarize: "We used advanced filtering to find edge cases, the spider graph to visualize nutrient density, and the planner to simulate long-term impact, proving that macros alone are not enough."
+- Transition to Mobile Scenario (Kaito).
