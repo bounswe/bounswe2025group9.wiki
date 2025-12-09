@@ -66,7 +66,7 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## 👤 User Profile: Kaito (Professional Sumo Wrestler)
+#### User Profile: Kaito (Professional Sumo Wrestler)
 - Preparing for an upcoming Grand Tournament.
 - Requires **7000+ kcal/day** with strict macro control.
 - Uses mobile for on-the-go nutrition tracking during intense training.
@@ -74,8 +74,8 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## 🥣 Why the Private Food Feature Matters
-### **Private Food: “Chef’s Special Chanko Nabe (Stable Secret)”**
+#### Why the Private Food Feature Matters
+##### **Private Food: “Chef’s Special Chanko Nabe (Stable Secret)”**
 - Confidential recipe developed by Kaito’s stable chef.
 - Cannot be in public DB → **private item** required.
 - **Nutritional Profile (per bowl)**:
@@ -86,7 +86,7 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## Pre-Populated State
+#### Pre-Populated State
 - **Morning Training Meal logged:** 2500 kcal  
 - **Targets:**  
   - Calories 7000 kcal  
@@ -99,17 +99,17 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-# **MOBILE DEMO BEGINS → TIMER STARTS AT 0:00**
+##### **MOBILE DEMO BEGINS → TIMER STARTS AT 0:00**
 
 ---
 
-## **0:00 – 0:20 — Introduction to Mobile Scenario**
+###### **0:00 – 0:20 — Introduction to Mobile Scenario**
 **Speaker:** B  
 - “This scenario shows high-performance nutrition planning for Kaito using private foods, simulation tools, hydration-aware scoring, and future planning.”
 
 ---
 
-## **0:20 – 1:00 — Water Intake & Updated Nutrition Score**
+###### **0:20 – 1:00 — Water Intake & Updated Nutrition Score**
 1. Open home dashboard.  
 2. Show **water progress bar** (1500 / 5000 ml).  
 3. Open **Nutrition Score** → highlight hydration effect.  
@@ -119,7 +119,7 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## **1:00 – 1:45 — Private Food: Secret Chanko Nabe**
+###### **1:00 – 1:45 — Private Food: Secret Chanko Nabe**
 1. Navigate to **My Foods → Private Foods**.  
 2. Show **“Chef’s Special Chanko Nabe (Stable Secret)”**.  
 3. Display nutritional profile.  
@@ -132,7 +132,7 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## **1:45 – 2:25 — Micronutrient & Calorie Filtering**
+###### **1:45 – 2:25 — Micronutrient & Calorie Filtering**
 1. Open **Foods** → apply filters:  
    - Calories > 500  
    - Protein > 30g  
@@ -142,7 +142,7 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## **2:25 – 3:05 — Healthy Portion Warning**
+###### **2:25 – 3:05 — Healthy Portion Warning**
 1. Open high-sodium recipe.  
 2. Increase servings 1 → 2 → 3.  
 3. Trigger:  
@@ -152,21 +152,21 @@ This scenario focuses on high-performance nutrition management for elite athlete
 
 ---
 
-## **3:05 – 4:00 — Nutrition Tracking + NEW “What if I don’t eat this?”**
-### Navigate to **Nutrition Tracking Dashboard**
+###### **3:05 – 4:00 — Nutrition Tracking + NEW “What if I don’t eat this?”**
+###### Navigate to **Nutrition Tracking Dashboard**
 Show:
 - Daily energy intake (3700 kcal)  
 - Macro distribution  
 - Radar chart imbalance  
 
-### Open “Today’s Detailed Log”
+###### Open “Today’s Detailed Log”
 Meals shown:
 - Morning Training Meal  
 - Secret Chanko Nabe  
 
 Next to each meal is the new checkbox:
 
-### **☐ What if I don’t eat this?**
+###### **☐ What if I don’t eat this?**
 
 **Demonstration:**
 1. Uncheck **Chanko Nabe**.  
@@ -182,7 +182,7 @@ Simulate how removing a meal impacts performance nutrition.
 
 ---
 
-## **4:00 – 4:45 — Future Meal Planner (Mobile)**
+###### **4:00 – 4:45 — Future Meal Planner (Mobile)**
 1. Switch to **Next Week**.  
 2. Add 2 bowls of Chanko Nabe to training days.  
 3. Weekly nutrition totals animate.  
@@ -191,7 +191,7 @@ Simulate how removing a meal impacts performance nutrition.
 
 ---
 
-## **4:45 – 5:00 — Final Closing (Mobile)**
+###### **4:45 – 5:00 — Final Closing (Mobile)**
 **Speaker:** B  
 - Summarize key features demonstrated:
   - Private foods  
