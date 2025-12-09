@@ -136,3 +136,4 @@
 * [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901-Arda-Saygan)
 * [Yusuf Akin](https://github.com/bounswe/bounswe2025group9/wiki/12-01-YusufAkin)
 * [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901-Nuri-Ba%C5%9Far)
+* [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901-Arda-Saygan)
