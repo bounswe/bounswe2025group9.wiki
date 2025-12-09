@@ -1,7 +1,8 @@
 ## Demo-data strategy (Content & Use-case Alignment)
-## User Roles
 
-### **Primary Mobile User – “Kaito” (Professional Sumo Wrestler)**
+### User Roles
+
+#### **Primary Mobile User – “Kaito” (Professional Sumo Wrestler)**
 - Requires extremely high caloric intake (7000+ kcal/day)
 - Uses mobile for live meal logging during long training sessions
 - Relies on private foods for confidential recipes
@@ -11,9 +12,9 @@
 
 ---
 
-## Pre-Populated System State (Mobile-Focused)
+### Pre-Populated System State (Mobile-Focused)
 
-### **1. Private High-Calorie Athlete Food (Core to Scenario)**
+#### **1. Private High-Calorie Athlete Food (Core to Scenario)**
 We create one private food item for Kaito:
 
 **“Chef’s Special Chanko Nabe (Stable Secret)”**
@@ -33,7 +34,7 @@ This item enables essential flows unique to Kaito’s case.
 
 ---
 
-### **2. Athlete Meal Log (Starting Point of the Demo)**
+#### **2. Athlete Meal Log (Starting Point of the Demo)**
 Kaito begins with a pre-logged high-performance breakfast:
 
 **Morning Training Meal (Pre-loaded):**
@@ -50,7 +51,7 @@ This establishes a baseline for:
 
 ---
 
-### **3. Water Intake State (Nutrition Score Update Requirement)**
+#### **3. Water Intake State (Nutrition Score Update Requirement)**
 We pre-set Kaito’s hydration to show the updated water-dependent scoring:
 
 - Logged: **1500 ml**  
@@ -63,7 +64,7 @@ This enables:
 
 ---
 
-### **4. Micronutrient-Rich Foods for Filtering (Requirement 1.1.x)**
+#### **4. Micronutrient-Rich Foods for Filtering (Requirement 1.1.x)**
 To demonstrate advanced mobile filtering, we seed:
 
 - 15+ high-calorie, high-protein athlete foods  
@@ -78,7 +79,7 @@ Filtering allows:
 
 ---
 
-### **5. Healthy Range Validation Cases (Requirement 1.1.9)**
+#### **5. Healthy Range Validation Cases (Requirement 1.1.9)**
 Kaito’s dataset includes:
 - A **high-sodium recipe** → triggers red warning  
 - A **high-fat meal** → shows tooltip explanation  
@@ -91,7 +92,7 @@ These support:
 
 ---
 
-### **6. Future Meal Planner State (Requirement 1.5.x)**
+#### **6. Future Meal Planner State (Requirement 1.5.x)**
 To demonstrate weekly performance planning:
 
 **Current Week**
@@ -109,7 +110,7 @@ This supports:
 
 ---
 
-## Edge-Case Data (Mobile Core)
+### Edge-Case Data (Mobile Core)
 
 We include mobile-specific edge cases:
 
