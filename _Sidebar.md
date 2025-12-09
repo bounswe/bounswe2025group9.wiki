@@ -52,5 +52,6 @@
 - [Lab 5: MVP Implementation & Planning Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-5:-MVP-Implementation-&-Planning-Report)
 - [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group9/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- [Lab 9: Finalizing Milestone 3 Demo Plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
 
 ## Tracking Reports
