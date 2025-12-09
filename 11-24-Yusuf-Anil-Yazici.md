@@ -1,0 +1,8 @@
+# 11‑23–YusufAnilYazici
+
+### after milestone
+- **Rounding bug:** Logged [issue #668](https://github.com/bounswe/bounswe2025group9/issues/668) when meal‑planner entries were throwing a 500 error due to more than two decimal places in calories, carbs and fat. Created [PR #669](https://github.com/bounswe/bounswe2025group9/pull/669) to use proper decimal rounding and close the bug.
+- **Edit‑entry bug:** Discovered that editing a food log entry required either `food_id` or `private_food_id` and raised [issue #670](https://github.com/bounswe/bounswe2025group9/issues/670). Fixed the frontend and serializer via [PR #671](https://github.com/bounswe/bounswe2025group9/pull/671), allowing edits without errors.
+- **Timezone mismatch:** Noticed the nutrition tracker displayed data for the previous day and logged [issue #673](https://github.com/bounswe/bounswe2025group9/issues/673), highlighting the need to use local time. Pushed [PR #674](https://github.com/bounswe/bounswe2025group9/pull/674) to correct the UTC/local‑time calculation and merged it the following day.
+- **Visual improvements:** Proposed adding price tags and a cleaner layout for food cards in [issue #663](https://github.com/bounswe/bounswe2025group9/issues/663), but this was later closed as a duplicate.
+- **Future feature:** Took on [issue #631](https://github.com/bounswe/bounswe2025group9/issues/631) to design badge icons for good tip givers; planned to display badges next to usernames and provide tooltips explaining each tier.
