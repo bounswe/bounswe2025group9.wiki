@@ -24,6 +24,7 @@
 - [Meeting Nov 18](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9018-Meeting-Note)
 - [Meeting Nov 20](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-Nov-20)
 - [Lab Meeting #8](https://github.com/bounswe/bounswe2025group9/wiki/Lab-Meeting-%238)
+- [Meeting Dec 11](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes-12%E2%80%9011)
 
 ## ⚙️ Lab Reports
 - [Lab 1](https://github.com/bounswe/bounswe2025group9/wiki/Lab1)
