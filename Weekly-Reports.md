@@ -141,3 +141,6 @@
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901-Onur-K%C3%BC%C3%A7%C3%BCk)
 * [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901%E2%80%90Hasancan-keles)
 * [Osman Selim Yuksel](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%9001-Osman-Selim-Y%C3%BCksel)
+
+### 12-8
+* [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/12-8-FatihFurkanBilsel)
