@@ -78,9 +78,7 @@ Additionally, the team discussed:
 
 | **Action**                            | **Assignee**               | **Notes**                  | **Issues** |
 | ------------------------------------- | -------------------------- | -------------------------- | ---------- |
-| Implement Recipe feature              | Arda SAYGAN & Berkay BİLEN | Meeting tomorrow @ 11:00   |  [#797](https://github.com/bounswe/bounswe2025group9/issues/797)     ,
-[#788](https://github.com/bounswe/bounswe2025group9/issues/788) ,
-[#789](https://github.com/bounswe/bounswe2025group9/issues/789)   |
+| Implement Recipe feature              | Arda SAYGAN & Berkay BİLEN | Meeting tomorrow @ 11:00   |  [#797](https://github.com/bounswe/bounswe2025group9/issues/797),[#788](https://github.com/bounswe/bounswe2025group9/issues/788),[#789](https://github.com/bounswe/bounswe2025group9/issues/789)   |
 | Update Nutrition Score (Web & Mobile) | Nuri BAŞAR                 |                            | [#786](https://github.com/bounswe/bounswe2025group9/issues/786)           |
 | Implement Healthy Range logic         | Berk GÖKTAŞ                |                            |            |
 | Implement Radar Chart                 | Hasancan KELEŞ             | Assisted by Arda           |  [#804](https://github.com/bounswe/bounswe2025group9/issues/804)          |
