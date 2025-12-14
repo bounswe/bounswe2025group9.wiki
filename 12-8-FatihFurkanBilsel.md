@@ -11,3 +11,6 @@
 -  Implemented private food UI and basic CRUD operations across frontend and backend
   [PR #809](https://github.com/bounswe/bounswe2025group9/pull/809)
 [PR #811](https://github.com/bounswe/bounswe2025group9/pull/811)
+
+- Fixed silent failure when deleting private foods
+[PR #819](https://github.com/bounswe/bounswe2025group9/pull/819)
