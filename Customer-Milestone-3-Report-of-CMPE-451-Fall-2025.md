@@ -1,1 +1,359 @@
-# 1.
+## Introduction
+
+This document is the complete Customer Milestone 3 report for **Nutri Hub** (Group 9) in the CMPE 451 Fall 2025 course. It provides the status of all deliverables, an executive review of the project, a summary of progress based on teamwork, the current state of requirements, API documentation, testing evidence, and deployment instructions. References to the project wiki and repository are cited throughout.
+
+**Deliverable Status**
+
+| Deliverable | Status |
+| --- | --- |
+| **Weekly Reports** | Weekly reports for each week and team member are catalogued in the [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports). |
+| **Meeting Notes** | Meeting notes with agendas and decisions are recorded in the [wiki page](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes). |
+| **Final SRS** | The updated Software Requirements Specification (SRS) is available in the wiki under the “[Requirements](https://github.com/bounswe/bounswe2025group9/wiki/Requirements)” page |
+| **Final Design** | The final designs are finalized and placed in [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Diagrams), [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams), [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams) |
+| **Deployed Web App** | The web application is live at `https://nutrihub.fit`; the login page invites users to begin their journey toward healthier eating and links to the project’s GitHub and Android APK. |
+| **Mobile Release (APK)** | A compiled Android package (.apk) is attached to the [v1.0.0 GitHub release](https://github.com/bounswe/bounswe2025group9/releases/tag/customer-milestone-3_cmpe451-fall2025). |
+
+## 1. Weekly Reports and Meeting Notes
+
+- **Weekly Reports:**\
+  [https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports](https://github.com/bounswe/bounswe2025group9/wiki/Weekly-Reports)
+
+- **Meeting Notes:**\
+  [https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes](https://github.com/bounswe/bounswe2025group9/wiki/Meeting-Notes)
+
+---
+
+## 2. Project Documentation
+
+- **Final SRS:**
+
+  The [SRS](https://github.com/bounswe/bounswe2025group9/wiki/Requirements) enumerates all functional and non‑functional requirements. It includes the table of contents listing functional requirements such as **User Profile Management**, **Recipe Management**, **Forum & Nutrition Tips**, **Meal Planner**, **Market**, **Account Management**, **Moderation**, and **Nutrition Tracking**
+
+- **Final Design (UML):**
+
+  - [Class Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Class-Diagrams)
+
+  - [Use Case Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Use-Case-Diagrams)
+
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2025group9/wiki/Sequence-Diagrams)
+
+- **API Documentation:**
+
+  The backend uses **drf‑spectacular** to generate OpenAPI 3.0 documentation. The live Swagger UI is available at `https://nutrihub.fit/api/docs`
+
+- **Deployed Web Application**:
+
+  The production deployment is at `https://nutrihub.fit` for the web and is containerised via Docker. Users can explore the food database, plan meals, compare foods, create posts, and track nutrition.  
+
+- **Mobile Release (.apk):**
+
+  The mobile application built with React Native offers the same core features; the `.apk` is attached to the [GitHub release](https://github.com/bounswe/bounswe2025group9/releases/tag/customer-milestone-3_cmpe451-fall2025).
+
+---
+
+## 3. Project Review
+
+### Executive Summary
+
+Nutri Hub successfully reached its **1.0.0 Official Release**, delivering a full-stack nutrition-focused platform with food databases, meal planning, nutrition tracking, social interaction, and moderation workflows. All core system components are implemented, containerized, tested, and deployed.
+
+### Deliverable Status
+
+All required deliverables are completed and committed either to the repository or the project wiki. The final software release is tagged, deployed, and validated through automated test suites.
+
+### Final Release Notes
+
+- Complete food database with nutrition scoring
+- Meal planning with nutrition targets
+- Daily nutrition tracking
+- Social forum with reporting and moderation
+- Accessibility improvements (WCAG 2.1)
+- GDPR-compliant account deletion
+- Stable API with OpenAPI documentation
+
+### Process Improvements
+
+After Milestone 2, the team implemented several process enhancements:
+
+1. **Continuous integration and deployment (CI/CD):** GitHub Actions pipelines perform linting, unit testing and build tasks on pull requests, ensuring early detection of issues.
+2. **Modular architecture:** The backend was refactored into smaller Django apps, and the frontend into reusable components, improving maintainability and enabling parallel development.
+3. **Peer review and coding standards:** Mandatory code reviews, PR templates and formatting tools (Black for Python, Prettier for JavaScript) improved code quality.
+4. **Accessibility integration:** ARIA labels, keyboard navigation and colour‑contrast fixes were incorporated across the UI, aligning with WCAG 2.1 recommendations.
+5. **Retrospectives:** Weekly retrospectives identified bottlenecks and informed process adjustments.
+
+### Final Demo Reflections
+
+The final demo highlighted a unified product with strong community engagement features. Integrating micronutrient comparison and private food proposals provided tangible value. The combined meal planner and nutrition tracker simplified user workflows. Performance enhancements (caching and query optimisation) improved responsiveness. Cross‑platform consistency required extra coordination but resulted in a smoother user experience.
+
+### Lessons Learned and Future Work
+
+Lessons learned include the importance of early testing and accessibility planning, clear API contracts, and a modular codebase. Future work could focus on advanced analytics, recommendation systems, and deeper personalisation (e.g., dynamic nutrient targets, feed deduplication). Starting UX research earlier and adopting microservices sooner might have accelerated development.
+
+### What Could Have Been Done Differently
+
+- Earlier finalization of badge aggregation logic
+- Earlier UI polish for advanced data visualizations
+- Earlier stress testing of personalized feed logic
+
+---
+
+## 4. Progress Based on Teamwork
+
+### 4.1 Team Contribution Summary
+
+| Team Member | Contributions | Major PRs / Issues |
+| --- | --- | --- |
+| *(To be completed by team)* |  |  |
+
+---
+
+## 4.2 Status of Requirements
+
+The following section reflects the implementation status of each requirement according to the final codebase. Requirement IDs correspond to those defined in the SRS.
+
+#### Completed
+
+- **1.1 Food Database:** 1.1.1 (food entry listing and search), 1.1.2.1 (food details), 1.1.2.2 (food reviews), 1.1.3 (nutrition score), 1.1.4 (dietary options), 1.1.5 (price & budget), 1.1.7 (micronutrient analysis), 1.1.8 (serving definition), 1.1.9 (data entry).
+- **1.2 User Profile Management:** 1.2.1 (allergen tracking), 1.2.2 (personal information), 1.2.3 (account settings), 1.2.4 (password reset), 1.2.5 (profile photo upload), 1.2.6 (certificates & credentials), 1.2.9 (profession tags), 1.2.10 (certification display), 1.2.18 (user following), 1.2.19 (badges).
+- **1.3 Recipe Management:** 1.3.1 (recipe creation & editing), 1.3.4 (ingredient prices), 1.3.5 (cost estimation), 1.3.7 (nutrition score).
+- **1.4 Forum & Nutrition Tips:** 1.4.1 (post creation), 1.4.2 (commenting & tagging), 1.4.6 (interactions—likes & saves), 1.4.8 (reporting content), 1.4.10 (moderation actions).
+- **1.5 Meal Planner:** 1.5.1 (plan creation), 1.5.3 (automatic generation), 1.5.4 (plan saving), 1.5.5 (plan summaries & statistics).
+- **1.7 Account Management:** 1.7.1 – 1.7.6 (full authentication flow).
+- **1.8 Moderation:** 1.8.2 (role management), 1.8.4 (food approval), 1.8.6 (moderation dashboard), 1.8.10 (automated detection framework implemented).
+- **1.9 Nutrition Tracking:** 1.9.1 (logging nutrition), 1.9.2 (daily totals), 1.9.3 (targets), 1.9.5 (persistence across sessions).
+
+#### In Progress
+
+- **1.1.6 Compare Food Items:** The radar/spider chart integration exists for food comparisons, but the UI requires final polishing and minor improvements in semantics.
+- **1.2.14 Impact Metrics:** The `UserMetrics` model stores metrics, but ensuring real‑time updates within a 60‑second window is still under validation.
+- **1.4.19 Personalised Feed:** A basic feed merges posts and replies, but the logic to avoid duplicate content is still being refined.
+
+#### Not Started
+
+- **1.2.15 Helped Count:** Logic for a “This helped me” reaction on meal plans, separate from generic likes, has not been implemented.
+- **1.2.16 Impact Summary Badge:** A single badge summarising all user impact metrics is not yet defined in the `BADGE_RULES` structure.
+
+#### Removed / Deprecated
+
+- **1.6 Market:** This functional requirement was removed from scope in SRS revision 1.1.0; no code was implemented for market or e‑commerce features.
+
+---
+
+## 4.3 API Endpoints
+
+### API Documentation
+
+- **Live:** [https://nutrihub.fit/api/docs/](https://nutrihub.fit/api/docs/)
+- **Local:** `http://localhost:8000/api/docs/`
+- **Schema:** `backend/schema.yml`
+
+### Sample Usage Scenarios
+
+#### Scenario 1 – Submit a Private Food Proposal
+
+**Endpoint:** POST `/api/foods/manual-proposal/`
+
+**Scenario Description:** A user proposes a brand-new food item with detailed macronutrient and micronutrient data; the system accepts this as a proposal awaiting moderation.
+
+**Request:**
+
+```bash
+curl -X POST "http://localhost:8000/api/foods/manual-proposal/" \
+  -H "Authorization: Bearer <your_access_token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "Goji Berries (Dried)",
+    "category": "Fruit",
+    "servingSize": 30,
+    "caloriesPerServing": 105,
+    "proteinContent": 4.0,
+    "fatContent": 0.5,
+    "carbohydrateContent": 22.0,
+    "dietaryOptions": ["Vegan", "Gluten-free"],
+    "nutritionScore": 8.5,
+    "micronutrients": {
+      "Vitamin A (mg)": 2.5,
+      "Vitamin C (mg)": 14.0,
+      "Iron (mg)": 2.0
+    }
+  }'
+```
+
+**Response:**
+
+```json
+{
+  "id": 142,
+  "food_entry_id": null,
+  "name": "Goji Berries (Dried)",
+  "category": "Fruit",
+  "servingSize": 30.0,
+  "caloriesPerServing": 105.0,
+  "proteinContent": 4.0,
+  "fatContent": 0.5,
+  "carbohydrateContent": 22.0,
+  "dietaryOptions": ["Vegan", "Gluten-free"],
+  "nutritionScore": 8.5,
+  "imageUrl": "",
+  "micronutrients": {
+    "Vitamin A (mg)": 2.5,
+    "Vitamin C (mg)": 14.0,
+    "Iron (mg)": 2.0
+  },
+  "isApproved": false,
+  "createdAt": "2025-12-18T14:30:00.000Z",
+  "proposedBy": 5
+}
+```
+
+#### Scenario 2 – Advanced Food Search With Macronutrient & Micronutrient Filters
+
+**Endpoint:** POST `/api/foods/`
+
+**Scenario Description:** A user searches the food catalog for items high in iron and low in fat, sorted by best cost-to-nutrition ratio.
+
+**Request:**
+
+```bash
+curl -X POST "http://localhost:8000/api/foods/" \
+  -H "Authorization: Bearer <your_access_token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "category": "Vegetables",
+    "sort_by": "cost-nutrition-ratio",
+    "order": "asc",
+    "micronutrients": [
+      { "Micronutrient": "Iron", "MinValue": [5.0], "PerHowmanyGrams": "100 gr" },
+      { "Micronutrient": "Fat", "MaxValue": [1.0], "PerHowmanyGrams": "100 gr" }
+    ]
+  }'
+```
+
+**Response:**
+
+```json
+[
+  {
+    "id": 856,
+    "name": "Spinach (Raw)",
+    "category": "Vegetables",
+    "nutritionScore": 9.2,
+    "base_price": "15.50",
+    "micronutrients": { "Iron (mg)": 2.71 }
+  }
+]
+```
+
+#### Scenario 3 – Create a Saved Meal Plan From Current Logs
+
+**Endpoint:** POST `/api/meal-planner/saved-plans/from-log/`
+
+**Scenario Description:** A user converts today’s logged and planned food entries into a reusable saved meal plan.
+
+**Request:**
+
+```bash
+curl -X POST "http://localhost:8000/api/meal-planner/saved-plans/from-log/" \
+  -H "Authorization: Bearer <your_access_token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "My Perfect Recovery Day",
+    "description": "High protein meal plan from Tuesday",
+    "date": "2025-12-18",
+    "include_logged": true,
+    "include_planned": true
+  }'
+```
+
+**Response:**
+
+```json
+{
+  "message": "Successfully created meal plan \"My Perfect Recovery Day\" with 4 entries.",
+  "meal_plan": {
+    "id": 27,
+    "name": "My Perfect Recovery Day",
+    "entries": [ { "meal_type": "breakfast" }, { "meal_type": "lunch" } ]
+  }
+}
+```
+
+---
+
+## 4.4 User Interface / User Experience
+
+### Artifacts
+
+- **Frontend Code:** Source code for the web interface is located in the `frontend/` directory of the repository. Components implement responsive layouts, accessibility features (ARIA labels, contrast themes) and interactive elements such as the radar chart comparison.
+- **Mobile App Code:** The mobile application resides in the `mobile/` directory and mirrors the web functionality.
+- **Screenshots:** Screenshots of significant UI screens (login, food comparison, meal planner) should be included here. The GitHub release page contains some UI images.
+
+### UX & Accessibility Analysis (New Work Only)
+
+#### Accessibility & Inclusivity
+
+After Milestone 2, the team improved keyboard navigation and screen reader compatibility. Interactive elements without text labels now use `aria-label` attributes (e.g., the dark/light mode toggle and search buttons).Colour contrast ratios were adjusted, ensuring readability for users with low vision. Alt‑text was added to images, and forms provide clear validation messages.
+
+#### Ethical Considerations
+
+The system emphasises privacy by design. Account deletion triggers a cascade removal or anonymisation of user data, complying with GDPR principles (right to erasure). Moderation tools mitigate harmful content, and metrics tracking is aggregated to avoid individual profiling. Private food proposals are hidden until approved to prevent misinformation.
+
+### Utilised Standards
+
+#### Compliance Summary
+
+Nutri Hub follows several standards:
+
+- **WCAG 2.1** for accessibility (use of ARIA roles, contrast guidelines and keyboard navigation);
+- **GDPR principles** for data privacy and account deletion;
+- **OpenAPI 3.0** for API specification;
+- **Bcrypt** for password hashing and **CSRF** protection.
+
+#### Deep Dive (New Implementations)
+
+##### WCAG 2.1 (Web Content Accessibility Guidelines)
+
+**Evidence:** Interactive controls in the React codebase (e.g., theme toggles, search buttons) specify `aria-label` attributes, enabling screen readers to convey actions to users. Form fields include descriptive labels and error messages. Navigation components use semantic HTML and appropriate landmarks.
+
+**Reasoning:** By providing `aria-label` on icon‑only buttons, the interface meets WCAG 2.1 Success Criterion 1.1.1 (non‑text content) and 2.4.6 (headings and labels). Colour contrast ratios were adjusted to satisfy Success Criterion 1.4.3 (contrast minimum). These changes ensure that people using assistive technologies can navigate and understand the content.
+
+##### Data Privacy & Right to Erasure
+
+**Evidence:** The backend introduces an `AccountDeletionLog` model to track account deletions and cascades data removal across recipes, posts and logs. User data is either deleted or anonymised to ensure no residual personal information remains. Services responsible for account deletion handle the cascade accordingly.
+
+**Reasoning:** Implementing a deletion log and cascade removal aligns with GDPR requirements for the right to erasure. Data anonymisation prevents linkability of deleted accounts to stored content.
+
+## 4.6 Testing & Quality Assurance
+
+### Test Execution Reports
+
+The repository contains machine‑readable (XML) and human‑readable (HTML) test reports generated during continuous integration. Separate reports exist for the backend API, web application and mobile application. The reports confirm that all tests pass, including regressions from earlier milestones.
+
+### New Test Evidence
+
+- **Backend Unit Tests:** New tests cover nutrition calculations, meal plan generation, food proposal submission and account deletion logic. They ensure that micronutrient comparisons handle custom units and that price thresholds update correctly.
+- **Integration Tests:** End‑to‑end tests simulate user flows such as creating a recipe, planning meals and deleting accounts. Selenium tests verify UI interactions for accessibility (e.g., correct `aria-label` use) and data validation.
+- **UI/UX Tests:** Frontend tests check responsive layouts, dark/light mode toggles and radar chart rendering.
+
+### Impact Analysis
+
+**Coverage:** Tests achieve high coverage on critical functions, including nutrition score calculations and authentication flows. Frontend tests cover key pages (login, meal planner, recipe creation). Mobile tests ensure parity with the web application.
+
+**Bug Detection:**
+
+1. **Accessibility Regression:** Selenium tests caught missing `aria-labels` on newly added buttons, which were fixed to restore screen reader accessibility.
+2. **Nutrition Recalculation Bug:** Tests uncovered a bug where deleting a log entry did not update daily totals correctly; a signal handler in the meal planner was adjusted to recalculate totals on deletion.
+
+**Readiness:** With comprehensive testing and continuous integration, the system is considered stable for v1.0.0 deployment. In‑progress features (e.g., radar chart UI polish and personalised feed deduplication) are isolated and do not compromise core functionality.
+
+## 5. Individual Contributions
+
+---
+
+## 6. Final Software Release & Setup
+
+- **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
+- **Release Name:** [`1.0.0 (Official Release)`](https://nutrihub.fit)
+- **Live Deployment:** https://nutrihub.fit
+- **Docker Setup:** `docker-compose.yml`
+- **Mobile APK:** Attached to [GitHub Release](https://github.com/bounswe/bounswe2025group9/releases/tag/customer-milestone-3_cmpe451-fall2025)
