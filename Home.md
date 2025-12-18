@@ -34,7 +34,7 @@ We are Computer Engineering students studying at Boğaziçi University. We are t
 ### [Milestone 1 - Requirements Milestone Report](https://github.com/bounswe/bounswe2025group9/wiki/Requirements-Milestone-Report)
 ### [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 ### [Customer Milestone 2 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
-
+### [Customer Milestone 3 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group9/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025)
 
 
 
