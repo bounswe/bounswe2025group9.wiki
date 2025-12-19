@@ -348,6 +348,34 @@ The repository contains machine‑readable (XML) and human‑readable (HTML) tes
 
 ## 5. Individual Contributions
 
+### Onur Küçük (Mobile)
+
+**Responsibilities:**  
+I was responsible for the development and maintenance of some of the mobile application features, ensuring consistency between mobile, backend, and web frontend data. I focused on improving mobile UI/UX with attention to usability and accessibility, implemented internationalization and localization support, and actively reviewed pull requests related to mobile and cross-platform components.
+
+**Main Contributions:**  
+Key contributions include enhancing the Mobile Nutrition Tracking screen by resolving data inconsistencies and redesigning the micronutrient UI, implementing multilingual support with RTL handling, and fixing synchronization issues between mobile and web platforms. I also improved feature discoverability through navigation restructuring and contributed to standards compliance by researching and documenting relevant W3C standards and certification requirements.
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+- [Issue #855](https://github.com/bounswe/bounswe2025group9/issues/855): The Mobile Nutrition Tracking screen was improved by aligning micronutrient data with backend and web frontend values, and the UI layout was redesigned to reduce excessive vertical space and improve overall visual clarity and usability  
+- [Issue #826](https://github.com/bounswe/bounswe2025group9/issues/826): Implemented language support for mobile and frontend to provide a multilingual user experience with proper internationalization (i18n) and localization (l10n) capabilities  
+- [Issue #839](https://github.com/bounswe/bounswe2025group9/issues/839): Resolved a synchronization issue that prevented private/custom foods added through the mobile nutrition tracking feature from appearing on the web frontend  
+
+**Non-Code-Related:**
+- [Issue #749](https://github.com/bounswe/bounswe2025group9/issues/749): Identified missing W3C standards requirements and proposed additional applicable standards  
+- [Issue #754](https://github.com/bounswe/bounswe2025group9/issues/754): Researched and documented internationally recognized standards and certification requirements for Halal, Vegan, and Vegetarian labeling  
+- [Issue #750](https://github.com/bounswe/bounswe2025group9/issues/750): Contributed to planning and selecting W3C standards to be implemented in the final milestone  
+
+**Pull Requests:**
+- [PR #861](https://github.com/bounswe/bounswe2025group9/pull/861): Moved the Nutrition Tracking feature from the Profile section to the main bottom tab navigation for improved discoverability and UX  
+- [PR #857](https://github.com/bounswe/bounswe2025group9/pull/857): Modernized the micronutrient display with a compact circular UI and aligned filtering logic with the frontend  
+- [PR #847](https://github.com/bounswe/bounswe2025group9/pull/847): Fixed the synchronization issue where private/custom foods added via mobile nutrition tracking were not appearing on the web  
+- [PR #827](https://github.com/bounswe/bounswe2025group9/pull/827): Implemented multi-language support for the mobile app, including i18n infrastructure, persistent language selection, RTL handling, and refactoring hardcoded UI strings  
+- [PR #818](https://github.com/bounswe/bounswe2025group9/pull/818): Fixed a race condition bug during feed loading on application startup  
+- Reviewed PRs: [PR #784](https://github.com/bounswe/bounswe2025group9/pull/784), [PR #802](https://github.com/bounswe/bounswe2025group9/pull/802), [PR #803](https://github.com/bounswe/bounswe2025group9/pull/803), [PR #829](https://github.com/bounswe/bounswe2025group9/pull/829), [PR #832](https://github.com/bounswe/bounswe2025group9/pull/832)
+
 ---
 
 ## 6. Final Software Release & Setup
