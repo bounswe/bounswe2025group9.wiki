@@ -1,4 +1,7 @@
+During lab:
+- Reviewed and merge [pr](https://github.com/bounswe/bounswe2025group9/pull/778) to plan milestone demo since we need to understand the behaviour of nutritient filtering, then identified the bug in migration and opened [issue](https://github.com/bounswe/bounswe2025group9/issues/779), then reviewed and merged bugfix [pr](https://github.com/bounswe/bounswe2025group9/pull/780) with @yusuf.
+- discussed on features and scenarios for the milestone after backend succesfully run. [demo plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan)
 
 After Lab (milestone delivery)
 - Swagger for API doc of milestone, recipe management, meal planner feature fix implementations with the following PRs: [#834](https://github.com/bounswe/bounswe2025group9/pull/834) , [805](https://github.com/bounswe/bounswe2025group9/pull/805) , [795](https://github.com/bounswe/bounswe2025group9/pull/795) , [822](https://github.com/bounswe/bounswe2025group9/pull/822) , [787](https://github.com/bounswe/bounswe2025group9/pull/787)
-- Reviwed PRs and contributed in other ways : 
+- Reviwed PRs and contributed : [#800](https://github.com/bounswe/bounswe2025group9/pull/800) , [#730](https://github.com/bounswe/bounswe2025group9/pull/730) , 
