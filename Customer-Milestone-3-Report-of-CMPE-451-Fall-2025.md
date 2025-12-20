@@ -416,7 +416,7 @@ I owned the integration between the meal‑planner and nutrition‑tracking modu
 - [PR #868](https://github.com/bounswe/bounswe2025group9/pull/868): Patched a serializer bug causing 500 errors
 - [PR #858](https://github.com/bounswe/bounswe2025group9/pull/858): Addressed serving‑size conversion bugs and added moderation edit functionality for food proposals
 - [PR #872](https://github.com/bounswe/bounswe2025group9/pull/872): Removed the hydration bar from the UI
-- Reviewed PRs: [PR #861](https://github.com/bounswe/bounswe2025group9/pull/861), [PR #865](https://github.com/bounswe/bounswe2025group9/pull/865), [PR #874](https://github.com/bounswe/bounswe2025group9/pull/874)
+- Reviewed PRs: [PR #828](https://github.com/bounswe/bounswe2025group9/pull/828), [PR #830](https://github.com/bounswe/bounswe2025group9/pull/830), [PR #846](https://github.com/bounswe/bounswe2025group9/pull/846), [PR #873](https://github.com/bounswe/bounswe2025group9/pull/873)
 ---
 
 ## 6. Final Software Release & Setup
