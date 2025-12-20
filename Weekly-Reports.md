@@ -151,3 +151,4 @@
 * [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908-YusufAnilYazici)
 * [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908%E2%80%90Hasancan%E2%80%90Keles)
 * [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908%E2%80%90BerkayBilen)
+* [Nuri Başar](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%9008%E2%80%90Nuri-Ba%C5%9Far)
