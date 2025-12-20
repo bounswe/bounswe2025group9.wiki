@@ -107,7 +107,7 @@ Lessons learned include the importance of early testing and accessibility planni
 |------------|--------------------------|--------------------|
 | **Akın, Yusuf** |  |  |
 | **Başar, Nuri** | Updated UML designs (Use Case, Class, Sequence) to reflect final implementation, Authored the Customer Milestone 3 report, Implemented hydration-aware nutrition scoring logic and UI integration | #877, #879, #799 |
-| **Bilsel, Fatih Furkan** |  |  |
+| **Bilsel, Fatih Furkan** |  Implemented food search and filtering, added Food Proposal Status feature, and developed private food UI with basic CRUD support | #773, #793, #809, #811, #819 |
 | **Bilen, Berkay** |  |  |
 | **Damar, Mete** |  |  |
 | **Göktaş, Berk** |  |  |
@@ -541,6 +541,81 @@ I managed deployments and coordinated between backend and frontend development f
 
 --- 
 
+### Fatih Furkan Bilsel (Backend)
+
+**Responsibilities**  
+**Role:** Backend Developer  
+Responsible for implementing user-facing features related to food discovery and management, contributing to backend API functionality, addressing milestone feedback, and supporting documentation and UX evaluation tasks during labs and milestone preparation.
+
+---
+
+**Main Contributions**
+
+- **Milestone & Process Evaluation:**  
+  Authored Section 2.4 (Evaluation of Tools and Processes) for Customer Milestone 2, analyzing the effectiveness of development tools, workflows, and collaboration practices.  
+  Evidence: Wiki – Customer Milestone 2 Report (Section 2.4)
+
+- **Lab 8 UX & Feedback Assessment:**  
+  Reviewed milestone feedback during lab sessions and co-documented the UX assessment section in the Lab 8 Requirements Review & Acceptance Planning report with Yusuf Anil Yazıcı.  
+  Evidence: Lab 8 Wiki, Meeting Notes (Nov 27)
+
+- **Food Search & Filtering (Micronutrient-Aware):**  
+  Implemented advanced search and filtering for food entries, including micronutrient-based filtering, improving food discovery accuracy and usability.  
+  Evidence: PR [#773](https://github.com/bounswe/bounswe2025group9/pull/773)
+
+- **Food Proposal Status Feature:**  
+  Identified the need for proposal tracking, created the corresponding issue, and implemented the Food Proposal Status tab across both frontend and backend to allow users to track proposal states.  
+  Evidence: Issue [#791](https://github.com/bounswe/bounswe2025group9/issues/791), PR [#793](https://github.com/bounswe/bounswe2025group9/pull/793)
+
+- **Private Food Functionality (UI & CRUD):**  
+  Created frontend and backend issues for private food support and implemented the UI along with basic CRUD operations, enabling users to manage personal food entries isolated from public proposals.  
+  Evidence: Issues [#807](https://github.com/bounswe/bounswe2025group9/issues/807), [#810](https://github.com/bounswe/bounswe2025group9/issues/810);  
+  PRs [#809](https://github.com/bounswe/bounswe2025group9/pull/809), [#811](https://github.com/bounswe/bounswe2025group9/pull/811)
+
+- **Bug Fix – Private Food Deletion:**  
+  Resolved a silent failure occurring during private food deletion, ensuring correct API behavior and reliable user feedback.  
+  Evidence: PR [#819](https://github.com/bounswe/bounswe2025group9/pull/819)
+
+---
+
+**Significant Issues (Top 3 per Category)**
+
+**3.1 Code-Related**
+1. **#773 – Food Search & Filtering with Micronutrients:**  
+   Added robust search and filtering logic to food listings, including micronutrient-based constraints.  
+   https://github.com/bounswe/bounswe2025group9/pull/773
+
+2. **#793 – Food Proposal Status Implementation:**  
+   Implemented proposal status tracking across frontend and backend, improving transparency of the proposal workflow.  
+   https://github.com/bounswe/bounswe2025group9/pull/793
+
+3. **#819 – Fix Private Food Deletion Failure:**  
+   Fixed a silent failure in the delete operation for private foods, improving reliability and user experience.  
+   https://github.com/bounswe/bounswe2025group9/pull/819
+
+**3.2 Non-Code-Related**
+1. **Milestone 2 – Tools & Processes Evaluation:**  
+   Documented a structured evaluation of tools, workflows, and collaboration practices in the MS2 report.  
+   Evidence: Wiki – Customer Milestone 2 Report (Section 2.4)
+
+2. **Lab 8 UX Assessment:**  
+   Assessed milestone feedback and contributed to UX evaluation and acceptance planning documentation.  
+   Evidence: Lab 8 Wiki, Meeting Notes (Nov 27)
+
+3. **Issue Planning for Private Foods:**  
+   Defined and structured frontend and backend issues for private food functionality, improving task clarity and implementation flow.  
+   Evidence: Issues #807, #810
+
+---
+
+**Pull Requests**
+- **#773 – Food Search & Filtering:** Implemented micronutrient-aware search and filters.  
+- **#793 – Food Proposal Status:** Added proposal status tracking across FE & BE.  
+- **#809 – Private Food UI & CRUD (Frontend):** Implemented UI and client-side logic.  
+- **#811 – Private Food CRUD (Backend):** Added backend support for private food operations.  
+- **#819 – Fix Private Food Deletion:** Resolved silent deletion failure.
+
+---
 
 ## 6. Final Software Release & Setup
 
