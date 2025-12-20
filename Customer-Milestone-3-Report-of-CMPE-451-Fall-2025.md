@@ -428,6 +428,65 @@ I owned the integration between the meal‑planner and nutrition‑tracking modu
 - [PR #858](https://github.com/bounswe/bounswe2025group9/pull/858): Addressed serving‑size conversion bugs and added moderation edit functionality for food proposals
 - [PR #872](https://github.com/bounswe/bounswe2025group9/pull/872): Removed the hydration bar from the UI
 - Reviewed PRs: [PR #828](https://github.com/bounswe/bounswe2025group9/pull/828), [PR #830](https://github.com/bounswe/bounswe2025group9/pull/830), [PR #846](https://github.com/bounswe/bounswe2025group9/pull/846), [PR #873](https://github.com/bounswe/bounswe2025group9/pull/873)
+
+### Nuri Başar (Backend & Documentation)
+
+**Responsibilities**
+**Role:** Backend & Documentation (Reporting)  
+Responsible for maintaining backend logic, refining nutrition-related features, updating design documentation (UML diagrams), and drafting the final Customer Milestone 3 report.
+
+**Main Contributions**
+- **Report Lead:** Authored and finalized the Customer Milestone 3 report, ensuring strict compliance with the official template, including complex API usage scenarios, testing & QA evidence, and standards compliance.  
+  Evidence: Issue [#879](https://github.com/bounswe/bounswe2025group9/issues/879)
+
+- **Design Documentation Update:** Updated and cleaned UML diagrams (Use Case, Class, Sequence) to reflect the final system behavior and resolve formatting inconsistencies.  
+  Evidence: Issue [#877](https://github.com/bounswe/bounswe2025group9/issues/877)
+
+- **Hydration & Nutrition Score Enhancement:** Implemented hydration-aware nutrition scoring for daily logs, added hydration penalties, and integrated a Hydration Card in both web and mobile applications.  
+  Evidence: Pull Request [#799](https://github.com/bounswe/bounswe2025group9/pull/799)
+
+- **Backend & Mobile Stability Improvements:** Finalized and merged several pull requests addressing critical bugs and feature completeness, including meal planner fixes, token error handling, pagination stability, and private food synchronization across devices.  
+  Evidence: PRs [#828](https://github.com/bounswe/bounswe2025group9/pull/828), [#829](https://github.com/bounswe/bounswe2025group9/pull/829), [#830](https://github.com/bounswe/bounswe2025group9/pull/830), [#832](https://github.com/bounswe/bounswe2025group9/pull/832), [#848](https://github.com/bounswe/bounswe2025group9/pull/848)
+
+- **Issue Review & Cleanup:** Closed or addressed assigned requirements and lab-related issues and organized the issue tracker by removing outdated or out-of-scope items to stabilize the final milestone backlog.  
+  Evidence: Issues [#757](https://github.com/bounswe/bounswe2025group9/issues/757), [#758](https://github.com/bounswe/bounswe2025group9/issues/758), [#759](https://github.com/bounswe/bounswe2025group9/issues/759), [#760](https://github.com/bounswe/bounswe2025group9/issues/760)
+
+**Significant Issues (Top 3 per Category)**
+
+**Code-Related**
+1. **#799 – Update Nutrition Score:** Added hydration-aware fields and calculations for nutrition scoring; introduced Hydration Card UI and associated logic.  
+   https://github.com/bounswe/bounswe2025group9/issues/799
+
+2. **#828 – Meal Planner Bug Fixes:** Resolved meal planner inconsistencies and improved reliability of generated plans.  
+   https://github.com/bounswe/bounswe2025group9/issues/828
+
+3. **#829 / #830 – Token & Pagination Fixes:** Improved authentication error handling and resolved backend pagination issues affecting list endpoints.  
+   https://github.com/bounswe/bounswe2025group9/issues/829  
+   https://github.com/bounswe/bounswe2025group9/issues/830
+
+**3.2 Non-Code-Related**
+1. **#877 – UML Diagram Updates:** Fixed formatting and updated design diagrams to align with current system functionality.  
+   https://github.com/bounswe/bounswe2025group9/issues/877
+
+2. **#879 – Customer Milestone 3 Report:** Drafted and finalized the comprehensive MS3 report covering project status, API workflows, QA evidence, and standards compliance.  
+   https://github.com/bounswe/bounswe2025group9/issues/879
+
+3. **Requirements Review (Lab 8):** Reviewed and validated requirements sections 1.1 and 1.2, contributing to acceptance planning and issue organization.  
+   Evidence: Issues [#757](https://github.com/bounswe/bounswe2025group9/issues/757) – [#760](https://github.com/bounswe/bounswe2025group9/issues/760)
+
+**Pull Requests**
+- **#799 – Update Nutrition Score:** Added hydration-aware calculations and UI; merged after review feedback.  
+- **#828 – Meal Planner Bug Fixes:** Fixed backend issues affecting plan generation.  
+- **#829 – Improve Token Error Handling:** Enhanced authentication failure handling.  
+- **#830 – Resolve Pagination Issues:** Stabilized paginated API responses.  
+- **#832 – Private Food Integration:** Synced private food proposals across devices and added a mobile screen.  
+- **#848 – Revert Search Fix:** Rolled back a change causing search regressions.
+
+**Additional Information**
+- Assisted in writing and structuring the final demo plan and defining mobile demo scenarios.
+- Actively participated in labs and milestone discussions to finalize features for the release.
+- Reviewed and provided feedback on teammates’ issues and pull requests, approving changes and suggesting improvements.
+
 ---
 
 ## 6. Final Software Release & Setup
