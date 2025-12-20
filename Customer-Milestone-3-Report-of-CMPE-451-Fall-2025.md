@@ -376,6 +376,47 @@ Key contributions include enhancing the Mobile Nutrition Tracking screen by reso
 - [PR #818](https://github.com/bounswe/bounswe2025group9/pull/818): Fixed a race condition bug during feed loading on application startup  
 - Reviewed PRs: [PR #784](https://github.com/bounswe/bounswe2025group9/pull/784), [PR #802](https://github.com/bounswe/bounswe2025group9/pull/802), [PR #803](https://github.com/bounswe/bounswe2025group9/pull/803), [PR #829](https://github.com/bounswe/bounswe2025group9/pull/829), [PR #832](https://github.com/bounswe/bounswe2025group9/pull/832)
 
+
+### Yusuf Anıl Yazıcı (Frontend)
+
+**Responsibilities**  
+I owned the integration between the meal‑planner and nutrition‑tracking modules and kept an eye on both backend logic and user‑facing stuff. That meant designing models and APIs, adding admin tooling, tackling data‑driven tasks like allergen tagging, and hunting down bugs in food comparison, profile management and tracking. I also jumped into mobile/web UX discussions, spun up issues for improvements and helped grow our food image dataset.
+
+**Main Contributions**  
+- **Meal‑planner & nutrition‑tracking integration:** merged the meal planner into the nutrition tracker by introducing `SavedMealPlan` and `SavedMealPlanEntry` models, building CRUD endpoints and crafting a UI so users can create, save and plan meals from their logs.  
+- **Allergen tagging migration:** wrote a data migration that auto‑tags every food item with allergens by scanning food names and establishing a set of standard allergens; this boosted filtering and allergy support.  
+- **Admin enhancements:** exposed the recipe model in the Django admin panel so staff can manage recipes, and added moderation tools that let admins edit food proposals without leaving the moderation page.  
+- **Bug fixes:**  
+  - Resolved comparison and search bugs in the food comparison screen, making the compare feature usable again.  
+  - Fixed the profile screen to show accurate follower/following counts and made the follow/unfollow button consistent across pages.  
+  - Squashed a nutrition‑tracking serializer bug that triggered 500 errors on the backend.  
+  - Corrected serving‑size ↔ grams conversions in the food catalogue so nutrition stats are accurate.  
+  - Removed the unused hydration bar from the UI to clean up the interface.  
+- **Data & assets:** used complimentary FAL.AI credits to generate and upload a bunch of new food images to Cloudinary to enrich our database.  
+- **Documentation & UX:** documented feedback from users and teammates to draft UX improvement goals and wrote a section for our lab report summarising those findings.
+
+**Significant Issues (Top 3 per category)**
+
+**Code-Related:**
+- [Issue #849](https://github.com/bounswe/bounswe2025group9/issues/849): Replaced the static "tracking tips" widget with a full meal planner integrated into daily tracking, complete with new models, endpoints and collapsible plan lists
+- [Issue #792](https://github.com/bounswe/bounswe2025group9/issues/792): Implemented a migration that creates standard allergens, scans food names for keywords and assigns tags via a Many‑to‑Many relation
+- [Issue #729](https://github.com/bounswe/bounswe2025group9/issues/729): Fixed multiple bugs that broke the compare‑foods screen and improved its search functionality
+
+**Non-Code-Related:**
+- [Issue #752](https://github.com/bounswe/bounswe2025group9/issues/752): Gathered and documented UX feedback, identified pain points in the web/mobile flows and summarised goals in our lab report
+- [Issue #756](https://github.com/bounswe/bounswe2025group9/issues/756): Coordinated the use of AI credits to produce additional food images, ensuring most items in our database have Cloudinary‑hosted images
+- [Issue #770](https://github.com/bounswe/bounswe2025group9/issues/770): Created an issue to port our web skeleton loaders to mobile, aiming to improve perceived performance on poor networks
+
+**Pull Requests:**
+- [PR #867](https://github.com/bounswe/bounswe2025group9/pull/867): Integrated meal planning into nutrition tracking with new models, API endpoints and UI
+- [PR #792](https://github.com/bounswe/bounswe2025group9/pull/792): Added migration and logic to tag foods with allergens
+- [PR #725](https://github.com/bounswe/bounswe2025group9/pull/725): Added recipe models to the Django admin for easy management
+- [PR #727](https://github.com/bounswe/bounswe2025group9/pull/727): Fixed follower/following counts and follow button issues
+- [PR #729](https://github.com/bounswe/bounswe2025group9/pull/729): Cleaned up the compare‑foods screen and improved search
+- [PR #868](https://github.com/bounswe/bounswe2025group9/pull/868): Patched a serializer bug causing 500 errors
+- [PR #858](https://github.com/bounswe/bounswe2025group9/pull/858): Addressed serving‑size conversion bugs and added moderation edit functionality for food proposals
+- [PR #872](https://github.com/bounswe/bounswe2025group9/pull/872): Removed the hydration bar from the UI
+- Reviewed PRs: [PR #861](https://github.com/bounswe/bounswe2025group9/pull/861), [PR #865](https://github.com/bounswe/bounswe2025group9/pull/865), [PR #874](https://github.com/bounswe/bounswe2025group9/pull/874)
 ---
 
 ## 6. Final Software Release & Setup
