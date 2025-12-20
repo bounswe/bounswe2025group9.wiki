@@ -131,6 +131,7 @@
 * [Osman Selim Yüksel](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024-Osman-Selim-Yuksel)
 * [Arda Saygan](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024-Arda-Saygan)
 * [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024%E2%80%90Hasancan-Keles)
+* [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/11%E2%80%9024%E2%80%90BerkayBilen)
 
 ### 12-1
 * [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/12-1-FatihFurkanBilsel)
@@ -141,6 +142,7 @@
 * [Onur Küçük](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901-Onur-K%C3%BC%C3%A7%C3%BCk)
 * [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901%E2%80%90Hasancan-keles)
 * [Osman Selim Yuksel](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%9001-Osman-Selim-Y%C3%BCksel)
+* [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%901%E2%80%90BerkayBilen)
 
 ### 12-8
 * [Fatih Furkan Bilsel](https://github.com/bounswe/bounswe2025group9/wiki/12-8-FatihFurkanBilsel)
@@ -148,3 +150,4 @@
 * [Osman selim yuksel](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908-OsmanSelimYuksel)
 * [Yusuf Anıl Yazıcı](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908-YusufAnilYazici)
 * [Hasancan Keles](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908%E2%80%90Hasancan%E2%80%90Keles)
+* [Berkay Bilen](https://github.com/bounswe/bounswe2025group9/wiki/12%E2%80%908%E2%80%90BerkayBilen)
