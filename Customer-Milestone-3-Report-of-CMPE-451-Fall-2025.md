@@ -101,10 +101,21 @@ Lessons learned include the importance of early testing and accessibility planni
 
 ### 4.1 Team Contribution Summary
 
-| Team Member | Contributions | Major PRs / Issues |
-| --- | --- | --- |
-| *(To be completed by team)* |  |  |
+### 4.1 Team Contribution Summary
 
+| Team Member | Contributions (Summary) | Major PRs / Issues |
+|------------|--------------------------|--------------------|
+| **Akın, Yusuf** |  |  |
+| **Başar, Nuri** | Updated UML designs (Use Case, Class, Sequence) to reflect final implementation, Authored the Customer Milestone 3 report, Implemented hydration-aware nutrition scoring logic and UI integration | #877, #879, #799 |
+| **Bilsel, Fatih Furkan** |  |  |
+| **Bilen, Berkay** |  |  |
+| **Damar, Mete** |  |  |
+| **Göktaş, Berk** |  |  |
+| **Keleş, Hasancan** |  |  |
+| **Küçük, Onur** |  |  |
+| **Saygan, Arda** |  |  |
+| **Yazıcı, Yusuf Anıl** |  |  |
+| **Yüksel, Osman Selim** |  |  |
 ---
 
 ## 4.2 Status of Requirements
