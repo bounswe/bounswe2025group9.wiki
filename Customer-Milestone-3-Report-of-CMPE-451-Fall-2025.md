@@ -489,6 +489,59 @@ Responsible for maintaining backend logic, refining nutrition-related features, 
 
 ---
 
+### Yusuf Akin (Backend & DevOps)
+**Responsibilities:**
+
+I managed deployments and coordinated between backend and frontend development for both web and mobile applications. I implemented CI/CD workflows, handled database migration challenges, and improved backend processes, including tests, APIs, and documentation. Additionally, I redesigned food and nutrition models for better scalability, introducing micronutrient normalization and range filtering. Along the way, I contributed to QA by fixing and reporting frontend bugs, improving access to private food entries, addressing mobile UI issues, and setting up tasks to streamline testing and deployment.
+
+### Main Contributions:
+**Backend-Frontend Coordination:**
+
+- Redesigned food backend models to implement private food entries and advanced food catalog filters.
+- Implemented micronutrient normalization and range filtering.
+- Fixed/Reported UI bugs in mobile and web app.
+
+**DevOps & Deployment:**
+
+- Streamlined CI/CD workflows and deployment processes to reduce downtime and speed up testing.
+- Optimized migrations and backend processes for better efficiency and reliability.
+
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+- **[Issue #798](https://github.com/bounswe/bounswe2025group9/issues/798)** [feat]: Missing CRUD endpoints and permission checks for private FoodEntry objects; users cannot properly manage their own unvalidated food entries.  
+- **[Issue #815](https://github.com/bounswe/bounswe2025group9/issues/815)** [bug]: Deleting a private FoodEntry that is referenced by another model fails silently; backend returns a 500 error and frontend provides no feedback.  
+- **[Issue #816](https://github.com/bounswe/bounswe2025group9/issues/816)** [bug]: Pagination displays additional pages after navigating to the last page, and selecting those pages results in an error.  
+
+**Non-Code-Related:**
+- **[Issue #801](https://github.com/bounswe/bounswe2025group9/issues/801)** [task]: Need a database migration to seed initial data
+
+### Pull Requests
+
+#### Core Functionality / Fixes
+- **[PR #778](https://github.com/bounswe/bounswe2025group9/pull/778)** [backend][frontend]: Integrated full micronutrient range filtering with normalized schema and frontend controls.  
+- **[PR #820](https://github.com/bounswe/bounswe2025group9/pull/820)** [backend][frontend]: Added macronutrient filtering and normalized nutrition values to a 100g standard across backend and frontend.  
+- **[PR #878](https://github.com/bounswe/bounswe2025group9/pull/878)** [backend]: Fixed food proposal micronutrients serialization and parsing to ensure frontend-compatible flat key–value format (e.g., `"Vitamin C (mg)": 28.1`).  
+- **[PR #790](https://github.com/bounswe/bounswe2025group9/pull/790)** [backend]: Implemented clean private food functionality with refactored access control and model simplification.  
+- **[PR #780](https://github.com/bounswe/bounswe2025group9/pull/780)** [backend][bugfix]: Fixed duplicate micronutrient creation bug violating unique constraints.  
+- **[PR #806](https://github.com/bounswe/bounswe2025group9/pull/806)** [backend][frontend]: Fixed daily micronutrient log to use correct micronutrient keys (name + unit).  
+
+#### UX
+- **[PR #851](https://github.com/bounswe/bounswe2025group9/pull/851)** [backend][frontend]: Implemented comment count support in web forum serializers and UI.  
+- **[PR #803](https://github.com/bounswe/bounswe2025group9/pull/803)** [mobile]: Updated Android manifest to adjust keyboard mode and improve mobile text input usability.  
+- **[PR #802](https://github.com/bounswe/bounswe2025group9/pull/802)** [mobile]: Removed enforced food catalog sorting on mobile.  
+
+#### DevOps / Documentation
+- **[PR #775](https://github.com/bounswe/bounswe2025group9/pull/775)** [backend][devops]: Optimized broken image links migration for faster test execution.  
+- **[PR #748](https://github.com/bounswe/bounswe2025group9/pull/748)** [devops]: Added GitHub Actions workflow for manual deployment of NutriHub.  
+- **[PR #747](https://github.com/bounswe/bounswe2025group9/pull/747)** [devops][frontend]: Added CI workflow to ensure frontend builds successfully on relevant changes.  
+- **[PR #865](https://github.com/bounswe/bounswe2025group9/pull/865)** [backend][db]: Added backup mock NutriHub database state and instructions for loading dump DB.  
+- **[PR #876](https://github.com/bounswe/bounswe2025group9/pull/876)** [devops][docs]: Updated README to document GitHub Actions usage for the mobile pipeline.  
+
+--- 
+
+
 ## 6. Final Software Release & Setup
 
 - **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
