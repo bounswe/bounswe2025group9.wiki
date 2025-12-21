@@ -343,11 +343,15 @@ Nutri Hub follows several standards:
 The repository ('reports/') contains machine‑readable (XML) and human‑readable (HTML) test reports generated during continuous integration. Separate reports exist for the backend API, web application and mobile application. The reports confirm that all tests pass, including regressions from earlier milestones.
 
 To see the test suites for backend
-`open reports/backend/test-report.html`
+```
+open reports/backend/test-report.html
+```
 
 To see the test suites for frontend
-`cd frontend
-npx vite preview --outDir ../reports/frontend/html --port 4174`
+```
+cd frontend
+npx vite preview --outDir ../reports/frontend/html --port 4174
+```
 
 ---
 ### New Test Evidence
