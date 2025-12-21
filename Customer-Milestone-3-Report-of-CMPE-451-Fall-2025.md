@@ -718,6 +718,40 @@ Reviwed (in detail):
 - [#799 - Update Nutrition Score](https://github.com/bounswe/bounswe2025group9/pull/799), solved merge conflicts and type errors
 - [#811 - add CRUD operations for user's private foods](https://github.com/bounswe/bounswe2025group9/pull/811), also committed tests
 
+### Berkay Bilen (Backend)
+
+**Responsibilities:**  
+I primarily contributed as a backend-focused team member, with responsibilities spanning API development, system integration, bug analysis, and milestone planning. I actively participated in milestone preparation, requirements analysis, backend feature implementation, API documentation, and extensive code reviews to ensure system consistency and readiness for delivery.
+
+**Main Contributions:**  
+My main contributions during this milestone included evaluating milestone feedback and translating it into concrete acceptance and addressing plans, contributing to milestone documentation, and coordinating backend readiness for the final demo. I implemented and fixed backend endpoints (notably user deletion and recipe/meal planner related features), prepared Swagger-based API documentation, and ensured system-wide compatibility after feature changes. Additionally, I played an active role in PR reviews, bug detection, and merge decisions to stabilize the backend before milestone delivery.
+
+**Significant Issues (Top 3 per category):**
+
+***Code-Related:***
+- [PR #787](https://github.com/bounswe/bounswe2025group9/pull/787): Updated and fixed recipe-related backend logic to support newly introduced features, ensuring correct handling of recipe data and compatibility with recent changes in the recipe management and meal planner workflows  
+- [PR #795](https://github.com/bounswe/bounswe2025group9/pull/795): Implemented the user account deletion functionality, handling proper cleanup and consistency of user-related data while maintaining overall system integrity and preventing orphaned records  
+- [PR #805](https://github.com/bounswe/bounswe2025group9/pull/805): Implemented an external-facing recipe endpoint designed to produce schema.org–compatible recipe representations, enabling structured data exposure for interoperability, semantic web compatibility, and potential third-party integrations  
+
+
+**Non-Code-Related:**
+- [Issue #733](https://github.com/bounswe/bounswe2025group9/issues/733): Contributed to the milestone report together with Yusuf Akın, helping finalize written deliverables  
+- [Issue #757](https://github.com/bounswe/bounswe2025group9/issues/757): Analyzed milestone feedback, evaluated requirements, and authored the addressing and acceptance plan for final deliverables  
+- [Issue #774](https://github.com/bounswe/bounswe2025group9/issues/774): Researched external recipe databases to support decision-making for recipe-related features  
+
+**Pull Requests:**
+- [PR #795](https://github.com/bounswe/bounswe2025group9/pull/795): Implemented the user deletion endpoint and ensured backend compatibility across related modules  
+- [PR #780](https://github.com/bounswe/bounswe2025group9/pull/780): Reviewed and merged a bugfix PR addressing migration and filtering issues identified before the milestone demo  
+- [PR #834](https://github.com/bounswe/bounswe2025group9/pull/834): Added Swagger documentation and API improvements for milestone features  
+- [PR #805](https://github.com/bounswe/bounswe2025group9/pull/805): Fixed recipe management functionality as part of milestone delivery  
+- [PR #822](https://github.com/bounswe/bounswe2025group9/pull/822): Contributed to backend stability improvements for milestone features  
+- [PR #787](https://github.com/bounswe/bounswe2025group9/pull/787): Implemented final backend fixes prior to milestone submission  
+- Reviewed PRs: [PR #747](https://github.com/bounswe/bounswe2025group9/pull/747), [PR #748](https://github.com/bounswe/bounswe2025group9/pull/748), [PR #775](https://github.com/bounswe/bounswe2025group9/pull/775), [PR #773](https://github.com/bounswe/bounswe2025group9/pull/773), [PR #778](https://github.com/bounswe/bounswe2025group9/pull/778), [PR #800](https://github.com/bounswe/bounswe2025group9/pull/800), [PR #730](https://github.com/bounswe/bounswe2025group9/pull/730)
+
+**Additional Information:**  
+Beyond direct implementation tasks, I actively supported milestone coordination by reviewing demo plans, discussing feature scenarios after backend stabilization, and ensuring that the system behavior aligned with the intended milestone scope. I also contributed to maintaining overall code quality and delivery readiness through consistent reviews and early bug identification.
+
+
 ---
 
 ## 6. Final Software Release & Setup
