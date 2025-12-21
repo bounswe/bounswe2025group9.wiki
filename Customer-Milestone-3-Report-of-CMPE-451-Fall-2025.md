@@ -839,9 +839,7 @@ Additional Information
 
 * Maintained consistency with existing app architecture, theming, and patterns while adding new screens and components.
 
-* Contributed to mobile-web parity for critical user features, improving overall app usability and cross-platform experience.## 
-
----
+* Contributed to mobile-web parity for critical user features, improving overall app usability and cross-platform experience.
 
 ---
 
