@@ -657,6 +657,70 @@ Finally, I acted as the Data Engineer for the demo, writing migration scripts to
 * I was one of the presenters for the Final Milestone Web Scenario Presentation.
 ---
 
+
+### Arda Saygan (Frontend)
+
+**1. Responsibilities**  
+
+**Role:** Frontend Developer, Customer Relations, Team Lead
+Respobsible for organizing meetings with the customer and designing the product, planning of the project, population of database via external resources, reviewing, and coding frontend components for Meal Planner, Food comparison screens.
+
+---
+
+**2. Main Contributions**
+
+- **Final Milestone Planning and Preparation:**  
+  Identified requirements to cover in the final milestone and prepared demo scenarios to present during the milestone presentation.
+  Also presented it in the final milestone.
+  Evidence: [Lab-9: Finalizing Milestone 3 Demo Plan](https://github.com/bounswe/bounswe2025group9/wiki/Lab-9:-Finalizing-Milestone-3-Demo-Plan), [Final Milestone Mobile Demo Plan](https://github.com/bounswe/bounswe2025group9/wiki/Final-Milestone-Mobile-Scenario:-Levent's-Contribution:-Private-Tracking-&-Public-Proposal)
+- **Refactoring of the Recipe Model:**
+   Researched how we can make our recipe model more suitable to Schema.org model and populate the database with real data. 
+   We discussed with Berkay Bilen on how to modify this model
+   Evidence: [Discussion under #774](https://github.com/bounswe/bounswe2025group9/issues/774), [Review of #805](https://github.com/bounswe/bounswe2025group9/pull/805)
+- **Improving UX in Recipe Ingredient Amounts:**
+   Guided Berkay Bilen to include other units than grams to described recipe amounts in the database, later reflected this change in frontend.
+   Evidence: [#797](https://github.com/bounswe/bounswe2025group9/issues/797), [PR #800](https://github.com/bounswe/bounswe2025group9/pull/800)
+- **Identifying the Missing W3C Standards:**
+    During Labs, Onur Küçük, Hasancan Keleş and I identified the missing standards in our implementation and plan which ones to implement in the next milestone.
+    Evidence: [Lab-8 Report](https://github.com/bounswe/bounswe2025group9/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning), [#749](https://github.com/bounswe/bounswe2025group9/issues/749), [#754](https://github.com/bounswe/bounswe2025group9/issues/754).
+- **Testing the product for the final demo:**
+    Went over the scenaerios and found bugs and missing features.
+    Evidence: [#852](https://github.com/bounswe/bounswe2025group9/issues/852), [#883](https://github.com/bounswe/bounswe2025group9/issues/833), [#796](https://github.com/bounswe/bounswe2025group9/issues/796)
+
+---
+
+**Significant Issues (Top 3 per Category)**
+
+**3.1 Code-Related**
+  - [#797](https://github.com/bounswe/bounswe2025group9/issues/797)  : Add custom amounts in recipe ingredients
+  - [#742](https://github.com/bounswe/bounswe2025group9/issues/742) : Admin panel proposal editing
+  - [#840](https://github.com/bounswe/bounswe2025group9/issues/840) : Bug fix in mobile, food catalog search
+
+
+**3.2 Non-Code-Related**
+  - [#774](https://github.com/bounswe/bounswe2025group9/issues/774) : Finding external resources for Recipe refactoring and population.
+  - [#783](https://github.com/bounswe/bounswe2025group9/issues/783) : Meeting Notes for final milestone task distribution
+  - [#749](https://github.com/bounswe/bounswe2025group9/issues/749) : Identifying the Missing W3C Standards Requirements and Planning
+
+
+**4.Pull Requests**
+
+Created:
+- [#850 – search behavior in mobile food catolog](https://github.com/bounswe/bounswe2025group9/pull/850)
+- [#707 - improve ux in recipe ingredient amount](https://github.com/bounswe/bounswe2025group9/pull/800)
+- [#777 - proposal editing](https://github.com/bounswe/bounswe2025group9/pull/777) (Not merged due to conflicts)
+
+Reviwed (in detail):
+- [#790 - private food](https://github.com/bounswe/bounswe2025group9/pull/790)
+- [#765 - generate more images and put them to cloudinary](https://github.com/bounswe/bounswe2025group9/pull/765)
+- [#813 - added serving size selection and warnings to the food details](https://github.com/bounswe/bounswe2025group9/pull/813), I contributed by improving UX as well
+- [#787 - Add customUnit field to RecipeIngredients ](https://github.com/bounswe/bounswe2025group9/pull/787)
+- [#793 - add food proposal status serializer and endpoint, integrate into profile](https://github.com/bounswe/bounswe2025group9/pull/793), solved merge conflict
+- [#799 - Update Nutrition Score](https://github.com/bounswe/bounswe2025group9/pull/799), solved merge conflicts and type errors
+- [#811 - add CRUD operations for user's private foods](https://github.com/bounswe/bounswe2025group9/pull/811), also committed tests
+
+---
+
 ## 6. Final Software Release & Setup
 
 - **Release Tag:** `customer-milestone-3_cmpe451-fall2025`
