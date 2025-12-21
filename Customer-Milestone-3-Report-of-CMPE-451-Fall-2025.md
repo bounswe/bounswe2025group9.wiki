@@ -351,7 +351,10 @@ To see the test suites for frontend
 cd frontend
 npx vite preview --outDir ../reports/frontend/html --port 4174
 ```
-
+To see the test suites for mobile
+```
+open reports/mobile/test-report.html
+```
 ---
 ### New Test Evidence
 
