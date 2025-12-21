@@ -97,7 +97,7 @@ Lessons learned include the importance of early testing and accessibility planni
 
 | Team Member | Contributions (Summary) | Major PRs / Issues |
 |------------|--------------------------|--------------------|
-| **Akın, Yusuf** |  |  |
+| **Akın, Yusuf** | Private food entries backend, Nutrition (micro/macro) range filters (normalizing Micronutrients json field, scaling nutrient values to 100g), CI/CD workflows for deployment, and misc bug fixes | [#778](https://github.com/bounswe/bounswe2025group9/pull/778), [#820](https://github.com/bounswe/bounswe2025group9/pull/820), [#790](https://github.com/bounswe/bounswe2025group9/pull/790), [#748](https://github.com/bounswe/bounswe2025group9/pull/748), [#747](https://github.com/bounswe/bounswe2025group9/pull/747),[Issue #798](https://github.com/bounswe/bounswe2025group9/issues/798),[Issue #815](https://github.com/bounswe/bounswe2025group9/issues/815) |
 | **Başar, Nuri** | Updated UML designs (Use Case, Class, Sequence) to reflect final implementation, Authored the Customer Milestone 3 report, Implemented hydration-aware nutrition scoring logic and UI integration | #877, #879, #799 |
 | **Bilsel, Fatih Furkan** |  Implemented food search and filtering, added Food Proposal Status feature, and developed private food UI with basic CRUD support | #773, #793, #809, #811, #819 |
 | **Bilen, Berkay** |  |  |
