@@ -346,19 +346,8 @@ To see the test suites for backend
 `open reports/backend/test-report.html`
 
 To see the test suites for frontend
-- Option 1: Using Vite Preview (Recommended)
-   ```bash
-   cd frontend
-   npx vite preview --outDir ../reports/frontend/html --port 4174
-   ```
-   Then open: **http://localhost:4174/**
-
-- Option 2: Using Python HTTP Server
-    ```bash
-    cd reports/frontend/html
-    python3 -m http.server 4174
-    ```
-    Then open: **http://localhost:4174/**
+`cd frontend
+npx vite preview --outDir ../reports/frontend/html --port 4174`
 
 ---
 ### New Test Evidence
