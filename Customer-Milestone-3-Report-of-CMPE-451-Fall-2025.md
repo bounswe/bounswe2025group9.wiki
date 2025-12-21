@@ -761,6 +761,69 @@ Beyond direct implementation tasks, I actively supported milestone coordination 
 
 
 ---
+Osman Selim (Mobile)
+
+Responsibilities Role: Mobile Developer  
+Responsible for implementing and enhancing key features in the mobile application, with a primary focus on private food functionality, nutrition tracking improvements, UI/UX refinements, and bug fixes to ensure a smooth and consistent user experience.
+
+Main Contributions
+
+* Private Food Feature Implementation: Designed and fully implemented the private food system on mobile, enabling users to create, store, edit, delete, and use custom foods locally without requiring admin approval. This included CRUD operations, persistence with AsyncStorage, integration into food selection and nutrition tracking flows, and a dedicated detail view.  
+  Evidence: Pull Requests [#784](https://github.com/bounswe/bounswe2025group9/pull/784), [#854](https://github.com/bounswe/bounswe2025group9/pull/854)
+
+* Nutrition Tracking Enhancements: Integrated private foods seamlessly into the Nutrition Tracking screen, fixed synchronization issues between mobile and web views, and resolved display bugs (e.g., incorrect zero values when adding private foods to meals).  
+  Evidence: Issues [#839](https://github.com/bounswe/bounswe2025group9/issues/839), Pull Request [#873](https://github.com/bounswe/bounswe2025group9/pull/873)
+
+* UI/UX Polish and Bug Fixes: Improved visual consistency and usability across screens, including fixing header alignment in the Food Catalog, enhancing search behavior to handle empty results gracefully, making private food items clickable with detail navigation, and removing redundant explanatory text from the Forum screen.  
+  Evidence: Pull Requests [#846](https://github.com/bounswe/bounswe2025group9/pull/846), [#862](https://github.com/bounswe/bounswe2025group9/pull/862), Issue [#840](https://github.com/bounswe/bounswe2025group9/issues/840)
+
+* Feature Parity with Web: Ensured mobile alignment with web features by adding edit/delete operations for private foods and detailed micronutrient-aware food comparison support (prepared for database integration).  
+  Evidence: Issues [#838](https://github.com/bounswe/bounswe2025group9/issues/838), [#841](https://github.com/bounswe/bounswe2025group9/issues/841), [#702](https://github.com/bounswe/bounswe2025group9/issues/702)
+
+Significant Issues (Top 3 per Category)  
+Code-Related
+
+1. [#781](https://github.com/bounswe/bounswe2025group9/issues/781) – Mobile Private Food Items: Added full support for creating and using private foods in nutrition tracking, with local storage and immediate usability without approval.  
+   
+
+2. [#841](https://github.com/bounswe/bounswe2025group9/issues/841) – Add Detailed View for Private Food (Mobile): Implemented tappable private food items with navigation to a detail screen showing full nutritional data, edit, and delete functionality.  
+   
+
+3. [#839](https://github.com/bounswe/bounswe2025group9/issues/839) – Fix Mobile Nutrition Tracking Async Behavior with Backend: Resolved synchronization issues ensuring foods added on mobile appear correctly on the web version.  
+
+Non-Code-Related
+
+1. [#840](https://github.com/bounswe/bounswe2025group9/issues/840) – Fix Search Behavior in Mobile Food Catalog: Improved error handling to display a "No results found" state instead of crashing on non-existent searches.  
+   https://github.com/bounswe/bounswe2025group9/issues/840
+
+2. [#838](https://github.com/bounswe/bounswe2025group9/issues/838) – Add Delete and Edit to Private Food (Mobile): Implemented edit and delete operations with confirmation dialogs and immediate UI reflection.  
+   https://github.com/bounswe/bounswe2025group9/issues/838
+
+3. [#702](https://github.com/bounswe/bounswe2025group9/issues/702) – Enhance Food Comparison with Micronutrients (Mobile): Extended food comparison screen to prepare for and support micronutrient details alongside macros.  
+
+Pull Requests
+
+* [#784](https://github.com/bounswe/bounswe2025group9/pull/784) – Add Private Food Feature Mobile: Implemented core private food functionality including creation modal, local storage service, integration into food selector and propose flows, with comprehensive unit tests.
+
+* [#854](https://github.com/bounswe/bounswe2025group9/pull/854) – Feat/841: Added clickable private food items with detail screen, edit/delete actions, navigation, and proper handling of local/private food IDs.
+
+* [#873](https://github.com/bounswe/bounswe2025group9/pull/873) – Fix the 0 valued info page when adding private food to nutrition tracking: Corrected nutrition value display when adding private foods to meals.
+
+* [#846](https://github.com/bounswe/bounswe2025group9/pull/846) – Fix/header size: Resolved header alignment issues in the Food Catalog screen for better visual layout.
+
+* [#862](https://github.com/bounswe/bounswe2025group9/pull/862) – Remove forum screen explanation text: Cleaned up UI by removing redundant explanatory text beneath the Forum page headline.
+
+Additional Information
+
+* Ensured feature completeness and stability through thorough testing, including unit tests for services and manual verification of navigation, persistence, and error handling.
+
+* Maintained consistency with existing app architecture, theming, and patterns while adding new screens and components.
+
+* Contributed to mobile-web parity for critical user features, improving overall app usability and cross-platform experience.## 
+
+---
+
+---
 
 ## 6. Final Software Release & Setup
 
