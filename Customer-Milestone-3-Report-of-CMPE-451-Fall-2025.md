@@ -616,6 +616,45 @@ Responsible for implementing user-facing features related to food discovery and 
 - **#819 – Fix Private Food Deletion:** Resolved silent deletion failure.
 
 ---
+## Berk Göktaş (Frontend)
+
+**Responsibilities:**
+For the final milestone, I took ownership of the **Advanced Nutrition Logic** and **Scenario Planning** modules on the frontend. My primary responsibility was converting the application from a passive logger into a proactive planning tool. This involved designing the complex state management for the "What If" mode, implementing dynamic safety warnings based on serving sizes, and ensuring the application was demo-ready with realistic data. I also handled backend tasks related to database seeding to ensure our "Central Recipe Database" requirement was met with high-quality content.
+
+**Main contributions:**
+My most significant contribution was the **"What If" Mode** (PR #823), a complex feature allowing users to model future nutrition scenarios without corrupting their actual logs. This required implementing a shadow state system and dual-segment progress bars.
+I also addressed critical safety feedback by implementing **Dynamic Serving Size Warnings** (PR #813). I built a system that actively calculates nutrient density against daily limits and triggers visual alerts (yellow/red) if a portion is unsafe.
+To improve usability, I refactored the nutrition tracker to make all entries clickable (PR #871), exposing detailed macro/micro data in a modal.
+Finally, I acted as the Data Engineer for the demo, writing migration scripts to seed the database with 38 realistic recipes across various cuisines to demonstrate the platform's depth (PR #874).
+
+**Significant issues:**
+
+**Code-related:**
+* **[#740](https://github.com/bounswe/bounswe2025group9/issues/740) Unified Tracking and Meal Planning - What If Mode:**
+    I architected the frontend logic for "What If" mode, introducing a dedicated reducer to handle temporary "planned" items alongside "committed" logs. I also built the visual components, including dashed-border entries and stacked progress bars to visualize the impact of potential meals.
+* **[#812](https://github.com/bounswe/bounswe2025group9/issues/812) Added serving size selection and warnings to the food details:**
+    I implemented the logic for dynamic unit conversion (100g vs. Serving vs. Custom) and the threshold warning system.
+* **[#864](https://github.com/bounswe/bounswe2025group9/issues/864) Clickable food entries in nutrition tracker:**
+    I enabled the food entries in nutrition tracker to be clickable and to show the food details similar to the food catalog, enhancing UX.
+* **[#870](https://github.com/bounswe/bounswe2025group9/issues/870) Populate database with recipes for the demo:**
+    I wrote a Python-based Django migration script to populate the central database with diverse recipe data (Vegan, Halal tags), ensuring the "Recipe" feature was fully testable during the final presentation.
+
+**Non-code related:**
+* **[#869](https://github.com/bounswe/bounswe2025group9/issues/869) Arrange presentation account and the nutrition tracker items:**
+    I designed the specific user journey for the final customer presentation, creating a pre-configured user account with specific data points to showcase our new features effectively.
+* **[#788](https://github.com/bounswe/bounswe2025group9/issues/788) Strategy for Forum Database Population:**
+    I analyzed the requirements for the recipe data structure and defined the JSON schema required to make the recipes feel "realistic" (author names, diverse ingredients) before writing the migration code.
+
+**Pull requests that you I created, merged, or reviewed:**
+* **[#823](https://github.com/bounswe/bounswe2025group9/pull/823)** Unified Tracking and Meal Planning - What If Mode (Feature/Complex)
+* **[#813](https://github.com/bounswe/bounswe2025group9/pull/813)** Added serving size selection and warnings to the food details (Feature/Safety)
+* **[#874](https://github.com/bounswe/bounswe2025group9/pull/874)** Populate database with recipes for the demo (Backend/Data)
+* **[#871](https://github.com/bounswe/bounswe2025group9/pull/871)** Clickable Food Entries in Nutrition Tracker (UX Improvement)
+* Reviewed and merged [#806](https://github.com/bounswe/bounswe2025group9/pull/806)
+
+**Additional Information:** 
+* I was one of the presenters for the Final Milestone Web Scenario Presentation.
+---
 
 ## 6. Final Software Release & Setup
 
