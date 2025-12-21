@@ -292,8 +292,8 @@ curl -X POST "http://localhost:8000/api/meal-planner/saved-plans/from-log/" \
 - **Screenshots:** 
    - <img width="1439" height="819" alt="Screenshot 2025-12-21 at 14 41 01" src="https://github.com/user-attachments/assets/69bc9cc5-a7e1-4401-b536-95431ae3f796"/> - Food Comparison Screen with micronutrients
    - 
-<img width="1440" height="817" alt="Screenshot 2025-12-21 at 14 42 40" src="https://github.com/user-attachments/assets/3202f42f-6b7e-414c-b0f3-0641245ade75" />
- - Nutrition Tracking Screen unified with What-if Meal Planner feature
+<img width="1440" height="817" alt="Screenshot 2025-12-21 at 14 42 40" src="https://github.com/user-attachments/assets/3202f42f-6b7e-414c-b0f3-0641245ade75" /> - Nutrition Tracking Screen unified with What-if Meal Planner feature
+- <img width="1099" height="753" alt="Screenshot 2025-12-21 at 14 44 37" src="https://github.com/user-attachments/assets/1cb1f748-3772-4bdf-a605-21aee7d2b701" />- Advanced Nutrient Filtering
 
 ### UX & Accessibility Analysis (New Work Only)
 
