@@ -765,7 +765,7 @@ Beyond direct implementation tasks, I actively supported milestone coordination 
 
 
 ---
-Osman Selim (Mobile)
+Osman Selim Yüksel (Mobile)
 
 Responsibilities Role: Mobile Developer  
 Responsible for implementing and enhancing key features in the mobile application, with a primary focus on private food functionality, nutrition tracking improvements, UI/UX refinements, and bug fixes to ensure a smooth and consistent user experience.
@@ -798,14 +798,13 @@ Code-Related
 Non-Code-Related
 
 1. [#840](https://github.com/bounswe/bounswe2025group9/issues/840) – Fix Search Behavior in Mobile Food Catalog: Improved error handling to display a "No results found" state instead of crashing on non-existent searches.  
-   https://github.com/bounswe/bounswe2025group9/issues/840
 
 2. [#838](https://github.com/bounswe/bounswe2025group9/issues/838) – Add Delete and Edit to Private Food (Mobile): Implemented edit and delete operations with confirmation dialogs and immediate UI reflection.  
-   https://github.com/bounswe/bounswe2025group9/issues/838
 
 3. [#702](https://github.com/bounswe/bounswe2025group9/issues/702) – Enhance Food Comparison with Micronutrients (Mobile): Extended food comparison screen to prepare for and support micronutrient details alongside macros.  
 
-Pull Requests
+
+Pull Requests (Written by Me)
 
 * [#784](https://github.com/bounswe/bounswe2025group9/pull/784) – Add Private Food Feature Mobile: Implemented core private food functionality including creation modal, local storage service, integration into food selector and propose flows, with comprehensive unit tests.
 
@@ -816,6 +815,15 @@ Pull Requests
 * [#846](https://github.com/bounswe/bounswe2025group9/pull/846) – Fix/header size: Resolved header alignment issues in the Food Catalog screen for better visual layout.
 
 * [#862](https://github.com/bounswe/bounswe2025group9/pull/862) – Remove forum screen explanation text: Cleaned up UI by removing redundant explanatory text beneath the Forum page headline.
+
+Pull Requests (Reviewed & Approved by Me)
+
+* [#723](https://github.com/bounswe/bounswe2025group9/pull/723) – Fix price category filter not working correctly.
+* [#847](https://github.com/bounswe/bounswe2025group9/pull/847) – Sync private foods to backend for cross-platform visibility.
+* [#850](https://github.com/bounswe/bounswe2025group9/pull/850) – Fix search behavior in mobile food catalog.
+* [#851](https://github.com/bounswe/bounswe2025group9/pull/851) – Added comment count to web forum.
+* [#857](https://github.com/bounswe/bounswe2025group9/pull/857) – Visual improvements for nutrition tracking and mobile targets.
+* [#861](https://github.com/bounswe/bounswe2025group9/pull/861) – Move Nutrition Tracking to main navigation.
 
 Additional Information
 
