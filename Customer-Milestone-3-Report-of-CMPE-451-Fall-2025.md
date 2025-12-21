@@ -294,6 +294,11 @@ curl -X POST "http://localhost:8000/api/meal-planner/saved-plans/from-log/" \
 <img width="1440" height="817" alt="Screenshot 2025-12-21 at 14 42 40" src="https://github.com/user-attachments/assets/3202f42f-6b7e-414c-b0f3-0641245ade75" /> - Nutrition Tracking Screen unified with What-if Meal Planner feature
 - <img width="1099" height="753" alt="Screenshot 2025-12-21 at 14 44 37" src="https://github.com/user-attachments/assets/1cb1f748-3772-4bdf-a605-21aee7d2b701" />- Advanced Nutrient Filtering
 
+- <img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/0f7fe5dd-b09b-4474-b2a6-d2d5c35d4af4" /> screen for private food adding in nutrition tracking (Mobile)
+- <img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/1b794416-4bc8-42d9-bd15-1f93cb116a66" />
+"my private foods" menu in profile (Mobile)
+
+
 ### UX & Accessibility Analysis (New Work Only)
 
 #### Accessibility & Inclusivity
