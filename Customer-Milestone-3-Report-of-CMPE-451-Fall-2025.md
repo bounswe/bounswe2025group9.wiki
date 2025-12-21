@@ -56,16 +56,11 @@ This document is the complete Customer Milestone 3 report for **Nutri Hub** (Gro
 
 ## 3. Project Review
 
-### Executive Summary
+**1. Executive Summary:** Nutri Hub successfully reached its **1.0.0 Official Release**, delivering a full-stack nutrition-focused platform with food databases, meal planning, nutrition tracking, social interaction, and moderation workflows. All core system components are implemented, containerized, tested, and deployed.
 
-Nutri Hub successfully reached its **1.0.0 Official Release**, delivering a full-stack nutrition-focused platform with food databases, meal planning, nutrition tracking, social interaction, and moderation workflows. All core system components are implemented, containerized, tested, and deployed.
+**2. Deliverable Status:** All required deliverables are completed and committed either to the repository or the project wiki. The final software release is tagged, deployed, and validated through automated test suites.
 
-### Deliverable Status
-
-All required deliverables are completed and committed either to the repository or the project wiki. The final software release is tagged, deployed, and validated through automated test suites.
-
-### Final Release Notes
-
+**3. Final Release Notes:**
 - Complete food database with nutrition scoring
 - Meal planning with nutrition targets
 - Daily nutrition tracking
@@ -74,35 +69,29 @@ All required deliverables are completed and committed either to the repository o
 - GDPR-compliant account deletion
 - Stable API with OpenAPI documentation
 
-### Process Improvements
+**4. Process Improvements:**
 
 After Milestone 2, the team implemented several process enhancements:
 
 1. **Continuous integration and deployment (CI/CD):** GitHub Actions pipelines perform linting, unit testing and build tasks on pull requests, ensuring early detection of issues.
 2. **Modular architecture:** The backend was refactored into smaller Django apps, and the frontend into reusable components, improving maintainability and enabling parallel development.
-3. **Peer review and coding standards:** Mandatory code reviews, PR templates and formatting tools (Black for Python, Prettier for JavaScript) improved code quality.
-4. **Accessibility integration:** ARIA labels, keyboard navigation and colour‑contrast fixes were incorporated across the UI, aligning with WCAG 2.1 recommendations.
-5. **Retrospectives:** Weekly retrospectives identified bottlenecks and informed process adjustments.
+3. **Accessibility integration:** ARIA labels, keyboard navigation and colour‑contrast fixes were incorporated across the UI, aligning with WCAG 2.1 recommendations.
+4. **Retrospectives:** Weekly retrospectives identified bottlenecks and informed process adjustments.
 
-### Final Demo Reflections
-
+**5. Final Demo Reflections:**
 The final demo highlighted a unified product with strong community engagement features. Integrating micronutrient comparison and private food proposals provided tangible value. The combined meal planner and nutrition tracker simplified user workflows. Performance enhancements (caching and query optimisation) improved responsiveness. Cross‑platform consistency required extra coordination but resulted in a smoother user experience.
-
-### Lessons Learned and Future Work
 
 Lessons learned include the importance of early testing and accessibility planning, clear API contracts, and a modular codebase. Future work could focus on advanced analytics, recommendation systems, and deeper personalisation (e.g., dynamic nutrient targets, feed deduplication). Starting UX research earlier and adopting microservices sooner might have accelerated development.
 
-### What Could Have Been Done Differently
-
+**6. What Could Have Been Done Differently:**
 - Earlier finalization of badge aggregation logic
 - Earlier UI polish for advanced data visualizations
 - Earlier stress testing of personalized feed logic
+- Implementation of W3C standards for Recipe models
 
 ---
 
 ## 4. Progress Based on Teamwork
-
-### 4.1 Team Contribution Summary
 
 ### 4.1 Team Contribution Summary
 
@@ -298,9 +287,12 @@ curl -X POST "http://localhost:8000/api/meal-planner/saved-plans/from-log/" \
 
 ### Artifacts
 
-- **Frontend Code:** Source code for the web interface is located in the `frontend/` directory of the repository. Components implement responsive layouts, accessibility features (ARIA labels, contrast themes) and interactive elements such as the radar chart comparison.
-- **Mobile App Code:** The mobile application resides in the `mobile/` directory and mirrors the web functionality.
-- **Screenshots:** Screenshots of significant UI screens (login, food comparison, meal planner) should be included here. The GitHub release page contains some UI images.
+- **Frontend Code:** Source code for the web interface is located in the `frontend/` directory of the repository. Components (`frontend/src/components`) implement responsive layouts, accessibility features (ARIA labels, contrast themes) and interactive elements such as the radar chart comparison.
+- **Mobile App Code:** The mobile application resides in the `mobile/nutrihub` directory and mirrors the web functionality.
+- **Screenshots:** 
+   - [link] - Food Comparison Screen with micronutrients
+   - [link] - Nutrition Tracking Screen unified with What-if Meal Planner feature
+   - [link] - Proposal Editing Screen for Admins
 
 ### UX & Accessibility Analysis (New Work Only)
 
@@ -336,6 +328,12 @@ Nutri Hub follows several standards:
 **Evidence:** The backend introduces an `AccountDeletionLog` model to track account deletions and cascades data removal across recipes, posts and logs. User data is either deleted or anonymised to ensure no residual personal information remains. Services responsible for account deletion handle the cascade accordingly.
 
 **Reasoning:** Implementing a deletion log and cascade removal aligns with GDPR requirements for the right to erasure. Data anonymisation prevents linkability of deleted accounts to stored content.
+
+##### Recipe Model Refinement according to Schema.org
+
+**Evidence:** The recipe JSON returned the endpont (`backend/forum/views.py/recipe_schema_json_view`) is identical to Schema.org except the ingredient list is a structured data. We have endpoints to convert the recipe database to schema.org compliant data.
+
+**Reasoning:** Our recipe database should provide data for external use as well.
 
 ## 4.6 Testing & Quality Assurance
 
