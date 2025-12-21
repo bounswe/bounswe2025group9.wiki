@@ -842,7 +842,7 @@ Additional Information
 * Contributed to mobile-web parity for critical user features, improving overall app usability and cross-platform experience.
 
 ---
-## 🔗 Hasancan Keleş (Frontend)
+## Hasancan Keleş (Frontend&Mobile)
 
 ### Responsibilities
 For the team project, ownership was taken over several frontend and UX-focused improvements across mobile and web platforms. Responsibilities included identifying usability issues, proposing and implementing data visualization features, and enhancing search and interaction flows to improve overall user experience. Contributions were primarily focused on forum functionality, food comparison features, and mobile UI correctness, ensuring that implemented features were production-ready and user-friendly.
