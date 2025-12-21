@@ -842,6 +842,52 @@ Additional Information
 * Contributed to mobile-web parity for critical user features, improving overall app usability and cross-platform experience.
 
 ---
+## 🔗 Hasancan Keleş (Frontend)
+
+### Responsibilities
+For the team project, ownership was taken over several frontend and UX-focused improvements across mobile and web platforms. Responsibilities included identifying usability issues, proposing and implementing data visualization features, and enhancing search and interaction flows to improve overall user experience. Contributions were primarily focused on forum functionality, food comparison features, and mobile UI correctness, ensuring that implemented features were production-ready and user-friendly.
+
+---
+
+### Main Contributions
+The most significant contributions were made in the areas of **UX refinement**, **search functionality**, and **nutritional data visualization**. Micronutrient radar charts were introduced to enable clearer food comparison, while multi-food forum search was implemented to improve content discoverability. Additionally, mobile form validation behavior was corrected to prevent misleading warnings and improve interaction flow.
+
+---
+
+### Significant Issues
+
+#### Code-related
+- [#863 – False empty input warning in mobile food proposal](https://github.com/bounswe/bounswe2025group9/issues/863)  
+  A UX bug was identified where validation warnings were shown prematurely during user input.
+
+- [#804 – Adding radar chart for micronutrients in food comparison](https://github.com/bounswe/bounswe2025group9/issues/804)  
+  A feature request was proposed to visualize micronutrient data using radar charts.
+
+---
+
+### Pull Requests Created
+
+- [#866 – Fix mobile food proposal validation UX](https://github.com/bounswe/bounswe2025group9/pull/866)  
+  Validation logic was updated to prevent empty-field warnings before form submission.
+
+- [#824 – Add micronutrient radar charts](https://github.com/bounswe/bounswe2025group9/pull/824)  
+  Radar chart visualizations were implemented for micronutrient comparison.
+
+- [#860 – UI fixes and radar chart layout improvements](https://github.com/bounswe/bounswe2025group9/pull/860)  
+  UI refinements were applied to improve layout consistency and visibility.
+
+- [#678 – Mobile forum search with multiple food items](https://github.com/bounswe/bounswe2025group9/pull/678)  
+  Multi-food fuzzy search functionality was implemented for the mobile forum.
+
+- [#662 – Web forum search by multiple food items](https://github.com/bounswe/bounswe2025group9/pull/662)  
+  A multi-food search feature was developed for the web forum.
+
+---
+
+### Overall Impact
+Through these contributions, notable improvements were achieved in **user experience**, **nutritional data clarity**, and **forum search usability**. Multiple merged pull requests delivered tangible enhancements to the application, while reported issues and feature proposals helped guide the team toward a more polished and user-centric product.
+
+---
 
 ## 6. Final Software Release & Setup
 
