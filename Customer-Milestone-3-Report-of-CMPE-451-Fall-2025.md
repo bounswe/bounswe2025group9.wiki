@@ -105,7 +105,7 @@ Lessons learned include the importance of early testing and accessibility planni
 | **Göktaş, Berk** | What-If planning mode, dynamic warning system with selectable portion size, interactive food details in nutrition tracker, seed the DB with realistic recipes  | [#740](https://github.com/bounswe/bounswe2025group9/issues/740), [#788](https://github.com/bounswe/bounswe2025group9/issues/788), [#806](https://github.com/bounswe/bounswe2025group9/pull/806) [#812](https://github.com/bounswe/bounswe2025group9/issues/812), [#813](https://github.com/bounswe/bounswe2025group9/pull/813), [#823](https://github.com/bounswe/bounswe2025group9/pull/823), [#864](https://github.com/bounswe/bounswe2025group9/issues/864), [#869](https://github.com/bounswe/bounswe2025group9/issues/869), [#870](https://github.com/bounswe/bounswe2025group9/issues/870), [#871](https://github.com/bounswe/bounswe2025group9/pull/871), [#874](https://github.com/bounswe/bounswe2025group9/pull/874)  |
 | **Keleş, Hasancan** |  |  |
 | **Küçük, Onur** |  |  |
-| **Saygan, Arda** |  |  |
+| **Saygan, Arda** |  Led final milestone planning and demo scenarios, refactored recipe models for Schema.org compliance, improved ingredient unit UX, and identified missing W3C standards, end-to-end testing|  #797, #749, #850, #800, #783|
 | **Yazıcı, Yusuf Anıl** |  |  |
 | **Yüksel, Osman Selim** |  |  |
 ---
